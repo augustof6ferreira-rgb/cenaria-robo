@@ -41,10 +41,21 @@ const ESTILO = /^(anos70|dreamcore)$/.test(process.env.ESTILO || '') ? `&estilo=
 await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : `qtd=${QTD}${ESTILO}`}`, { waitUntil: 'domcontentloaded' });
 const ini = Date.now();
 let estado;
+// cada vídeo vai para o cofre ASSIM QUE fica pronto (antes esperava o lote inteiro: se o 2º travasse, o 1º se perdia junto)
+const enviadosIds = new Set();
+let enviados = 0, descartados = 0;
+const enviarProntos = async (videos) => {
+  for (const v of videos || []) {
+    if (enviadosIds.has(v.ordem) || !arquivos.has(v.arquivo)) continue; // ainda baixando
+    enviadosIds.add(v.ordem);
+    await enviarVideo(v).catch((e) => console.log(`vídeo ${v.ordem + 1}: ${e.message}`));
+  }
+};
 for (;;) {
   await page.waitForTimeout(15000);
-  estado = await page.evaluate(() => window.__robo && { status: window.__robo.status, n: window.__robo.videos.length }).catch(() => null);
+  estado = await page.evaluate(() => window.__robo && { status: window.__robo.status, videos: window.__robo.videos }).catch(() => null);
   if ((Date.now() - ini) % (10 * 60e3) < 15000) resumoFalhas(); // a cada ~10 min
+  if (!VITRINE) await enviarProntos(estado?.videos);
   if (estado?.status === 'fim') break;
   if (Date.now() - ini > LIMITE_MIN * 60e3) { console.log('Tempo esgotado.'); break; }
 }
@@ -62,18 +73,21 @@ if (VITRINE) {
   console.log(`vitrine pronta: ${(statSync('/tmp/vitrine-final.mp4').size / 1048576).toFixed(1)} MB · ${r?.videos?.[0]?.duracao || '?'} s`);
   process.exit(0);
 }
-let enviados = 0;
-let descartados = 0;
-for (const v of r?.videos || []) {
+if (!VITRINE) await enviarProntos(r?.videos); // o que sobrou (último vídeo)
+for (const e of r?.erros || []) console.log('erro:', e);
+console.log(`Resumo: ${enviados}/${QTD} vídeo(s) prontos para aprovação${descartados ? ` · ${descartados} descartado(s) por falta de imagem/voz` : ''}.`);
+process.exit(enviados ? 0 : 1);
+
+async function enviarVideo(v) {
   // trava de qualidade: vídeo com cena sem imagem (ou sem voz) não vai para o cofre — evita "tela verde" na aprovação
   const falta = [].concat(v.itensFaltando || v.falta || []).join(' | ');
   if (/cenas com imagem/i.test(falta)) {
     descartados++;
     console.log(`[robo] vídeo ${v.ordem + 1} DESCARTADO: cena(s) sem imagem ou voz (${falta})`);
-    continue;
+    return;
   }
   const bruto = arquivos.get(v.arquivo);
-  if (!bruto) { console.log(`vídeo ${v.ordem + 1}: download não chegou`); continue; }
+  if (!bruto) { console.log(`vídeo ${v.ordem + 1}: download não chegou`); return; }
   const final = bruto.replace(/\.mp4$/, '-final.mp4');
   // teto de tamanho: o envio ao cofre recusava acima de ~100 MB (erro 413 = "vídeo grande demais") e o rascunho do TikTok aceita até 64 MB.
   // Bitrate calculado para caber em ~58 MB pela duração (90 s -> ~4,9 Mbps, sem perda visível com o filtro dreamcore).
@@ -89,8 +103,11 @@ for (const v of r?.videos || []) {
     method: 'PUT', headers: { 'x-robo': TOKEN, 'x-meta': meta, 'content-type': 'video/mp4' }, body: readFileSync(final),
   });
   const j = await resp.json().catch(() => ({}));
-  if (!resp.ok) { console.log(`vídeo ${v.ordem + 1}: envio falhou (${resp.status}) ${j.erro || ''}`); continue; }
+  if (!resp.ok) { console.log(`vídeo ${v.ordem + 1}: envio falhou (${resp.status}) ${j.erro || ''}`); return; }
   enviados++;
+  // só agora a pauta conta como feita (se o vídeo tivesse falhado, a pauta ficaria livre para a nova tentativa)
+  if (v.pautaId) await fetch(`${SITE}/api/pautas/usada`, { method: 'POST', headers: { 'x-robo': TOKEN, 'content-type': 'application/json' }, body: JSON.stringify({ id: v.pautaId }) })
+    .catch((e) => console.log(`pauta ${v.pautaId}: ${e.message}`));
   console.log(`✔ vídeo ${v.ordem + 1} no cofre: ${j.titulo} · nota ${j.nota} · ${(statSync(final).size / 1048576).toFixed(1)} MB · posta ${j.quando}`);
   // textos exatos do post para a tarefa que agenda no Metricool (ela lê este log com `gh api` e decodifica com base64 -d;
   // a leitura pelo site resumia a legenda em vez de copiar)
@@ -116,6 +133,3 @@ for (const v of r?.videos || []) {
   const post = { id: j.id, titulo: j.titulo || '', texto: [String(j.descricao || '').trim(), tags].filter(Boolean).join('\n\n'), comentario: j.comentario || '', capa };
   console.log(`[post] ${j.id} ${Buffer.from(JSON.stringify(post)).toString('base64')}`);
 }
-for (const e of r?.erros || []) console.log('erro:', e);
-console.log(`Resumo: ${enviados}/${QTD} vídeo(s) prontos para aprovação${descartados ? ` · ${descartados} descartado(s) por falta de imagem/voz` : ''}.`);
-process.exit(enviados ? 0 : 1);
