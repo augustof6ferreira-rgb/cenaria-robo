@@ -43,12 +43,20 @@ const ini = Date.now();
 let estado;
 // cada vídeo vai para o cofre ASSIM QUE fica pronto (antes esperava o lote inteiro: se o 2º travasse, o 1º se perdia junto)
 const enviadosIds = new Set();
+const tentativasPorVideo = new Map();
+const arquivosCodificados = new Set();
 let enviados = 0, descartados = 0;
 const enviarProntos = async (videos) => {
   for (const v of videos || []) {
     if (enviadosIds.has(v.ordem) || !arquivos.has(v.arquivo)) continue; // ainda baixando
-    enviadosIds.add(v.ordem);
-    await enviarVideo(v).catch((e) => console.log(`vídeo ${v.ordem + 1}: ${e.message}`));
+    const tentativas = tentativasPorVideo.get(v.ordem) || 0;
+    if (tentativas >= 2) continue;
+    tentativasPorVideo.set(v.ordem, tentativas + 1);
+    try {
+      if (await enviarVideo(v)) enviadosIds.add(v.ordem);
+    } catch (e) {
+      console.log(`vídeo ${v.ordem + 1}: ${e.message}`);
+    }
   }
 };
 for (;;) {
@@ -73,7 +81,10 @@ if (VITRINE) {
   console.log(`vitrine pronta: ${(statSync('/tmp/vitrine-final.mp4').size / 1048576).toFixed(1)} MB · ${r?.videos?.[0]?.duracao || '?'} s`);
   process.exit(0);
 }
-if (!VITRINE) await enviarProntos(r?.videos); // o que sobrou (último vídeo)
+if (!VITRINE) {
+  await enviarProntos(r?.videos);
+  await enviarProntos(r?.videos); // novas tentativas reutilizam o mesmo arquivo codificado
+}
 for (const e of r?.erros || []) console.log('erro:', e);
 console.log(`Resumo: ${enviados}/${QTD} vídeo(s) prontos para aprovação${descartados ? ` · ${descartados} descartado(s) por falta de imagem/voz` : ''}.`);
 process.exit(enviados ? 0 : 1);
@@ -84,7 +95,7 @@ async function enviarVideo(v) {
   if (/cenas com imagem/i.test(falta)) {
     descartados++;
     console.log(`[robo] vídeo ${v.ordem + 1} DESCARTADO: cena(s) sem imagem ou voz (${falta})`);
-    return;
+    return true; // descarte editorial, repetir o envio não resolveria
   }
   const bruto = arquivos.get(v.arquivo);
   if (!bruto) { console.log(`vídeo ${v.ordem + 1}: download não chegou`); return; }
@@ -96,18 +107,29 @@ async function enviarVideo(v) {
   const codificar = (k) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', bruto, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
     '-maxrate', `${k}k`, '-bufsize', `${k * 2}k`, '-pix_fmt', 'yuv420p',
     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', final], { stdio: 'inherit' });
-  codificar(kbps);
-  if (statSync(final).size > 62 * 1048576) { console.log(`vídeo ${v.ordem + 1}: ainda grande, recomprimindo`); codificar(Math.floor(kbps * 0.7)); }
+  if (!arquivosCodificados.has(final)) {
+    codificar(kbps);
+    if (statSync(final).size > 62 * 1048576) { console.log(`vídeo ${v.ordem + 1}: ainda grande, recomprimindo`); codificar(Math.floor(kbps * 0.7)); }
+    arquivosCodificados.add(final);
+  }
   const meta = Buffer.from(JSON.stringify({ ...v, arquivo: undefined })).toString('base64');
   const resp = await fetch(`${SITE}/api/robo/video`, {
-    method: 'PUT', headers: { 'x-robo': TOKEN, 'x-meta': meta, 'content-type': 'video/mp4' }, body: readFileSync(final),
+    method: 'PUT', headers: { 'x-robo': TOKEN, 'x-meta': meta, 'content-type': 'video/mp4' }, body: readFileSync(final), signal: AbortSignal.timeout(90000),
   });
   const j = await resp.json().catch(() => ({}));
-  if (!resp.ok) { console.log(`vídeo ${v.ordem + 1}: envio falhou (${resp.status}) ${j.erro || ''}`); return; }
+  if (!resp.ok || !j.id) throw new Error(`envio falhou (${resp.status}) ${j.erro || ''}`);
   enviados++;
   // só agora a pauta conta como feita (se o vídeo tivesse falhado, a pauta ficaria livre para a nova tentativa)
-  if (v.pautaId) await fetch(`${SITE}/api/pautas/usada`, { method: 'POST', headers: { 'x-robo': TOKEN, 'content-type': 'application/json' }, body: JSON.stringify({ id: v.pautaId }) })
-    .catch((e) => console.log(`pauta ${v.pautaId}: ${e.message}`));
+  if (v.pautaId) for (let n = 0; n < 2; n++) {
+    try {
+      const usada = await fetch(`${SITE}/api/pautas/usada`, {
+        method: 'POST', headers: { 'x-robo': TOKEN, 'content-type': 'application/json' },
+        body: JSON.stringify({ id: v.pautaId }), signal: AbortSignal.timeout(20000),
+      });
+      if (!usada.ok) throw new Error(`HTTP ${usada.status}`);
+      break;
+    } catch (e) { console.log(`pauta ${v.pautaId}: ${e.message}`); }
+  }
   console.log(`✔ vídeo ${v.ordem + 1} no cofre: ${j.titulo} · nota ${j.nota} · ${(statSync(final).size / 1048576).toFixed(1)} MB · posta ${j.quando}`);
   // textos exatos do post para a tarefa que agenda no Metricool (ela lê este log com `gh api` e decodifica com base64 -d;
   // a leitura pelo site resumia a legenda em vez de copiar)
@@ -132,4 +154,5 @@ async function enviarVideo(v) {
   const tags = (j.hashtags || []).map((h) => `#${String(h).replace(/^#/, '')}`).join(' ');
   const post = { id: j.id, titulo: j.titulo || '', texto: [String(j.descricao || '').trim(), tags].filter(Boolean).join('\n\n'), comentario: j.comentario || '', capa };
   console.log(`[post] ${j.id} ${Buffer.from(JSON.stringify(post)).toString('base64')}`);
+  return true;
 }
