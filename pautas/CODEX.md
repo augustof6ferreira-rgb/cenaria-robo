@@ -15,7 +15,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 
 ## Antes de escrever
 
-1. Abra `https://cenariavideos.com/robo/temas-recentes`. Lá estão o **tema do dia** (rodízio fixo do canal) e os temas já feitos.
+1. Abra `https://cenaria.cenaria-z2.workers.dev/robo/temas-recentes`. Lá estão o **tema do dia** (rodízio fixo do canal) e os temas já feitos.
    **Não repita tema.** A única exceção é a continuação de uma série (`serie.parte` = última parte + 1).
 2. Rodízio de 4 dias: **PLANETAS** → **UNIVERSO** (buracos negros, galáxias, sinais) → **TEORIAS OBSCURAS** → **ALIENÍGENAS E CASOS REAIS** (pelo menos metade dos casos são brasileiros: Varginha, Operação Prato, Noite Oficial dos OVNIs, Trindade...).
 3. Pesquise uma **notícia real e recente** do tema do dia (NASA, ESA, JPL, Space.com, G1 Ciência, Olhar Digital etc.) ou, nos dias de teoria/caso, uma fonte séria.
@@ -109,7 +109,7 @@ Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escu
 
 ## Checklist antes do commit
 
-- [ ] Tema do dia certo e não repetido (`/robo/temas-recentes`)
+- [ ] Tema do dia certo e não repetido (`cenaria.cenaria-z2.workers.dev/robo/temas-recentes`)
 - [ ] Fonte real em `fonte`, nenhum fato inventado
 - [ ] 216–340 palavras, 25–35 cenas, cada frase com 5–14 palavras
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
