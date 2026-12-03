@@ -1,0 +1,118 @@
+# Pautas do Codex para o Cenaria
+
+Você escreve **1 roteiro pronto por dia** para o canal **Cenaria vídeos** (TikTok, YouTube Shorts, Reels, Kwai e Facebook).
+O robô do Cenaria pega o seu arquivo de madrugada e monta o vídeo: voz, imagens (a partir do seu `visual`), animação e legendas.
+**Ele não reescreve o seu texto.** O que você escrever é o que vai ao ar, e cada `visual` vira a imagem daquela cena.
+Por isso o roteiro e as imagens precisam ser pensados juntos.
+
+## Onde e quando entregar
+
+- Arquivo: `pautas/AAAA-MM-DD/<HHhMM>-<tema-curto>.json`, onde a data é **o dia em que o vídeo vai ao ar** (horário de Brasília).
+  Exemplo: `pautas/2026-12-05/1000-sinal-da-borda-do-sistema-solar.json`.
+- Entregue **até as 23h do dia anterior**. O Cenaria lê a pasta às 2h15. O que chegar depois disso fica para o dia seguinte.
+- Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
+- Um arquivo por dia (o teste usa 1 vaga). Se o arquivo for recusado, o Cenaria usa a pauta normal no lugar. Nada quebra.
+
+## Antes de escrever
+
+1. Abra `https://cenariavideos.com/robo/temas-recentes`. Lá estão o **tema do dia** (rodízio fixo do canal) e os temas já feitos.
+   **Não repita tema.** A única exceção é a continuação de uma série (`serie.parte` = última parte + 1).
+2. Rodízio de 4 dias: **PLANETAS** → **UNIVERSO** (buracos negros, galáxias, sinais) → **TEORIAS OBSCURAS** → **ALIENÍGENAS E CASOS REAIS** (pelo menos metade dos casos são brasileiros: Varginha, Operação Prato, Noite Oficial dos OVNIs, Trindade...).
+3. Pesquise uma **notícia real e recente** do tema do dia (NASA, ESA, JPL, Space.com, G1 Ciência, Olhar Digital etc.) ou, nos dias de teoria/caso, uma fonte séria.
+   Ponha o link em `fonte`. **Não invente números, nomes nem datas.** Hipótese é dita como hipótese, e relato como relato ("segundo as testemunhas").
+
+## Identidade do canal
+
+- O canal brasileiro que conta os segredos mais inquietantes do espaço, sempre com fatos reais.
+- Tom: misterioso, preciso e próximo, como um amigo que sabe demais e conta baixinho. Suspense investigativo com terror cósmico leve. Nada de tom de professor, sensacionalismo ou mentira.
+- Público: brasileiro de 18 a 40 anos, no celular, que decide em 3 segundos se fica.
+- O que mais prende: sons reais do espaço, sinais misteriosos, escala absurda, James Webb com descoberta concreta, o medo do vazio.
+
+## Regras do texto (narração)
+
+- **216 a 340 palavras no total**, o ideal é ~250 (≈1min40). Menos que 216 é recusado.
+- **25 a 35 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
+- **Gancho cronometrado:**
+  - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa;
+  - 3–15 s: um número ou detalhe concreto que prova que é real;
+  - 15–30 s: a promessa do que a pessoa vai descobrir se ficar até o fim;
+  - no meio (~45 s): uma virada (contradição ou pergunta nova);
+  - no fim, a promessa é cumprida.
+- A cada 4 ou 5 cenas, uma **virada** (revelação, "mas tem um detalhe…", número surpreendente).
+- O nome principal do assunto aparece **no máximo 2 vezes**. Nas outras cenas, use "ela", "esse sinal", "a estrela vizinha" etc.
+- Nenhuma palavra forte se repete em cenas seguidas, nem aparece mais de 3 vezes no total.
+- A narração **não descreve o que a imagem já mostra**: conta o que ela não mostra.
+- **Proibido:** "você não vai acreditar", "prepare-se", "isso vai mudar tudo", "incrível", "inexplicável", "hoje vamos falar", "você sabia", emojis e hashtags na fala.
+- Números curtos por extenso ("três", "dois mil"), como se fala.
+- **Final em loop:** a última cena termina com uma frase incompleta que emenda na 1ª frase do vídeo (ex.: "…e é por isso que"). A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
+
+## Regras das imagens (é aqui que se evita imagem sem nexo)
+
+- `visual`: prompt **EM INGLÊS**, de 12 a 35 palavras, com uma composição **concreta e fotografável** da cena, em enquadramento vertical.
+  Diga o que aparece, onde e de que ângulo. Ex.: `"a lone radio telescope dish in a desert at night, tiny figure below, vast starfield above, low angle"`.
+- **Cada `visual` precisa ilustrar a frase da mesma cena.** Se a frase for abstrata ("ninguém sabe a resposta"), use uma metáfora visual dreamcore: corredor vazio infinito, porta entreaberta com luz, astronauta parado no escuro, antenas no deserto à noite, relógio antigo, cidade abandonada sob um sol estranho.
+- **Não repita o estilo** no `visual` (o estilo vai uma vez só em `guia.estilo`). **Nunca** peça texto, letras, números escritos, logotipos, desenho, cartoon, gore ou monstro explícito.
+- Coisas reais (Júpiter, a Lua, o James Webb, a sonda Voyager) têm que ser descritas como são de verdade.
+- `acao`: só em **4 a 6 cenas** de maior impacto. Em inglês, até 15 palavras, **um** movimento físico simples e contínuo para a frente (ex.: `"the planet slowly rotates, clouds drifting across its surface"`). Nada de transformação, explosão ou troca de cenário. Nas outras cenas, `""`.
+- `continua`: `true` em cerca de 1 a cada 3 cenas, quando a cena reaproveita a imagem da anterior num enquadramento mais fechado (aí o `visual` começa com `"close-up detail of ..."`). Nunca na 1ª cena, nunca em duas seguidas, nunca junto com `acao`.
+- `movimento`: um destes: `aproximar`, `afastar`, `orbitar`, `panoramica`, `paralaxe`, `sutil`.
+- `prioridade`: 3 = gancho, revelação ou final; 1 = cena que funciona parada.
+- `palavraChave`: a palavra mais forte da frase, escrita **exatamente** como está na `narracao` (vira destaque na legenda).
+- `busca`: 2 a 4 palavras em inglês.
+
+## Pacote de publicação
+
+- `titulo`: até 70 caracteres, curioso, sem clickbait mentiroso (em série: `"Casos Reais do Brasil – Parte 3: ..."`).
+- `descricao`: 2 frases, terminando com uma pergunta.
+- `hashtags`: 4 a 6, sem `#`.
+- `comentario`: pergunta curta para fixar (até 120 caracteres, no máximo 1 emoji).
+- `ganchos`: 3 aberturas de até 14 palavras, de tipos `"pergunta"`, `"fato"` e `"misterio"`. A `narracao` da 1ª cena é **igual** ao `texto` do 1º gancho, e a da última cena é igual ao `final` do 1º gancho.
+
+## Formato do arquivo (JSON válido, UTF-8)
+
+```json
+{
+  "tema": "Sinal de rádio repetido vindo de uma anã vermelha",
+  "estrutura": "noticia",
+  "fonte": "https://www.space.com/...",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Uma estrela vizinha está piscando em código",
+    "descricao": "Astrônomos captaram um padrão que se repete a cada 44 minutos. O que você acha que é?",
+    "hashtags": ["espaco", "astronomia", "misterio", "universo", "sinal"],
+    "comentario": "Natural ou alguém tentando falar? 👀",
+    "ganchos": [
+      { "tipo": "fato", "texto": "Uma estrela a dezesseis anos-luz pisca no mesmo ritmo há cinco anos.", "final": "e o mais estranho é que" },
+      { "tipo": "pergunta", "texto": "Por que uma estrela repetiria o mesmo sinal a cada quarenta minutos?", "final": "e ninguém sabe dizer por que" },
+      { "tipo": "misterio", "texto": "Existe um ponto no céu que não para de chamar a Terra.", "final": "e ele continua chamando" }
+    ],
+    "guia": { "estilo": "", "ambiente": "", "personagens": [] },
+    "cenas": [
+      {
+        "narracao": "Uma estrela a dezesseis anos-luz pisca no mesmo ritmo há cinco anos.",
+        "visual": "a faint red star pulsing in a black sky above a silent observatory dome, low angle, tiny lit window",
+        "busca": "red dwarf star",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "dezesseis",
+        "acao": "the red star slowly pulses brighter and dimmer",
+        "continua": false
+      }
+    ]
+  }
+}
+```
+
+(O exemplo mostra só 1 cena; o arquivo real tem de 25 a 35.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
+Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escuro ou anos 70 pastel).
+
+## Checklist antes do commit
+
+- [ ] Tema do dia certo e não repetido (`/robo/temas-recentes`)
+- [ ] Fonte real em `fonte`, nenhum fato inventado
+- [ ] 216–340 palavras, 25–35 cenas, cada frase com 5–14 palavras
+- [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
+- [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
+- [ ] 1ª cena = gancho 1 e última cena = `final` do gancho 1
+- [ ] JSON válido, na pasta da data certa, commit direto no `main`
