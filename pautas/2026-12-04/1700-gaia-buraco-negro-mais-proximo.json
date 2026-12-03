@@ -1,0 +1,350 @@
+{
+  "tema": "Gaia DR4: o buraco negro dormente mais próximo e sua companheira anã branca",
+  "estrutura": "noticia",
+  "fonte": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O buraco negro mais próximo deixou uma pista sem brilhar",
+    "descricao": "O telescópio Gaia revelou o buraco negro mais próximo da Terra pelo movimento de uma anã branca. Como uma estrela pode denunciar algo que não aparece na imagem?",
+    "hashtags": [
+      "cenariavideos",
+      "buraconegro",
+      "gaia",
+      "astronomia",
+      "vialactea"
+    ],
+    "comentario": "Qual pista você procuraria pra encontrar um buraco negro que não brilha?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "O buraco negro mais próximo da Terra se entregou sem brilhar.",
+        "final": "E é por isso que, mesmo no escuro,"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como você encontra um buraco negro que não está devorando nada?",
+        "final": "e era por isso que o céu parecia vazio"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Um ponto de luz estava dançando com algo que ninguém via.",
+        "final": "e o próximo passo era descobrir quem puxava"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "O buraco negro mais próximo da Terra se entregou sem brilhar.",
+        "visual": "A faint white dwarf and a dark central gap in a vertical starfield above Earth's thin blue limb, distant orbital view",
+        "busca": "dormant black hole",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "buraco",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ele está a cerca de seiscentos e cinquenta anos-luz daqui.",
+        "visual": "close-up detail of Earth's thin blue limb at the bottom of the same vertical starfield, the distant white point still visible",
+        "busca": "Earth orbit stars",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cinquenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A distância é segura, mesmo com esse recorde de proximidade.",
+        "visual": "Wide vertical view from a lunar ridge toward a sparsely lit starfield, the small blue Earth hanging near the horizon",
+        "busca": "Earth lunar horizon",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A pista veio de Gaia, da Agência Espacial Europeia.",
+        "visual": "The Gaia spacecraft with a broad circular sunshield above a dark starfield, viewed from behind in a vertical composition",
+        "busca": "Gaia space telescope",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "the spacecraft slowly turns against the starfield",
+        "continua": false
+      },
+      {
+        "narracao": "A nova divulgação reuniu sessenta e seis meses de medições.",
+        "visual": "close-up detail of the Gaia spacecraft's gold thermal blanket above the edge of its circular sunshield, vertical side view",
+        "busca": "Gaia spacecraft detail",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sessenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas como medir algo que não aparece na fotografia?",
+        "visual": "An empty patch inside a crowded starfield framed through a large observatory eyepiece, vertical view from behind the instrument",
+        "busca": "empty star field",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "medir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O truque foi procurar quem estava sendo puxado no escuro.",
+        "visual": "A single bright white point near an empty patch of deep space, framed between two faint reference stars in portrait orientation",
+        "busca": "stellar orbital motion",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "puxado",
+        "acao": "the white point drifts slowly past the fixed background stars",
+        "continua": false
+      },
+      {
+        "narracao": "Esse pequeno desvio revela quem estava do outro lado.",
+        "visual": "A dark observatory control room with a single tall display showing a sparse starfield, viewed vertically over an astronomer's shoulder",
+        "busca": "astrometry control room",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desvio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os pontos distantes serviam de referência para enxergar desvios minúsculos.",
+        "visual": "close-up detail of the same observatory display with a bright point between fainter fixed pinpoints, portrait crop from the side",
+        "busca": "reference stars field",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "minúsculos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A companheira deixava uma assinatura: um balanço que se repetia.",
+        "visual": "A luminous compact star against a fixed field of much fainter stars, isolated in a vertical distant telescope view",
+        "busca": "white dwarf binary",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "balanço",
+        "acao": "the compact star follows a slow curved path across the frame",
+        "continua": false
+      },
+      {
+        "narracao": "Um deslize isolado poderia parecer só ruído nos dados.",
+        "visual": "A tabletop stack of translucent astronomical star plates beside a small desk lamp, vertical composition seen straight from above",
+        "busca": "astronomical glass plates",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O padrão reaparecia porque os dois corpos giravam juntos.",
+        "visual": "An oblique portrait view of a tiny white star in a sparse binary system, with empty black space beside it",
+        "busca": "binary star orbit",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "padrão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O movimento permitiu estimar a massa do parceiro invisível.",
+        "visual": "close-up detail of the tiny white star at the edge of the same empty space, framed vertically with distant pinprick stars",
+        "busca": "stellar mass astrometry",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "massa",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A testemunha já era o resto de uma estrela.",
+        "visual": "A white dwarf glowing pale blue against a nearly empty sky, portrait framing with a few distant stars far below",
+        "busca": "isolated white dwarf",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "testemunha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Era uma anã branca, o núcleo que sobra após certas mortes estelares.",
+        "visual": "close-up detail of the same white dwarf with a compact blue white limb fading into a sparse dark vertical background",
+        "busca": "compact stellar remnant",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "núcleo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É o mesmo destino reservado ao nosso Sol.",
+        "visual": "The Sun seen from a safe distance with a bright curved limb and fine surface granulation, vertical off center framing",
+        "busca": "Sun stellar evolution",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "destino",
+        "acao": "the camera slowly retreats from the Sun's curved limb",
+        "continua": false
+      },
+      {
+        "narracao": "Foi a primeira confirmação de um par desse tipo.",
+        "visual": "A bright stellar remnant and a wide unlit region together in a portrait starfield, seen from far above their orbital plane",
+        "busca": "white dwarf companion",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "confirmação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em outros sistemas, gás em queda denuncia o vizinho.",
+        "visual": "An inclined disk of glowing hot gas around a dark center in a different binary system, vertical view from above",
+        "busca": "black hole accretion",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "queda",
+        "acao": "the luminous gas streams smoothly around the dark center",
+        "continua": false
+      },
+      {
+        "narracao": "Às vezes, essa queda produz raios X que telescópios conseguem captar.",
+        "visual": "close-up detail of the same hot inner accretion disk, bright plasma tracing its curved edge in a tall tight frame",
+        "busca": "inner accretion disk",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "raios",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Aqui, não havia esse farol de matéria sendo devorada.",
+        "visual": "A solitary pale stellar remnant in a sparse field with no surrounding hot disk, portrait view across the dark binary",
+        "busca": "dormant binary system",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "farol",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Esse é o sentido de dormente: sem alimentação detectável nesse sistema.",
+        "visual": "close-up detail of the same sparse field beside the pale stellar remnant, portrait crop centered on the empty darkness",
+        "busca": "dormant stellar companion",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dormente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "E o mesmo método não revelou só esse vizinho discreto.",
+        "visual": "A wide vertical sweep across the dense star clouds of the Milky Way from a dark desert ridge below",
+        "busca": "Milky Way survey",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "método",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O novo levantamento acrescentou vinte e três desses objetos à lista.",
+        "visual": "close-up detail of a dense star cloud within the same Milky Way sweep, portrait crop above the silhouette of the ridge",
+        "busca": "Milky Way stars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vinte",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O maior deles tem a massa de trinta e sete sóis.",
+        "visual": "A vertical scene with a small amber star at one edge and a broad unlit expanse, distant view of another binary",
+        "busca": "massive dormant companion",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sóis",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Quantos ainda escapam quando não têm uma companheira para denunciá-los?",
+        "visual": "A vast near black vertical starfield with widely separated points of light, viewed from beyond the rim of a faint nebula",
+        "busca": "sparse deep starfield",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escapam",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A resposta neste caso veio de um brilho que mudava de lugar.",
+        "visual": "The pale white dwarf framed off center against sharp distant reference stars, with a narrow vertical composition and empty space above",
+        "busca": "white dwarf astrometry",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lugar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Segue o Cenaria e conta: que pista você investigaria primeiro?",
+        "visual": "A small isolated observatory beneath two bright stars, seen from behind a low desert ridge in tall portrait framing",
+        "busca": "isolated desert observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "primeiro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E é por isso que, mesmo no escuro,",
+        "visual": "Earth's blue limb at the foot of a vertical starfield, a pale stellar point beside deep darkness near the top",
+        "busca": "Earth stellar horizon",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
