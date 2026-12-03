@@ -1,17 +1,20 @@
 # Pautas do Codex para o Cenaria
 
-Você escreve **1 roteiro pronto por dia** para o canal **Cenaria vídeos** (TikTok, YouTube Shorts, Reels, Kwai e Facebook).
+Você escreve **3 roteiros prontos por dia**, um para cada horário de postagem (10h, 14h e 18h), para o canal **Cenaria vídeos** (TikTok, YouTube Shorts, Reels, Kwai e Facebook).
 O robô do Cenaria pega o seu arquivo de madrugada e monta o vídeo: voz, imagens (a partir do seu `visual`), animação e legendas.
 **Ele não reescreve o seu texto.** O que você escrever é o que vai ao ar, e cada `visual` vira a imagem daquela cena.
 Por isso o roteiro e as imagens precisam ser pensados juntos.
 
 ## Onde e quando entregar
 
-- Arquivo: `pautas/AAAA-MM-DD/<HHhMM>-<tema-curto>.json`, onde a data é **o dia em que o vídeo vai ao ar** (horário de Brasília).
-  Exemplo: `pautas/2026-12-05/1000-sinal-da-borda-do-sistema-solar.json`.
+- Arquivos: `pautas/AAAA-MM-DD/<HHMM>-<tema-curto>.json`, onde a data é **o dia em que o vídeo vai ao ar** (horário de Brasília)
+  e `HHMM` é o horário: **`1000`, `1400` e `1800`**. A ordem dos nomes é a ordem dos vídeos.
+  Exemplo: `pautas/2026-12-05/1000-sinal-da-borda-do-sistema-solar.json`, `1400-...json`, `1800-...json`.
 - Entregue **até as 23h do dia anterior**. O Cenaria lê a pasta às 2h15. O que chegar depois disso fica para o dia seguinte.
 - Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
-- Um arquivo por dia (o teste usa 1 vaga). Se o arquivo for recusado, o Cenaria usa a pauta normal no lugar. Nada quebra.
+- **3 arquivos por dia, com 3 temas diferentes** dentro do tema do dia (ângulos distintos: ex. uma notícia, uma curiosidade e um mistério). Não repita assunto entre eles nem com os temas recentes.
+- O vídeo das **14h** sai no estilo **anos 70 pastel, ensolarado e mágico**; o das 10h e o das 18h, no **dreamcore escuro**. Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha para as 14h um tema que funcione com luz e cor.
+- Se um arquivo for recusado, o Cenaria usa a pauta normal naquele horário. Nada quebra.
 
 ## Antes de escrever
 
@@ -19,7 +22,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
    **Não repita tema.** A única exceção é a continuação de uma série (`serie.parte` = última parte + 1).
 2. Rodízio de 4 dias: **PLANETAS** → **UNIVERSO** (buracos negros, galáxias, sinais) → **TEORIAS OBSCURAS** → **ALIENÍGENAS E CASOS REAIS** (pelo menos metade dos casos são brasileiros: Varginha, Operação Prato, Noite Oficial dos OVNIs, Trindade...).
 3. Pesquise uma **notícia real e recente** do tema do dia (NASA, ESA, JPL, Space.com, G1 Ciência, Olhar Digital etc.) ou, nos dias de teoria/caso, uma fonte séria.
-   Ponha o link em `fonte`. **Não invente números, nomes nem datas.** Hipótese é dita como hipótese, e relato como relato ("segundo as testemunhas").
+   Ponha em `fonte` o link **da notícia ou do comunicado exato** (não a página geral da missão). **Não invente números, nomes nem datas.** Hipótese é dita como hipótese, e relato como relato ("segundo as testemunhas").
 
 ## Identidade do canal
 
@@ -109,8 +112,9 @@ Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escu
 
 ## Checklist antes do commit
 
+- [ ] 3 arquivos (`1000`, `1400`, `1800`) com 3 temas diferentes
 - [ ] Tema do dia certo e não repetido (`cenaria.cenaria-z2.workers.dev/robo/temas-recentes`)
-- [ ] Fonte real em `fonte`, nenhum fato inventado
+- [ ] Link da notícia exata em `fonte`, nenhum fato inventado
 - [ ] 216–340 palavras, 25–35 cenas, cada frase com 5–14 palavras
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
 - [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
