@@ -1,0 +1,339 @@
+{
+  "tema": "O ritmo em desaceleração do pulsar ultraluminoso M82 X-2",
+  "estrutura": "noticia",
+  "fonte": "https://www.astronomerstelegram.org/?read=18175",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A estrela morta que está girando cada vez mais devagar",
+    "descricao": "O NuSTAR voltou a detectar pulsos de uma estrela de nêutrons a doze milhões de anos-luz. Como os cientistas perceberam que o giro perdeu velocidade?",
+    "comentario": "Que outro sinal estranho do espaço você investigaria?",
+    "hashtags": [
+      "cenariavideos",
+      "astronomia",
+      "pulsar",
+      "nustar",
+      "espaco"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Uma estrela morta está girando cada vez mais devagar.",
+        "final": "E foi assim que enfim percebemos:"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como se mede a desaceleração de uma estrela morta tão distante?",
+        "final": "e a resposta estava no intervalo entre os lampejos"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Um farol a milhões de anos-luz começou a atrasar.",
+        "final": "e o que parecia apenas brilho escondia um relógio"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Uma estrela morta está girando cada vez mais devagar.",
+        "visual": "A compact neutron star with a narrow blue white beam in a deep vertical starfield, distant three quarter orbital view",
+        "busca": "neutron star pulsar",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "morta",
+        "acao": "the narrow beam slowly sweeps across the starfield",
+        "continua": false
+      },
+      {
+        "narracao": "O sinal veio de doze milhões de anos-luz daqui.",
+        "visual": "close-up detail of the distant starfield beside the same neutron star and faint beam, tight portrait crop in deep space",
+        "busca": "distant stellar signal",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O telescópio NuSTAR voltou a captar seus pulsos em novembro.",
+        "visual": "The NuSTAR spacecraft with its long extended mast and solar panels over Earth's dark limb, portrait composition from the side",
+        "busca": "NuSTAR space telescope",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "novembro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Cada intervalo medido durava pouco mais de um segundo.",
+        "visual": "close-up detail of the detector housing at the end of the same spacecraft mast, vertical crop above the dark Earth",
+        "busca": "orbiting X ray detector",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "intervalo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Os pesquisadores publicaram o alerta em dois de dezembro.",
+        "visual": "A pair of astronomers in a dim control room facing silent monitors with scattered points of light, rear vertical view",
+        "busca": "observatory operations room",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "alerta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por que um objeto tão luminoso está perdendo rotação?",
+        "visual": "A compact sphere with a thin blue beam beside a wide band of dark space, low angle in portrait framing",
+        "busca": "pulsar rotation axis",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rotação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A resposta começa com um erro na primeira suspeita.",
+        "visual": "A tall observatory corridor with two closed doors and one faint ceiling lamp, centered vertical view at floor level",
+        "busca": "dark observatory corridor",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "suspeita",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Antes da identificação, tamanha potência parecia coisa de buraco negro.",
+        "visual": "A distant luminous X ray source framed against the dusty core of an elongated galaxy, long lens portrait crop",
+        "busca": "Cigar Galaxy core",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "potência",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas a intensidade escondia um detalhe que o brilho sozinho não entregava.",
+        "visual": "close-up detail of the same bright X ray source amid dense dust lanes in the elongated galaxy, portrait framing",
+        "busca": "ultraluminous X ray source",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "intensidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Os raios X voltavam com a regularidade de um farol.",
+        "visual": "A solitary coastal lighthouse above dark cliffs and cold ocean water, vertical viewpoint from the rocks below",
+        "busca": "night coastal lighthouse",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "farol",
+        "acao": "the lighthouse beam slowly sweeps over the ocean",
+        "continua": false
+      },
+      {
+        "narracao": "Isso denunciou um pulsar, o núcleo que sobreviveu à explosão.",
+        "visual": "A compact blue white sphere inside a vast faint cloud of old supernova debris, centered vertical view from deep space",
+        "busca": "supernova compact remnant",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "núcleo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma vizinha fornece gás para esse remanescente tão compacto.",
+        "visual": "A curved stream of gas connecting a bright donor star and a distant compact object, vertical view from above",
+        "busca": "binary gas transfer",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vizinha",
+        "acao": "gas flows steadily along the curved stream",
+        "continua": false
+      },
+      {
+        "narracao": "Parte desse material aquece ao cair e emite radiação.",
+        "visual": "A thin arc of heated gas curving toward the bright magnetic pole of a small dense sphere, overhead vertical view",
+        "busca": "heated accretion gas",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aquece",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Só que nem todo o clarão carrega aquela assinatura.",
+        "visual": "close-up detail of the same heated arc and bright magnetic pole, tight vertical crop with a diffuse glow behind",
+        "busca": "magnetic pole glow",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "assinatura",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Na análise recente, só cerca de quatro por cento da emissão pulsava.",
+        "visual": "A weak blue pinprick beside a much brighter diffuse halo on a laboratory optical bench, frontal portrait view with dark edges",
+        "busca": "weak optical signal",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quatro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso torna difícil separar a batida do restante da emissão.",
+        "visual": "close-up detail of the same faint pinprick through an optical aperture, vertical macro view with the diffuse halo behind it",
+        "busca": "optical aperture detail",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "batida",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A equipe já sabia em que faixa procurar esse compasso.",
+        "visual": "A scientist's hand resting beside a bank of circular optical filters on a workbench, vertical camera angle from above",
+        "busca": "laboratory optical filters",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "faixa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Comparando com junho, os autores mediram uma pequena desaceleração.",
+        "visual": "A metal flywheel on a dark laboratory bench with a single reflective point on its rim, vertical side view",
+        "busca": "rotating metal flywheel",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "desaceleração",
+        "acao": "the flywheel steadily loses speed on its axle",
+        "continua": false
+      },
+      {
+        "narracao": "No acompanhamento mais longo, a mesma tendência já aparecia.",
+        "visual": "close-up detail of the same flywheel rim beside its fixed mount, tightly framed vertically with the reflective point in focus",
+        "busca": "flywheel rim detail",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tendência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Receber matéria não garante que o giro fique mais rápido.",
+        "visual": "A compact star beside a curved falling gas stream, distant overhead portrait framing with open space around the system",
+        "busca": "neutron star accretion",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "giro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E o informe não fecha a causa dessa perda.",
+        "visual": "A dim telescope control desk with one empty chair and a distant slit of light, centered vertical view from behind",
+        "busca": "empty telescope station",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "informe",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O que mudou foi a frequência, não a identidade do objeto.",
+        "visual": "A compact luminous sphere with one faint concentrated beam pointing away from the viewer, off center portrait view",
+        "busca": "compact stellar beacon",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "mudou",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É no tempo entre os lampejos que a diferença aparece.",
+        "visual": "close-up detail of the same narrow beam beside the compact sphere, vertical crop along the blue white outer edge",
+        "busca": "pulsar beam detail",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lampejos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um pequeno atraso basta para denunciar a mudança à distância.",
+        "visual": "A blue point reflected in the lens of an orbital X ray detector, vertical close framing looking past the instrument",
+        "busca": "space detector optics",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "atraso",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O melhor relógio dessa história acabou sendo uma estrela que atrasa.",
+        "visual": "A dark mechanical clock movement with a single reflective wheel inside a glass case, vertical view, blank casing",
+        "busca": "mechanical clock movement",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "relógio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Segue o Cenaria e conta: que outro sinal você investigaria?",
+        "visual": "A quiet observatory silhouette beneath the Milky Way, vertical composition seen from a narrow path leading into the hills",
+        "busca": "night sky observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "investigaria",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E foi assim que enfim percebemos:",
+        "visual": "A distant compact sphere and slender blue beam reappear against the original vertical starfield, framed from the same orbital angle",
+        "busca": "neutron star beacon",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "percebemos",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

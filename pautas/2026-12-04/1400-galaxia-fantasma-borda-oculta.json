@@ -1,0 +1,339 @@
+{
+  "tema": "Messier 74: o disco de estrelas jovens que duplicou a extensão conhecida da Galáxia Fantasma",
+  "estrutura": "curiosidade",
+  "fonte": "https://www.iac.edu.es/es/divulgacion/noticias/un-estudio-del-iac-desvela-que-las-galaxias-pueden-crecer-de-forma-explosiva",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A Galáxia Fantasma escondia metade do tamanho",
+    "descricao": "Imagens mais profundas revelaram estrelas jovens muito além da antiga borda da Galáxia Fantasma. O que poderia ter acendido essa região tão distante?",
+    "comentario": "Você apostaria numa passagem próxima ou em outra explicação?",
+    "hashtags": [
+      "cenariavideos",
+      "astronomia",
+      "galaxias",
+      "messier74",
+      "universo"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "A Galáxia Fantasma escondia metade do tamanho nas fotos.",
+        "final": "E foi olhando além da antiga borda que vimos:"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como uma galáxia tão fotografada conseguiu esconder sua verdadeira borda?",
+        "final": "e bastava procurar onde as fotos deixavam de enxergar"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O que parecia céu vazio era uma extensão cheia de estrelas.",
+        "final": "e o segredo ficou guardado na parte mais tênue"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "A Galáxia Fantasma escondia metade do tamanho nas fotos.",
+        "visual": "A face on spiral with a golden nucleus and pale blue arms surrounded by a barely visible outer disk, vertical wide view",
+        "busca": "Messier spiral galaxy",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Fantasma",
+        "acao": "the camera slowly retreats from the golden nucleus",
+        "continua": false
+      },
+      {
+        "narracao": "Ela parecia terminar a quarenta e cinco mil anos-luz do centro.",
+        "visual": "close-up detail of the same spiral at the edge of its brighter inner arms, vertical crop with soft blue star clusters",
+        "busca": "spiral galaxy arms",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A borda revelada agora fica a quase cem mil anos-luz.",
+        "visual": "The faint blue outskirts of a face on spiral beyond its warm inner arms, long portrait view with distant background stars",
+        "busca": "faint outer disk",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Décadas de observação tinham deixado essa extensão passar despercebida.",
+        "visual": "Old astronomical glass plates laid on a sunlit worktable beside a magnifying lens, portrait composition viewed from above",
+        "busca": "astronomical glass plates",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "extensão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A diferença apareceu em dados de um telescópio nas Canárias.",
+        "visual": "A white robotic telescope dome on a sunny volcanic ridge at Teide Observatory, upright composition with distant clouds below the summit",
+        "busca": "Teide Observatory dome",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Canárias",
+        "acao": "the white observatory dome slowly rotates on the ridge",
+        "continua": false
+      },
+      {
+        "narracao": "E se o limite estivesse na foto, não no céu?",
+        "visual": "A bright spiral reflection fading at the rim of a round optical filter on a wooden table, vertical view from above",
+        "busca": "optical filter reflection",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "limite",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O segredo era preservar aquilo que parecia fundo da fotografia.",
+        "visual": "A softly lit telescope control room with a faint spiral image on a tall monitor, vertical view from behind the desk",
+        "busca": "galaxy imaging workstation",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fundo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As novas imagens registraram regiões muito mais fracas que antes.",
+        "visual": "close-up detail of the same monitor showing a faint blue spiral beyond a brighter core, vertical crop at screen level",
+        "busca": "deep galaxy imaging",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fracas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O que parecia vazio guardava um disco inteiro de estrelas.",
+        "visual": "A broad shallow disk of faint blue star clusters around a tight amber spiral, portrait overhead view with clear depth",
+        "busca": "outer stellar disk",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "inteiro",
+        "acao": "the camera slowly rises above the faint disk",
+        "continua": false
+      },
+      {
+        "narracao": "Se fosse só um halo antigo, a surpresa seria menor.",
+        "visual": "close-up detail of the same outer disk edge with a few older stars above its plane, vertical oblique telescope view",
+        "busca": "stellar halo comparison",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "halo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Só que a população descoberta tem cerca de seiscentos milhões de anos.",
+        "visual": "Young blue stellar clusters visible through the faint outer reaches of a face on spiral, upright crop with warm core below",
+        "busca": "young blue clusters",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "seiscentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nessa escala, são jovens demais para contar uma história tranquila.",
+        "visual": "close-up detail of the same outer blue stellar clusters, framed vertically with the distant warm core just outside the central field",
+        "busca": "young stellar detail",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "jovens",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Os autores estimam que essa expansão levou menos de um bilhão de anos.",
+        "visual": "A luminous spiral over a soft starfield with its dim outskirts extending across a tall frame, viewed from high above",
+        "busca": "galaxy disk growth",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas o combustível já estava espalhado até muito longe.",
+        "visual": "A diffuse veil of pale gas stretching beyond the bright arms of a spiral, portrait view just above its plane",
+        "busca": "galactic hydrogen gas",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "combustível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O hidrogênio frio chegava quase até o novo contorno estelar.",
+        "visual": "close-up detail of the same diffuse veil beside a faint blue star cluster, narrow vertical view along the outer plane",
+        "busca": "outer hydrogen clouds",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "hidrogênio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "E se uma vizinha tiver dado o empurrão inicial?",
+        "visual": "Two separate galaxies in a tall frame, one broad spiral and one smaller diffuse companion offset against a field of stars",
+        "busca": "galactic flyby companion",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "empurrão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A hipótese é que outra galáxia tenha passado perto dela.",
+        "visual": "A small companion galaxy separated from a larger face on spiral by a wide gap, portrait framing from above",
+        "busca": "nearby companion galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "hipótese",
+        "acao": "the smaller companion drifts past the outer spiral",
+        "continua": false
+      },
+      {
+        "narracao": "A gravidade dessa passagem poderia perturbar o material periférico.",
+        "visual": "A slightly asymmetric curved gas cloud along the outer edge of a spiral, vertical oblique view projected against distant stars",
+        "busca": "galactic tidal gas",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Onde o gás ficou mais denso, novas estrelas poderiam nascer.",
+        "visual": "close-up detail of the same curved gas cloud with tiny blue star clusters along its brighter edge, tight vertical framing",
+        "busca": "dense star formation",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "denso",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A ideia combina com as irregularidades observadas no disco gasoso.",
+        "visual": "An uneven faint gas disk surrounding a warm galactic center, portrait view overhead with one side extending farther",
+        "busca": "asymmetric gas disk",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "irregularidades",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas essa pista ainda não prova por onde a vizinha passou.",
+        "visual": "A wide stretch of empty starfield between a distant spiral and its faint companion, vertical view with both at opposite corners",
+        "busca": "empty intergalactic space",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "prova",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Já o tamanho revelado nas imagens é uma descoberta direta.",
+        "visual": "A broad spiral with a luminous inner region and faint blue outer reaches, portrait telescope view from directly above",
+        "busca": "extended spiral galaxy",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tamanho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A borda conhecida era só onde os registros perdiam sensibilidade.",
+        "visual": "close-up detail of the same spiral fading into barely perceptible blue pinpoints, vertical crop across its diffuse outer boundary",
+        "busca": "faint stellar outskirts",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sensibilidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Pode haver outras espirais maiores do que suas melhores fotos sugerem.",
+        "visual": "Several distinct galaxies scattered across a pale starfield, tightly composed in a vertical telescope view with varying distances",
+        "busca": "distant spiral galaxies",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espirais",
+        "acao": "the camera slowly glides past the nearest spiral",
+        "continua": false
+      },
+      {
+        "narracao": "A estrutura escondida apareceu quando os pesquisadores recuperaram seu brilho tênue.",
+        "visual": "close-up detail of the nearest spiral in the same field, faint blue star clusters just visible beyond the warm inner arms",
+        "busca": "faint light astronomy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "tênue",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Segue o Cenaria e conta: onde mais você procuraria estrelas escondidas?",
+        "visual": "A narrow path to a white mountain observatory under a pale dawn sky, portrait view from low on the trail",
+        "busca": "mountain dawn observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escondidas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E foi olhando além da antiga borda que vimos:",
+        "visual": "The original face on spiral framed vertically above distant pale stars, bright golden core surrounded by its diffuse blue outer disk",
+        "busca": "Messier outer spiral",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vimos",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
