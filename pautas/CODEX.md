@@ -72,6 +72,12 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 - Troque de narrador a cada **1 a 3 cenas**. Nunca mais de 3 cenas seguidas com a mesma voz.
 - Soe como conversa de verdade, não leitura: frases faladas, curtas, com reação e réplica. Nada de "Olá, ouvintes" nem apresentação dos narradores.
 - Mesmas regras de sempre (fatos da fonte, 216–340 palavras, 25–35 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
+- **O diálogo existe para prender, não para enfeitar.** Use a conversa a favor da retenção:
+  - **A é a voz de quem assiste:** diz em voz alta a dúvida que o público teria ("Mas isso não é só ruído?"). Isso segura quem ia passar o vídeo.
+  - **B nunca entrega tudo de uma vez:** responde com meia revelação e deixa uma ponta solta ("É aí que fica estranho…"), que A puxa na cena seguinte.
+  - **Discordância leve no meio do vídeo** (~45 s): A duvida, B traz a prova. É a virada do meio.
+  - **Penúltima cena:** A faz a pergunta para comentar escolhendo um lado ("Você acha que era um sinal ou um erro?") e B convida a seguir ("Segue o Cenaria, a parte dois é ainda pior.") ou a mandar para alguém ("Manda pra quem diz que não existe nada lá fora.").
+  - Proibido: os dois concordando o tempo todo, perguntas retóricas vazias, A só repetindo o que B falou.
 
 ## Pacote de publicação
 
