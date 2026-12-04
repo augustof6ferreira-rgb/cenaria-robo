@@ -63,6 +63,17 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - `palavraChave`: a palavra mais forte da frase, escrita **exatamente** como está na `narracao` (vira destaque na legenda).
 - `busca`: 2 a 4 palavras em inglês.
 
+## Formato conversa (teste, só no arquivo `1800`)
+
+O vídeo das 18h é um **diálogo entre dois narradores**, estilo podcast de mistério. Cada cena ganha o campo `fala`: `"A"` ou `"B"` (o robô dá uma voz feminina e uma masculina, alternando por dia).
+
+- **A** é quem conduz e provoca: abre com o gancho, faz perguntas curtas, reage ("Espera… sério?", "E ninguém explicou isso?").
+- **B** é quem sabe e revela: responde com os fatos da fonte, traz o número absurdo, a reviravolta.
+- Troque de narrador a cada **1 a 3 cenas**. Nunca mais de 3 cenas seguidas com a mesma voz.
+- Soe como conversa de verdade, não leitura: frases faladas, curtas, com reação e réplica. Nada de "Olá, ouvintes" nem apresentação dos narradores.
+- Mesmas regras de sempre (fatos da fonte, 216–340 palavras, 25–35 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
+- Nos arquivos `1000` e `1400`, **não** use `fala` (seguem com um narrador só).
+
 ## Pacote de publicação
 
 - `titulo`: até 70 caracteres, curioso, sem clickbait mentiroso (em série: `"Casos Reais do Brasil – Parte 3: ..."`).
@@ -119,4 +130,5 @@ Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escu
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
 - [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
 - [ ] 1ª cena = gancho 1 e última cena = `final` do gancho 1
+- [ ] Arquivo `1800`: toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas
 - [ ] JSON válido, na pasta da data certa, commit direto no `main`
