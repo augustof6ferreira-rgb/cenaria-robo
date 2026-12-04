@@ -1,0 +1,366 @@
+{
+  "tema": "Reflexão temporal de ondas eletromagnéticas observada em um metamaterial",
+  "estrutura": "curiosidade",
+  "fonte": "https://www.nature.com/articles/s41567-023-01975-y",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O espelho que devolve a onda do fim para o começo",
+    "descricao": "Uma equipe inverteu a ordem de parte de um pulso sem usar um espelho comum. O que voltou de verdade?",
+    "hashtags": [
+      "fisica",
+      "misterio",
+      "ciencia",
+      "ondas",
+      "cenaria"
+    ],
+    "comentario": "Você chamaria isso de espelho ou de truque com a onda?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Um laboratório fez o fim de uma onda voltar primeiro.",
+        "final": "E o instante que entregou a resposta foi quando…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como um espelho pode devolver primeiro o fim de uma onda?",
+        "final": "e essa é a pergunta que o aparelho deixou"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Nada bateu na parede, mas uma parte do pulso voltou invertida.",
+        "final": "e foi por isso que o resultado espantou"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Um laboratório fez o fim de uma onda voltar primeiro.",
+        "fala": "A",
+        "visual": "a sunlit laboratory bench with a copper transmission strip beside a shallow glass tray, vertical frame from worktop level",
+        "busca": "copper lab bench",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fim",
+        "acao": "sunlight slides slowly along the copper strip",
+        "continua": false
+      },
+      {
+        "narracao": "Em dois mil e vinte e três, a equipe mostrou isso.",
+        "fala": "B",
+        "visual": "two hands set a copper circuit strip under a glass dome in a bright New York research laboratory",
+        "busca": "copper circuit experiment",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "equipe",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A experiência usou um material com interruptores mudando juntos.",
+        "fala": "B",
+        "visual": "close-up detail of tiny synchronized components along the copper circuit strip, sunlight falling across the green circuit substrate",
+        "busca": "synchronized circuit switches",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "interruptores",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Tá, mas isso é reverter o relógio ou só o sinal?",
+        "fala": "A",
+        "visual": "a small blank clock face beside a polished compact mirror on an ivory laboratory bench, window reflections visible",
+        "busca": "clock face mirror",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "relógio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Pra entender, pensa primeiro no eco de uma palavra curta.",
+        "fala": "B",
+        "visual": "a sunlit tiled passage with rounded arches, one microphone standing beside the entrance, symmetrical one point perspective",
+        "busca": "arched echo passage",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "eco",
+        "acao": "the camera moves slowly forward along the tiled passage",
+        "continua": false
+      },
+      {
+        "narracao": "A parede devolve as sílabas na sequência em que você falou.",
+        "fala": "B",
+        "visual": "close-up detail of a tiled arch wall beside the microphone grille, warm sunlight crossing the glazed surface",
+        "busca": "tiled echo wall",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sílabas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Então nesse outro tipo, o começo volta por último?",
+        "fala": "A",
+        "visual": "two ripples of different widths cross a shallow transparent tray on the same bench, overhead view against cream tiles",
+        "busca": "water ripple tray",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "último",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A parte refletida vem invertida, mas nada retrocede no laboratório.",
+        "fala": "B",
+        "visual": "two unmarked traces reflected on a convex laboratory glass panel beside a steadily moving pendulum, bench level",
+        "busca": "laboratory glass traces",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "invertida",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O segredo está no que muda enquanto ela atravessa o material.",
+        "fala": "B",
+        "visual": "close-up detail of the copper edge of a circuit under glass with its fine etched pathways visible",
+        "busca": "copper circuit pathways",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mudou o caminho por onde ela ia, tipo uma curva?",
+        "fala": "A",
+        "visual": "a copper conductor bends gently across a cream circuit board on the sunlit bench, framing from directly overhead",
+        "busca": "curved copper conductor",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "caminho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não, o pulso já estava dentro de uma linha reta.",
+        "fala": "B",
+        "visual": "a straight copper transmission line runs across a green board under glass, close low angle beside aligned components",
+        "busca": "straight transmission line",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "reta",
+        "acao": "the camera glides along the straight copper conductor",
+        "continua": false
+      },
+      {
+        "narracao": "Aí os interruptores alteraram a propriedade elétrica ao mesmo tempo.",
+        "fala": "B",
+        "visual": "close-up detail of an aligned switch package soldered to the straight board beside warm streaks of sunlight",
+        "busca": "soldered switch package",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "elétrica",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Ainda parece um jeitinho de chamar um espelho de outra coisa.",
+        "fala": "A",
+        "visual": "a tiny freestanding vanity mirror faces the glass covered circuit at a bright laboratory window, angled profile",
+        "busca": "mirror circuit bench",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "jeitinho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Se ninguém mexeu na montagem, onde aconteceu o reflexo?",
+        "fala": "A",
+        "visual": "a miniature steel ball suspended above the middle of a long copper track, soft shadows on the empty workbench",
+        "busca": "copper track ball",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "reflexo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Essa é a virada: a fronteira não era um lugar.",
+        "fala": "B",
+        "visual": "close-up detail of the suspended ball reflected faintly in the glass above the middle of the copper track",
+        "busca": "ball glass reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fronteira",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Era o instante em que o circuito inteiro mudou junto.",
+        "fala": "B",
+        "visual": "a row of synchronized bench lamps reflected in a long glass panel above the straight board, eye level",
+        "busca": "synchronized bench lamps",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "instante",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E dá pra separar o que voltou do que continuou?",
+        "fala": "A",
+        "visual": "two copper paths diverge on a clean cream electronics bench, with a glass probe at either end",
+        "busca": "diverging copper paths",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "separar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Dá, a parte refletida veio também com outra frequência.",
+        "fala": "B",
+        "visual": "close-up detail of one copper path and glass probe, an unlabelled waveform reflected on its polished housing",
+        "busca": "glass probe waveform",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "frequência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como receber o mesmo trecho invertido em outro tom.",
+        "fala": "B",
+        "visual": "two glass tuning forks of different lengths against a bright window, their thin shadows falling across a ceramic tray",
+        "busca": "paired tuning forks",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "tom",
+        "acao": "one tuning fork gently vibrates on the ceramic tray",
+        "continua": false
+      },
+      {
+        "narracao": "Então nada de ouvir algo antes de alguém dizer aquilo?",
+        "fala": "A",
+        "visual": "a small unpowered microphone and coiled cable on the empty sunlit workbench, shallow depth of field",
+        "busca": "unpowered bench microphone",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ouvir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não, o pulso de resposta só apareceu depois da mudança.",
+        "fala": "B",
+        "visual": "close-up detail of the coiled cable and its reflected second loop next to the microphone base",
+        "busca": "coiled reflected cable",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "resposta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O tempo do relógio continuou seguindo pra frente normalmente.",
+        "fala": "B",
+        "visual": "a blank faced clock with slim hands on the white laboratory wall, lit by a narrow shaft of daylight",
+        "busca": "sunlit laboratory clock",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "normalmente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas a ordem do sinal não precisa seguir igual à original.",
+        "fala": "A",
+        "visual": "a row of colored glass beads arranged from large to small on a polished shelf and their reversed reflection",
+        "busca": "graduated glass beads",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ordem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Exato, foi a sequência da forma da onda que inverteu.",
+        "fala": "B",
+        "visual": "close-up detail of two mismatched bead sizes and their mirror images at the shelf edge",
+        "busca": "beads mirror edge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sequência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Manda pra alguém que adoraria brincar com um aparelho desses.",
+        "fala": "B",
+        "visual": "one hand lifts a small rounded mirror off an ivory laboratory shelf, with sunlight and soft shadow beneath",
+        "busca": "hand lifting mirror",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "brincar",
+        "acao": "the hand slowly raises the rounded mirror into sunlight",
+        "continua": false
+      },
+      {
+        "narracao": "Escolhe nos comentários: isso é espelho ou truque de circuito?",
+        "fala": "A",
+        "visual": "a steel mirror on the left and an uncovered copper circuit on the right, divided by sunlight across the bench",
+        "busca": "mirror and circuit",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "comentários",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E o instante que entregou a resposta foi quando…",
+        "fala": "B",
+        "visual": "close-up detail of the nearest copper contact beside the edge of the steel mirror on the bright bench",
+        "busca": "nearest copper contact",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "entregou",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

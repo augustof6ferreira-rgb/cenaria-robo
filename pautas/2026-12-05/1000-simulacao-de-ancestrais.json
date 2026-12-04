@@ -1,0 +1,366 @@
+{
+  "tema": "O argumento filosófico de Nick Bostrom sobre simulações de ancestrais",
+  "estrutura": "teoria",
+  "fonte": "https://ora.ox.ac.uk/objects/uuid%3A44c386c4-5d9e-4ecf-a47c-9631a2a59747",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A hipótese em que o mundo original vira minoria",
+    "descricao": "Um filósofo de Oxford propôs três saídas para a hipótese da simulação. Qual delas você acha mais provável?",
+    "hashtags": [
+      "misterio",
+      "ciencia",
+      "simulacao",
+      "filosofia",
+      "cenaria"
+    ],
+    "comentario": "Você aposta num mundo original ou numa cópia?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se o nosso mundo fosse só mais uma cópia?",
+        "final": "E foi por isso que eu perguntei…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Um argumento de Oxford propõe que mundos copiados poderiam superar o original.",
+        "final": "e tudo começa com uma ideia desconfortável"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Numa conta de Oxford, a realidade original pode virar exceção.",
+        "final": "e é quando sobra a pergunta mais estranha"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se o nosso mundo fosse só mais uma cópia?",
+        "fala": "A",
+        "visual": "a lone visitor in a charcoal wool coat faces two identical apartment doorways under a cold fluorescent corridor ceiling",
+        "busca": "identical apartment doorways",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cópia",
+        "acao": "the visitor slowly takes one step toward the matching doors",
+        "continua": false
+      },
+      {
+        "narracao": "Em dois mil e três, um filósofo de Oxford fez essa conta.",
+        "fala": "B",
+        "visual": "an overhead view of a walnut desk with three brass keys beside a black desk lamp and an open notebook",
+        "busca": "brass desk keys",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Oxford",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nick Bostrom não dizia ter encontrado falhas no universo.",
+        "fala": "B",
+        "visual": "close-up detail of the black desk lamp casting a clean unbroken beam across the quiet walnut surface",
+        "busca": "desk lamp beam",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "falhas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Então o que alguém conseguiria calcular sem sair daqui?",
+        "fala": "A",
+        "visual": "the same charcoal coat visitor watches a sealed window reflecting an empty concrete courtyard at night, viewed from behind",
+        "busca": "sealed courtyard window",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "calcular",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Quantas pessoas poderiam existir em mundos construídos por outras mentes.",
+        "fala": "B",
+        "visual": "a wall of identical empty elevator bays descending in perspective beneath a low concrete ceiling, symmetrical vertical composition",
+        "busca": "repeating elevator bays",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "mentes",
+        "acao": "the camera glides slowly forward between the empty bays",
+        "continua": false
+      },
+      {
+        "narracao": "Mas existem duas maneiras de essa conta nem começar.",
+        "fala": "B",
+        "visual": "close-up detail of a pair of elevator door seams and their matching steel reflections beneath an unmarked bulb",
+        "busca": "elevator steel seams",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "duas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Me diz onde ela quebra, porque essa parte me interessa.",
+        "fala": "A",
+        "visual": "the same charcoal coat visitor stands at a concrete stairwell landing with one burned out fluorescent tube above",
+        "busca": "concrete stairwell landing",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quebra",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Primeiro, civilizações talvez desapareçam antes de dominar essa tecnologia.",
+        "fala": "B",
+        "visual": "a deserted industrial district under rain, dormant power pylons receding past shuttered concrete workshops, seen from pavement level",
+        "busca": "abandoned power district",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "desapareçam",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ou seus descendentes talvez nunca queiram recriar o passado.",
+        "fala": "B",
+        "visual": "close-up detail of a shuttered workshop door and its old untarnished brass padlock under falling rain",
+        "busca": "shuttered brass padlock",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "descendentes",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "E se nenhuma dessas duas coisas acontecer com a gente?",
+        "fala": "A",
+        "visual": "the charcoal coat visitor leans toward an unlabelled power switch beside an illuminated server room door, side angle",
+        "busca": "server room door",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "acontecer",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A terceira saída depende de quantas réplicas seriam feitas.",
+        "fala": "B",
+        "visual": "a tall server aisle behind frosted glass with several repeated indicator lamps and copper cabling, vertical view at floor level",
+        "busca": "server aisle lamps",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "réplicas",
+        "acao": "single rows of indicator lights slowly illuminate deeper along the aisle",
+        "continua": false
+      },
+      {
+        "narracao": "Imagina um bairro copiado tantas vezes que o primeiro vira exceção.",
+        "fala": "B",
+        "visual": "close-up detail of repeated rectangular window reflections in the frosted glass beside the first server cabinet",
+        "busca": "repeated glass reflections",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "exceção",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas aí você pulou a parte que parece impossível.",
+        "fala": "A",
+        "visual": "the same visitor pauses at one of two matching doorway thresholds, one hand gripping the cold metal frame",
+        "busca": "visitor doorway threshold",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "impossível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma máquina copiar meu jeito não significa que ela sinta.",
+        "fala": "A",
+        "visual": "two identical human silhouettes separated by a pane of frosted glass, one sharp and one soft, enclosed concrete room",
+        "busca": "frosted human silhouettes",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sinta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Concordo, a conta precisa supor que essas pessoas seriam conscientes.",
+        "fala": "B",
+        "visual": "close-up detail of one hand silhouetted against a frosted glass pane, faint condensation gathered around the fingertips",
+        "busca": "frosted hand silhouette",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "conscientes",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Repetir um comportamento não resolve se alguém vive aquela experiência.",
+        "fala": "B",
+        "visual": "a plain training mannequin opposite a human silhouette in a concrete observation room, view through a two way window",
+        "busca": "observation room silhouettes",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "experiência",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Então sentir medo aqui dentro também não prova nenhuma saída?",
+        "fala": "A",
+        "visual": "the charcoal coat visitor faces an elevator mirror with tense shoulders, camera at the back of the small cabin",
+        "busca": "elevator mirror visitor",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "medo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não, o argumento não encontrou um teste para distinguir os dois.",
+        "fala": "B",
+        "visual": "close-up detail of a hand and its identical reflection hovering above the elevator rail, unmarked brushed steel",
+        "busca": "reflected elevator hand",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "teste",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Ele diz que pelo menos uma das três alternativas vale.",
+        "fala": "B",
+        "visual": "three identical brass keys separated by deep shadows on the same walnut desk, viewed from directly above",
+        "busca": "three brass keys",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "alternativas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E o que faria o cenário das cópias ganhar força?",
+        "fala": "A",
+        "visual": "a repeated grid of lit apartment windows spreading across three neighboring concrete blocks, rooftop perspective at night",
+        "busca": "repeated apartment windows",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "força",
+        "acao": "the camera tracks sideways across the repeated facades",
+        "continua": false
+      },
+      {
+        "narracao": "Muitas civilizações avançadas querendo rodar milhões de histórias com pessoas conscientes.",
+        "fala": "B",
+        "visual": "close-up detail of one lit apartment window containing a tiny seated silhouette and its double in the glass",
+        "busca": "apartment window silhouette",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "histórias",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Sem essa suposição, a matemática não sentencia onde você vive.",
+        "fala": "B",
+        "visual": "a single ivory chess piece beyond a long row of identical wooden pieces on an unmarked board",
+        "busca": "identical chess pieces",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "matemática",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Então não é uma descoberta dizendo que somos personagens de alguém.",
+        "fala": "A",
+        "visual": "the charcoal coat visitor leaves an empty projection room with a blank white wall and unoccupied seats",
+        "busca": "empty projection room",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "personagens",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É um argumento sobre o que teria de ser verdade.",
+        "fala": "B",
+        "visual": "close-up detail of a blank projection surface fading into the concrete corner, with an unused seat barely visible",
+        "busca": "blank projection surface",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "verdade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Manda isso pra quem já discutiu se tudo parece programado.",
+        "fala": "B",
+        "visual": "the visitor in a charcoal wool coat reaches toward a second folded coat on the adjacent seat",
+        "busca": "paired cinema seats",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "discutiu",
+        "acao": "the visitor gradually lifts the folded coat from the seat",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta aí, você aposta no universo original ou numa réplica?",
+        "fala": "A",
+        "visual": "two matching concrete corridors open on either side of the same still visitor, clean centered perspective",
+        "busca": "matching concrete corridors",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "réplica",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E foi por isso que eu perguntei…",
+        "fala": "B",
+        "visual": "close-up detail of identical doorway handles at the corridor junction with the visitor reflected in both",
+        "busca": "identical doorway handles",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perguntei",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

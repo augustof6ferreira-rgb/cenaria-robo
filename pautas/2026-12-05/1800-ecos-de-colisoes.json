@@ -1,0 +1,366 @@
+{
+  "tema": "A hipótese de ecos gravitacionais depois de fusões de objetos compactos testada no GWTC-4",
+  "estrutura": "misterio",
+  "fonte": "https://dcc-llo.ligo.org/LIGO-P2500067-v7/public",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O eco que não deveria voltar depois da colisão",
+    "descricao": "Quatro testes procuraram ecos gravitacionais depois de colisões cósmicas. O silêncio descarta uma superfície no lugar do horizonte?",
+    "hashtags": [
+      "espaco",
+      "misterio",
+      "gravidade",
+      "ligo",
+      "cenaria"
+    ],
+    "comentario": "Você apostaria no horizonte clássico ou numa superfície escondida?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se uma colisão no espaço devolvesse um eco proibido?",
+        "final": "E no próximo estrondo, a pergunta continua sendo…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Quatro testes procuraram um eco depois das colisões mais extremas.",
+        "final": "e foi justamente por não ouvirmos nada"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O silêncio depois de uma colisão cósmica também conta uma história.",
+        "final": "e o enigma começa logo depois do estrondo"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se uma colisão no espaço devolvesse um eco proibido?",
+        "fala": "A",
+        "visual": "two dark compact objects almost touching inside faint arcs of warped starlight, wide vertical composition over a sparse star field",
+        "busca": "compact objects collision",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "eco",
+        "acao": "the two compact bodies drift toward a shared center",
+        "continua": false
+      },
+      {
+        "narracao": "Pesquisadores usaram quatro testes diferentes para procurar esse sinal tardio.",
+        "fala": "B",
+        "visual": "four unlabelled monitor frames illuminate a quiet gravitational wave control room deeper than it is wide",
+        "busca": "detector control room",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tardio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O catálogo acrescentou quarenta e dois eventos confiáveis à análise.",
+        "fala": "B",
+        "visual": "close-up detail of closely spaced indicator lights beneath one of the four monitors in the same control room",
+        "busca": "control panel lights",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Como dá pra ouvir coisa tão longe sem escutar pelo ar?",
+        "fala": "A",
+        "visual": "a dark forest surrounds a long straight gravitational wave observatory arm, viewed from a low maintenance access road",
+        "busca": "gravity observatory arm",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "longe",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os detectores medem distâncias mudando, não sons viajando no espaço.",
+        "fala": "B",
+        "visual": "a vacuum beam tube extends through a sparse research tunnel with metal support rings and an unmarked access door",
+        "busca": "vacuum beam tube",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "distâncias",
+        "acao": "the camera travels forward alongside the vacuum tube",
+        "continua": false
+      },
+      {
+        "narracao": "Quando dois objetos compactos se fundem, a perturbação chega até aqui.",
+        "fala": "B",
+        "visual": "close-up detail of a metal support ring fastening the vacuum beam tube in dim blue maintenance light",
+        "busca": "beam tube clamp",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "perturbação",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Tá, mas o que vem depois da pancada mais forte?",
+        "fala": "A",
+        "visual": "a simple bronze bell hangs in a deep unlit stone hall, framed from just below its curved lip",
+        "busca": "bronze bell hall",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pancada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O objeto que sobra ainda vibra, como um sino perdendo força.",
+        "fala": "B",
+        "visual": "a rubber mallet sits under the same suspended bronze bell, shallow focus and visible patina along its rim",
+        "busca": "bell and mallet",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vibra",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A surpresa seria detectar outra sequência só depois desse tremor.",
+        "fala": "B",
+        "visual": "close-up detail of the bronze bell rim against the dark hall with a faint reflection still visible",
+        "busca": "bell rim patina",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sequência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "E de onde viria essa segunda batida se tudo já se juntou?",
+        "fala": "A",
+        "visual": "a dark circular opening surrounded by dim stone shelves in a cavern, straight on from an uneven floor",
+        "busca": "dark circular opening",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "batida",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Alguns modelos imaginam uma superfície refletora em vez do horizonte.",
+        "fala": "B",
+        "visual": "a curved dark mirror stands against black drapery in a laboratory, a narrow beam hits its off center edge",
+        "busca": "curved dark mirror",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "refletora",
+        "acao": "a single glint travels slowly across the dark mirror",
+        "continua": false
+      },
+      {
+        "narracao": "Nesse cenário, parte da perturbação poderia voltar atrasada aos detectores.",
+        "fala": "B",
+        "visual": "close-up detail of the curved mirror edge holding a narrow pale reflection in the otherwise empty laboratory",
+        "busca": "mirror edge reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atrasada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas isso parece só a vibração normal ficando mais fraca.",
+        "fala": "A",
+        "visual": "a copper pendulum hangs above a workbench in a quiet testing room, camera centered in front of its path",
+        "busca": "copper lab pendulum",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "normal",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não dava pra confundir as duas coisas e chamar de descoberta?",
+        "fala": "A",
+        "visual": "two faint traces appear on an unlabelled glass instrument face in the control room, framed from eye level",
+        "busca": "faint instrument traces",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "confundir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso a equipe procurou um excesso separado no tempo.",
+        "fala": "B",
+        "visual": "close-up detail of one dim instrument trace with a wide blank interval before a weak second mark",
+        "busca": "separated instrument traces",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "excesso",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Também buscou energia coerente entre detectores, sem exigir uma forma específica.",
+        "fala": "B",
+        "visual": "two distant gravitational observatories under a shared star field, each with low straight arms extending into open terrain",
+        "busca": "distant gravity observatories",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "coerente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Então apareceu alguma repetição que passou por esses filtros?",
+        "fala": "A",
+        "visual": "an empty control room seat faces a quiet array of unlabelled screens, viewed through a narrow door opening",
+        "busca": "quiet control room",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "filtros",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não encontraram evidência de ecos nos eventos que foram analisados.",
+        "fala": "B",
+        "visual": "close-up detail of a mostly dark unlabelled monitor in the empty control room with no late spike",
+        "busca": "dark detector monitor",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "evidência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O que sobrou foi compatível com a descrição de Einstein.",
+        "fala": "B",
+        "visual": "a single dark compact object bends a sparse arc of starlight into a narrow curve against black emptiness",
+        "busca": "warped starlight arc",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Einstein",
+        "acao": "the camera slowly approaches the thin arc of starlight",
+        "continua": false
+      },
+      {
+        "narracao": "Mas isso elimina toda a ideia de uma superfície escondida?",
+        "fala": "A",
+        "visual": "a corridor disappears behind a partly shut curved metal door, edge lit by a narrow strip of light",
+        "busca": "partly shut metal door",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondida",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Não, dizer que algo não apareceu não prova que seja impossível.",
+        "fala": "B",
+        "visual": "close-up detail of the partly shut metal door seam, with a sliver of light crossing the brushed surface",
+        "busca": "metal door seam",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "impossível",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um retorno fraco demais ainda poderia se perder no ruído.",
+        "fala": "B",
+        "visual": "fine electronic grain lies over an unlabelled glass screen beside a single uncertain fluctuation, shadowed foreground",
+        "busca": "electronic signal noise",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Quer dizer que o silêncio põe um limite, não um ponto final.",
+        "fala": "A",
+        "visual": "a long dim tunnel ends at a thin white doorway, seen from low at the entrance under concrete ribs",
+        "busca": "dim concrete tunnel",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "limite",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso, sem uma repetição convincente, não dá pra chamar de descoberta.",
+        "fala": "B",
+        "visual": "close-up detail of a single white reflection along the tunnel floor beside the lip of the distant doorway",
+        "busca": "tunnel floor reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "convincente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Manda pra quem gosta quando o silêncio pesa mais que o estrondo.",
+        "fala": "B",
+        "visual": "the old bronze bell hangs in the same cavernous stone hall with no person nearby and a faint ground reflection",
+        "busca": "silent bronze bell",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "estrondo",
+        "acao": "the camera slowly pulls away from the hanging bell",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta sua aposta: horizonte clássico ou uma superfície ainda escondida?",
+        "fala": "A",
+        "visual": "a faint lensing arc and a curved mirror are reflected in separate observation windows, framed together from a dark corridor",
+        "busca": "horizon mirror comparison",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aposta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E no próximo estrondo, a pergunta continua sendo…",
+        "fala": "B",
+        "visual": "close-up detail of the two window edges with sparse stars visible in the angled glass and black frame",
+        "busca": "observation window glass",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "próximo",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
