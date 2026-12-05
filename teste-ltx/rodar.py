@@ -15,14 +15,14 @@ for nome, n, est in CENAS:
     tag = f'{nome[:4]}-cena{n}'
     try:
         q = urllib.parse.urlencode({'prompt': f"{c['visual']}, {est}", 'w': 1080, 'h': 1920, 'seed': 7})
-        img = urllib.request.urlopen(urllib.request.Request(f'{SITE}/api/imagem?{q}', headers={'x-robo': TOK}), timeout=180).read()
+        img = urllib.request.urlopen(urllib.request.Request(f'{SITE}/api/imagem?{q}', headers={'x-robo': TOK, 'user-agent': 'curl/8.5.0'}), timeout=180).read()
         open(f'/tmp/ltx/{tag}.jpg', 'wb').write(img)
         prompt = f"{c['acao'] or c['visual']}. slow steady camera, constant smooth motion from the first to the last frame. {CLIMA[est]}"
         corpo = json.dumps({'prompt': prompt, 'imagem': 'data:image/jpeg;base64,' + base64.b64encode(img).decode(), 'seed': 42,
                             'negativo': GENTE if not c.get('personagens') and n != 24 else 'crowd, many people, extra figures'}).encode()
         r = json.load(urllib.request.urlopen(urllib.request.Request(f'{SITE}/api/robo/teste-ltx', data=corpo,
-            headers={'x-robo': TOK, 'content-type': 'application/json'}), timeout=200))
-        urllib.request.urlretrieve(r['video'], f'/tmp/ltx/{tag}.mp4')
+            headers={'x-robo': TOK, 'content-type': 'application/json', 'user-agent': 'curl/8.5.0'}), timeout=200))
+        open(f'/tmp/ltx/{tag}.mp4', 'wb').write(urllib.request.urlopen(urllib.request.Request(r['video'], headers={'user-agent': 'curl/8.5.0'}), timeout=120).read())
         print('ok', tag, '|', c['narracao'])
     except urllib.error.HTTPError as e:
         print('ERRO', tag, e.code, e.read()[:300])
