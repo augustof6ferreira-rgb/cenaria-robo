@@ -1,0 +1,21 @@
+# Teste manual do LTX Video no fal (6 clipes, ~US$ 0,12). Não mexe no robô diário.
+name: Teste LTX (fal)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar 6 clipes
+        env:
+          ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
+        run: python3 teste-ltx/rodar.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teste-ltx
+          path: /tmp/ltx/
+          retention-days: 3
