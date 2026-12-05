@@ -10,7 +10,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - Arquivos: `pautas/AAAA-MM-DD/<HHMM>-<tema-curto>.json`, onde a data é **o dia em que o vídeo vai ao ar** (horário de Brasília)
   e `HHMM` é o horário: **`1000`, `1400` e `1800`**. A ordem dos nomes é a ordem dos vídeos.
   Exemplo: `pautas/2026-12-05/1000-sinal-da-borda-do-sistema-solar.json`, `1400-...json`, `1800-...json`.
-- Entregue **até as 23h do dia anterior**. O Cenaria lê a pasta às 2h15. O que chegar depois disso fica para o dia seguinte.
+- Entregue **até as 20h do dia anterior**: às 21h o Muse lê os roteiros para gerar o clipe da 1ª cena, e às 2h15 o Cenaria lê a pasta. O que chegar depois das 2h15 fica para o dia seguinte.
 - Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
 - **3 arquivos por dia, com 3 temas diferentes** dentro do tema do dia (ângulos distintos: ex. uma notícia, uma curiosidade e um mistério). Não repita assunto entre eles nem com os temas recentes.
 - O vídeo das **14h** sai no estilo **anos 70 pastel, ensolarado e mágico**; o das 10h e o das 18h, no **dreamcore escuro**. Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha para as 14h um tema que funcione com luz e cor.
