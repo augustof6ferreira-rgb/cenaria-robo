@@ -13,7 +13,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - Entregue **até as 20h do dia anterior**: às 21h o Muse lê os roteiros para gerar o clipe da 1ª cena, e às 2h15 o Cenaria lê a pasta. O que chegar depois das 2h15 fica para o dia seguinte.
 - Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
 - **3 arquivos por dia, com 3 temas diferentes** dentro do tema do dia (ângulos distintos: ex. uma notícia, uma curiosidade e um mistério). Não repita assunto entre eles nem com os temas recentes.
-- O vídeo das **14h** sai no estilo **anos 70 pastel, ensolarado e mágico**; o das 10h e o das 18h, no **dreamcore escuro**. Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha para as 14h um tema que funcione com luz e cor.
+- Estilo por horário: **10h dreamcore escuro**, **14h anos 70 pastel, ensolarado e mágico**, **18h dark fantasy anos 80** (filme perdido de fantasia: miniaturas, pintura de fundo, roxo e azul-noite com lava e relâmpago, escala épica). Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha o tema e as cenas que funcionem nele: às 14h luz e cor; às 18h cenas épicas e grandiosas (planetas gigantes no céu, ruínas, penhascos, vulcões, tempestades, astronautas como cavaleiros solitários). **Os fatos continuam reais**: só a estética é de fantasia.
 - Se um arquivo for recusado, o Cenaria usa a pauta normal naquele horário. Nada quebra.
 
 ## Antes de escrever

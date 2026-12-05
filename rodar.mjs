@@ -37,7 +37,7 @@ page.on('download', async (d) => {
 });
 
 const VITRINE = process.env.MODO === 'vitrine'; // vídeo de apresentação da landing (não vai para a fila de posts)
-const ESTILO = /^(anos70|dreamcore)$/.test(process.env.ESTILO || '') ? `&estilo=${process.env.ESTILO}` : '';
+const ESTILO = /^(anos70|dreamcore|fantasy80)$/.test(process.env.ESTILO || '') ? `&estilo=${process.env.ESTILO}` : '';
 await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : `qtd=${QTD}${ESTILO}`}`, { waitUntil: 'domcontentloaded' });
 const ini = Date.now();
 let estado;
