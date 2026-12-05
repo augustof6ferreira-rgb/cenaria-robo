@@ -36,11 +36,16 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - **216 a 340 palavras no total**, o ideal é ~250 (≈1min40). Menos que 216 é recusado.
 - **25 a 35 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
 - **Gancho cronometrado:**
-  - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa;
-  - 3–15 s: um número ou detalhe concreto que prova que é real;
+  - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa, e **com pelo menos um elemento concreto: número, ano, lugar ou nome real** (ex.: "Treze bilhões de anos: o James Webb achou o pontinho vermelho mais distante já visto.");
+  - 3–15 s: mais um número ou detalhe concreto que prova que é real;
   - 15–30 s: a promessa do que a pessoa vai descobrir se ficar até o fim;
   - no meio (~45 s): uma virada (contradição ou pergunta nova);
   - no fim, a promessa é cumprida.
+- **Proibido gancho abstrato:** "E se…" ou mistério vago sem número, ano, lugar ou nome (ex.: "E se o nosso mundo fosse só mais uma cópia?" é recusado). Os dados do canal mostram que fato extremo e específico prende e traz seguidores; mistério genérico não.
+- **1 dos 3 roteiros do dia é em 2ª pessoa ("E se você…")**: coloca a pessoa dentro de uma cena física concreta e, logo na 2ª cena, dá o dado real (ex.: "E se você caísse em Júpiter?" → "São cento e quarenta mil quilômetros de gás, e nenhum chão.").
+- **Casos brasileiros abrem com cidade e ano** (ex.: "Colares, Pará, mil novecentos e setenta e sete."). Caso genérico, sem lugar nem data, flopa.
+- **Dias de PLANETAS e UNIVERSO:** prefira descobertas **recordes** com dado concreto (o mais distante, o mais antigo, o maior), de preferência do James Webb: é o formato que mais trouxe views, retenção e seguidores no canal.
+- A 1ª cena sempre tem `acao` (movimento real): ela vira um clipe animado feito só para essa abertura.
 - A cada 4 ou 5 cenas, uma **virada** (revelação, "mas tem um detalhe…", número surpreendente).
 - O nome principal do assunto aparece **no máximo 2 vezes**. Nas outras cenas, use "ela", "esse sinal", "a estrela vizinha" etc.
 - Nenhuma palavra forte se repete em cenas seguidas, nem aparece mais de 3 vezes no total.
@@ -135,5 +140,8 @@ Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escu
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
 - [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
 - [ ] 1ª cena = gancho 1 e última cena = `final` do gancho 1
+- [ ] 1ª cena de cada arquivo tem número, ano, lugar ou nome real (nada de "E se…" abstrato) e tem `acao`
+- [ ] 1 dos 3 arquivos abre com "E se você…" seguido do dado real na 2ª cena
+- [ ] Caso brasileiro abre com cidade e ano
 - [ ] Nos 3 arquivos: toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas
 - [ ] JSON válido, na pasta da data certa, commit direto no `main`
