@@ -1,0 +1,366 @@
+{
+  "tema": "São José dos Campos em 1986: o relato de Márcio Brisolla Jordão e a diferença entre luz e radar na Noite Oficial dos OVNIs",
+  "estrutura": "caso",
+  "fonte": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0255/BR_DFANBSB_ARX_0_0_0255_d0001de0001.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A luz vermelha de 1986 que um piloto não conseguiu alcançar",
+    "descricao": "Um piloto registrou dois momentos bem diferentes na mesma noite sobre o Vale do Paraíba. O que o radar podia confirmar?",
+    "hashtags": [
+      "ovni",
+      "saojosedoscampos",
+      "arquivonacional",
+      "misteriosbrasil",
+      "cenaria"
+    ],
+    "comentario": "Uma origem comum ou um caso ainda em aberto?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "São José dos Campos, mil novecentos e oitenta e seis: um piloto viu vermelho.",
+        "final": "E a diferença começa nos céus de…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "São José dos Campos, mil novecentos e oitenta e seis: o que brilhava vermelho?",
+        "final": "E a resposta começa nos céus de…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "São José dos Campos, mil novecentos e oitenta e seis: um clarão sem nome.",
+        "final": "E aquela história começa longe daqui, em…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "personagens": [],
+      "ambiente": "Vale do Paraíba at night in 1986, period analogue cockpit, clear moonlit sky, distant Brazilian town and a pinprick of scarlet light."
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "São José dos Campos, mil novecentos e oitenta e seis: um piloto viu vermelho.",
+        "visual": "over the shoulder from an analogue cockpit, a pinprick of red light beyond a moonlit valley and distant Brazilian town",
+        "busca": "red horizon cockpit",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vermelho",
+        "acao": "the aircraft glides steadily forward above the valley",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dezenove de maio, a central chamou o capitão para identificar contatos.",
+        "visual": "a 1980s Brazilian air traffic controller leaning toward a green radar scope inside a dim room, side profile",
+        "busca": "analog radar station",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "contatos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Avisaram pelo rádio que havia uns cinco pontos se aproximando.",
+        "visual": "close-up detail of the same green radar glass, several faint returns near the rim, with the operator reflected",
+        "busca": "green radar scope",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cinco",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Ele enxergou alguma coisa quando olhou pelo vidro da cabine?",
+        "visual": "an unmarked cockpit canopy framing clear sky over the moonlit Vale do Paraiba, seen from the seat",
+        "busca": "moonlit aircraft window",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cabine",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Nada a olho nu, mesmo com céu limpo e lua cheia.",
+        "visual": "close-up detail of the same canopy, full moon through curved glass and a soft reflection of the seat",
+        "busca": "full moon canopy",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lua",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então a parte estranha começa antes do clarão que ficou famoso.",
+        "visual": "profile of a pilot wearing a plain olive flight suit and white helmet, horizon reflected in the visor",
+        "busca": "pilot helmet profile",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "moonlight travels across the visor as the pilot turns his head",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A sequência do relato muda o que dá pra tratar como evidência.",
+        "visual": "an old typed report out of focus on a wood desk, muted reading lamp and fingertips on the margin",
+        "busca": "archival flight report",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "evidência",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Guarda essa diferença: ouvir a central não é enxergar pela janela.",
+        "visual": "close-up detail of the same desk, a coiled handset cable crossing the report beside the reading lamp",
+        "busca": "radio handset desk",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "janela",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Se os ecos sumiram, por que ele ficou procurando tanto tempo?",
+        "visual": "night view down a wide Brazilian valley with winding roads, faint stars and a solitary cloudless horizon",
+        "busca": "empty valley night",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ecos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O documento diz que a busca durou meia hora até outro episódio.",
+        "visual": "an analogue cockpit clock without visible markings, half lit by a warm pilot lamp near a gloved hand",
+        "busca": "analog cockpit clock",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "documento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Só depois ele descreve uma luz vermelha na direção do mar.",
+        "visual": "distant scarlet point above a low mountain ridge leading toward the sea, framed through cockpit glass",
+        "busca": "distant scarlet point",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vermelha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Dessa vez não era só alguém falando no fone dele?",
+        "visual": "close-up detail of the same cockpit glass near a pilot headset, distant crimson point reflected just above the padding",
+        "busca": "pilot headset visor",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fone",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "O capitão avisou, e o controlador confirmou que tinha um contato.",
+        "visual": "a 1980s controller holding a headset cup while facing a single round green screen, seen over his shoulder",
+        "busca": "radar operator room",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "controlador",
+        "acao": "the controller raises a hand slowly to his headset",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Aí eu discordo: confirmar o sinal não confirma a origem, certo?",
+        "visual": "close-up detail of the same green screen with one dim return and the controller reflected on the glass",
+        "busca": "radar glass reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "origem",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Certo, e o piloto escreveu que não conseguiu se aproximar.",
+        "visual": "aerial view of shadowed coastal ridges, a distant pinprick of red across the dark shoreline",
+        "busca": "night coastal mountains",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "aproximar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Sem chegar perto, ele não descreveu forma nem identificou o objeto.",
+        "visual": "close-up detail of the same dark coastal ridge, a soft scarlet dot well beyond the last visible crest",
+        "busca": "distant light silhouette",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "forma",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Por que não continuar até descobrir o que estava ali?",
+        "visual": "gloved hand below analogue fuel instruments inside a period cockpit, distant black water through canopy glass",
+        "busca": "cockpit instrument needles",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "No limite de combustível previsto, Jordão teve de voltar para a base.",
+        "visual": "two lines of airfield lamps seen from a descending aircraft, distant hangars and dark grass on either side",
+        "busca": "airfield approach night",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "combustível",
+        "acao": "the runway lights draw closer as the aircraft descends",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso deixa um buraco entre o que aconteceu e o que contamos.",
+        "visual": "empty hangar doorway framing a distant runway lamp, viewed from the shade beside a concrete pillar",
+        "busca": "night hangar doorway",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "buraco",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O primeiro grupo de pontos nunca foi visto por ele.",
+        "visual": "an aged green radar display on a control room desk, faint reflections from an empty chair across the room",
+        "busca": "radar display archive",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pontos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "No segundo momento, existe observação visual e confirmação de um contato.",
+        "visual": "close-up detail of the same green display, a lone glow on the glass beside the dark chair reflection",
+        "busca": "night scope glass",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "observação",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas juntar tudo como se fosse uma coisa só mudaria a história.",
+        "visual": "two separate paper folders on a wooden archive table, a clear gap between them under a brass lamp",
+        "busca": "two archive folders",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "história",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "É por isso que o depoimento é mais interessante do que a lenda.",
+        "visual": "close-up detail of the same paper folders, light grazing their bent edges and stopping at the gap",
+        "busca": "paper folder edges",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "depoimento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Ele narra o que viu sem inventar o que não pôde ver.",
+        "visual": "an archivist in plain cotton gloves turning a single page on a broad table, cropped to hands",
+        "busca": "archival folder reading",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "narra",
+        "acao": "one paper page turns slowly across the desk",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem já ouviu falar dessa noite mas nunca leu o relato.",
+        "visual": "two people leaning over the same report at an archive reading table, faces out of focus behind the pages",
+        "busca": "shared archive reading",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta seu lado: uma origem comum ou um caso ainda em aberto?",
+        "visual": "distant control tower beneath a clear moonlit sky, seen through a window over the quiet valley",
+        "busca": "moonlit tower horizon",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E a diferença começa nos céus de…",
+        "visual": "close-up detail of the same window overlooking the valley, one red point far beyond the tower at night",
+        "busca": "red dusk horizon",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "diferença",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

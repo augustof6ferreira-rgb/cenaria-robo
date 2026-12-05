@@ -1,0 +1,366 @@
+{
+  "tema": "Go Fast na costa da Flórida: o ponto no infravermelho e a paralaxe de movimento no relatório oficial da AARO",
+  "estrutura": "caso",
+  "fonte": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O ponto que parecia cortar o mar na Flórida",
+    "descricao": "Um vídeo infravermelho parecia mostrar um objeto veloz junto ao mar, mas o relatório calculou outra altura. O que mais a câmera escondeu?",
+    "hashtags": [
+      "gofast",
+      "ovni",
+      "florida",
+      "paralaxe",
+      "cenaria"
+    ],
+    "comentario": "Qual pista te convenceria: distância medida ou outro ângulo?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você filmasse o ponto sobre a Flórida achando que raspa o mar?",
+        "final": "A próxima pergunta que eu faria é…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você filmasse o ponto na Flórida e o mar enganasse você?",
+        "final": "Agora, a pergunta que fica é…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Na Flórida, a perspectiva escondeu a altura de um ponto no infravermelho.",
+        "final": "E a história desse vídeo começou quando…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "personagens": [],
+      "ambiente": "Open Atlantic off Florida from a moving aircraft, with low-detail monochrome infrared views of a tiny indistinct point and dark water."
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você filmasse o ponto sobre a Flórida achando que raspa o mar?",
+        "visual": "over the shoulder inside a moving aircraft, a monochrome sensor display shows a tiny pale point above dark Atlantic water",
+        "busca": "infrared ocean aircraft",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Flórida",
+        "acao": "the aircraft glides steadily forward over the Atlantic",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Pela análise, ele estava a cerca de quatro quilômetros de altura.",
+        "visual": "vertically layered ocean and high clouds seen from above, a tiny distant pale shape breaking the empty middle space",
+        "busca": "open atlantic airspace",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quilômetros",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O vídeo de janeiro de dois mil e quinze usa infravermelho.",
+        "visual": "a monochrome aircraft sensor display in shadow, one indistinct spot above coarse ripples, cropped without markings",
+        "busca": "airborne infrared display",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "infravermelho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então por que a impressão é de que quase toca nas ondas?",
+        "visual": "close-up detail of the same monochrome display, rough wave texture behind a faint pale speck, no visible lettering",
+        "busca": "ocean ripples display",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ondas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Porque o fundo se mexe na imagem, e não só o alvo.",
+        "visual": "oblique view above deep blue Atlantic swells from a plane window, empty sea far below the glass",
+        "busca": "moving aerial viewpoint",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fundo",
+        "acao": "the camera slides slowly forward above the long swells",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso explica um borrão, mas explica aquela pressa toda também?",
+        "visual": "close-up detail of the same plane window, reflected interior along the glass edge above long blurred swells",
+        "busca": "aircraft side window",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pressa",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Repara no que acontece quando a câmera muda de posição.",
+        "visual": "passenger view from a moving car beside a wooden fence, far hills visible through the posts",
+        "busca": "car window fence",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "posição",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Um teste de janela vai mostrar como errar a velocidade sem perceber.",
+        "visual": "close-up detail of the same wooden fence outside the car, a distant hill visible between two blurred posts",
+        "busca": "passing roadside fence",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, o poste parece correr mais do que a montanha.",
+        "visual": "one close roadside post against a far mountain, framed sideways from a car seat in daylight",
+        "busca": "roadside post hill",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "poste",
+        "acao": "the car rolls continuously forward alongside the roadside post",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Esse descompasso tem um nome: paralaxe de movimento.",
+        "visual": "close-up detail of the same side window, nearby post crossing the corner while the far mountain holds its place",
+        "busca": "foreground landscape separation",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "paralaxe",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Só que no avião ninguém tinha um poste pra comparar.",
+        "visual": "empty atmospheric space above open water from a high aircraft window, ocean texture fading toward a distant horizon",
+        "busca": "empty atlantic view",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ninguém",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Tinha outra pista: a distância entre o sensor e o ponto.",
+        "visual": "a clean monochrome screen with a faint pale point reflected in a nearby panel, side view inside an aircraft",
+        "busca": "monochrome infrared reflection",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sensor",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Distância sozinha não te diz a altura, então ainda não comprei.",
+        "visual": "close-up detail of the same screen and panel, soft pale reflection slanting across the glass toward the bottom corner",
+        "busca": "airborne screen reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "altura",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Por isso cruzaram essa medida com a inclinação da câmera.",
+        "visual": "a small generic optical instrument tilted downward above an ocean observation window, photographed from the side",
+        "busca": "angled optical instrument",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "inclinação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A conta afastou o objeto da água, sem precisar adivinhar sua identidade.",
+        "visual": "a tilted aerial view through blue atmosphere with open water far below and one indistinct speck in empty air",
+        "busca": "sea far below",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "identidade",
+        "acao": "the camera tilts slowly down toward the open water",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas saber onde ele estava não resolve como ele se movia.",
+        "visual": "high overhead Atlantic water with long overlapping swell lines, no horizon, flat cool light across the surface",
+        "busca": "overhead ocean swells",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "movia",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E o rumo exato do avião não vinha no arquivo disponível.",
+        "visual": "a mechanic's tabletop with a plain compass housing and a folded flight chart facing away, overhead view",
+        "busca": "navigation props desk",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "rumo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Então compararam trajetórias possíveis e incluíram o vento registrado na região.",
+        "visual": "several narrow ribbons tied to a simple horizontal rod above a coastal bluff, sea visible far beyond",
+        "busca": "wool wind ribbons",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "trajetórias",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Quer dizer que a análise não saiu com uma velocidade exata.",
+        "visual": "close-up detail of the same rod, a ribbon bent above the bluff with the distant sea blurred behind",
+        "busca": "wind ribbon closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "exata",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Saiu com uma faixa, e nenhuma hipótese exigia desempenho fora do comum.",
+        "visual": "a researcher watching a monochrome playback of open water on a monitor, hands resting on a plain desk",
+        "busca": "ocean research monitor",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "faixa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Saiu com uma faixa, e nenhum cenário exigia desempenho fora do comum.",
+        "visual": "close-up detail of the same monitor, a tiny indistinct shape against a dark field of soft ocean texture",
+        "busca": "monitor playback speck",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "faixa",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Então não descobriram o que era, só explicaram a correria aparente.",
+        "visual": "an aircraft observation window framing huge empty sky above a strip of cold Atlantic water, no visible craft",
+        "busca": "empty atmospheric window",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aparente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso, o relatório deixa em aberto se era um objeto comum específico.",
+        "visual": "wide high angle above the western Atlantic, small plain aircraft seen from a distance over layered cloud wisps",
+        "busca": "aircraft above ocean",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "específico",
+        "acao": "the aircraft moves steadily forward above the scattered clouds",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A melhor pista acabou sendo a altura acima do oceano.",
+        "visual": "close-up detail of the same view below the aircraft, long silver lines on the open sea beneath cloud shadows",
+        "busca": "ocean surface horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oceano",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem costuma confiar no primeiro ângulo de uma gravação.",
+        "visual": "two figures leaning toward a small screen replaying pale ocean footage, side view in a modest dark room",
+        "busca": "video replay desk",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ângulo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você confia mais na distância medida ou pediria outro ângulo?",
+        "visual": "a monochrome playback display surrounded by shadow, one pale spot against moving ocean texture and no visible lettering",
+        "busca": "sensor screen ocean",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "A próxima pergunta que eu faria é…",
+        "visual": "close-up detail of the same monochrome playback, pale speck surrounded by grey rippling ocean and softly lit glass",
+        "busca": "monochrome point detail",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

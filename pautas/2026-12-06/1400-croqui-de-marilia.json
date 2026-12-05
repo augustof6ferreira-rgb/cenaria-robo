@@ -1,0 +1,366 @@
+{
+  "tema": "Marília, agosto de 1968: o croqui de um suposto OVNI preservado pelo Arquivo Nacional",
+  "estrutura": "caso",
+  "fonte": "https://www.gov.br/arquivonacional/pt-br/canais_atendimento/imprensa/noticias/conheca-o-fundo-sobre-ovnis-do-arquivo-nacional",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O desenho de Marília que parece preciso demais",
+    "descricao": "O Arquivo Nacional guarda um croqui de um relato de OVNI de Marília, de 1968. Quais detalhes vieram do céu e quais ficaram só no papel?",
+    "hashtags": [
+      "marilia",
+      "ovni",
+      "arquivonacional",
+      "casosreais",
+      "cenaria"
+    ],
+    "comentario": "Você guardaria como pista ou trataria só como relato?",
+    "ganchos": [
+      {
+        "tipo": "misterio",
+        "texto": "Marília, mil novecentos e sessenta e oito: o OVNI ficou no papel.",
+        "final": "Pra ver onde termina a certeza, volta comigo pra…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Marília, mil novecentos e sessenta e oito: a pista ficou no papel.",
+        "final": "E tudo volta ao mesmo lugar…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Marília, mil novecentos e sessenta e oito: por que guardar aquele croqui?",
+        "final": "Então vale voltar ao começo em…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "personagens": [],
+      "ambiente": "Inland São Paulo in the late 1960s, sunlit archive, brass desk tools, paper folders, terracotta rooftops and green hills."
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Marília, mil novecentos e sessenta e oito: o OVNI ficou no papel.",
+        "visual": "top down view of a worn paper folder opening on a pale wooden table beside a sunny window",
+        "busca": "sunlit archival desk",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "papel",
+        "acao": "a gloved hand slowly opens the folder across the table",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em agosto, relatos viraram uma ilustração hoje guardada pelo Arquivo Nacional.",
+        "visual": "paper documents displayed face down on a wide wooden desk, a warm rectangle of window light crossing the archive box",
+        "busca": "archive folder window",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ilustração",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Na reprodução, dá pra distinguir uma fileira de formas retangulares.",
+        "visual": "close-up detail of the same tabletop, rectangular patches of sunlight divided by the window frame along the paper edge",
+        "busca": "paper light rectangles",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "retangulares",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Janelas, então, ou é a nossa cabeça completando o resto?",
+        "visual": "several rectangular glass panes along an empty late 1960s Brazilian house, seen from below the bright eaves",
+        "busca": "period glass windows",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Janelas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O croqui marca uma luz amarela na parte de baixo.",
+        "visual": "an amber glass lamp casting a pool of light below it on simple terracotta tiles, lens close to the floor",
+        "busca": "amber light floor",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "amarela",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Tem até cor anotada, mas de onde veio tanta certeza?",
+        "visual": "close-up detail of the same lamp, ribbed amber glass casting a bright band on the adjacent terracotta",
+        "busca": "amber lamp closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "certeza",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "É aí que a legenda do acervo muda o que você está vendo.",
+        "visual": "a pale metal archive drawer beside a sunlit window, shelves and plain manila folders softly out of focus",
+        "busca": "archive drawer cabinet",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "legenda",
+        "acao": "the archive drawer slides slowly outward",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "No fim, repara por que um detalhe preciso não identifica nada.",
+        "visual": "close-up detail of the same drawer, sunlight skimming tightly packed folder corners and a brass handle",
+        "busca": "archive drawer interior",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "preciso",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas essa imagem foi feita na hora, olhando pro céu?",
+        "visual": "late 1960s Brazilian tiled rooftops framed by an open window, green hills beyond and a bright empty sky",
+        "busca": "sunlit city rooftops",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "céu",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A legenda diz que ela foi elaborada a partir de relatos.",
+        "visual": "close-up detail of the same open window, small dust specks on the painted sill above the tiled roofs",
+        "busca": "empty window sill",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "relatos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então não é uma foto antiga, mesmo estando num arquivo oficial.",
+        "visual": "a 1960s film camera resting unused beside a stack of plain envelopes, with sunlight from the right",
+        "busca": "vintage camera tabletop",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "foto",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, e guardar um documento não significa endossar o que ele sugere.",
+        "visual": "gloved hands separating a manila folder from other papers at a bright archive workbench",
+        "busca": "archivist folder hands",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "endossar",
+        "acao": "an archivist lifts the folder in one slow continuous movement",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Eu ainda acho difícil alguém errar uma imagem tão detalhada.",
+        "visual": "close-up detail of the same folder, a cotton glove above a crease in the paper at the lit workbench",
+        "busca": "folder paper corner",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "detalhada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Pensa numa lâmpada distante: sem referência, tamanho vira chute.",
+        "visual": "a tiny amber lamp across a wide tiled courtyard, viewed through the opening of a shaded doorway",
+        "busca": "distant amber lamp",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "referência",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Agora olha o mesmo ponto ao lado de um telhado conhecido.",
+        "visual": "the same courtyard and amber lamp viewed from a slight angle, with a tiled canopy giving scale",
+        "busca": "courtyard tiled canopy",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "telhado",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Um jeito de medir que o desenho sozinho não consegue recuperar.",
+        "visual": "close-up detail of the same canopy, terracotta edge tiles with the amber lamp tiny beyond them",
+        "busca": "terracotta eave details",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "medir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Tem outra pista na legenda: o nome da cidade e o mês.",
+        "visual": "a sunlit hill in inland Sao Paulo with tiled houses, narrow streets and a quiet late 1960s neighborhood",
+        "busca": "brazil hillside houses",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "mês",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso dá um caminho pra achar o registro sem inventar testemunha.",
+        "visual": "a long row of plain archival boxes in a sunny reading room, wooden floor and tall shelves",
+        "busca": "archive boxes aisle",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "registro",
+        "acao": "the camera glides slowly forward beside the archive boxes",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E a própria coleção separa questionários, fotografias e desenhos como materiais diferentes.",
+        "visual": "several kinds of archival material laid apart on a broad wooden table, with their readable faces turned down",
+        "busca": "archival materials table",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "questionários",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então qual é a pista mais útil nesse pedaço de papel?",
+        "visual": "close-up detail of the same table, rough matte paper beside the glossy back of a small print",
+        "busca": "paper textures desk",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "útil",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A fileira e a cor mostram o que alguém tentou registrar.",
+        "visual": "a broad window projects a row of amber rectangles across a white archive wall, empty bench below",
+        "busca": "window light slats",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fileira",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Elas não medem distância e não dizem quem ou o que estava lá.",
+        "visual": "a long view past the window toward green hills and a single faraway bright window across the valley",
+        "busca": "long view window",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Agora entendi por que ele pode parecer conclusivo sem ser.",
+        "visual": "close-up detail of the same hillside view, a bright glint in a distant glass pane with roofs below",
+        "busca": "hillside bright window",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "conclusivo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "O caso preserva uma lembrança visual, não uma captura do objeto.",
+        "visual": "a plain folder being placed in an archival box, its edge warmed by a patch of window light",
+        "busca": "archive report folder",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "lembrança",
+        "acao": "the folder descends slowly into the archive box",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem já confundiu a existência do documento com a prova.",
+        "visual": "close-up detail of the same archival box with a cotton glove and the top edge of the folder still visible",
+        "busca": "archive bin shadows",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta o seu lado: pista pra investigar ou só um relato?",
+        "visual": "a sunny interior with one partly open folder on a table and tiled roofs beyond the window",
+        "busca": "archive daylight window",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Pra ver onde termina a certeza, volta comigo pra…",
+        "visual": "close-up detail of the same partly open folder, warm light along the seam and soft window shadows across it",
+        "busca": "sunlit folder seam",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "volta",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
