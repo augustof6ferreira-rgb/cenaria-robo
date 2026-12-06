@@ -6,7 +6,7 @@ import { readFileSync, statSync, writeFileSync, existsSync } from 'node:fs';
 
 const SITE = (process.env.SITE || 'https://cenaria.cenaria-z2.workers.dev').replace(/\/$/, '');
 const TOKEN = process.env.ROBO_TOKEN;
-const QTD = Math.max(1, Math.min(4, Number(process.env.QTD) || 2));
+const QTD = Math.max(1, Math.min(4, Number(process.env.QTD) || 3));
 const LIMITE_MIN = 280; // 3 vídeos com folga (o job tem 300 min)
 if (!TOKEN) { console.error('Falta o segredo ROBO_TOKEN no GitHub.'); process.exit(1); }
 
@@ -40,7 +40,9 @@ const VITRINE = process.env.MODO === 'vitrine'; // vídeo de apresentação da l
 const TESTE = process.env.MODO === 'teste'; // amostra: 1 vídeo de uma pauta já existente, fora da fila (vai para o branch amostras)
 const PAUTA = encodeURIComponent(process.env.PAUTA || '');
 const ESTILO = /^(anos70|dreamcore|fantasy80)$/.test(process.env.ESTILO || '') ? `&estilo=${process.env.ESTILO}` : '';
-await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : TESTE ? `modo=teste&pauta=${PAUTA}${ESTILO}` : `qtd=${QTD}${ESTILO}`}`, { waitUntil: 'domcontentloaded' });
+// nova tentativa: os horários que faltam (0 = 10h, 1 = 14h, 2 = 18h) mantêm horário e estilo certos
+const VAGAS = /^\d(,\d)*$/.test(process.env.VAGAS || '') ? `&vagas=${process.env.VAGAS}` : '';
+await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : TESTE ? `modo=teste&pauta=${PAUTA}${ESTILO}` : `qtd=${QTD}${ESTILO}${VAGAS}`}`, { waitUntil: 'domcontentloaded' });
 const ini = Date.now();
 let estado;
 // cada vídeo vai para o cofre ASSIM QUE fica pronto (antes esperava o lote inteiro: se o 2º travasse, o 1º se perdia junto)
@@ -111,10 +113,19 @@ async function enviarVideo(v) {
   codificar(kbps);
   if (statSync(final).size > 62 * 1048576) { console.log(`vídeo ${v.ordem + 1}: ainda grande, recomprimindo`); codificar(Math.floor(kbps * 0.7)); }
   const meta = Buffer.from(JSON.stringify({ ...v, arquivo: undefined })).toString('base64');
-  const resp = await fetch(`${SITE}/api/robo/video`, {
-    method: 'PUT', headers: { 'x-robo': TOKEN, 'x-meta': meta, 'content-type': 'video/mp4' }, body: readFileSync(final),
-  });
-  const j = await resp.json().catch(() => ({}));
+  // falha de transporte (rede, 5xx do cofre) não pode jogar fora um vídeo pronto: tenta 3 vezes
+  let resp, j = {};
+  for (let t = 1; t <= 3; t++) {
+    try {
+      resp = await fetch(`${SITE}/api/robo/video`, {
+        method: 'PUT', headers: { 'x-robo': TOKEN, 'x-meta': meta, 'content-type': 'video/mp4' }, body: readFileSync(final),
+      });
+      j = await resp.json().catch(() => ({}));
+      if (resp.ok || resp.status < 500) break;
+    } catch (e) { resp = { ok: false, status: 0 }; j = { erro: e.message }; }
+    if (t < 3) { console.log(`vídeo ${v.ordem + 1}: envio falhou (${resp.status}), tentando de novo em 20 s`); await new Promise((ok) => setTimeout(ok, 20000)); }
+  }
+  if (j.duplicado) console.log(`⚠ vídeo ${v.ordem + 1}: a pauta já estava no cofre (${j.estado}); arquivo novo descartado`);
   if (!resp.ok) { console.log(`vídeo ${v.ordem + 1}: envio falhou (${resp.status}) ${j.erro || ''}`); return; }
   enviados++;
   // só agora a pauta conta como feita (se o vídeo tivesse falhado, a pauta ficaria livre para a nova tentativa)

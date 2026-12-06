@@ -37,6 +37,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - **25 a 35 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
 - **Gancho cronometrado:**
   - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa, e **com pelo menos um elemento concreto: número, ano, lugar ou nome real** (ex.: "Treze bilhões de anos: o James Webb achou o pontinho vermelho mais distante já visto.");
+  - **a 1ª cena tem no máximo 9 palavras (≈3 s falando)** e o elemento concreto aparece nas 4 primeiras palavras. Frase de 14 palavras leva ~5,6 s e a pessoa passa antes do fato;
   - 3–15 s: mais um número ou detalhe concreto que prova que é real;
   - 15–30 s: a promessa do que a pessoa vai descobrir se ficar até o fim;
   - no meio (~45 s): uma virada (contradição ou pergunta nova);
@@ -75,6 +76,8 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 - **A** é quem conduz e provoca: abre com o gancho, faz perguntas curtas, reage ("Espera… sério?", "E ninguém explicou isso?").
 - **B** é quem sabe e revela: responde com os fatos da fonte, traz o número absurdo, a reviravolta.
 - Troque de narrador a cada **1 a 3 cenas**. Nunca mais de 3 cenas seguidas com a mesma voz.
+- **Proibido um narrador repetir o que o outro acabou de dizer** com outras palavras (ex.: B "nenhuma hipótese exigia…" e A "nenhum cenário exigia…"). Repetição deixa o vídeo cansado; o site apaga a fala repetida. Quem responde **reage ou pergunta algo novo**.
+- **Caso com explicação oficial:** no máximo 3 cenas de explicação, e o vídeo termina no detalhe que **continua sem resposta** (o canal promete mistério; desmontar tudo no final mata o compartilhamento).
 - Soe como conversa de verdade, não leitura: frases faladas, curtas, com reação e réplica. Nada de "Olá, ouvintes" nem apresentação dos narradores.
 - Mesmas regras de sempre (fatos da fonte, 216–340 palavras, 25–35 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
 - **O diálogo existe para prender, não para enfeitar.** Use a conversa a favor da retenção:
