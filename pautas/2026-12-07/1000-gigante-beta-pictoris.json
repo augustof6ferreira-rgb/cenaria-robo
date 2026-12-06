@@ -1,0 +1,354 @@
+{
+  "tema": "Beta Pictoris d: o terceiro gigante que o Webb encontrou pela assinatura molecular",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb achou um planeta gigante sem confiar na imagem",
+    "descricao": "Ao observar um mundo conhecido, o Webb encontrou pistas de outro gigante. Por que um borrão não bastava?",
+    "hashtags": [
+      "jameswebb",
+      "exoplanetas",
+      "astronomia",
+      "betaPictoris",
+      "cenaria"
+    ],
+    "comentario": "Você confiaria primeiro na imagem ou na assinatura química?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb achou um gigante escondido na poeira.",
+        "final": "E a história muda quando você percebe que…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Webb achou um gigante sem confiar na foto?",
+        "final": "Pra entender o susto, lembra que…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Webb: o brilho errado escondia outro mundo.",
+        "final": "E o detalhe só aparece quando…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "An edge-on white stellar debris disk surrounds a young white star, with wisps of graphite dust and a distant amber gas giant.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Webb achou um gigante escondido na poeira.",
+        "visual": "a muted amber gas giant beyond an edge-on debris disk, star partially veiled by charcoal dust, wide vertical composition",
+        "busca": "dusty exoplanet disk",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Webb",
+        "acao": "the camera glides forward past the edge of the debris disk",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A estimativa dá ao recém-chegado pelo menos dois Júpiteres de massa.",
+        "visual": "a banded amber giant half in shadow, curved limb illuminated by a distant white star across empty space",
+        "busca": "gas giant clouds",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "massa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E esse ainda é o menor dos três gigantes conhecidos dali.",
+        "visual": "close-up detail of the same gas giant in shadow, fine copper cloud bands meeting the bright crescent edge",
+        "busca": "amber cloud bands",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "menor",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Como um mundo desse tamanho passa batido num sistema tão estudado?",
+        "visual": "a young white star framed by a thin edge-on dusty disk, distant orbital space barely lit behind it",
+        "busca": "edge-on debris disk",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tamanho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O brilho da estrela se espalha na poeira e atrapalha a leitura.",
+        "visual": "close-up detail of the same debris disk, star glow scattered by thin graphite wisps near the brightest edge",
+        "busca": "stellar dust light",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então achar um borrão ali não seria uma descoberta ainda.",
+        "visual": "a dim observatory monitor with one soft amber smudge beside diffuse pale glare, viewed over a researcher shoulder",
+        "busca": "faint telescope image",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "borrão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O truque foi encontrar uma assinatura que um borrão sozinho não entrega.",
+        "visual": "a small clear optical prism on a black bench, narrow color beam and a darkened laboratory wall behind it",
+        "busca": "spectroscope optical prism",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "assinatura",
+        "acao": "the narrow beam slides steadily across the prism face",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E ela apareceu enquanto os pesquisadores examinavam outro planeta daquele sistema.",
+        "visual": "close-up detail of the same prism and cold workbench, narrow reflected beam bending at the polished edge",
+        "busca": "prism light refraction",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pesquisadores",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Qual foi a pista que apareceu onde ninguém esperava?",
+        "visual": "two very distant blurred spots on opposite sides of a young white star veiled by a tilted disk",
+        "busca": "two distant planets",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O instrumento mede as cores da luz em cada ponto da imagem.",
+        "visual": "a generic scientific camera with metallic housing aligned on a dark optical bench, several lenses receding toward the far wall",
+        "busca": "optical camera bench",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "instrumento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Num canto, a análise mostrou marcas características de monóxido de carbono.",
+        "visual": "close-up detail of the same optical bench, reflections on one glass lens beside a faint amber line",
+        "busca": "telescope optical lens",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "monóxido",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E se fosse só outra estrela por trás, na mesma direção?",
+        "visual": "a young dusty star system aligned with a much fainter background star, wide vertical view into a deep black field",
+        "busca": "distant star alignment",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "direção",
+        "acao": "the viewpoint gradually shifts sideways across the aligned stars",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O padrão da luz também permitiu estimar como a fonte se movia.",
+        "visual": "close-up detail of the same star field, a faint background point beyond brighter dust wisps near the disk",
+        "busca": "background star detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fonte",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Eu compro a química, mas ainda falta saber de quem ela é.",
+        "visual": "a distant amber planet near a thin debris band, very little reflected light on the shadowed surface",
+        "busca": "exoplanet shadow silhouette",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "química",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Posição, velocidade e alinhamento batiam com uma órbita ao redor daquela estrela.",
+        "visual": "the young star, dim amber planet and edge-on disk aligned in the same plane, seen above softly lit dust",
+        "busca": "planet disk alignment",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "alinhamento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Depois, outro instrumento detectou vapor de água e metano no mesmo alvo.",
+        "visual": "close-up detail of the same aligned planet, muted atmospheric haze scattered along its narrow illuminated limb",
+        "busca": "amber atmospheric limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "metano",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Alguém que não fosse dessa equipe conseguiu confirmar que era real?",
+        "visual": "a very large ground telescope dome beneath dense southern stars, with a low ridge across the observatory horizon",
+        "busca": "night observatory dome",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "confirmar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Sim, outra equipe confirmou usando imagens do Webb e de um telescópio terrestre.",
+        "visual": "a large ground telescope inside an open observatory dome, cool night air and stars beyond the aperture",
+        "busca": "telescope enclosure opening",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "equipe",
+        "acao": "the telescope slowly tilts upward toward the open dome",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Agora dá pra dizer se é perto ou longe da estrela?",
+        "visual": "a wide view of the disk's central opening, young star centered and a lone amber planet crossing the outer gap",
+        "busca": "wide stellar orbit",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "longe",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O modelo sugere uma distância comparável à de Netuno ao Sol.",
+        "visual": "close-up detail of the same outer gap, the amber planet still inside the disk's ragged inner edge",
+        "busca": "planet disk outer gap",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Netuno",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "É a órbita mais larga entre os três mundos conhecidos desse sistema.",
+        "visual": "three tiny planets at different distances from a young white star, viewed edgewise through a thin debris belt",
+        "busca": "three exoplanet system",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "larga",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "A temperatura fica pra próxima observação ou já dá pra medir?",
+        "visual": "an isolated amber gas giant with dark layered clouds and a narrow sunlit crescent, sparse stars around it",
+        "busca": "planet night crescent",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "temperatura",
+        "acao": "the giant planet rotates slowly into the thin light",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A equipe ainda quer medir melhor a atmosfera e refinar a órbita.",
+        "visual": "close-up detail of the same crescent, soft horizontal layers of cloud just below the sharp sunlit rim",
+        "busca": "thin planet atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "refinar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que descobrir um planeta é só tirar foto.",
+        "visual": "two people silhouetted near an observatory monitor, a faint amber source casting a little light across the seats",
+        "busca": "observatory dark viewing",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta seu lado: você confiaria primeiro na imagem ou na química?",
+        "visual": "a distant edge-on star system seen through faint dust, the central star almost lost in the glare",
+        "busca": "star disk silhouette",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E a história muda quando você percebe que…",
+        "visual": "close-up detail of the same stellar disk, an amber point just above the ragged dust edge and scattered light",
+        "busca": "thin dust edge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "percebe",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

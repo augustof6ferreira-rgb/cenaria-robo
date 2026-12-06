@@ -1,0 +1,342 @@
+{
+  "tema": "O inverno de quinze anos do polo norte de Saturno e as últimas imagens nítidas do hexágono feitas por Webb e Hubble",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasa-webb-hubble-share-most-comprehensive-view-of-saturn-to-date/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Por que o hexágono de Saturno vai sumir das fotos",
+    "descricao": "Webb e Hubble registraram as bordas de uma corrente de vento antes do inverno polar. O que acontece com o hexágono no escuro?",
+    "hashtags": [
+      "saturno",
+      "webb",
+      "hubble",
+      "astronomia",
+      "cenaria"
+    ],
+    "comentario": "Na volta do Sol, você espera o mesmo desenho ou outro?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Saturno vai esconder seu hexágono por quinze anos.",
+        "final": "Antes de descobrir como ele volta, lembra que…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Saturno vai esconder seu hexágono no próximo inverno?",
+        "final": "Pra saber o que volta, lembra que…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Saturno guarda seis lados onde a luz termina.",
+        "final": "E o sinal ainda está lá quando…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A vast ringed gas giant at twilight, cream and golden atmospheric bands, icy arcs, slate blue darkness and faint grey green polar haze.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Saturno vai esconder seu hexágono por quinze anos.",
+        "visual": "high view over Saturn's north pole, faint hexagonal cloud boundary and bright icy rings sweeping behind the shadowed hemisphere",
+        "busca": "saturn north pole",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "hexágono",
+        "acao": "the camera glides steadily over the sunlit edge of the rings",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "É quanto o polo norte deve passar na escuridão do inverno.",
+        "visual": "the upper hemisphere of a ringed gas giant crossing into night, a narrow cream edge set against deep cobalt space",
+        "busca": "saturn night terminator",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "polo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A Voyager viu esse contorno em mil novecentos e oitenta e um.",
+        "visual": "a Voyager spacecraft with a white dish passing the distant planet, icy rings low across a cobalt star field",
+        "busca": "voyager saturn flyby",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Voyager",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Esse vento tem mesmo cantos ou a gente inventou um desenho?",
+        "visual": "a polar view of textured clouds organized along faint angled boundaries, narrow gold ribbon tracing several points near shadow",
+        "busca": "saturn cloud geometry",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cantos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "As bordas aparecem de leve nas imagens dos dois telescópios.",
+        "visual": "close-up detail of the same polar cloud boundary, near one bend where pale bands align against darker clouds",
+        "busca": "saturn bands pole",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "bordas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas o que fica invisível quando o Sol sai de cena?",
+        "visual": "a ringed planet with the top fading gently into shadow, thin light spilling along the southern limb and icy arcs",
+        "busca": "polar shadow edge",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A resposta depende da diferença entre a foto e o vento.",
+        "visual": "close-up detail of the same ringed planet, overlapping dark cloud bands and thin ring shadows across the upper atmosphere",
+        "busca": "planet ring shadow",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "diferença",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "E isso aparece quando se compara o que cada câmera enxerga.",
+        "visual": "a gold hexagonal mirror array lit from the side against a distant blue star field, angled from below",
+        "busca": "space telescope mirror",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "câmera",
+        "acao": "the telescope drifts slowly forward across the narrow light",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "O Hubble vê as cores que nossos olhos reconheceriam, né?",
+        "visual": "a natural-light view of Saturn with cream cloud bands and broad pearly rings, seen against an almost blue-black background",
+        "busca": "visible saturn rings",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Hubble",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Sim, e o infravermelho do Webb alcança diferentes alturas das nuvens.",
+        "visual": "close-up detail of the same planet's limb, pale gold cloud bands layered behind delicate bluish haze above the rings",
+        "busca": "layered saturn atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "infravermelho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Se as duas câmeras enxergam coisas diferentes, por que comparar?",
+        "visual": "overlapping faint bands of grey green haze high in the polar atmosphere, darkness and narrow icy arcs beyond them",
+        "busca": "saturn glow curtains",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "comparar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Porque uma leitura pode separar a neblina alta das camadas inferiores.",
+        "visual": "close-up detail of the same polar haze, faint greenish scattering above denser golden cloud layers near the dark limb",
+        "busca": "polar haze closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "neblina",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então eu não compraria que aquele brilho prova uma aurora.",
+        "visual": "a soft grey green glow above the north polar limb, subtle rather than a sharp neon curtain across the planet",
+        "busca": "grey green polar limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "prova",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Nem a NASA cravou isso: partículas altas também podem explicar o brilho.",
+        "visual": "close-up detail of the same high polar glow, thin haze gently blending with darker cloud textures below the green edge",
+        "busca": "high polar haze",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "partículas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "O dado é a luz naquela faixa, não a origem dela.",
+        "visual": "a dim narrow beam crossing the edge of a glass optic, blurred silver hardware and no readable indicators",
+        "busca": "faint optical beam",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "faixa",
+        "acao": "the reflected beam slowly travels across the glass edge",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E a corrente pode continuar ali no escuro sem fazer pose?",
+        "visual": "dark bands of clouds along the polar limb of Saturn, a hint of bronze twilight opening near midnight blue shadow",
+        "busca": "cloud stream night",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "corrente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A sombra não apaga o vento, mas dificulta fotografar suas bordas.",
+        "visual": "close-up detail of the same polar limb, broad cloud boundaries fading into shadow below a faint bronze rim",
+        "busca": "dark saturn cloud bands",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sombra",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Já deu pra ver mudanças de estação nas próprias fotos novas?",
+        "visual": "a distant oblique view of Saturn and thin ring shadows, pale yellow globe with the northern hemisphere nearing shade",
+        "busca": "saturn changing ring tilt",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "estação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "As fotos de dois mil e vinte e quatro têm quatorze semanas de diferença.",
+        "visual": "a ground observatory silhouetted under a wide cobalt night sky, metallic dome and thin rose line above the horizon",
+        "busca": "night telescope silhouette",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quatorze",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Com o tempo, o hemisfério sul vai oferecer vistas melhores aos telescópios.",
+        "visual": "a bright lower hemisphere emerging below a sweep of icy rings, with Saturn's upper bands dipping into blue shadow",
+        "busca": "saturn southern rings",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "hemisfério",
+        "acao": "the planet turns slowly below the sweeping icy rings",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então a próxima boa olhada lá no norte fica pra quando?",
+        "visual": "close-up detail of the same ring and polar boundary, a cool thin glint at the edge of the dark hemisphere",
+        "busca": "ringed planet night",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "norte",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A NASA considera provável só na década de dois mil e quarenta.",
+        "visual": "distant sunrise at the upper edge of a ringed planet, faint rosy light meeting a long band of cobalt darkness",
+        "busca": "cold saturn sunrise",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "década",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem ainda não viu o que o inverno pode esconder.",
+        "visual": "an elevated view of rings and dim golden cloud lanes, low light catching their long curves beyond the upper shadow",
+        "busca": "saturn polar overlook",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "the camera steadily moves forward along the curve of the rings",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta seu lado: quando clarear, volta igual ou com cantos diferentes?",
+        "visual": "a faint hexagonal boundary beneath a thin strip of light on Saturn, icy rings disappearing into the distant darkness",
+        "busca": "returning polar light",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Antes de descobrir como ele volta, lembra que…",
+        "visual": "close-up detail of the same polar cloud near a sharp bend, the last slip of sunlight beyond its dark edge",
+        "busca": "hexagon cloud closeup",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "tema": "Perseverance em Lac de Charmes: por que rochas ligadas à crosta profunda de Marte estão na superfície",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/blog/a-journey-to-the-depths-of-ancient-mars/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O pedaço do interior de Marte que apareceu na superfície",
+    "descricao": "O Perseverance encontrou pedras claras onde predominam rochas escuras. O que pode ter trazido esse material até a superfície?",
+    "hashtags": [
+      "marte",
+      "perseverance",
+      "nasa",
+      "geologia",
+      "cenaria"
+    ],
+    "comentario": "Impacto antigo ou outra história para essas pedras?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você pisasse em Marte sobre rocha profunda?",
+        "final": "Agora tem uma pergunta que eu não consigo tirar da cabeça…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você topasse com o subsolo de Marte?",
+        "final": "E a cena que eu imagino é…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Marte deixou pedaços da crosta profunda à mostra.",
+        "final": "E é por isso que…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A dry sunlit Martian hillside west of Jezero, pale angular gabbro boulders, red-brown dust, layered rock outcrop and a cream six-wheel rover.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você pisasse em Marte sobre rocha profunda?",
+        "visual": "ground level view of a boot stepping among pale angular boulders on a dusty ochre Martian hillside, broad daylight",
+        "busca": "martian pale boulders",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "the boot takes one steady step between the pale rocks",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O Perseverance achou um campo de pedras claras a oeste da cratera Jezero.",
+        "visual": "a six wheeled white rover on a gentle Martian hillside scattered with pale rocks, bright morning sun from the left",
+        "busca": "rover pale hillside",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "campo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso já chama atenção num planeta onde predominam basaltos mais escuros.",
+        "visual": "close-up detail of the same hillside surface, a light angular rock resting among several dark basalt fragments and ochre dust",
+        "busca": "contrasting martian stones",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "basaltos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Pedra de outra cor não pode ser só areia grudada?",
+        "visual": "thin rust dust caught in the cracks of a pale boulder near a rover track in bright sun",
+        "busca": "dust covered boulder",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "areia",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A equipe examinou a textura e a composição em vez da cor.",
+        "visual": "a rover instrument arm held beside a light boulder, wheel tracks and a softened hillside behind the extended arm",
+        "busca": "rover arm geology",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "textura",
+        "acao": "the robotic arm lowers slowly toward the stone",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E daí você consegue descobrir de onde uma pedra veio?",
+        "visual": "close-up detail of the same rover arm tip and pale boulder surface, with distinct mineral grains in sunlight",
+        "busca": "rover arm boulder",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Dá pra perguntar como nasceu antes de perguntar como foi parar ali.",
+        "visual": "a cut igneous rock specimen on a wooden laboratory bench, soft daylight on the scattered mineral grains",
+        "busca": "igneous rock sample",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "nasceu",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Essa diferença muda o que a encosta pode contar sobre o passado.",
+        "visual": "close-up detail of the same rock specimen, pale and charcoal crystals visible where the cut surface meets a rough edge",
+        "busca": "gabbro mineral grains",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "passado",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Qual foi a primeira resposta que saiu desses testes do robô?",
+        "visual": "a six wheeled rover photographed from a low angle beside sunlit pale blocks, camera mast silhouetted against dusty sky",
+        "busca": "rover camera mast",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "testes",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Os dados sugerem que muitas dessas pedras são um tipo chamado gabro.",
+        "visual": "a block of coarse grained gabbro on rusty terrain, distinct mineral crystals visible across a broken angular face",
+        "busca": "gabbro rocky surface",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "gabro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Elas têm minerais ricos em ferro e magnésio, segundo a equipe.",
+        "visual": "close-up detail of the same angular rock, small charcoal crystals and brighter grains intersect along its fractured face",
+        "busca": "mineral grains macro",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "magnésio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas isso podia nascer logo abaixo daquela areia solta da superfície?",
+        "visual": "a small natural cut in red Martian soil, fine loose dust on top and weathered stone below",
+        "busca": "shallow red regolith",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "superfície",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Esse tipo de rocha costuma se formar bem mais fundo na crosta.",
+        "visual": "a naturally exposed dark rock fissure in a steep dry canyon, sunlight touching only the lip high above",
+        "busca": "deep rocky fissure",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "crosta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Calma, a formação no fundo não prova quem trouxe tudo pra cima.",
+        "visual": "close-up detail of the same canyon fissure, layered stones running into a dark narrow opening beneath the sunlit lip",
+        "busca": "rock fissure edge",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "formação",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Certo, e o rover foi investigar uma possível pista entre os blocos.",
+        "visual": "the white rover is beside a low fractured outcrop surrounded by loose angular boulders, seen from behind at ground level",
+        "busca": "rover outcrop mars",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "blocos",
+        "acao": "the rover rolls slowly toward the exposed outcrop",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "As imagens iniciais mostraram fragmentos claros e escuros presos na mesma rocha.",
+        "visual": "close-up detail of the same fractured outcrop, embedded angular dark and pale pieces with rust dust in the gaps",
+        "busca": "angular breccia outcrop",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fragmentos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então isso não é só uma pilha que alguém poderia separar fácil.",
+        "visual": "pale and dark fragments embedded together on the face of a low weathered Martian shelf, loose stones at its foot",
+        "busca": "weathered martian shelf",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pilha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A hipótese é que a erosão tenha soltado algumas pedras dessa mistura.",
+        "visual": "a small plume of fine dust above a weathered rocky face, several light loose blocks across the sloping foreground",
+        "busca": "martian erosion dust",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "erosão",
+        "acao": "the dust drifts slowly along the eroded rock face",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas o que conseguiu misturar e quebrar tanto material primeiro?",
+        "visual": "close-up detail of the same weathered face, jagged fragments interlocked below a veil of airborne orange dust",
+        "busca": "shattered martian stone",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "misturar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Impactos antigos já foram ligados a depósitos parecidos naquela região.",
+        "visual": "a distant eroded Martian crater rim above a sunlit basin, broad hills receding into dusty pale haze",
+        "busca": "rim of jezero",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Impactos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Tem como apontar qual impacto fez isso ou ainda não?",
+        "visual": "a high oblique view of overlapping weathered ridges, one wide crater horizon and pale stones in the foreground",
+        "busca": "sunlit crater distance",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "apontar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A equipe ainda investiga se esse evento explica também os blocos claros.",
+        "visual": "two narrow rover tracks curve among pale rocks on a sunny ochre slope toward a distant weathered cliff",
+        "busca": "rover tracks boulders",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "investiga",
+        "acao": "the camera glides slowly forward along the rover tracks",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem iria olhar pra essas pedras e continuar andando.",
+        "visual": "close-up detail of the same rover tracks beside a pale angular stone, clean shadows falling into the shallow grooves",
+        "busca": "pale stones trail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta seu lado: antigo impacto ou outra origem pra esse campo?",
+        "visual": "an upright view of pale boulders scattered on an ochre hillside, with a distant crater ridge and a warm sky",
+        "busca": "martian sunny boulders",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Comenta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Agora tem uma pergunta que eu não consigo tirar da cabeça…",
+        "visual": "close-up detail of the same sunlit hillside, a pale angular stone rising above rust dust at the foreground",
+        "busca": "pale rock foreground",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
