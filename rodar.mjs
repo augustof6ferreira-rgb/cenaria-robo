@@ -37,8 +37,10 @@ page.on('download', async (d) => {
 });
 
 const VITRINE = process.env.MODO === 'vitrine'; // vídeo de apresentação da landing (não vai para a fila de posts)
+const TESTE = process.env.MODO === 'teste'; // amostra: 1 vídeo de uma pauta já existente, fora da fila (vai para o branch amostras)
+const PAUTA = encodeURIComponent(process.env.PAUTA || '');
 const ESTILO = /^(anos70|dreamcore|fantasy80)$/.test(process.env.ESTILO || '') ? `&estilo=${process.env.ESTILO}` : '';
-await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : `qtd=${QTD}${ESTILO}`}`, { waitUntil: 'domcontentloaded' });
+await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : TESTE ? `modo=teste&pauta=${PAUTA}${ESTILO}` : `qtd=${QTD}${ESTILO}`}`, { waitUntil: 'domcontentloaded' });
 const ini = Date.now();
 let estado;
 // cada vídeo vai para o cofre ASSIM QUE fica pronto (antes esperava o lote inteiro: se o 2º travasse, o 1º se perdia junto)
@@ -55,7 +57,7 @@ for (;;) {
   await page.waitForTimeout(15000);
   estado = await page.evaluate(() => window.__robo && { status: window.__robo.status, videos: window.__robo.videos }).catch(() => null);
   if ((Date.now() - ini) % (10 * 60e3) < 15000) resumoFalhas(); // a cada ~10 min
-  if (!VITRINE) await enviarProntos(estado?.videos);
+  if (!VITRINE && !TESTE) await enviarProntos(estado?.videos);
   if (estado?.status === 'fim') break;
   if (Date.now() - ini > LIMITE_MIN * 60e3) { console.log('Tempo esgotado.'); break; }
 }
@@ -71,6 +73,16 @@ if (VITRINE) {
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', bruto, '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-pix_fmt', 'yuv420p',
     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', '/tmp/vitrine-final.mp4'], { stdio: 'inherit' });
   console.log(`vitrine pronta: ${(statSync('/tmp/vitrine-final.mp4').size / 1048576).toFixed(1)} MB · ${r?.videos?.[0]?.duracao || '?'} s`);
+  process.exit(0);
+}
+if (TESTE) { // amostra: nada vai para o cofre nem marca pauta
+  for (const e of r?.erros || []) console.log('erro:', e);
+  const v = r?.videos?.[0], bruto = v && arquivos.get(v.arquivo);
+  if (!bruto) { console.log('amostra: vídeo não chegou'); process.exit(1); }
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', bruto, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-maxrate', '4000k', '-bufsize', '8000k',
+    '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', '/tmp/amostra.mp4'], { stdio: 'inherit' });
+  writeFileSync('/tmp/amostra.json', JSON.stringify({ ...v, arquivo: undefined, log: r?.log || [] }, null, 1));
+  console.log(`amostra pronta: ${v.titulo} · ${v.duracao} s · nota ${v.nota} · ${(statSync('/tmp/amostra.mp4').size / 1048576).toFixed(1)} MB`);
   process.exit(0);
 }
 if (!VITRINE) await enviarProntos(r?.videos); // o que sobrou (último vídeo)

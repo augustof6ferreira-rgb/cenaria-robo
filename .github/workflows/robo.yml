@@ -13,7 +13,10 @@ on:
         description: 'Quantos vídeos'
         default: '2'
       modo:
-        description: 'vazio = robô diário; "vitrine" = só o vídeo de apresentação da landing (publica no branch vitrine)'
+        description: 'vazio = robô diário; "vitrine" = vídeo da landing (branch vitrine); "teste" = 1 amostra fora da fila (branch amostras)'
+        default: ''
+      pauta:
+        description: 'só no modo teste: id da pauta (ex.: codex-2026-12-06-1000-a-luz-de-sao-jose)'
         default: ''
       estilo:
         description: 'vazio = automático (17h escuro, 20h anos 70); "anos70" ou "dreamcore" força o estilo de todos os vídeos'
@@ -46,6 +49,7 @@ jobs:
           QTD: ${{ github.event.inputs.qtd || '2' }}
           MODO: ${{ github.event.inputs.modo || '' }}
           ESTILO: ${{ github.event.inputs.estilo || '' }}
+          PAUTA: ${{ github.event.inputs.pauta || '' }}
         working-directory: /tmp/robo
         run: node rodar.mjs
       - name: Publicar a vitrine no branch vitrine
@@ -56,3 +60,11 @@ jobs:
           git checkout --orphan vitrine-tmp
           git rm -rfq . ; cp /tmp/vitrine-final.mp4 vitrine.mp4; git add vitrine.mp4
           git commit -qm "vitrine $(date -u +%F' '%H:%M)"; git push -fq origin HEAD:vitrine
+      - name: Publicar a amostra no branch amostras
+        if: ${{ success() && github.event.inputs.modo == 'teste' }}
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "cenaria-robo"; git config user.email "robo@cenariavideos.com"
+          git checkout --orphan amostras-tmp
+          git rm -rfq . ; cp /tmp/amostra.mp4 amostra.mp4; cp /tmp/amostra.json amostra.json; git add amostra.mp4 amostra.json
+          git commit -qm "amostra $(date -u +%F' '%H:%M)"; git push -fq origin HEAD:amostras
