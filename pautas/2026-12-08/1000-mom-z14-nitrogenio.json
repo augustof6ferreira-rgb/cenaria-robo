@@ -1,0 +1,342 @@
+{
+  "tema": "MoM-z14: a galáxia que tinha nitrogênio cedo demais",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb achou nitrogênio cedo demais numa galáxia",
+    "descricao": "A MoM-z14 já brilhava 280 milhões de anos após o Big Bang. Como ela acumulou tanto nitrogênio tão cedo?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "jameswebb",
+      "galaxias",
+      "misterio"
+    ],
+    "comentario": "Estrelas gigantes ou outra fábrica de nitrogênio?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb achou uma galáxia que existia cedo demais.",
+        "final": "E foi assim que a gente descobriu que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Webb pegou uma galáxia jovem demais para tanto nitrogênio?",
+        "final": "por isso eu ainda me pergunto se"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "MoM-z14 tinha um excesso difícil de explicar.",
+        "final": "e a pista mais incômoda continua sendo que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Webb with gold hexagonal mirrors and silver layered sunshield; faint compact golden galaxy with a tiny red knot in a dark deep field",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb achou uma galáxia que existia cedo demais.",
+        "visual": "the James Webb Space Telescope with gold hexagonal mirrors and a silver layered sunshield against a crowded dark starfield viewed from just above the mirror",
+        "busca": "webb telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "galáxia",
+        "acao": "the gold mirror slowly tilts toward the starfield",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Só tinham passado duzentos e oitenta milhões de anos desde o Big Bang.",
+        "visual": "close-up detail of the telescope mirror facets with tiny reflections of a deep field between the gold seams",
+        "busca": "early galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oitenta",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A MoM-z14 teve a distância confirmada pelo espectro de sua luz.",
+        "visual": "a compact faint golden galaxy with a small red knot above a faint horizontal ribbon of light inside an optical spectrograph viewed from the side",
+        "busca": "infrared spectrum",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tão longe assim, como se distingue uma coisa da outra?",
+        "visual": "a wide vertical field packed with faint galaxies and a barely visible compact golden speck near the middle",
+        "busca": "deep field",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "longe",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O comprimento de onda se estica durante a expansão do universo.",
+        "visual": "a beam of infrared light cast through an optical bench onto a dark sensor inside an otherwise silent laboratory",
+        "busca": "stretching light",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "expansão",
+        "acao": "a wide ribbon of light stretches steadily across the detector",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "É a assinatura química que entrega o detalhe mais estranho.",
+        "visual": "close-up detail of a narrow illuminated band standing above the rest of the beam on the dark optical sensor",
+        "busca": "spectral signature",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "química",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então me conta o que podia fabricar aquilo tão depressa.",
+        "visual": "a dense compact young star cluster surrounded by wisps of gas, viewed from the edge of a mostly empty dark region",
+        "busca": "early stars",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "depressa",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "No espectro, os pesquisadores encontraram uma concentração inesperada de nitrogênio.",
+        "visual": "the back of a lone researcher beside a spectrograph with a narrow dim band of light across the instrument face",
+        "busca": "nitrogen spectrum",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "concentração",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E esse excesso apareceu antes de muitas gerações estelares se sucederem.",
+        "visual": "close-up detail of the spectrograph slit with a thin bright streak reflected against its black metal housing",
+        "busca": "young galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "excesso",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas será que só enxergamos as mais brilhantes de longe?",
+        "visual": "two tiny bodies of radically different brightness in a deep field, the fainter one barely separate from the scattered background",
+        "busca": "faint galaxies",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "brilhantes",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A facilidade de achar algumas importa, mas a composição trouxe outra pista.",
+        "visual": "close-up detail of the faint golden speck just beyond the glare of the brightest galaxy in the same deep field",
+        "busca": "telescope optics",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "composição",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A equipe encontrou indícios de nitrogênio abundante em relação ao carbono.",
+        "visual": "two adjoining regions of a dense distant gas cloud with subtle differences in emission seen through the mouth of a spectrograph",
+        "busca": "nebula composition",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "carbono",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas um excesso desses parece coisa de estrelas muito antigas.",
+        "visual": "an isolated old red star near a partly dark gas filament in a very deep starfield viewed from the filament",
+        "busca": "aged stars",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "antigas",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Nesse universo jovem, teria dado tempo de acumular tudo isso?",
+        "visual": "close-up detail of the cold shadow in the gas filament beyond the glowing rim of the red star",
+        "busca": "early universe",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tempo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Só se a fábrica fosse diferente da que estamos acostumados.",
+        "visual": "a dense gas cloud with one compact blue white core deep inside it, photographed from across a narrow dark cavity",
+        "busca": "forming stars",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fábrica",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Uma hipótese da equipe é que existiram estrelas supermassivas naquele ambiente.",
+        "visual": "an immense blue white star inside a dense cradle of gas viewed from the dark edge of its surrounding cavity",
+        "busca": "massive star",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "supermassivas",
+        "acao": "a thin shell of gas drifts outward from the blue white star",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Elas podiam produzir mais desse elemento do que os astros próximos?",
+        "visual": "close-up detail of the thin luminous gas shell beyond the surface of the same blue white star",
+        "busca": "stellar gas",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "produzir",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Essa é a ideia, mas o telescópio não viu uma delas isolada.",
+        "visual": "an unresolved golden galaxy with a tiny red knot in the center of a field of separated faint points",
+        "busca": "unresolved galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "isolada",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o culpado ainda pode estar escondido naquele pontinho.",
+        "visual": "close-up detail of the dim red knot touching the edge of the unresolved golden point against deep black",
+        "busca": "compact galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondido",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a equipe encontrou mais galáxias surpreendentemente luminosas naquela época.",
+        "visual": "several tiny golden galaxies in a dense distant field with scattered dim white points and no large nearby foreground objects",
+        "busca": "ancient galaxies",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "luminosas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se acharem o mesmo desequilíbrio em outras, muda a aposta?",
+        "visual": "a dark telescope control room facing a large window with several reflections of the same pinprick from aligned sensors below",
+        "busca": "deep survey",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "desequilíbrio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Comparar casos ajuda a saber se foi exceção ou uma regra perdida.",
+        "visual": "the James Webb Space Telescope with gold hexagonal mirrors and a silver layered sunshield angled across a quiet patch of deep sky",
+        "busca": "galaxy survey",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "exceção",
+        "acao": "the telescope mirror assembly slowly turns toward another patch of sky",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem acha que a infância do cosmos foi tranquila.",
+        "visual": "close-up detail of starlight caught along a narrow gap between the gold mirror facets of the same telescope",
+        "busca": "cosmic dawn",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "infância",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você aposta em gigantes ou numa fábrica ainda desconhecida?",
+        "visual": "a fork in a dark dust filament beside a compact stellar nursery with a single white glow near the upper edge",
+        "busca": "stellar nursery",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gigantes",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E foi assim que a gente descobriu que",
+        "visual": "a gold hexagonal telescope mirror reflected along a dark edge of the silver sunshield with pinpoints from the distant field",
+        "busca": "webb mirror",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "descobriu",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

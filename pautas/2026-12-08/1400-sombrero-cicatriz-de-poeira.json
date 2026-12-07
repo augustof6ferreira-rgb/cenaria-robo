@@ -1,0 +1,342 @@
+{
+  "tema": "O passado escondido no disco da galáxia Sombrero",
+  "estrutura": "curiosidade",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-rounds-out-picture-of-sombrero-galaxys-disk/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A cicatriz que o Webb viu na galáxia Sombrero",
+    "descricao": "O Webb fotografou a Sombrero no infravermelho e fez a poeira brilhar. O que ela esconde sobre o passado dessa galáxia?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "sombrero",
+      "jameswebb",
+      "galaxias"
+    ],
+    "comentario": "A Sombrero nasceu assim ou engoliu uma vizinha?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Sombrero tem uma cicatriz escondida na poeira.",
+        "final": "E agora dá para entender por que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Sombrero nasceu com essa cicatriz na poeira?",
+        "final": "e olhando de novo eu me pergunto se"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Na Sombrero, a poeira guarda um passado inquieto.",
+        "final": "e é por isso que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "The Sombrero Galaxy nearly edge-on, rounded white bulge and dark mottled dust ring; sunlit observatory scenes",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Sombrero tem uma cicatriz escondida na poeira.",
+        "visual": "a large silver telescope under a sunlit observatory dome, lens aimed through an open slit, pale reflected sky visible in the polished rim",
+        "busca": "sombrero galaxy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cicatriz",
+        "acao": "the silver telescope mount slowly turns toward the sky",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A trinta milhões de anos-luz, ela aparece quase de lado.",
+        "visual": "an elongated galaxy seen nearly edge on with a round white star bulge rising above a narrow brown dust band",
+        "busca": "edge on galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "trinta",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Seu peso estimado equivale a oitocentos bilhões de Sóis.",
+        "visual": "close-up detail of the rounded white bulge above the same thin dark band of the edge on galaxy",
+        "busca": "galactic bulge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oitocentos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que faz aquela faixa parecer tão escura no visível?",
+        "visual": "a dark narrow lane cutting across a broad white concentration of stars in the nearly edge on galaxy",
+        "busca": "dust lane",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "faixa",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Grãos do disco barram parte da claridade que vem de trás.",
+        "visual": "close-up detail of brown dust clumps crossing the white background shine of the same narrow galactic lane",
+        "busca": "interstellar grains",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Grãos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero ver qual imagem entrega o segredo por trás dessa cortina.",
+        "visual": "bright sunlight slipping between the shutters of an observatory dome and across the lens of a silver telescope",
+        "busca": "observatory dome",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cortina",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dois mil e vinte e quatro veio o primeiro retrato do Webb.",
+        "visual": "the gold hexagonal mirror and silver multi layered sunshield of the James Webb Space Telescope beneath a distant bright star",
+        "busca": "webb mirror",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "retrato",
+        "acao": "the mirror slowly angles toward a new patch of sky",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "No infravermelho médio, a matéria que fazia sombra passou a brilhar.",
+        "visual": "a thin tilted luminous outer ring with clumpy edges surrounding a comparatively dim center in the deep galactic field",
+        "busca": "infrared galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sombra",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Ué, como um material escuro virou a parte mais clara?",
+        "visual": "close-up detail of a luminous irregular dust clump along the same ring with the dim core behind it",
+        "busca": "thermal infrared",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Nesse comprimento de onda, o aparelho capta a emissão daqueles grãos.",
+        "visual": "a thin sheet of granular material glowing gently under controlled infrared illumination on an optical table",
+        "busca": "heated dust",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "emissão",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em dois mil e vinte e cinco, o infravermelho próximo destacou as estrelas.",
+        "visual": "a wide galactic bulge and slender bright core behind brown dust lanes, seen from the same nearly edge on angle",
+        "busca": "near infrared",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "próximo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E ainda sobra alguma coisa escondida na foto mais nova?",
+        "visual": "close-up detail of ragged specks of brown dust in front of the bright stellar bulge of the same galaxy",
+        "busca": "star obscuration",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondida",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pedaços do anel bloqueiam parte do brilho vindo de dentro.",
+        "visual": "a tilted galaxy seen edge on with a dark uneven outer ring interrupting its broad cream center",
+        "busca": "outer disk",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bloqueiam",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas trocar o filtro só muda a foto, não o passado.",
+        "visual": "a metal optical filter wheel above a sunlit bench, one clear lens reflecting a narrow glow from the window",
+        "busca": "optical filter",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "passado",
+        "acao": "a filter wheel rotates smoothly above the optical bench",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Certo, mas o disco interno também apresenta uma torção.",
+        "visual": "a realistic astronomy visualization of a slightly warped inner galactic disk inside a broader nearly edge on stellar structure",
+        "busca": "warped disk",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "torção",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E existem cerca de dois mil aglomerados de estrelas antigas ali.",
+        "visual": "close-up detail of several small dense star clusters around the central region of the same warped galactic disk",
+        "busca": "globular clusters",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aglomerados",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que esses grupos entregam que o contorno sozinho não entrega?",
+        "visual": "a cluster of old golden stars partly silhouetted against a paler distant star bulge with a second cluster further away",
+        "busca": "old stars",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "grupos",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "As análises encontraram diferenças químicas inesperadas entre as populações estelares.",
+        "visual": "fine bands of starlight appearing at slightly different positions in the channels of a compact silver spectrograph",
+        "busca": "stellar spectra",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "químicas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Estrelas nascidas juntas do mesmo material tenderiam a se parecer mais.",
+        "visual": "close-up detail of two similar narrow bands of light crossing adjacent channels in the same silver spectrograph",
+        "busca": "shared nursery",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "nascidas",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então ela pode ter pegado emprestado um pedaço de outra galáxia?",
+        "visual": "two massive neighboring galaxies sharing a faint bridge of diffuse starlight, conceptual depiction viewed from an oblique angle",
+        "busca": "galaxy merger",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "emprestado",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma fusão antiga explicaria tanto a mistura quanto a deformação.",
+        "visual": "a faint elongated bridge of scattered old stars between two distant galaxies, one nearly edge on, against open space",
+        "busca": "galactic collision",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fusão",
+        "acao": "a fine stream of stars drifts along the existing bridge",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas ainda falta saber quem teria cruzado o caminho dela.",
+        "visual": "close-up detail of the sparse stellar bridge dissolving into the outskirts of the nearly edge on galaxy",
+        "busca": "stellar remnant",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cruzado",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Manda pra quem acha que foto bonita só serve de papel de parede.",
+        "visual": "an observatory window washed by golden light with a faint reflected elongated galactic bulge across the glass",
+        "busca": "observatory window",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "parede",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: ela nasceu torta ou encontrou uma vizinha no caminho?",
+        "visual": "a delicate inner bend in an edge on galaxy framed on both sides by sparse star clusters in warm white light",
+        "busca": "galactic warp",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "torta",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E agora dá para entender por que",
+        "visual": "a slim dusky ring stretching across the creamy stellar bulge of an edge on galaxy with pinpoints shining beyond it",
+        "busca": "dust ring",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "entender",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

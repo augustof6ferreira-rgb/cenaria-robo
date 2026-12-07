@@ -1,0 +1,342 @@
+{
+  "tema": "O anel de Einstein do aglomerado SMACSJ0028.2-7537",
+  "estrutura": "pergunta",
+  "fonte": "https://esawebb.org/images/potm2503a/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Como duas galáxias viraram um único anel no Webb",
+    "descricao": "O Webb fotografou duas galáxias alinhadas e uma delas parecia cercar a outra. Por que o anel só existe do nosso ponto de vista?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "einstein",
+      "jameswebb",
+      "galaxias"
+    ],
+    "comentario": "Sem saber da lente, você apostaria em um disco ou em duas galáxias?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você fotografasse o anel de Einstein?",
+        "final": "E dá pra testar essa ilusão pensando assim"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você visse o anel de Einstein?",
+        "final": "e por isso o jeito mais curioso de testar é perguntar"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Einstein tem um anel que esconde duas galáxias.",
+        "final": "e aqui a gente vê como"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "The Webb Einstein ring, a luminous orange elliptical core with a broad blue ring; ground scenes from a lakeside observatory at dusk",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você fotografasse o anel de Einstein?",
+        "visual": "a silver telescope tilting below the open slit of an observatory dome, with black lakeside rocks and rosy dusk reflected in the curved metal",
+        "busca": "lakeside observatory",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anel",
+        "acao": "the silver telescope slowly tilts upward through the open dome slit",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dois mil e vinte e cinco, o Webb fotografou duas galáxias alinhadas.",
+        "visual": "a bright elliptical core centered inside a broad blue luminous ring with several tiny distant points around it, front view",
+        "busca": "einstein ring",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "alinhadas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A mais distante parece abraçar a que está na frente.",
+        "visual": "close-up detail of two thin blue filaments stretched along the same ring around the warm elliptical core",
+        "busca": "lensed spiral",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "abraçar",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Da primeira vez, eu juraria que era um disco só.",
+        "visual": "a bright golden oval centered inside a broad cyan circle in a vertical field of quiet deep space",
+        "busca": "ring galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "disco",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em março, a ESA divulgou a imagem do aglomerado que abriga as duas.",
+        "visual": "close-up detail of tiny galaxies outside the blue circle surrounding the same golden elliptical center",
+        "busca": "galaxy cluster",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aglomerado",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que me faria perceber que tem outra escondida atrás?",
+        "visual": "two distant galaxies seen from an oblique angle with a compact bright elliptical galaxy partly overlapping a blue spiral",
+        "busca": "hidden alignment",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escondida",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Você pode seguir as faixas azuis que margeiam o centro.",
+        "visual": "a broad blue arc with fine raised streaks curving around a warm elliptical glow in an otherwise dark field",
+        "busca": "spiral arcs",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "azuis",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "São braços de uma espiral, esticados ao longo da volta.",
+        "visual": "close-up detail of the contorted blue strands tracing the inside edge of the same luminous arc",
+        "busca": "spiral galaxy",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "braços",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas como algo que está atrás fica visível pelas bordas?",
+        "visual": "three thin beams of light passing through a clear glass sphere above wet black rocks by a quiet lake at twilight",
+        "busca": "bent light path",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bordas",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A gravidade da mais próxima curva o trajeto da luz distante.",
+        "visual": "a realistic optical bench demonstration with thin light rays bowing around the edge of a transparent heavy glass lens",
+        "busca": "gravitational lensing",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "trajeto",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O alinhamento é raro: visto daqui, ele fecha a volta.",
+        "visual": "a curved glass lens held upright above a metal bench, with a luminous ring projected onto a dark surface behind",
+        "busca": "optical circle",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "raro",
+        "acao": "a thin beam sweeps smoothly across the curved glass",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, mas eu ainda apostaria num formato próprio da galáxia.",
+        "visual": "close-up detail of the projected ring breaking into textured highlights on the same dark demonstration surface",
+        "busca": "galactic shape",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "apostaria",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O miolo é elíptico, mas as faixas seguem a espiral distante.",
+        "visual": "an oval amber core surrounded by a stretched segmented blue spiral ring, with clear separation between center and outskirts",
+        "busca": "elliptical galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "elíptico",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então uma pode parecer deformada sem que tenha mudado de forma?",
+        "visual": "a straight row of small lights warped in the curved surface of a steel observatory mirror above dark water",
+        "busca": "distorted image",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "deformada",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, a fonte continua lá atrás; muda a imagem que recebemos.",
+        "visual": "close-up detail of warped reflections stretching along the lower rim of the same polished steel mirror",
+        "busca": "mirror reflection",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "recebemos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se eu atravessasse o céu para o lado, o que sumiria?",
+        "visual": "an imaginary vantage from above a narrow lakeshore with a line of observatory lights reflected in dark cobalt water",
+        "busca": "off axis view",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "atravessasse",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Saindo do alinhamento, a figura circular pode virar apenas um arco.",
+        "visual": "a curved blue reflection on a tilted glass plate, a glowing amber point beyond it, dark instrument table below",
+        "busca": "partial lens arc",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "arco",
+        "acao": "a stable curved reflection slides slowly sideways across the glass",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E a distorção entrega pistas de onde está a massa que curva tudo.",
+        "visual": "close-up detail of the blue arc near the edge of the same glass plate with the amber point out of focus",
+        "busca": "galaxy mass",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "massa",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Inclusive de regiões onde a gente mal recebe algum brilho?",
+        "visual": "a dark patch around a lensing galaxy with only one thin luminous curve visible against the surrounding deep field",
+        "busca": "invisible mass",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "regiões",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, porque a luz reage à gravidade, não só ao que podemos enxergar.",
+        "visual": "a luminous oval and warped blue halo above dark foreground rocks in a conceptual lookout view under a quiet starfield",
+        "busca": "gravity lens",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "reage",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Engraçado pensar que o círculo depende de onde a gente está.",
+        "visual": "close-up detail of a distant bend of light just over the same dark foreground rocks, mirrored in a shallow pool",
+        "busca": "observer alignment",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "círculo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Um outro ponto de vista pode mostrar duas figuras bem diferentes.",
+        "visual": "a silver observatory dish beside a black lake at rosy twilight, an offset blue arc reflected along the metal rim",
+        "busca": "two galaxy alignment",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "figuras",
+        "acao": "a narrow reflected arc slowly slides across the silver dish",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem bateu o olho e viu só uma galáxia.",
+        "visual": "a blue lensed spiral surrounding an amber elliptical center above a still black horizon in a conceptual deep sky portrait",
+        "busca": "deep sky ring",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "bateu",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: sem saber, você escolheria disco único ou dupla escondida?",
+        "visual": "close-up detail of the amber center and the edge of the same blue band separated by a thin area of darkness",
+        "busca": "gravitational illusion",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "dupla",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E dá pra testar essa ilusão pensando assim",
+        "visual": "a silver telescope facing the open dusk sky above a calm black lake with a curved glint running along its metal rim",
+        "busca": "telescope dusk",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ilusão",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}
