@@ -1,7 +1,7 @@
 // Robô do Cenaria (roda no GitHub Actions, sem tela): abre o site com ?robo=1, espera os vídeos ficarem prontos,
 // padroniza o MP4 (H.264 + AAC, aceito por TikTok e YouTube) e envia ao cofre (R2) com os metadados.
 import { chromium } from 'playwright';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { readFileSync, statSync, writeFileSync, existsSync } from 'node:fs';
 
 const SITE = (process.env.SITE || 'https://cenaria.cenaria-z2.workers.dev').replace(/\/$/, '');
@@ -112,6 +112,12 @@ async function enviarVideo(v) {
     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', final], { stdio: 'inherit' });
   codificar(kbps);
   if (statSync(final).size > 62 * 1048576) { console.log(`vídeo ${v.ordem + 1}: ainda grande, recomprimindo`); codificar(Math.floor(kbps * 0.7)); }
+  // etapa 4 (grátis): confere o MP4 final; problema = TRAVA (segura para revisão, não refaz nada e não gasta)
+  const problemas = inspecionarFinal(final);
+  if (problemas.length) {
+    v.itensFaltando = [`TRAVA: ${problemas.join('; ')}`, ...[].concat(v.itensFaltando || [])];
+    console.log(`[robo] vídeo ${v.ordem + 1}: inspeção final segurou para revisão (${problemas.join('; ')})`);
+  } else console.log(`[robo] vídeo ${v.ordem + 1}: inspeção final ok (sem tela preta, congelamento ou silêncio)`);
   const meta = Buffer.from(JSON.stringify({ ...v, arquivo: undefined })).toString('base64');
   // falha de transporte (rede, 5xx do cofre) não pode jogar fora um vídeo pronto: tenta 3 vezes
   let resp, j = {};
@@ -155,4 +161,26 @@ async function enviarVideo(v) {
   const tags = (j.hashtags || []).map((h) => `#${String(h).replace(/^#/, '')}`).join(' ');
   const post = { id: j.id, titulo: j.titulo || '', texto: [String(j.descricao || '').trim(), tags].filter(Boolean).join('\n\n'), comentario: j.comentario || '', capa };
   console.log(`[post] ${j.id} ${Buffer.from(JSON.stringify(post)).toString('base64')}`);
+}
+
+/** inspeção final do MP4 com os detectores do ffmpeg: tela preta, imagem congelada, buraco no áudio e duração.
+ * Devolve a lista de problemas (vazia = ok). Se o ffmpeg falhar aqui, não trava o vídeo (só avisa no log). */
+function inspecionarFinal(arquivo) {
+  const problemas = [];
+  try {
+    const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', arquivo]).toString().trim()) || 0;
+    if (dur && dur < 85) problemas.push(`duração final ${Math.round(dur)} s`);
+    // stderr do ffmpeg traz as detecções; -f null não grava nada
+    const log = String(spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', arquivo,
+      '-vf', 'blackdetect=d=1.2:pix_th=0.06,freezedetect=n=0.0015:d=9.5', '-af', 'silencedetect=n=-48dB:d=3', '-f', 'null', '-'],
+      { maxBuffer: 64 * 1048576 }).stderr || '');
+    const pretos = [...log.matchAll(/black_start:([\d.]+) black_end:([\d.]+)/g)]
+      .filter((m) => Number(m[1]) > 0.5 && Number(m[2]) < dur - 0.5); // fade de entrada/saída não conta
+    if (pretos.length) problemas.push(`tela preta em ${pretos.map((m) => `${Math.round(m[1])}s`).join(', ')}`);
+    const congelados = [...log.matchAll(/freeze_start: ([\d.]+)/g)].map((m) => Math.round(Number(m[1])));
+    if (congelados.length) problemas.push(`imagem congelada em ${congelados.join(', ')}s`);
+    const silencios = [...log.matchAll(/silence_start: ([\d.]+)/g)].map((m) => Number(m[1])).filter((t) => t < dur - 3);
+    if (silencios.length) problemas.push(`sem som em ${silencios.map((t) => `${Math.round(t)}s`).join(', ')}`);
+  } catch (e) { console.log(`[robo] inspeção final indisponível: ${e.message}`); }
+  return problemas;
 }

@@ -134,6 +134,18 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 (O exemplo mostra só 1 cena; o arquivo real tem de 25 a 35.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
 Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escuro ou anos 70 pastel).
 
+## Crítico automático (recusa o arquivo antes de gastar qualquer coisa)
+
+O Cenaria passa todo roteiro por um crítico de conteúdo. Arquivo reprovado é **recusado** e o horário vai para a reserva. Ele recusa:
+- **Fora do foco:** menos de 3 cenas falando de espaço, universo, OVNI/UAP ou teoria.
+- **Gancho sem âncora:** 1ª frase sem número, ano, lugar ou nome real.
+- **Genérico:** menos de 15% das cenas com fato concreto (número, data, medida, lugar, nome). Mire em **1 a cada 3 cenas**.
+- **Sem personalidade:** menos de 15% das cenas com clima (escuro, silêncio, vazio, brilho, sinal, escala absurda, o que sumiu, o que ninguém explicou). Mire em **1 a cada 4 cenas**.
+- **Sem tensão (metanarração):** 4+ cenas falando *sobre* a história ("o relato", "a versão", "a evidência", "a lenda", "o que contamos") em vez de contar o caso. Conte o que aconteceu, na ordem em que dá arrepio.
+- **Repetição:** palavra forte em mais de 3 cenas; **narração descritiva** ("vemos", "repare", "a câmera") em 2+ cenas; qualquer frase proibida.
+- Também tiram pontos: menos de 2 viradas, mais de 35% das cenas negando ("não", "nada") — isso **desmonta o mistério** em vez de alimentá-lo — e o assunto do título sumir na 2ª metade.
+- **Não faça aula de desmentido.** O canal é de mistério: apresente o fato real, a dúvida que ele deixa e o que continua sem resposta; ceticismo entra em 1 ou 2 falas, não no vídeo inteiro.
+
 ## Checklist antes do commit
 
 - [ ] 3 arquivos (`1000`, `1400`, `1800`) com 3 temas diferentes
@@ -147,4 +159,5 @@ Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escu
 - [ ] 1 dos 3 arquivos abre com "E se você…" seguido do dado real na 2ª cena
 - [ ] Caso brasileiro abre com cidade e ano
 - [ ] Nos 3 arquivos: toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas
+- [ ] Passa no crítico: fato concreto em ~1/3 das cenas, clima em ~1/4, sem metanarração nem aula de desmentido
 - [ ] JSON válido, na pasta da data certa, commit direto no `main`
