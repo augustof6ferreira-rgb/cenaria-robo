@@ -1,0 +1,342 @@
+{
+  "tema": "Estrela de Planck e hipótese do salto de buraco negro para branco",
+  "estrutura": "teoria",
+  "fonte": "https://link.aps.org/doi/10.1103/PhysRevD.92.104020",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A hipótese de uma saída por dentro do buraco negro",
+    "descricao": "Haggard e Rovelli propuseram que um colapso poderia dar um salto quântico. O que separa esse modelo de uma saída real?",
+    "hashtags": [
+      "universo",
+      "buraconegro",
+      "teoriasobscuras",
+      "astronomia",
+      "gravidade"
+    ],
+    "comentario": "Aposto em salto quântico ou só em evaporação? Qual você escolhe?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você caísse em Sagitário A?",
+        "final": "E essa é a hora de perguntar"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você mergulhasse em Sagitário A?",
+        "final": "e aí volta a pergunta mais escura"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Rovelli propôs uma saída que a física clássica proíbe.",
+        "final": "e é aí que começa o debate"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você caísse em Sagitário A?",
+        "visual": "a tiny white instrument probe drifting above the black silhouette of a black hole with a thin incandescent accretion rim",
+        "busca": "black hole horizon",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Sagitário",
+        "acao": "the small probe steadily drifts toward the dark horizon",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Ali tem o equivalente a quatro milhões de Sóis comprimidos.",
+        "visual": "a wide accretion crescent of the supermassive object seen from a distance with scattered foreground stars and a tiny isolated probe",
+        "busca": "black hole proposal",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas cruzar o horizonte não seria fim de jogo?",
+        "visual": "a tiny white instrument probe silhouetted just outside a sharp dark boundary with the starfield bent around the horizon",
+        "busca": "event horizon",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pelas equações de Einstein, nem a luz sai daquele limite.",
+        "visual": "close-up detail of the edge of the same dark horizon with a narrow ribbon of starlight curving along it",
+        "busca": "light horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Einstein",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mesmo assim, em dois mil e quinze, Rovelli propôs uma passagem quântica.",
+        "visual": "a physicist at a dark observatory desk beside a small bare glass sphere with a faint circular reflection and no markings",
+        "busca": "white hole model",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quântica",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Que pista separaria essa hipótese de um clarão qualquer no universo?",
+        "visual": "a distant sharp flash above the outline of a desert telescope dome, with dim cloud streaks low on the horizon",
+        "busca": "cosmic flash",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "No papel, um buraco branco permite a saída, mas impede a entrada.",
+        "visual": "close-up detail of the pinpoint flash just above the thin curve of the same dark observatory dome",
+        "busca": "stellar collapse",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "branco",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A história começa numa estrela que desaba pela própria gravidade.",
+        "visual": "a collapsing massive red star with its layered outer gas curling inward conceptually, seen from above against isolated black space",
+        "busca": "collapsing star",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "desaba",
+        "acao": "the red outer stellar layer steadily contracts inward",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A pressão sobe até onde a descrição comum perde o controle?",
+        "visual": "a dense luminous stellar core surrounded by tightly packed layers of red gas in a conceptual close view",
+        "busca": "stellar core",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pressão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dois mil e quatorze, o núcleo ganhou o apelido estrela de Planck.",
+        "visual": "close-up detail of the darkest compressed seam between two glowing gas layers around the same stellar core",
+        "busca": "dense core",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Planck",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Na densidade extrema, efeitos quânticos poderiam travar o esmagamento.",
+        "visual": "a compressed core behind nested layers of faint diffuse gas in a conceptual deep space cutaway without sharp diagram lines",
+        "busca": "quantum gravity",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "esmagamento",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Eu ainda apostaria que a fronteira prende qualquer coisa lá dentro.",
+        "visual": "a pinprick of light near a vast black horizon with faint lensing just outside it and deep black beyond",
+        "busca": "trapped horizon",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "prende",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A virada é que o salto mudaria a própria geometria do espaço-tempo.",
+        "visual": "a conceptual warped dark stellar silhouette with a narrow crescent of light folding around its edge in a sparse starfield",
+        "busca": "spacetime transition",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "geometria",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Eles chamaram essa passagem de tunelamento, não de uma nave fugindo.",
+        "visual": "close-up detail of the thin warped strip of starlight near the edge of the same dark silhouette",
+        "busca": "quantum transition",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tunelamento",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E essa quebra mudaria a gravidade em todo o universo?",
+        "visual": "an isolated dim observatory lab with a focused light spot on a small glass sample and black surroundings",
+        "busca": "relativity model",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "No cálculo de Haggard, essa mudança ficaria numa região bem limitada.",
+        "visual": "a tiny incandescent transition zone near the surface of a dark sphere, beyond it a broad starfield remains undisturbed",
+        "busca": "local transition",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Haggard",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se acontece tão depressa lá, por que a gente nunca viu?",
+        "visual": "close-up detail of a small static glow at the edge of that same dark sphere with black space beyond",
+        "busca": "long wait",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "depressa",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Para quem observa de longe, o intervalo previsto pode ser muito maior.",
+        "visual": "a distant observatory on a cold plateau under a calm field of stars, a thin glint in its far aperture",
+        "busca": "observer time",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "intervalo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Visto da Terra, esse buraco fica a vinte e sete mil anos-luz.",
+        "visual": "close-up detail of the still glass aperture of the same observatory, with a distant luminous field reflected in it",
+        "busca": "gravitational time",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "anos-luz",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então alguém olhando daqui veria o quê, se a aposta estiver certa?",
+        "visual": "a lone silhouette beside a telescope facing a deep black sky above bare rocks, a single faint object far away",
+        "busca": "sky observer",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aposta",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "No modelo, matéria e energia poderiam reaparecer num pulso rápido.",
+        "visual": "a hypothetical shell of glowing matter spreading outward around a compact dark region in very deep space viewed from above",
+        "busca": "outgoing pulse",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pulso",
+        "acao": "the thin shell of luminous gas steadily expands outward",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que um sinal isolado também pode ter outra origem.",
+        "visual": "close-up detail of the faint outer rim of the same luminous expanding shell, with cold empty space behind",
+        "busca": "faint flash",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "isolado",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Manda pra quem acha que cair no abismo só tem um final.",
+        "visual": "a tiny white probe surrounded by deep black sky beside a sharp curved horizon seen from far above the lensing plane",
+        "busca": "dark horizon",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "abismo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você aposta em salto quântico ou só em evaporação?",
+        "visual": "an isolated black sphere in distant space with a thin dim glow on one side and a fainter strand on the other",
+        "busca": "receding light",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "evaporação",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E essa é a hora de perguntar",
+        "visual": "a tiny white instrument probe drifting above a distant black horizon with the narrowest arc of orange accretion light below",
+        "busca": "space probe",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perguntar",
+        "acao": "the instrument probe steadily advances against the field of distant stars",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

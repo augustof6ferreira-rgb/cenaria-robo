@@ -1,0 +1,342 @@
+{
+  "tema": "Esferas de Dyson e o falso calor artificial em duas anãs vermelhas",
+  "estrutura": "teoria",
+  "fonte": "https://arxiv.org/abs/2607.09460",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb separou duas supostas esferas de Dyson",
+    "descricao": "Duas anãs vermelhas pareciam ter uma fonte estranha de calor. O Webb descobriu o que estava atrás delas?",
+    "hashtags": [
+      "universo",
+      "jameswebb",
+      "esferadedyson",
+      "teoriasobscuras",
+      "astronomia"
+    ],
+    "comentario": "Você buscaria calor ou sombra para caçar uma estrutura artificial?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb desmontou duas pistas de tecnologia alienígena.",
+        "final": "E a notícia que sobrou foi que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Webb achou o truque por trás dessas estrelas?",
+        "final": "e dessa vez a pergunta foi"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Duas estrelas carregavam calor que vinha de longe.",
+        "final": "e por pouco ninguém notou que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb desmontou duas pistas de tecnologia alienígena.",
+        "visual": "the James Webb Space Telescope with gold hexagonal mirrors and a silver sunshield above two tiny red stars against deep space",
+        "busca": "webb stars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "alienígena",
+        "acao": "the gold mirror assembly slowly tilts toward two crimson points",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em julho de dois mil e vinte e seis, saíram os resultados.",
+        "visual": "sunlight across an observatory table with two unmarked star photographs and a brass loupe viewed from directly above",
+        "busca": "astronomy team",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "resultados",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O Hephaistos já tinha escolhido essas anãs vermelhas pelo brilho no infravermelho.",
+        "visual": "close-up detail of the small crimson points on the two photographs next to the brass loupe on the same sunlit table",
+        "busca": "red dwarfs",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "anãs",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Como um ponto quente vira suspeita de engenharia no espaço?",
+        "visual": "a conceptual swarm of many slim separated metal collectors orbiting a small red dwarf against a field of pale distant stars",
+        "busca": "stellar megastructure",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "suspeita",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em mil novecentos e sessenta, Dyson propôs procurar calor residual.",
+        "visual": "close-up detail of three separated reflective collectors catching red starlight in the same conceptual orbit above the dwarf",
+        "busca": "heat signature",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "residual",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Qual era o segredo por trás daquele ponto quente no céu?",
+        "visual": "a small silver infrared survey telescope above the bright curved rim of Earth with daylight reflecting on its insulated housing",
+        "busca": "infrared observatory",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Um enxame de coletores capturaria energia e devolveria parte como infravermelho.",
+        "visual": "a conceptual oblique view of separated metal absorbers around a red star with warm reflected light across their surfaces",
+        "busca": "infrared collectors",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "coletores",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O telescópio WISE encontrou excesso justamente nesses comprimentos de onda.",
+        "visual": "the silver WISE telescope with a black cylindrical aperture gliding above the bright atmosphere of Earth in an oblique orbital view",
+        "busca": "wise telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "excesso",
+        "acao": "the silver telescope slowly turns above the sunlit curve of Earth",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que uma nuvem de poeira também pode emitir infravermelho.",
+        "visual": "a thin warm cloud of glinting dust near a distant reddish stellar point, with a pale starfield behind the grains",
+        "busca": "infrared dust",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "poeira",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Exato, mas descobrir de onde vinha a luz foi o desafio.",
+        "visual": "close-up detail of the edge of the glowing dust cloud with the small reddish star still in view",
+        "busca": "dust glow",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "desafio",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Os dois alvos examinados tinham os apelidos D e E.",
+        "visual": "two small red points separated on a pair of astronomical photographs propped by a sunny observatory window",
+        "busca": "target stars",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "apelidos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se o ponto coincide no céu, por que separar os dois?",
+        "visual": "a small red light nearly superimposed on a warm white light in a glass lens on a pale wooden bench",
+        "busca": "aligned lights",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "coincide",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Porque olhando da Terra, uma galáxia distante pode cair na mesma direção.",
+        "visual": "close-up detail of the two closely spaced reflections partially overlapping inside the same piece of curved glass",
+        "busca": "background galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "direção",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, mas será que isso acontece com os dois alvos?",
+        "visual": "a pair of overlapping luminous points in deep space seen from the front, one warm and one faintly red",
+        "busca": "overlapping sources",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "acontece",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O instrumento MIRI separou fontes a cerca de um segundo de arco.",
+        "visual": "a close overhead view of the polished metal and dark optical surfaces of an infrared instrument lit by a thin beam",
+        "busca": "webb miri",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "MIRI",
+        "acao": "a strip of pale light glides steadily across the optics",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "É um ângulo tão pequeno que o primeiro telescópio misturou os objetos.",
+        "visual": "two adjacent bright points almost touching when seen through an unfocused circular optical aperture, pale light around the edges",
+        "busca": "angular separation",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ângulo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E a luz que sobrava apareceu do lado de trás?",
+        "visual": "close-up detail of a dim red point just beside a brighter diffuse light in the same circular aperture",
+        "busca": "separated light",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sobrava",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, duas galáxias distantes responderam pelo excesso, cada uma com sua assinatura.",
+        "visual": "two distinct background galaxies set apart in deep space, one compact and dusty, the other diffuse with several warm knots",
+        "busca": "distant galaxies",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "assinatura",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que distingue esses objetos, além de estarem muito mais longe?",
+        "visual": "two contrasting galaxy photographs on a sunlit table, one small and concentrated, the other irregular with luminous patches",
+        "busca": "galactic comparison",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "distingue",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma parece dominada por poeira quente; a outra exibe regiões de formação estelar.",
+        "visual": "close-up detail of the warm clumpy regions in the diffuse galaxy photograph on the same sunlit table",
+        "busca": "dusty starburst",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "formação",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a busca pode continuar sem confundir dois objetos num só?",
+        "visual": "a brass magnifying glass over two old photographic plates on a sunny balcony with faint red star images on the plates",
+        "busca": "source separation",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "busca",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pode, se a equipe localizar a fonte antes de interpretar o sinal.",
+        "visual": "a large brass loupe passing over two small bright points on a photographic plate beside a sunny observatory window",
+        "busca": "optical inspection",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "localizar",
+        "acao": "the round magnifier steadily slides toward the second photographic plate",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra alguém que toparia procurar engenharia nas estrelas próximas.",
+        "visual": "close-up detail of the second bright point resolved sharply under the same brass magnifier with natural sunlight around it",
+        "busca": "stellar search",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "engenharia",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: pra detectar uma estrutura artificial, você caçaria calor ou sombra?",
+        "visual": "a conceptual thin cluster of dark collectors between a red star and a distant observer, lit edges around their silhouettes",
+        "busca": "dyson search",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sombra",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a notícia que sobrou foi que",
+        "visual": "a single bright reflection in the gold hexagonal mirror of the James Webb Space Telescope with a quiet star field beyond",
+        "busca": "webb mirror",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "notícia",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

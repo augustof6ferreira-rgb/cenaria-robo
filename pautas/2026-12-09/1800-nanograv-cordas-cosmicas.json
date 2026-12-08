@@ -1,0 +1,342 @@
+{
+  "tema": "Cordas cósmicas como hipótese para o fundo gravitacional do NANOGrav",
+  "estrutura": "teoria",
+  "fonte": "https://arxiv.org/abs/2306.16219",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O sinal de 67 pulsares pode vir de cordas cósmicas?",
+    "descricao": "Dezenas de pulsares revelaram um fundo de ondas gravitacionais. Ele veio de pares de buracos negros ou de uma marca do universo jovem?",
+    "hashtags": [
+      "universo",
+      "nanograv",
+      "cordascosmicas",
+      "astronomia",
+      "teoriasobscuras"
+    ],
+    "comentario": "Pares de buracos negros ou vestígios do universo jovem?",
+    "ganchos": [
+      {
+        "tipo": "misterio",
+        "texto": "Sessenta e sete estrelas revelaram um ruído comum.",
+        "final": "E a coincidência ficou estranha quando"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Sessenta e sete estrelas denunciam uma cicatriz cósmica?",
+        "final": "e por isso a pergunta ficou no ar"
+      },
+      {
+        "tipo": "fato",
+        "texto": "NANOGrav encontrou uma pista de ondas lentas no espaço.",
+        "final": "e daí veio a notícia de que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Sessenta e sete estrelas revelaram um ruído comum.",
+        "visual": "a silver radio telescope dish tilting above wet black rocks beside a still lake with twilight reflected on its metal ribs",
+        "busca": "radio dish dusk",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "the silver radio dish steadily turns toward the horizon",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Durante quinze anos, o NANOGrav mediu a chegada de pulsos de rádio.",
+        "visual": "a dark observatory control room with a row of narrow glass panels catching periodic reflections from a lab receiver",
+        "busca": "pulsar timing",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quinze",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Cada relógio desses pode girar mais de cem vezes por segundo.",
+        "visual": "close-up detail of a periodic blue reflection running across the receiver glass in the same observatory control room",
+        "busca": "millisecond pulsar",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que mexeria no pulso de um astro tão longe daqui?",
+        "visual": "a compact distant neutron star with narrow blue radio beams against a vast deep star field, viewed from the side",
+        "busca": "distant radio pulse",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pulso",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma onda gravitacional pode adiantar ou atrasar os pulsos na Terra.",
+        "visual": "a thin luminous path through deep space between a small distant source and the faint blue rim of Earth",
+        "busca": "spacetime wave",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Terra",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero saber o que entregaria uma origem mais estranha que isso.",
+        "visual": "an observatory dome on a dark ridge above a still lake, silver cladding reflecting the remaining color of twilight",
+        "busca": "twilight observatory",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "origem",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dois mil e vinte e três, apareceram atrasos que combinavam.",
+        "visual": "close-up detail of two distant pinpoints above the edge of the same silver dome, widely separated in the twilight sky",
+        "busca": "pulsar array",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atrasos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O padrão dependia da separação entre as estrelas no céu.",
+        "visual": "a broad shallow ripple in water below a quiet night sky, two silver observatory dishes reflected in the surface",
+        "busca": "gravitational background",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "separação",
+        "acao": "a faint broad ripple travels steadily along the water",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Isso veio junto de um estouro, tipo duas coisas batendo?",
+        "visual": "two distant black hole silhouettes in the same deep field with a faint narrow disk of light around each object",
+        "busca": "black hole binary",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estouro",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pares de buracos negros gigantes podem fazer o espaço vibrar desse jeito.",
+        "visual": "a conceptual distant pair of black holes in orbit with separate faint luminous accretion disks against a very dark starfield",
+        "busca": "orbiting black holes",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gigantes",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Alguns teriam centenas de milhões de vezes a massa do Sol.",
+        "visual": "close-up detail of the faint outer rim of the nearer accretion disk in the same two body system",
+        "busca": "distant galactic cores",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E se Arecibo estivesse captando só uma mistura desses pares?",
+        "visual": "a densely mottled deep field resembling primordial gas with a sparse filament along one side and no foreground objects",
+        "busca": "primordial space",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Arecibo",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A equipe também testou se o tremor vinha de antes das galáxias.",
+        "visual": "a vast cold stretch of conceptual early cosmos with one long thin filament crossing a softly lit background",
+        "busca": "early cosmos",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tremor",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em alguns modelos, surgiriam cordas cósmicas conforme o universo jovem esfriava.",
+        "visual": "a conceptual hairline discontinuity passing through faraway points of light in deep space with a pale blue glow at its edge",
+        "busca": "cosmic string",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cordas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Seriam defeitos no tecido do espaço, não cabos materiais flutuando.",
+        "visual": "close-up detail of the same thin discontinuity barely visible against dim stars on both sides of the edge",
+        "busca": "cosmic defect",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "defeitos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Como uma dessas estruturas deixaria marcas que chegassem até uma antena?",
+        "visual": "a lone radio dish on a lakeside stone ridge with its metal feed horn silhouetted against the dark blue horizon",
+        "busca": "lakeside receiver",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "antena",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Laços desses filamentos poderiam oscilar e liberar energia em ondas gravitacionais.",
+        "visual": "a conceptual narrow filament loop with irregular bends suspended above a dark field of very distant faint stars",
+        "busca": "cosmic string loop",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "oscilar",
+        "acao": "a narrow filament loop ripples steadily without changing its overall position",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a pista certa estaria no ritmo, não numa foto da corda?",
+        "visual": "close-up detail of a fine luminous bend in the same suspended filament with distant faint light beyond",
+        "busca": "radiating filament",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ritmo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, a distribuição por frequência seria uma impressão digital dessa origem.",
+        "visual": "a dark observatory bench with several glass panes reflecting curves of faint blue light with no markings",
+        "busca": "radio spectrum",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "frequência",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas as medições do NANOGrav ainda admitem explicações diferentes.",
+        "visual": "a single radio receiver in silhouette looking across a field of highly separated points of light beyond a flooded shore",
+        "busca": "background signal",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "medições",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O zumbido é compatível com ciclos de um ano a décadas.",
+        "visual": "close-up detail of a faint point of light just above the edge of the same receiver reflected in still water",
+        "busca": "night sky survey",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "décadas",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E falta saber qual fonte deixou essa vibração no espaço.",
+        "visual": "three silver radio dishes on a ridge beyond dark rocks by a calm lake, a low strip of twilight beneath them",
+        "busca": "radio array",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vibração",
+        "acao": "silver dishes turn steadily toward an open patch of sky",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem achava que silêncio e vazio eram a mesma coisa.",
+        "visual": "a silent lakeside observatory at night with a silver feed horn framing the opening into a vast blue starfield",
+        "busca": "silent observatory",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você escolhe buracos em órbita ou cicatrizes do cosmos primitivo?",
+        "visual": "close-up detail of the dark reflective edge of the same silver feed horn, with two distant points visible beyond it",
+        "busca": "primordial waves",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cicatrizes",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a coincidência ficou estranha quando",
+        "visual": "a silver radio telescope dish lit by a narrow rim of twilight, reflected in a still lake below near black rocks",
+        "busca": "reflecting radio dish",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "coincidência",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}
