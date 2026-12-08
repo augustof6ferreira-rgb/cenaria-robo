@@ -33,7 +33,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 
 ## Regras do texto (narração)
 
-- **216 a 340 palavras no total**, o ideal é ~250 (≈1min40). Menos que 216 é recusado.
+- **216 a 290 palavras no total**, o ideal é ~250. Menos que 216 ou mais que 290 é recusado: com as vozes do Google em conversa, 290 palavras já dão ~2min40 e o Short do YouTube vai só até 3 minutos.
 - **25 a 35 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
 - **Gancho cronometrado:**
   - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa, e **com pelo menos um elemento concreto: número, ano, lugar ou nome real** (ex.: "Treze bilhões de anos: o James Webb achou o pontinho vermelho mais distante já visto.");
@@ -79,7 +79,7 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 - **Proibido um narrador repetir o que o outro acabou de dizer** com outras palavras (ex.: B "nenhuma hipótese exigia…" e A "nenhum cenário exigia…"). Repetição deixa o vídeo cansado; o site apaga a fala repetida. Quem responde **reage ou pergunta algo novo**.
 - **Caso com explicação oficial:** no máximo 3 cenas de explicação, e o vídeo termina no detalhe que **continua sem resposta** (o canal promete mistério; desmontar tudo no final mata o compartilhamento).
 - Soe como conversa de verdade, não leitura: frases faladas, curtas, com reação e réplica. Nada de "Olá, ouvintes" nem apresentação dos narradores.
-- Mesmas regras de sempre (fatos da fonte, 216–340 palavras, 25–35 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
+- Mesmas regras de sempre (fatos da fonte, 216–290 palavras, 25–35 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
 - **O diálogo existe para prender, não para enfeitar.** Use a conversa a favor da retenção:
   - **A é a voz de quem assiste:** diz em voz alta a dúvida que o público teria ("Mas isso não é só ruído?"). Isso segura quem ia passar o vídeo.
   - **B nunca entrega tudo de uma vez:** responde com meia revelação e deixa uma ponta solta ("É aí que fica estranho…"), que A puxa na cena seguinte.
@@ -151,7 +151,7 @@ O Cenaria passa todo roteiro por um crítico de conteúdo. Arquivo reprovado é 
 - [ ] 3 arquivos (`1000`, `1400`, `1800`) com 3 temas diferentes
 - [ ] Tema do dia certo e não repetido (`cenaria.cenaria-z2.workers.dev/robo/temas-recentes`)
 - [ ] Link da notícia exata em `fonte`, nenhum fato inventado
-- [ ] 216–340 palavras, 25–35 cenas, cada frase com 5–14 palavras
+- [ ] 216–290 palavras (vídeo abaixo de 3 min), 25–35 cenas, cada frase com 5–14 palavras
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
 - [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
 - [ ] 1ª cena = gancho 1 e última cena = `final` do gancho 1
