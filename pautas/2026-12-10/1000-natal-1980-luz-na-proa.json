@@ -1,0 +1,366 @@
+{
+  "tema": "O encontro do rebocador Caioba com uma estrutura luminosa na rota para Natal em julho de 1980",
+  "estrutura": "caso",
+  "fonte": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0201/BR_DFANBSB_ARX_0_0_0201_d0001de0001.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Natal, 1980: o que cruzou a proa do Caioba?",
+    "descricao": "Um rebocador interrompeu a viagem para Natal depois que uma claridade cruzou sua proa. O que era a estrutura que o timoneiro descreveu?",
+    "hashtags": [
+      "ovni",
+      "natal",
+      "casosbrasileiros",
+      "arquivonacional",
+      "misterio"
+    ],
+    "comentario": "Era outra embarcação ou uma estrutura flutuante diferente?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "Natal, 1980: o que cruzou a proa?",
+        "final": "E tudo volta àquela curva no escuro, quando alguém pergunta:"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Natal, 1980: uma luz cruzou a proa.",
+        "final": "E tudo volta àquela curva no escuro, quando alguém pergunta:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Caioba parou diante de uma estrutura sem nome.",
+        "final": "E tudo volta àquela curva no escuro, quando alguém pergunta:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Offshore Rio Grande do Norte, Brazil, July 1980 at dusk and night. Editorial reenactment.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Natal, 1980: o que cruzou a proa?",
+        "visual": "a weathered steel offshore tugboat bow seen from deck, one white point off starboard, rough Atlantic horizon at dusk",
+        "busca": "ship bow night",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "proa",
+        "acao": "the tugboat bow pitches slowly against the oncoming swell",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em julho, o rebocador deixou uma plataforma da Petrobras.",
+        "visual": "an offshore oil platform receding behind a small white wheelhouse and rust red deck rail, high angle over the stern",
+        "busca": "oil platform sea",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Petrobras",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Pouco antes das sete horas, o timoneiro avisou: vinha pela direita.",
+        "visual": "back view of a dark haired Brazilian helmsman in navy workwear at a metal bridge window, dusk water ahead",
+        "busca": "tugboat wheelhouse",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "direita",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O primeiro instinto foi manter o rumo ou desviar?",
+        "visual": "close-up detail of the helmsman's hand gripping a worn wheel beneath the same bridge window with sea beyond",
+        "busca": "ship helm wheel",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "rumo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O imediato virou para a direita e reduziu os motores.",
+        "visual": "exterior profile of the white tugboat with rust red rails curving on choppy water, dim wheelhouse windows",
+        "busca": "boat turns sea",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "motores",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A reconstituição estimou uma distância de quinze a quarenta e cinco metros.",
+        "visual": "low oblique view along a short stretch of black water between the stationary tug and a faint point",
+        "busca": "vessels night ocean",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Perto demais pra ignorar, mas ainda tudo no escuro.",
+        "visual": "close-up detail of narrow ripples beside the stationary tug and a glint at the left edge of the water",
+        "busca": "dark sea wake",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Que detalhe apareceu quando apontaram o binóculo pra fora?",
+        "visual": "a pair of heavy black binoculars rising to eye level on the same wheelhouse bridge, framed tightly from the side",
+        "busca": "binoculars ship deck",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "binóculo",
+        "acao": "the helmsman slowly raises the binoculars toward the starboard window",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Ivan descreveu uma estrutura entre o brilho e a água.",
+        "visual": "distant thin unmarked mast silhouette above dark water, tiny white lamp at its top, viewed from a low deck window",
+        "busca": "vertical mast sea",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Ivan",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Na superfície, ele distinguiu algo parecido com uma boia.",
+        "visual": "close-up detail of a vague low floating base beneath the slender upright silhouette, reflections broken by small waves",
+        "busca": "floating buoy night",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "boia",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas ouvi dizer que aquilo voava a sessenta metros de altura.",
+        "visual": "a vintage marine radio handset above a desk, only a cold instrument glow and the helmsman's sleeve visible",
+        "busca": "offshore radio room",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "altura",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sessenta metros foi a estimativa transmitida pelo rádio, não uma medição.",
+        "visual": "close-up detail of circular knobs on the same marine receiver and the coiled black handset cord",
+        "busca": "marine radio receiver",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "rádio",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Na análise, a fonte ficava no topo de um possível mastro.",
+        "visual": "far away maritime mast with one white point perched above the Atlantic, seen through a wet round porthole",
+        "busca": "mast head lamp",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "mastro",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o clarão que parecia alto podia estar preso a algo?",
+        "visual": "low side angle of open water between a steel hull and a faint upright distant silhouette on the horizon",
+        "busca": "water surface distance",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O relatório registra que a base acendeu por vinte a trinta segundos.",
+        "visual": "dim floating base with a few soft white points close to the sea surface, beneath one small upper lamp",
+        "busca": "offshore lights glow",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "base",
+        "acao": "a faint reflection gently stretches across the moving surface",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quando ela apagou, o ponto mais alto permaneceu aceso.",
+        "visual": "close-up detail of one remaining white lamp reflected in dark ripples above the same indistinct base",
+        "busca": "white navigation light",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aceso",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E o pessoal do Caioba estava sozinho naquele trecho?",
+        "visual": "long view astern with dark rigging framing a distant anonymous workboat on a restless black sea",
+        "busca": "distant boat horizon",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sozinho",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Tripulantes da lancha Emilie Marie também disseram ter visto a claridade.",
+        "visual": "a smaller offshore support launch at dusk, three distant crew silhouettes facing the open water from a metal stern rail",
+        "busca": "workboat offshore night",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Emilie",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Foi então que uma coordenada fez o caso parar em terra?",
+        "visual": "rough pencil and dividers beside an unlettered nautical chart under a brass lamp, vertical view from overhead",
+        "busca": "nautical map hands",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "coordenada",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A latitude enviada errava por oitenta e três milhas náuticas.",
+        "visual": "close-up detail of brass dividers spanning two tiny points on the same unlettered coastal chart with illegible scale",
+        "busca": "chart dividers brass",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "latitude",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Na prática, o número deslocava o navio do mar para terra.",
+        "visual": "high oblique view over a dark coastal bend with two separate stretches of restless sea and low coastal dunes",
+        "busca": "coastal aerial night",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "navio",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E no silêncio depois do aviso, o que sobrou de sólido?",
+        "visual": "the same vacant white wheelhouse seen from the aft deck, moonless sea through frosted windows, a softly lit instrument shelf",
+        "busca": "quiet ship bridge",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A investigação não achou evidência de veículo espacial; considerou outra embarcação.",
+        "visual": "two anonymous workboat silhouettes with simple white navigation lamps, diagonal framing across a narrow strip of dim ocean",
+        "busca": "offshore vessels meeting",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "investigação",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas o documento não dá nome à estrutura que o timoneiro descreveu.",
+        "visual": "close-up detail of the dim outline of one workboat softened by spray, lamp glare obscuring the hull behind it",
+        "busca": "unknown floating structure",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "estrutura",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mande pra quem sairia do convés pra investigar aquele ponto.",
+        "visual": "a rust red handrail at the edge of the same white tug, open sea and faint foam beneath it",
+        "busca": "steel deck railing",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "convés",
+        "acao": "a narrow ribbon of spray drifts past the railing",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: era outro barco ou uma estrutura flutuante diferente?",
+        "visual": "close-up detail of a distant floating outline framed by a chipped section of the same rust red rail",
+        "busca": "floating silhouette dusk",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "flutuante",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E tudo volta àquela curva no escuro, quando alguém pergunta:",
+        "visual": "the same weathered tugboat bow silhouetted against black waves, one tiny white glint off starboard, vertical wide framing",
+        "busca": "tugboat bow silhouette",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "curva",
+        "acao": "a small wave rolls steadily past the bow",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

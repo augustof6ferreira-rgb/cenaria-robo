@@ -1,0 +1,354 @@
+{
+  "tema": "Orbes sobre um lago no nordeste dos EUA em outubro de 2024, caso FBI-UAP-PR003 divulgado em 2026",
+  "estrutura": "caso",
+  "fonte": "https://www.dvidshub.net/video/1010267/fbi-uap-pr003-orbs-over-pond-2024",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A luz sobre o lago que entrou num arquivo do FBI",
+    "descricao": "Uma pessoa filmou um brilho sobre um lago no nordeste dos Estados Unidos em 2024. A claridade mais baixa era reflexo ou outra fonte?",
+    "hashtags": [
+      "ovni",
+      "fbi",
+      "casoreal",
+      "misterio",
+      "uap"
+    ],
+    "comentario": "Reflexo na água ou uma segunda fonte luminosa?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você visse o OVNI do FBI?",
+        "final": "Porque toda aquela margem em silêncio devolve a mesma pergunta:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você filmasse o OVNI do FBI?",
+        "final": "Porque toda aquela margem em silêncio devolve a mesma pergunta:"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Quarenta e cinco minutos de silêncio sobre um lago.",
+        "final": "Porque toda aquela margem em silêncio devolve a mesma pergunta:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Anonymous wooded pond in the northeastern United States, October 2024 at dusk. Visual reconstruction, not original footage.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você visse o OVNI do FBI?",
+        "visual": "a small unshaped light far over a wooded pond at dusk, viewed from low beside wet foreground rocks and reeds",
+        "busca": "pond dusk light",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "FBI",
+        "acao": "a low ripple travels steadily left across the pond",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em 2024, uma testemunha estimou que aquilo durou quarenta e cinco minutos.",
+        "visual": "side view of a solitary observer in a charcoal jacket facing a large pond and its receding wooded shore",
+        "busca": "pond autumn dusk",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "minutos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "No nordeste dos Estados Unidos, ela estimou oitocentos metros de distância.",
+        "visual": "long compressed view of two wooded banks meeting across dark green water, tiny faraway point against the opposite trees",
+        "busca": "distant shore light",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "metros",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Isso estava acima das árvores ou abaixo do horizonte?",
+        "visual": "close-up detail of the tiny point sitting below the softly blurred far treeline on the same dusk shoreline",
+        "busca": "far shore reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Abaixo, segundo quem gravou, e baixo o bastante pra confundir.",
+        "visual": "low waterline view behind a row of black stones, little pinprick on the distant shore below the pink sky",
+        "busca": "pond waterline dusk",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "baixo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se estivesse tão perto do chão, o silêncio faz sentido?",
+        "visual": "the same solitary observer seen from behind with still reeds and soft sky reflected beyond wet black shoreline stones",
+        "busca": "empty water rocks",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Ela disse que não ouviu som, mas percebeu mudança de brilho.",
+        "visual": "small diffuse unshaped glow against dark treeline with empty horizon above, wide vertical framing from the shoreline",
+        "busca": "small distant light",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "som",
+        "acao": "the distant glow gradually brightens over the water",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em alguns momentos, pareceu se separar em pontos menores.",
+        "visual": "close-up detail of faint specks near the same soft source, defocused across dark green water against wooded shore",
+        "busca": "dim specks dusk",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pontos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas o que impediria que fosse só reflexo na superfície?",
+        "visual": "angled view down at the pond, one tremulous dash of reflected light broken by shallow ripples between stones",
+        "busca": "light reflection pond",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "reflexo",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A testemunha distinguiu um segundo ponto, inferior, quase rente à água.",
+        "visual": "vertical composition of two tiny soft light points at slightly different heights near the distant pond waterline",
+        "busca": "second point water",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "inferior",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Pra ela, o comportamento daquele foco destoava dos reflexos ao redor.",
+        "visual": "close-up detail of small ripples near the lower point on the same pond, abstract light without a visible source",
+        "busca": "ripples light detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "comportamento",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Espera: isso é medida independente ou inferência de quem estava ali?",
+        "visual": "rear side view of the same anonymous observer holding an unmarked phone above reeds with the pond beyond",
+        "busca": "observer hands phone",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "inferência",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Os oitocentos metros são um palpite de quem viu, não medição.",
+        "visual": "close-up detail of hands around the same unmarked phone, reflected sky obscuring the display in a tight vertical frame",
+        "busca": "handheld phone silhouette",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "metros",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em 2026, saiu o registro autenticado, sem identificação da origem.",
+        "visual": "a dark anonymous review room with a plain monitor showing an indistinct pond and one ambiguous pinpoint",
+        "busca": "video review desk",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "autenticado",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O corte que deixaram público escondeu justamente o quê?",
+        "visual": "close-up detail of the same monitor's dark edge framing a narrow portion of the anonymous wooded shoreline",
+        "busca": "phone footage framing",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "corte",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Na publicação de 2026, o recorte serve para proteger a privacidade.",
+        "visual": "a plain closed folder beside a soft monitor glow, empty seat in the foreground and anonymous dark room beyond",
+        "busca": "closed folder shadow",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "privacidade",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O arquivo público tem quatro minutos e vinte e cinco segundos.",
+        "visual": "a blank faced analog desk timer beside a display with a still of a wooded pond, no readable marks",
+        "busca": "recording playback desk",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "minutos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a fita liberada ficou bem aquém de três quartos de hora?",
+        "visual": "close-up detail of the same screen edge and the shadow of the timer with the pond still in view",
+        "busca": "empty monitor edge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quartos",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Quem viu disse que o ponto sumiu após ficar quase imóvel.",
+        "visual": "a dark stretch of the pond with a soft lavender horizon, distant trees and gentle water over the foreground stones",
+        "busca": "silent pond dusk",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "imóvel",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tinha mais alguém do outro lado da margem pra comparar?",
+        "visual": "long view toward a deserted opposite bank with trees descending into shallow water, view partly obscured by reed stalks",
+        "busca": "empty opposite shore",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "margem",
+        "acao": "tall reeds bend slowly in the breeze",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O FBI reuniu outros registros da mesma região geral, em datas diferentes.",
+        "visual": "three unmarked archive folders spaced on a dark metal table, reflected cobalt light from an offscreen document lamp",
+        "busca": "separate archive folders",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "FBI",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Isso não dá dois ângulos simultâneos pra localizar o foco.",
+        "visual": "close-up detail of the gap between two unmarked archive folders with a shallow edge glint and deep shadow",
+        "busca": "two lookout points",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ângulos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Qual seria a pista decisiva: um segundo vídeo ou distância medida?",
+        "visual": "two empty lookout positions on an accessible bank separated by a rocky inlet, twilight glow across the pond",
+        "busca": "two views shoreline",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "decisiva",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Manda pra alguém que filmaria aquilo antes de tentar explicar.",
+        "visual": "the same charcoal sleeved hand holding a plain phone over wet black rocks on the pond edge",
+        "busca": "phone above rocks",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "filmaria",
+        "acao": "the observer lifts the phone a few inches toward the pond",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você aposta em reflexo ou numa segunda fonte?",
+        "visual": "close-up detail of the distant glow mirrored in a thin black pool between the same wet foreground stones",
+        "busca": "glow near water",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "reflexo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Porque toda aquela margem em silêncio devolve a mesma pergunta:",
+        "visual": "a final wide vertical view of the same far bank framed by wet black rocks, dusk sky above",
+        "busca": "wooded dusk pond",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "water laps gently against one black stone",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

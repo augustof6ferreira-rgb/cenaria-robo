@@ -1,0 +1,354 @@
+{
+  "tema": "Duas ocorrências de formato circular registradas em Recife em 15 de outubro de 1996, uma noturna e outra de manhã",
+  "estrutura": "caso",
+  "fonte": "https://imagem.sian.an.gov.br/acervo/derivadas/br_dfanbsb_arx/0/0/0710/br_dfanbsb_arx_0_0_0710_d0001de0001.pdf#page=150",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Recife, 1996: dois registros circulares no mesmo dia",
+    "descricao": "O arquivo da Aeronáutica anota duas ocorrências no Recife, separadas por oito horas. As duas linhas falam do mesmo fenômeno ou só da mesma forma?",
+    "hashtags": [
+      "ovni",
+      "recife",
+      "pernambuco",
+      "arquivonacional",
+      "casosbrasileiros"
+    ],
+    "comentario": "Mesmo fenômeno ou dois avistamentos sem ligação?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "Recife, 1996: OVNI de manhã?",
+        "final": "E sobra a pergunta que o papel deixou em silêncio:"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Recife, 1996: um círculo em plena manhã.",
+        "final": "E sobra a pergunta que o papel deixou em silêncio:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Uma única data guarda dois pontos no céu pernambucano.",
+        "final": "E sobra a pergunta que o papel deixou em silêncio:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Recife, Pernambuco, Brazil, October 1996. Period rooftops and coast; daylight is the main visual setting, with a brief night contrast.",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Recife, 1996: OVNI de manhã?",
+        "visual": "low street angle on Recife's older waterfront rooftops, broad blue morning sky, wind lifting an unmarked fabric sunshade",
+        "busca": "recife morning rooftops",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "OVNI",
+        "acao": "the plain canvas sunshade billows gently upward",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A Aeronáutica anotou dez horas e quarenta e sete minutos.",
+        "visual": "side angle of a beige archive folder on a bright desk with an analog clock, shoreline through the shutters",
+        "busca": "archive morning papers",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Aeronáutica",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Na coluna dos observadores, só uma palavra: vários.",
+        "visual": "close-up detail of the open beige archive folder on the window desk, page marks softly out of focus",
+        "busca": "brazil aviation archive",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vários",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "De dia, em plena capital, sem binóculo nem telescópio?",
+        "visual": "bright view between period buildings toward the sea, pedestrians silhouetted against a wide sky, no identifiable faces",
+        "busca": "recife sunny skyline",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dia",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A anotação diz que foi observado a olho nu.",
+        "visual": "close-up detail of one anonymous pedestrian's eye with a bright city reflection and the roofline softly visible beyond",
+        "busca": "eyes daylight portrait",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "olho",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que outra entrada na mesma cidade vem oito horas antes.",
+        "visual": "high angle from a coastal building over rooftops at the blue edge of morning, small streetlights below",
+        "busca": "recife dawn shoreline",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "horas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Que pista liga duas aparições separadas por tanto tempo?",
+        "visual": "two corners of separate sheets on a warm wood table, soft shadows from blinds crossing the gap between them",
+        "busca": "two archive papers",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aparições",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Nas duas, o contorno anotado para o objeto era circular.",
+        "visual": "a sunlit round opening in a pale concrete rooftop wall framing the blue sky and a distant soft cloud",
+        "busca": "round shape daylight",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "circular",
+        "acao": "a soft cloud drifts slowly across the circular opening",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quantas pessoas viram algo no escuro de quinze de outubro?",
+        "visual": "an empty coastal avenue below muted apartment facades before dawn, fine reflections along a railing at eye level",
+        "busca": "city before sunrise",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Cinco, às duas horas e quarenta e cinco minutos.",
+        "visual": "five anonymous silhouettes spaced along an elevated promenade in a generic reenactment under an empty blue predawn sky",
+        "busca": "five observers silhouettes",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cinco",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Cinco minutos antes, houve outra anotação parecida em Maceió.",
+        "visual": "high oblique coastal vista showing beaches linked by a distant sweeping shoreline and broad inland haze, no marks",
+        "busca": "northeast coastline aerial",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Maceió",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas três entradas bastam pra desenhar o trajeto do objeto?",
+        "visual": "close-up detail of brass dividers laid above a thin coast outline on an unlettered paper map beside a window",
+        "busca": "coastal chart dividers",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "trajeto",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Não, naquelas três entradas faltam rumo, altitude e ângulo de observação.",
+        "visual": "vertical upward view between two midrise apartment blocks into open blue sky without a reference point between them",
+        "busca": "empty sky rooftops",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ângulo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o mesmo desenho podia vir de outro sinal qualquer?",
+        "visual": "an out of focus round reflection inside a window pane, street rooftops beyond the glass at a shallow angle",
+        "busca": "optical sky comparison",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sinal",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Um objeto pequeno perto pode parecer igual a outro à distância.",
+        "visual": "two stationary unmarked spheres of different sizes on a sunlit tabletop, staggered at different distances from a low lens",
+        "busca": "perspective near far circles",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Sem medida, o tamanho fica tão ambíguo quanto uma sombra.",
+        "visual": "close-up detail of the edge of one sphere and an enlarged soft shadow on the same pale tabletop",
+        "busca": "physics sphere shadows",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sombra",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E na entrada da manhã, algum radar pegou um eco?",
+        "visual": "vintage radar console in a bright empty aviation room, curved dull display and morning light across the metal",
+        "busca": "aviation radar console",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "eco",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Só consta observação ocular, sem um sinal registrado por instrumento.",
+        "visual": "a broad paper ledger under a round magnifier on the same window desk, blurred grid with no readable marks",
+        "busca": "archive paper texture",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ocular",
+        "acao": "a hand slowly slides the magnifier over the paper",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em 1996, o levantamento inteiro reuniu sessenta e uma ocorrências.",
+        "visual": "a deep shelf of weathered archival folders with wrapped blank spines in a bright reading room, vertical aisle view",
+        "busca": "paper archive shelf",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sessenta",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E em outubro, quantas vezes alguém registrou um círculo?",
+        "visual": "close-up detail of three paper edges protruding from one archival folder, warm light revealing the fiber texture",
+        "busca": "stacked archive sheets",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "círculo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Só três, e as três caíram no dia quinze.",
+        "visual": "three separate plain paper strips in a row beside a soft beam of afternoon light, overhead view",
+        "busca": "archive paper strips",
+        "movimento": "orbitar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quinze",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Qual dado ligaria Recife a Maceió sem adivinhar a distância?",
+        "visual": "small photographic tripod pointing above a bright tropical coastal promenade, horizon unobstructed and no moving crowd",
+        "busca": "survey camera coast",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Duas direções observadas ao mesmo tempo ajudariam a localizar o ponto.",
+        "visual": "close-up detail of two dark optical lenses on a rooftop tripod pointed toward bright clouds over the coast",
+        "busca": "twin viewing lenses",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "direções",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem conhece o céu dessa parte do litoral.",
+        "visual": "sunlit coastal Recife pavement, old balcony and tall palm fronds framing a long open stretch of bright sea",
+        "busca": "recife coast palm shade",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "conhece",
+        "acao": "the palm fronds sway gently toward the shoreline",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: mesmo fenômeno ou dois avistamentos sem ligação?",
+        "visual": "close-up detail of bright empty sky framed by the same balcony and soft out of focus palm leaves",
+        "busca": "recife cloud horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ligação",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E sobra a pergunta que o papel deixou em silêncio:",
+        "visual": "a broad open blue sky over receding Recife rooftops, the same plain fabric sunshade at the base of frame",
+        "busca": "brazil coastal sky",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "a loose fold of the canvas rises slowly in the breeze",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}
