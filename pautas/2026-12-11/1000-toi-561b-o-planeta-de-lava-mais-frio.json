@@ -1,0 +1,366 @@
+{
+  "tema": "TOI-561 b: o eclipse medido pelo Webb e a pista de atmosfera espessa num planeta de lava",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-detects-thick-atmosphere-around-broiling-lava-world/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb encontrou calor faltando num planeta de lava",
+    "descricao": "Um lado desse mundo rochoso jamais sai do sol. Por que o Webb mediu uma temperatura tão abaixo da prevista?",
+    "hashtags": [
+      "webb",
+      "exoplanetas",
+      "lava",
+      "astronomia",
+      "cenaria"
+    ],
+    "comentario": "Gás carregando calor ou nuvens refletindo luz?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb achou calor faltando num planeta de lava",
+        "final": "e foi naquele instante que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "O Webb viu um planeta de lava esfriar?",
+        "final": "e a pergunta que ficou foi"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Webb mediu um mundo de lava frio demais",
+        "final": "e o mistério começa quando percebemos que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A molten super Earth with a rust orange dayside, black nightside and a G type host star",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Webb achou calor faltando num planeta de lava",
+        "visual": "A charcoal super Earth beside its immense white star, molten veins underneath, deep empty space above, vertical orbital view",
+        "busca": "lava exoplanet",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "faltando",
+        "acao": "Glowing magma crawls steadily through surface fissures",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Um ano ali dura menos de onze horas",
+        "visual": "Close-up detail of the molten super Earth limb brushing a brilliant stellar halo, viewed across the black nightside",
+        "busca": "close lava limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "onze",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "E uma face encara o astro sem nunca anoitecer",
+        "visual": "A hemispheric view of the tidally locked rocky world, bright orange dayside sharply divided from black nightside",
+        "busca": "tidally locked planet",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "anoitecer",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então esse lado devia estar quente no limite, certo?",
+        "visual": "A low diagonal view of black volcanic crust splitting into orange seams under a towering white sun",
+        "busca": "volcanic crust cracks",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "limite",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma superfície pelada chegaria perto de dois mil e setecentos graus",
+        "visual": "Close-up detail of black volcanic crust near a fissure with liquid rock glowing white beneath its edges",
+        "busca": "white hot lava",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "setecentos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Mas o brilho medido apontou pra mil e oitocentos",
+        "visual": "A distant rusty rocky planet barely glowing against black space, observed from its cooler trailing hemisphere, vertical framing",
+        "busca": "dim lava world",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "oitocentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Novecentos de diferença, e ninguém precisou encostar um termômetro?",
+        "visual": "An infrared telescope with a gold segmented mirror angled toward a pinprick of light, seen above its sunshield",
+        "busca": "gold infrared telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Novecentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A pista aparece justamente quando o mundo desaparece atrás do astro",
+        "visual": "A tiny dark red planet at the edge of a blazing star, wide vertical view of a secondary eclipse",
+        "busca": "secondary eclipse planet",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desaparece",
+        "acao": "The small planet glides behind the stellar limb",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Sem ele, sobra o brilho que vem só da estrela",
+        "visual": "Close-up detail of the stellar limb and grainy white photosphere after the small world has slipped behind it",
+        "busca": "white stellar limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sobra",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E daí dá pra descobrir por que a conta falhou?",
+        "visual": "A dim observatory workstation with overlapping narrow beams reflected on a matte black optical table, angled side perspective",
+        "busca": "optical laboratory beams",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "falhou",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A equipe subtrai esse brilho do que mediu antes do eclipse",
+        "visual": "Two narrow infrared beams of unequal intensity crossing a black spectrograph chamber and landing on distinct detector surfaces",
+        "busca": "infrared spectrograph beams",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "subtrai",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A diferença isola a luz infravermelha emitida pelo próprio mundo",
+        "visual": "Close-up detail of a dark spectrograph detector receiving a slender band of infrared light represented by dim red reflections",
+        "busca": "infrared detector detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "infravermelha",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas será que o Webb só pegou uma mancha mais escura?",
+        "visual": "A hypothetical bare super Earth with a broad dark patch on its illuminated surface, seen from an oblique orbital angle",
+        "busca": "dark rocky planet",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mancha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Mesmo rocha escura devia brilhar mais naquelas faixas do espectro",
+        "visual": "A hot slab of dark volcanic basalt inside a black lab furnace, a narrow stripe of light glancing off its edge",
+        "busca": "basalt furnace test",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "faixas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Nem uma película fina de vapor de rocha resolveu a diferença",
+        "visual": "Close-up detail of the basalt slab with a thin transparent shimmer just above its surface, viewed from edge level",
+        "busca": "rock vapor shimmer",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "película",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, então o que conseguiria tirar tanto calor dali?",
+        "visual": "A broad volcanic horizon beneath a dense low haze, far side vanishing into darkness, seen from just above the ground",
+        "busca": "volcanic haze horizon",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tirar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma camada grossa de gases pode levar energia pro lado escuro",
+        "visual": "A tidally locked planet in profile with a thick atmospheric band spanning the bright edge and reaching into darkness",
+        "busca": "planetary atmospheric circulation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gases",
+        "acao": "The upper haze streams across the terminator",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E se parte desse calor só estiver escondida do telescópio?",
+        "visual": "Close-up detail of the thick planetary atmospheric band, with a warm glow underneath a cooler opaque top layer",
+        "busca": "atmospheric opacity",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondida",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Também faz sentido, porque gases podem absorver certas faixas infravermelhas",
+        "visual": "A laboratory beam passing into a smoky glass cell with faint reflections dying away inside, narrow overhead composition",
+        "busca": "gas absorption cell",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "absorver",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Nuvens de silicatos seriam outra forma de reduzir o aquecimento",
+        "visual": "Dense mineral clouds reflecting brilliant starlight above a hypothetical lava world, low angle near the curved horizon",
+        "busca": "mineral clouds exoplanet",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "silicatos",
+        "acao": "Mineral clouds stream above the glowing horizon",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então aquele oceano derretido ainda é um cenário, não uma foto?",
+        "visual": "Close-up detail of a reflective mineral cloud bank lit from below by an inferred expanse of molten rock",
+        "busca": "magma cloud glow",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cenário",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, e a composição exata dessa atmosfera também segue em aberto",
+        "visual": "A vast dim planetary limb veiled in layered gases, distant individual stars barely visible beyond the opaque edge",
+        "busca": "exoplanet gas layers",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "composição",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O resultado forte é que rocha nua explica mal o brilho",
+        "visual": "A split lighting view of craggy bare basalt and a buried molten glow inside the same curved rocky landscape",
+        "busca": "bare basalt surface",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nua",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "A melhor pista desse mundo veio de um breve apagão",
+        "visual": "Close-up detail of the rocky landscape rim fading into shadow, a single narrow line of scattered light tracing its edge",
+        "busca": "planetary eclipse shadow",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "apagão",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que todo planeta pelado é fácil de identificar",
+        "visual": "A gold space telescope silhouetted against a distant ember colored rocky world, large dark negative space above",
+        "busca": "space telescope eclipse",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "identificar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: ventania levando calor ou nuvens devolvendo luz pro espaço?",
+        "visual": "A curved lava planet horizon beneath opaque mineral clouds, with one side brightly illuminated and the other in shadow",
+        "busca": "lava world clouds",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ventania",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "e foi naquele instante que",
+        "visual": "Close-up detail of the illuminated boundary above molten rock under a thinning mineral cloud, deep outer space beyond",
+        "busca": "molten planet boundary",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "instante",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

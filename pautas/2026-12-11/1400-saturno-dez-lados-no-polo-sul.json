@@ -1,0 +1,366 @@
+{
+  "tema": "O decágono atmosférico observado pelo Hubble no polo sul de Saturno entre 2023 e 2025",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-new-decagon-encircling-saturns-south-pole/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Hubble achou uma onda de dez lados em Saturno",
+    "descricao": "O polo sul apareceu de novo e revelou uma onda com dez lados. Ela vai durar tanto quanto sua prima do norte?",
+    "hashtags": [
+      "saturno",
+      "hubble",
+      "planetas",
+      "espaco",
+      "cenaria"
+    ],
+    "comentario": "A onda veio pra ficar ou vai se desfazer?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você sobrevoasse o sul de Saturno?",
+        "final": "agora volta comigo pra pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você cruzasse o polo sul de Saturno?",
+        "final": "e guarda essa pergunta pra próxima volta"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Dez lados cercam o polo sul de Saturno",
+        "final": "e foi assim que o Hubble mostrou que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Saturn with pale ochre cloud bands, icy rings and a dark southern polar region",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você sobrevoasse o sul de Saturno?",
+        "visual": "A close orbital view descending over Saturn’s pale south polar hemisphere with a ten sided cloud wave and distant icy rings",
+        "busca": "Saturn southern pole",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Saturno",
+        "acao": "Pale clouds stream eastward along the polar wave",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e cinco, o Hubble distinguiu dez lados",
+        "visual": "Close-up detail of Saturn’s ten sided cloud boundary encircling dark southern latitudes, seen directly from above the illuminated pole",
+        "busca": "Saturn polar decagon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dez",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "É uma onda atmosférica presa numa corrente de ventos",
+        "visual": "A broad overhead view of cream and ochre cloud streamers following a polygonal track around a darker polar region",
+        "busca": "polar wind current",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "corrente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Pera, por que esse formato só apareceu pra gente agora?",
+        "visual": "An angled portrait of the ringed planet with its southern hemisphere tilted toward Earth, spacious black background and icy ring arcs",
+        "busca": "Saturn seasonal tilt",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "agora",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "As estações mudaram o ângulo e devolveram o sul à vista",
+        "visual": "Close-up detail of Saturn’s southern limb below the luminous rings, with sunlight reaching a newly visible stretch of clouds",
+        "busca": "southern hemisphere tilt",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "estações",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então alguém além do Hubble percebeu a primeira pista?",
+        "visual": "A small backyard observatory under a clear dusk sky, open dome facing one bright point, palms and low hills beyond",
+        "busca": "backyard astronomy dome",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e quatro, amadores notaram ondulações",
+        "visual": "An amateur reflector telescope aimed toward Saturn from a quiet rooftop, a camera attached at the rear, close oblique view",
+        "busca": "amateur telescope tracking",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ondulações",
+        "acao": "The telescope slowly tracks across the sky",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A imagem antiga do Hubble guardava vestígios desde vinte e três",
+        "visual": "Close-up detail of the telescope camera housing with glass inserts reflecting a tiny faintly banded Saturn at dusk",
+        "busca": "astronomy camera optics",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vestígios",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, mas o que diz que ela passa de uma mancha?",
+        "visual": "A mottled pale cloud bank near the southern pole, viewed at a shallow angle just above the dense atmospheric bands",
+        "busca": "Saturn cloud markings",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mancha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O telescópio comparou faixas de luz que alcançam altitudes diferentes",
+        "visual": "A silver space telescope above Earth’s bright limb, with a small ochre ringed planet isolated far ahead in black space",
+        "busca": "Hubble Saturn observation",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "altitudes",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E a borda apareceu em mais de uma camada",
+        "visual": "Close-up detail of translucent polar cloud layers stacked along the curved edge of the gas giant, viewed at grazing angle",
+        "busca": "layered polar clouds",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "camada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Espera, isso pode ser só a velha figura do norte, invertida?",
+        "visual": "An orbital view of the ringed planet with both pale hemispheres visible around a narrow plane of icy rings",
+        "busca": "Saturn opposing poles",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "invertida",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O norte tem seis arestas; no sul, contaram dez",
+        "visual": "A straight down view of Saturn’s north polar clouds, with a softly outlined six sided jet around the central vortex",
+        "busca": "Saturn northern hexagon",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "arestas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E o desenho de cima já dura mais de quarenta anos",
+        "visual": "Close-up detail of the six sided northern jet curving around a much darker center, wisps gathering along its bright outline",
+        "busca": "northern hexagon detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Já a Cassini passou por lá sem achar um equivalente duradouro?",
+        "visual": "The gold and black Cassini spacecraft gliding above the visible rings, antenna toward Earth, small ring particles sparkling beneath",
+        "busca": "Cassini spacecraft Saturn",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "duradouro",
+        "acao": "Cassini glides steadily above the ring plane",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, durante a missão que foi de dois mil e quatro a dezessete",
+        "visual": "Close-up detail of Cassini’s large white antenna and gold foil panels against sunlit Saturnian ringlets, seen from behind",
+        "busca": "Cassini antenna detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dezessete",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso parece menos um espelho e mais um recém chegado",
+        "visual": "A wide vertical view of the south polar region at sunrise, delicate wave edges standing out from otherwise smooth clouds",
+        "busca": "southern polar emergence",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espelho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Nas imagens mais recentes da pesquisa, a forma ficou mais marcada",
+        "visual": "High above Saturn’s southern hemisphere, increasingly well defined cloud ridges enclose a broad darker belt along the polar latitudes",
+        "busca": "defined southern wave",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "marcada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Ela aparece na faixa de uma das fortes correntes atmosféricas",
+        "visual": "Close-up detail of bright cloud filaments aligning along the edge of the southern jet, viewed from above its curved path",
+        "busca": "polar cloud filaments",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fortes",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E por que foi crescer agora, justo nessa época?",
+        "visual": "A distant ringed Saturn at a tilted angle, its southern cap brightening against the black edge of outer space",
+        "busca": "Saturn southern sunlight",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "crescer",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A origem ainda está aberta, e ninguém sabe quanto vai durar",
+        "visual": "An oblique view of the decagonal cloud outline vanishing gradually into a dusky polar terminator beneath thin upper haze",
+        "busca": "polar terminator wave",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "origem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então a próxima foto pode mostrar outra forma inteira",
+        "visual": "Close-up detail of a dusky polar terminator with pale clouds curling around the suggestion of one polygonal corner",
+        "busca": "polar wave corner",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "inteira",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "O jeito é voltar ao sul e comparar as próximas estações",
+        "visual": "A silver orbital telescope hanging above a luminous pale planet, broad icy ring arcs sweeping behind the spacecraft",
+        "busca": "orbital telescope Saturn",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "voltar",
+        "acao": "The telescope drifts across the fixed stellar background",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A próxima observação pode mudar a história toda",
+        "visual": "Sunlight reflects from narrow pale icy ring bands below the gas giant’s southern clouds, viewed from a distant inclined orbit",
+        "busca": "Saturn icy rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "história",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem só conhece o planeta pelos anéis",
+        "visual": "Close-up detail of overlapping ring bands below a distant softly illuminated southern cloud boundary, with one faint polygonal edge",
+        "busca": "ring cloud detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "anéis",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: essa onda veio pra ficar ou vai se desfazer?",
+        "visual": "A vertical silhouette of Saturn with a pale crescent and bright thin rings above distant starless black space",
+        "busca": "Saturn crescent rings",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desfazer",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "agora volta comigo pra pergunta",
+        "visual": "A close orbital view of the sunlit southern hemisphere and ten sided cloud wave reappearing beneath a pale horizon",
+        "busca": "Saturn polar flyover",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

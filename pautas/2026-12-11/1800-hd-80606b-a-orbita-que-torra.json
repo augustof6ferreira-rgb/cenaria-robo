@@ -1,0 +1,366 @@
+{
+  "tema": "HD 80606 b: a órbita extrema e o salto térmico flagrado pelo Webb em 2026",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-catches-exoplanet-getting-roasted/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb flagrou um planeta aquecer seiscentos graus",
+    "descricao": "Este gigante gasoso passa a maior parte da órbita longe da estrela. O que a passagem mais quente revela sobre a atmosfera dele?",
+    "hashtags": [
+      "webb",
+      "exoplanetas",
+      "astronomia",
+      "universo",
+      "cenaria"
+    ],
+    "comentario": "O que denuncia melhor a passagem: temperatura ou química?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Seiscentos graus a mais numa passagem pela estrela",
+        "final": "até que a próxima volta traz"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Seiscentos graus a mais numa única passagem?",
+        "final": "e a próxima volta traz a mesma pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Webb flagrou um salto de seiscentos graus",
+        "final": "e o mais estranho é lembrar que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A massive banded gas giant near a white Sun like star, with a heated red gold dayside and cobalt nightside",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Seiscentos graus a mais numa passagem pela estrela",
+        "visual": "A massive banded gas giant passing near a brilliant Sun like star, luminous copper clouds and deep blue night side, vertical orbital view",
+        "busca": "gas giant periastron",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Seiscentos",
+        "acao": "The gas giant sweeps past the star",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O HD 80606 b fecha uma volta em cento e onze dias",
+        "visual": "Close-up detail of the copper cloud boundary on the gas giant, with the white stellar glare just outside the frame",
+        "busca": "gas giant limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "onze",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "E tem cerca de quatro vezes a massa de Júpiter",
+        "visual": "A vast banded gas giant occupying the frame above a distant companionless field of stars, its enormous curved horizon visible",
+        "busca": "massive gas giant",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quatro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas ele fica grudado no astro o tempo inteiro?",
+        "visual": "A miniature bright star above a tiny faraway gas giant in a wide vertical composition with expansive black space between",
+        "busca": "distant eccentric orbit",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "grudado",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A trajetória é tão alongada que uma ponta parece outro sistema",
+        "visual": "Close-up detail of the faraway gas giant’s upper clouds, with the distant white star reflected along the faint outer haze",
+        "busca": "distant giant atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "alongada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Na maior parte do caminho, ele fica longe do pior",
+        "visual": "A cold cobalt gas giant in distant darkness, a single weak stellar reflection edging the upper half of its disc",
+        "busca": "cold distant exoplanet",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "longe",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então me explica como o telescópio pegou justamente a passagem quente",
+        "visual": "The James Webb telescope tilted above its silver sunshield, gold mirror facing a distant faint stellar point, seen in profile",
+        "busca": "Webb infrared telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "passagem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A janela precisou ser planejada com anos de antecedência",
+        "visual": "A gold segmented space telescope slowly crossing a dark starfield, its silver sunshield reflecting light at a sharp angle",
+        "busca": "Webb observing window",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "janela",
+        "acao": "The telescope drifts steadily across the starfield",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A posição da Terra também limita quando ele pode apontar",
+        "visual": "Close-up detail of the telescope’s silver sunshield folds, with a distant blue Earth caught at the edge of view",
+        "busca": "Webb sunshield Earth",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "limita",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Pera, ele sumiu justo quando atingia a fase mais quente?",
+        "visual": "A fiery gas giant approaching the bright edge of its star, with the giant nearly hidden behind the stellar limb",
+        "busca": "exoplanet secondary eclipse",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sumiu",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, na perspectiva do Webb ele cruzou por trás da estrela",
+        "visual": "An oblique close view of a copper giant moving behind its brilliant star, the last sliver lingering at the edge",
+        "busca": "stellar eclipse",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cruzou",
+        "acao": "The shrinking planetary crescent slips behind the star",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O instrumento MIRI registrou o sistema antes, durante e depois",
+        "visual": "Close-up detail of the bright stellar photosphere immediately after the gaseous world vanishes, with fine granulation along the curved limb",
+        "busca": "stellar photosphere detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "MIRI",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, mas uma estrela parecida com o Sol faz tudo isso?",
+        "visual": "A blinding stellar source beside the dark gas giant in a high contrast orbital view, fine scattered light between them",
+        "busca": "stellar glare exoplanet",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Sol",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Ali a distância muda demais entre os extremos da trajetória",
+        "visual": "A bright solitary star with a clear dark field surrounding it after the smaller planet has vanished from view",
+        "busca": "eclipse reference light",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "extremos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A aproximação concentra a radiação em poucas horas críticas",
+        "visual": "Close-up detail of the same bright star seen through a reflective optical slit inside a dark astronomical instrument",
+        "busca": "infrared reference optics",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "críticas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas o Spitzer já tinha percebido que ele esquentava, né?",
+        "visual": "The cylindrical Spitzer Space Telescope in an Earth trailing orbit, distant sunlit foil reflecting against a deep empty starfield",
+        "busca": "Spitzer space telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Spitzer",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Tinha, só que o salto medido agora superou aquela expectativa",
+        "visual": "A white hot strip of clouds stretching across the illuminated face of a gas giant against its blue black limb",
+        "busca": "extreme exoplanet heating",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "superou",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A subida foi de aproximadamente seiscentos graus Celsius",
+        "visual": "Close-up detail of incandescent copper cloud streaks at the boundary between the scorching face and the unlit hemisphere",
+        "busca": "incandescent atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Celsius",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E por que essa diferença importa mais que um recorde?",
+        "visual": "A gas giant atmosphere from a shallow angle, red illuminated high clouds above a slab of distant darkness",
+        "busca": "gas giant cloud layers",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "importa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma mudança tão brusca permite testar como os gases reagem",
+        "visual": "A wide view of deep red upper cloud bands streaming along a giant planet’s bright limb, dark horizon below",
+        "busca": "exoplanet cloud dynamics",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "reagem",
+        "acao": "High clouds stream along the illuminated limb",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O espectro pode separar pistas de metano e gás carbônico",
+        "visual": "Close-up detail of bright upper cloud bands seen through thin atmospheric haze, with their colors shifting toward the hotter edge",
+        "busca": "exoplanet atmospheric spectra",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "metano",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Já conseguiram dizer o que mudou em cada camada?",
+        "visual": "A nearly edge on orbital view showing luminous atmospheric tiers stacked above dark banks of high altitude gas clouds",
+        "busca": "atmospheric layers profile",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mudou",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Os resultados apresentados em junho ainda eram preliminares",
+        "visual": "A deep space telescope in the shadow of its own sunshield, star and planet held small in the far distance",
+        "busca": "infrared telescope research",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "preliminares",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O aquecimento foi medido; a química ainda tem segredos",
+        "visual": "Close-up detail of the telescope mirror catching a faint warm light from an unseen world beyond the silver shield",
+        "busca": "gold telescope reflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "segredos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que todo gigante quente vive perto do sol",
+        "visual": "A vertical deep space view with the gas giant receding into darkness, its sunlike star blazing far behind it",
+        "busca": "eccentric gas giant",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gigante",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: nessa passagem, te espanta mais o aquecimento ou a química?",
+        "visual": "A half illuminated gaseous world above a distant metallic telescope silhouette, copper highlights on one side and dark blue opposite",
+        "busca": "heated planet spectrum",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "química",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "até que a próxima volta traz",
+        "visual": "Close-up detail of the gas giant’s curved copper limb, a narrow blue shadow on its far edge framing deep space",
+        "busca": "warm curved limb",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "volta",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
