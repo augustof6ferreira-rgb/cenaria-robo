@@ -1,0 +1,366 @@
+{
+  "tema": "Chandra e VLT confirmam dois buracos negros supermassivos em MG B2016+112, separados por cerca de 570 anos-luz",
+  "estrutura": "noticia",
+  "fonte": "https://www.chandra.harvard.edu/press/26_releases/press_120926.html",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Dois buracos negros no mesmo centro cósmico",
+    "descricao": "Uma lente natural revelou dois gigantes no universo jovem. Por que eles ainda não formavam uma dupla gravitacional?",
+    "comentario": "Eles acabam se fundindo ou essa aproximação pode travar?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "buracosnegros"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Dois buracos negros separados por quinhentos e setenta anos-luz",
+        "final": "e o que apareceu na lupa foram"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Dois buracos negros tão perto já ficam presos?",
+        "final": "e a pergunta que sobra é"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Chandra encontrou dois gigantes onde podia haver só um",
+        "final": "e o detalhe que muda tudo é"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A heavily obscured galaxy nucleus with two distinct accretion sources; metallic observatory at twilight",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Dois buracos negros separados por quinhentos e setenta anos-luz",
+        "visual": "Two bright compact accretion sources inside one dusty galactic heart, widely separated on human scales, oblique vertical view",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Dois",
+        "acao": "Gas ribbons stream steadily toward the nearer accretion disk",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "É o par confirmado mais apertado conhecido àquela distância",
+        "visual": "Close-up detail of two luminous nuclear sources separated by a dark dusty gulf, viewed from an oblique angle",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "apertado",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "O universo tinha só cerca de dois bilhões de anos",
+        "visual": "An aged deep field containing several compact galaxies and large empty spaces, one dusty merged galaxy dominating center frame",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Como separam dois pontos tão longe sem chegar nem perto?",
+        "visual": "A small compact distant galaxy aligned behind a broader foreground elliptical galaxy, narrow vertical sky with scattered stars",
+        "busca": "dual galactic nuclei",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "separam",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma galáxia no caminho dobrou a luz e ampliou o fundo",
+        "visual": "Close-up detail of the foreground elliptical galaxy halo, pale curved images arcing close to its luminous edge",
+        "busca": "gravitational lens galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dobrou",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então parece uma lupa, mas ela também consegue duplicar a imagem?",
+        "visual": "A thick round clear lens producing two reflections of a distant light across a dark metal optical bench, tilted view",
+        "busca": "gravitational lens galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "duplicar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "E foi justamente essa chance de engano que precisaram descartar",
+        "visual": "A twilight observatory with an open dome and a star field above a rocky ridge, wide vertical exterior view",
+        "busca": "Paranal observatory",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "engano",
+        "acao": "The telescope mount rotates steadily inside the open dome",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e um, Chandra já via duas fontes",
+        "visual": "Close-up detail of the telescope dome slit, mirrors catching two very faint lights against a still twilight sky",
+        "busca": "Paranal observatory",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Chandra",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas a segunda podia ser só um pedaço de jato ampliado?",
+        "visual": "A narrow luminous plasma jet extending beyond a distant accretion source, seen beside a faint distorted arc of background light",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "jato",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Podia, até acumular mais observações em raios X daquele ponto",
+        "visual": "The long cylindrical Chandra spacecraft silhouetted against a blue twilight Earth limb, angular metal surfaces edged by sunlight",
+        "busca": "Chandra X ray",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "observações",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A emissão revelou um segundo gigante escondido atrás de muito gás",
+        "visual": "An obscured compact accretion source embedded in thick reddish gas, thin high energy glow escaping unevenly from its edge",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "emissão",
+        "acao": "A thin layer of gas flows across the obscured accretion disk",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E o outro telescópio encontrou uma pista diferente pro mesmo par?",
+        "visual": "A silver telescope enclosure at Cerro Paranal beneath a cobalt twilight sky and bright first stars, seen from lower slope",
+        "busca": "Paranal observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O VLT ajudou a distinguir os ambientes ao redor dos dois",
+        "visual": "Close-up detail of a Paranal telescope enclosure opening above the copper colored desert slope under a dark blue sky",
+        "busca": "Paranal observatory",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distinguir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Cada um tem pelo menos dez milhões de massas solares",
+        "visual": "Two compact disk cores separated by a shadowed region, warm light outlining a vast surrounding stellar cloud from above",
+        "busca": "dual galactic nuclei",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "massas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Então já estão presos um ao outro, tipo uma dupla orbital?",
+        "visual": "Close-up detail of the two compact disk cores on opposite sides of a wide dark region of the same galaxy",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "presos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Ainda não, porque separados assim a gravidade mútua não domina",
+        "visual": "Two separate bright nuclei in a broad shared galaxy, extended streams of background stars curving around them, high oblique angle",
+        "busca": "dual galactic nuclei",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mútua",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Teriam que ficar bem abaixo de cem anos-luz pra isso acontecer",
+        "visual": "A wide luminous stellar gulf between two comparable accretion sources inside a young dusty galaxy, seen lengthwise from above",
+        "busca": "dual galactic nuclei",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E o que colocou esses dois no mesmo lugar tão cedo?",
+        "visual": "Close-up detail of the dusty gulf with two different stellar streams overlapping near the center of the merged system",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "colocou",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A hipótese é que cada um veio de uma galáxia diferente",
+        "visual": "A hypothetical encounter between two large galaxies with distinct bright cores and faint tidal tails, distant vertical space view",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "hipótese",
+        "acao": "The two galaxies drift toward one another",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Depois estrelas e gás ao redor podem ter ajudado a aproximá-los",
+        "visual": "Close-up detail of the intersecting tidal tails with small star clusters passing near the outer edge of the merging galaxies",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aproximá-los",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E se esse empurrão do ambiente parar antes da última curva?",
+        "visual": "A dusty galaxy core containing two separate glowing pockets with a sparse dark strip in between, asymmetric orbital view",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "empurrão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A equipe ainda não sabe se a aproximação vai continuar",
+        "visual": "Two far separated accretion sources at opposite ends of a nearly black young galactic core, with sparse red pinpoints",
+        "busca": "dual galactic nuclei",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aproximação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Se continuarem chegando perto, podem emitir ondas gravitacionais antes da fusão",
+        "visual": "Close-up detail of the two distant luminous accretion rims separated by diffuse copper gas and a dark strip",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "gravitacionais",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Ou seja, descobrir o par não é assistir à colisão deles",
+        "visual": "A distant early galaxy washed by cobalt blue foreground haze, its two compact sources independently visible through the dust",
+        "busca": "dual galactic nuclei",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "colisão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem confundiria esse encontro com uma fusão já consumada",
+        "visual": "A mountain observatory dome silhouetted above a calm lake reflecting the first stars, distant galaxy barely visible overhead",
+        "busca": "Paranal observatory",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "consumada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: esses gigantes acabam se fundindo ou ficam longe pra sempre?",
+        "visual": "A young galaxy with its two amber accretion sources visible through a dark layer of dust, wide vertical framing",
+        "busca": "dual galactic nuclei",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fundindo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "e o que apareceu na lupa foram",
+        "visual": "Close-up detail of the two amber sources behind the dark dust, with ribbons of gas around the nearer one",
+        "busca": "dual galactic nuclei",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lupa",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

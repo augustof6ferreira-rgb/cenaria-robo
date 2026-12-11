@@ -1,0 +1,366 @@
+{
+  "tema": "RUBIES-UDS-QG-z7: ALMA detecta gás ao redor da galáxia quiescente mais antiga conhecida",
+  "estrutura": "noticia",
+  "fonte": "https://www.eso.org/public/news/eso2615/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A galáxia morta que ainda tinha combustível",
+    "descricao": "O ALMA encontrou uma reserva de gás em volta de uma galáxia que já parou de formar estrelas. O que tirou esse material do centro?",
+    "comentario": "O gás volta ou essa galáxia já apagou de vez?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "alma"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Setecentos milhões de anos, e uma galáxia já apagava",
+        "final": "e o contraste começa quando lembramos que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Setecentos milhões de anos bastaram pra uma galáxia apagar?",
+        "final": "e o mistério leva à pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Setecentos milhões de anos depois do começo, uma galáxia já calava",
+        "final": "e a história se fecha assim"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "A compact amber galaxy with a diffuse cool gray halo; night on Chile’s Chajnantor plateau",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Setecentos milhões de anos, e uma galáxia já apagava",
+        "visual": "A small compact amber galaxy wrapped in faint diffuse outer gas with a vast black foreground, vertical deep field view",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "apagava",
+        "acao": "Diffuse gas filaments drift outward from the compact galaxy",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O universo tinha só cinco por cento da idade atual",
+        "visual": "Close-up detail of the compact amber galaxy core surrounded by an immense dark field with a few distant reddish points",
+        "busca": "ALMA radio dishes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cinco",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "É a mais antiga conhecida que já tinha parado de formar estrelas",
+        "visual": "A compact galaxy seen nearly edge on, old amber stellar light and no bright blue star forming knots",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "antiga",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Como deu tempo de crescer tanto e parar tão cedo?",
+        "visual": "An amber galaxy packed densely in the center of a sparse deep field of faint young galaxies, overhead view",
+        "busca": "early quiescent galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cedo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Ela ganhou massa depressa, até a produção de estrelas cessar",
+        "visual": "Close-up detail of the dense amber galaxy core showing uninterrupted warm starlight and a nearly black outer edge",
+        "busca": "early quiescent galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cessar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então gastou tudo que tinha, como fogueira que acaba sem lenha?",
+        "visual": "A cold circle of ashes beside an unused pile of wood in a dark open desert, viewed from above",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lenha",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O segredo é descobrir onde foi parar esse combustível",
+        "visual": "White ALMA radio dishes separated across the Chilean plateau at night, with a narrow ridge and distant stars behind",
+        "busca": "ALMA radio dishes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "combustível",
+        "acao": "The nearest white dish slowly pivots on its pedestal",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Foi o ALMA, lá no Atacama, que achou o reservatório",
+        "visual": "Close-up detail of the nearest radio dish rim silhouetted against the Chilean night, frost along the edge",
+        "busca": "ALMA radio dishes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "reservatório",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Espera, esse gás tava escondido entre as estrelas?",
+        "visual": "A dusty amber galaxy core surrounded by nearly invisible gray streamers, framed from a low oblique space perspective",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escondido",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A maior parte apareceu numa nuvem ao redor, fora da região estelar",
+        "visual": "A faint extended gas cloud surrounding a tightly concentrated amber galaxy, a sparse field behind, wide vertical composition",
+        "busca": "early quiescent galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nuvem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Ela chega a quarenta vezes mais longe que as estrelas",
+        "visual": "Close-up detail of the immense outskirts of the diffuse gray cloud with a distant amber stellar edge below",
+        "busca": "early quiescent galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Se ainda está perto o bastante, por que o centro não usa?",
+        "visual": "An isolated compact galaxy separated from the brightest parts of its surrounding haze by a darker circular gap",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "centro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O movimento indicou pra onde esse material ia",
+        "visual": "A close angled view of thin drifting gas filaments beyond the galaxy edge, aligned away from an amber nucleus",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "movimento",
+        "acao": "Long gas streamers glide outward past the galaxy edge",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas pode ser que já estivesse lá desde o começo, né?",
+        "visual": "Close-up detail of an outward gas streamer dissolving into dark space, with fainter material crossing behind it",
+        "busca": "early quiescent galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "começo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Os dados indicam que esse gás está se afastando da região central",
+        "visual": "A dark gap between the compact amber galaxy and a translucent outer arc of gas, viewed slightly edge on",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "afastando",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O Webb já tinha encontrado indícios que combinavam com essa fuga",
+        "visual": "The golden segmented James Webb mirror framed above its folded silver sunshield, aiming into a dark infrared field",
+        "busca": "space telescope mirror",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "indícios",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, então o que consegue empurrar tanto material pra fora?",
+        "visual": "Close-up detail of golden mirror facets reflecting dim reddish light from a distant field of compact galaxies",
+        "busca": "ALMA radio dishes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "empurrar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Um suspeito é um buraco negro supermassivo no núcleo",
+        "visual": "An inferred dark galactic nucleus within a thin heated accretion disk and wispy gas beyond, oblique space view",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "suspeito",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A atividade dele pode ter lançado parte da matéria pra longe",
+        "visual": "A hypothetical outflow rising along the outskirts of a compact amber nucleus, surrounding gas practically transparent",
+        "busca": "galactic gas outflow",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lançado",
+        "acao": "A narrow stream of gas flows away from the galactic nucleus",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso quer dizer que ele matou a formação de estrelas?",
+        "visual": "Close-up detail of the hypothetical outflow edge passing through a thin gas cloud beyond the bright nucleus",
+        "busca": "galactic gas outflow",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "matou",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "É uma explicação possível, não uma causa comprovada pela observação",
+        "visual": "An empty control room at a dark observatory with a faint amber galaxy visible on an unmarked monitor",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "comprovada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E a nuvem pode virar matéria nova pra uma estrela?",
+        "visual": "The faint extended cloud arcing around a distant compact galaxy, with a clear dark path back toward its center",
+        "busca": "early quiescent galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "matéria",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Pode cair de volta, porque provavelmente ainda está presa pela gravidade",
+        "visual": "Close-up detail of a tenuous gas arc curving back toward the amber core against a nearly empty black background",
+        "busca": "early quiescent galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Se voltar e se condensar, a galáxia pode voltar a fabricar estrelas",
+        "visual": "A speculative compact amber galaxy receiving a thin filament of cool gas with faint new blue stellar pinpoints",
+        "busca": "early quiescent galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "condensar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que galáxia apagada fica assim pra sempre",
+        "visual": "A remote night observatory under a wide deep sky, one faint amber galaxy beyond the open dome",
+        "busca": "early quiescent galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: o combustível volta ou esse lugar já apagou de vez?",
+        "visual": "A distant amber galaxy between a diffuse gas arc and a dark empty margin, wide vertical view",
+        "busca": "early quiescent galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "volta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "e o contraste começa quando lembramos que",
+        "visual": "Close-up detail of the first faint gray filament beside the small amber galaxy, curving into the dark foreground",
+        "busca": "early quiescent galaxy",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "contraste",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}

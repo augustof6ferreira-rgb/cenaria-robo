@@ -1,0 +1,366 @@
+{
+  "tema": "FRB 20240304B: rajada de rádio mais distante com galáxia anã datada pelo Webb",
+  "estrutura": "curiosidade",
+  "fonte": "https://science.nasa.gov/missions/webb/webb-measures-distance-to-farthest-fast-radio-burst-suggesting-origin/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O pulso mais distante veio de uma galáxia minúscula",
+    "descricao": "O Webb achou a galáxia de onde veio uma rajada de rádio recordista. Por que o tamanho dela mudou a principal suspeita?",
+    "comentario": "O que mais te pega: a fonte do pulso ou o caminho dele?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "webb"
+    ],
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você captasse um pulso no MeerKAT?",
+        "final": "agora volta comigo pra essa pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você mirasse o MeerKAT pro escuro?",
+        "final": "e a próxima escuta começa assim"
+      },
+      {
+        "tipo": "fato",
+        "texto": "O MeerKAT captou um pulso do universo jovem",
+        "final": "e essa é a hora em que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Sunlit South African radio observatory and a tiny faint blue star forming galaxy",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você captasse um pulso no MeerKAT?",
+        "visual": "White MeerKAT radio dishes in a sunlit South African plain, tall pale sky and a distant low ridge",
+        "busca": "MeerKAT radio telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "MeerKAT",
+        "acao": "The nearest radio dish pivots steadily toward the sky",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Ele saiu quando o universo tinha só três bilhões de anos",
+        "visual": "Close-up detail of the white radio dish feed structure against a pale patch of daylight sky with no clouds",
+        "busca": "MeerKAT radio telescope",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "três",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Durou milissegundos, menos que um piscar de olhos",
+        "visual": "A radio receiver with a single tiny indicator reflecting in glass, framed at desk level with sunlight entering from one side",
+        "busca": "cosmic radio burst",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "milissegundos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Como você acha um endereço com tão pouco tempo de sinal?",
+        "visual": "A broad array of white dishes on a low dry plain, their positions visible from a high aerial angle",
+        "busca": "MeerKAT radio telescope",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "endereço",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "As antenas sul africanas apontaram a região exata pra buscar",
+        "visual": "Close-up detail of the nearest white dish feed on the dry plain, distant antennas faint behind its metal struts",
+        "busca": "MeerKAT radio telescope",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "região",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Depois o Webb encontrou uma galáxia quase imperceptível naquela direção",
+        "visual": "The James Webb telescope beyond Earth against a faint blue dwarf galaxy and a sparse field of deeper galaxies",
+        "busca": "blue dwarf galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "imperceptível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, mas o que esse endereço revela sobre quem fez o disparo?",
+        "visual": "A tiny faint blue dwarf galaxy embedded in a spacious field, a few large foreground stars outside the center",
+        "busca": "blue dwarf galaxy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "disparo",
+        "acao": "A thin luminous filament drifts across the dwarf galaxy",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Primeiro confirmaram a distância pelas linhas da luz da galáxia",
+        "visual": "A dark brass optical instrument dispersing a narrow beam of light across a clean glass surface, close oblique view",
+        "busca": "cosmic radio burst",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O desvio medido no espectro foi de dois vírgula quinze",
+        "visual": "Close-up detail of the same dispersing prism showing separate narrow blue and amber bands on the glass surface",
+        "busca": "cosmic radio burst",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "desvio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Um pulso tão forte devia vir de uma galáxia enorme",
+        "visual": "A huge luminous spiral galaxy seen at a low oblique angle, its bright blue knots scattered across a wide disk",
+        "busca": "cosmic radio burst",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "enorme",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A massa da anfitriã era mil vezes menor que a equipe esperava",
+        "visual": "A very small irregular blue dwarf galaxy centered among several much larger diffuse distant galaxies, vertical wide composition",
+        "busca": "blue dwarf galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mil",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Muitas estrelas podem ter nascido em trinta milhões de anos",
+        "visual": "Close-up detail of the small blue dwarf galaxy with dense bright young stellar knots against a smooth dim haze",
+        "busca": "blue dwarf galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "trinta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso derruba a ideia de duas estrelas de nêutrons colidindo ali?",
+        "visual": "Two separate compact stellar remnants within thin accretion haze, distant pale stars shining behind them in deep space",
+        "busca": "magnetar star remnant",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "colidindo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Pra esse caso, a equipe acha bem improvável uma fusão assim",
+        "visual": "Two extremely compact neutron stars modeled far apart against a softly lit cloud of stellar dust, oblique deep space view",
+        "busca": "cosmic radio burst",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "improvável",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma dupla dessas pode levar bilhões de anos pra se juntar",
+        "visual": "Close-up detail of one stellar remnant in the sliver of fine surrounding dust, with the second point far behind",
+        "busca": "magnetar star remnant",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E o que conseguiria disparar num lugar tão jovem desse jeito?",
+        "visual": "A single compact remnant embedded in a freshly expanding shell of thin supernova material, bright stars visible through it",
+        "busca": "magnetar star remnant",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "jovem",
+        "acao": "The thin shell expands evenly around the compact remnant",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Um magnetar jovem é candidato, mas o gatilho ainda é hipótese",
+        "visual": "Close-up detail of the compact remnant inside the expanding shell, an intense white glow leaking through its fine layers",
+        "busca": "magnetar star remnant",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "gatilho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "E o caminho até aqui pode ter mudado o que chegou?",
+        "visual": "An immense intergalactic expanse with sparse blue filaments and scattered warm pinpoints, viewed along a deep vertical corridor",
+        "busca": "cosmic radio burst",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "caminho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A radiação atravessou matéria pelo caminho e trouxe marcas dela",
+        "visual": "A symbolic thin light wave crossing a translucent filament among widely spaced distant galaxies, wide vertical perspective",
+        "busca": "cosmic radio burst",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "atravessou",
+        "acao": "The thin light wave travels through the translucent filament",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Duas marcas apontaram pra aglomerados, incluindo o de Virgem",
+        "visual": "Close-up detail of one dense concentration of galaxies nestled in the same translucent filament, seen from above",
+        "busca": "cosmic radio burst",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Virgem",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então além de achar a origem, usaram o pulso como lanterna?",
+        "visual": "A pale flashlight beam crossing dust motes in an otherwise empty observatory hallway, tight rear angle, symbolic physical scene",
+        "busca": "cosmic radio burst",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lanterna",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso ajuda a revelar matéria que mal aparece nos telescópios",
+        "visual": "A tenuous cloud woven around distant galaxies, with one illuminated path crossing through the center and fading beyond sight",
+        "busca": "cosmic radio burst",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "revelar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O ponto de partida favorece uma suspeita, mas não identifica a fonte",
+        "visual": "Close-up detail of the illuminated path fading into a distant blue stellar knot while the rest stays dark",
+        "busca": "cosmic radio burst",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "suspeita",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Então outro pulso pode revelar uma peça diferente?",
+        "visual": "A radio dish parked beneath a bright dawn horizon, standing alone against distant South African hills and sunlit dry grasses",
+        "busca": "MeerKAT radio telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "peça",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que o vazio entre galáxias é vazio mesmo",
+        "visual": "A sunlit row of white radio telescopes on a high plateau, blue sky dominating the upper half of the frame",
+        "busca": "cosmic radio burst",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Manda",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você investigaria quem disparou ou o que o pulso atravessou?",
+        "visual": "A distant blue dwarf galaxy on one end of a sparse intergalactic filament, viewed from afar, no graphical marks",
+        "busca": "blue dwarf galaxy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "investigaria",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "agora volta comigo pra essa pergunta",
+        "visual": "Close-up detail of the faint blue dwarf galaxy at the end of the filament against tiny warm stars",
+        "busca": "blue dwarf galaxy",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
