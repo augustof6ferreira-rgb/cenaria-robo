@@ -1,0 +1,366 @@
+{
+  "tema": "Estrelas escuras supermassivas: hipótese testada com espectros do Webb e o impasse do objeto JADES-GS-z14-0",
+  "estrutura": "teoria",
+  "fonte": "https://arxiv.org/abs/2505.06101",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O brilho que talvez venha da matéria escura",
+    "descricao": "Um espectro do Webb levantou a possibilidade de uma estrela movida por matéria escura. Por que o oxigênio deixa a hipótese mais difícil?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "materiaescura"
+    ],
+    "comentario": "Estrela exótica ou galáxia jovem: onde você apostaria?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "Webb viu uma estrela movida por matéria escura?",
+        "final": "e a pergunta que sobra é"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Webb viu um brilho que talvez dispense fusão",
+        "final": "e esse mistério volta quando lembramos que"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Em dois mil e vinte e cinco, pesquisadores testaram estrelas escuras com Webb",
+        "final": "e foi nessa pista que voltamos a pensar"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Dark primordial gas, compact amber source and gold space telescope",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Webb viu uma estrela movida por matéria escura?",
+        "palavraChave": "escura",
+        "visual": "A tiny amber source inside a vast cloud of primordial gas, glimpsed through a dark gap, vertical space framing",
+        "busca": "primordial dark star",
+        "acao": "Thin outer gas filaments flow inward around the luminous source",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e cinco, pesquisadores testaram essa hipótese",
+        "palavraChave": "hipótese",
+        "visual": "close-up detail of the amber source surrounded by two soft overlapping layers of faint primordial haze in the distance",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Usaram o espectro de um ponto chamado JADES GS z quatorze zero",
+        "palavraChave": "espectro",
+        "visual": "Golden segmented telescope facing a dense field of nearly invisible distant galaxies beyond its silver sunshield, seen from behind",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Pera, estrela escura não devia ser invisível pra gente?",
+        "palavraChave": "invisível",
+        "visual": "A faint warm point illuminating the edge of a black interstellar cloud, barely separated from a dark empty background",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "O nome fala do combustível proposto, não da luz que sai",
+        "palavraChave": "combustível",
+        "visual": "close-up detail of the warm point at the edge of the black cloud, faint light scattering through the surrounding hydrogen",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então qual pista poderia separar uma estrela dessas de uma galáxia?",
+        "palavraChave": "separar",
+        "visual": "A simple dark optical bench with two faint points seen through a narrow glass aperture, viewed at a shallow angle",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A pista estaria no que a luz perde em certas frequências",
+        "palavraChave": "frequências",
+        "visual": "A spectrograph slit splitting pale light across glass inside a nearly dark chamber, macro side view",
+        "busca": "astronomical optics",
+        "acao": "A narrow beam sweeps steadily across the glass",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Mas presta atenção no oxigênio, porque ele complica essa aposta",
+        "palavraChave": "oxigênio",
+        "visual": "close-up detail of the glass spectrograph with separate faint color bands on the otherwise black detector surface",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Antes disso, de onde sairia energia sem aquela fusão de sempre?",
+        "palavraChave": "energia",
+        "visual": "A broad amber stellar surface wrapped in faint gas against deep black space, viewed just above a turbulent limb",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Nesse modelo, partículas hipotéticas de matéria escura se aniquilariam no interior",
+        "palavraChave": "aniquilariam",
+        "visual": "A speculative glowing stellar interior nestled inside a shadowy halo, with dense gas layers visible along the silhouette",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A energia liberada esquentaria uma nuvem de hidrogênio e hélio",
+        "palavraChave": "hidrogênio",
+        "visual": "close-up detail of the inner edge of a thick primordial gas layer around the speculative glowing stellar interior",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Isso presume uma propriedade que ainda precisamos medir dessas partículas, certo?",
+        "palavraChave": "propriedade",
+        "visual": "A dark underground laboratory with a sealed particle detector chamber and a faint row of overhead lights, centered aisle",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Sim, e o modelo permite que o objeto cresça muito",
+        "palavraChave": "cresça",
+        "visual": "An expansive envelope of gas gathering around a bright round primordial source, distant small stars giving visual scale",
+        "busca": "primordial dark star",
+        "acao": "Faint gas threads drift inward across the broad stellar envelope",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas talvez o ponto seja só uma galáxia cheia de estrelas",
+        "palavraChave": "ponto",
+        "visual": "close-up detail of the distant primordial glow with a slight speckled texture along the edge of the luminous envelope",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Por isso procuraram um possível sinal de absorção do hélio ionizado",
+        "palavraChave": "absorção",
+        "visual": "An infrared spectrograph receiving one slim band of light, metal surfaces reflecting a dark broken arc of color",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A possível linha fica em mil seiscentos e quarenta angstroms",
+        "palavraChave": "angstroms",
+        "visual": "Macro optical view of a narrow dark gap between two bands of dispersed light, inside a sealed instrument",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "E é aí que o oxigênio põe a versão simples em dúvida?",
+        "palavraChave": "dúvida",
+        "visual": "close-up detail of the same dispersed spectrum, a bright band separated from its narrow dark absorption gap",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "O ALMA encontrou indícios de emissão de oxigênio naquele mesmo objeto",
+        "palavraChave": "ALMA",
+        "visual": "White ALMA dishes on Chile’s high plateau under a nearly black sky, low side view of the closest dish",
+        "busca": "astronomical telescope",
+        "acao": "A white radio dish turns steadily across the night sky",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso pesa contra a ideia de uma estrela primordial isolada",
+        "palavraChave": "isolada",
+        "visual": "close-up detail of the foreground ALMA dish rim and its metal frame, faint starlight reflecting along the edge",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "E se ela estivesse misturada com uma galáxia ao redor?",
+        "palavraChave": "misturada",
+        "visual": "A speculative amber stellar point inside a wider faint cluster of tiny light sources, framed vertically at great distance",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Seria possível no cenário dos autores, mas exigiria revisar o modelo",
+        "palavraChave": "revisar",
+        "visual": "A compact bright source inside a textured diffuse galactic envelope, deep black background and faint foreground dust, off axis view",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então o que falta pra separar hipótese de descoberta de verdade?",
+        "palavraChave": "descoberta",
+        "visual": "close-up detail of the bright compact source where its light blends with the diffuse surrounding glow in the same field",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Confirmar as duas linhas e testar outras explicações pra mesma luz",
+        "palavraChave": "linhas",
+        "visual": "Two aligned optical instruments receiving light from one remote amber source, metallic housings barely visible against a dark wall",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma pista no espectro abre um teste, não fecha o caso",
+        "palavraChave": "teste",
+        "visual": "A space telescope facing a single faint amber point among distant galaxies, deep shadows above its reflective gold mirror",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem acha que todo ponto brilhante é fácil de explicar",
+        "palavraChave": "Manda",
+        "visual": "close-up detail of a gold mirror segment reflecting the tiny amber point and a few dimmer flecks of light",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você apostaria numa estrela exótica ou numa galáxia jovem?",
+        "palavraChave": "exótica",
+        "visual": "A tiny ambiguous amber source in a high contrast field of ancient galaxies, framed from a distant unobstructed line of sight",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "e a pergunta que sobra é",
+        "palavraChave": "pergunta",
+        "visual": "close-up detail of the amber source through the same dark opening, faint gas visible only along one edge",
+        "busca": "primordial dark star",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "tema": "Topologia cósmica: a hipótese de trajetos fechados num universo sem borda e a busca por círculos coincidentes",
+  "estrutura": "teoria",
+  "fonte": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.171501",
+  "serie": null,
+  "roteiro": {
+    "titulo": "E se o universo desse a volta em si mesmo?",
+    "descricao": "Um universo pode ser finito sem ter uma parede no fim. Que marca a luz antiga deixaria se o espaço tivesse caminhos de volta?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "cosmologia"
+    ],
+    "comentario": "Você procuraria círculos repetidos ou padrões mais sutis?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você cruzasse Andrômeda e voltasse reto?",
+        "final": "então volta pra pergunta da viagem"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você passasse Andrômeda duas vezes, sempre reto?",
+        "final": "e agora imagina de novo a viagem"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Em dois mil e vinte e quatro, mapearam jeitos de testar o retorno",
+        "final": "e assim começou essa busca pelo retorno"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Bright pale observatories, silver spacecraft and low contrast optical models",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você cruzasse Andrômeda e voltasse reto?",
+        "palavraChave": "Andrômeda",
+        "visual": "A small silver research spacecraft facing the tilted spiral disk of Andromeda, warm starlight on its hull, vertical view",
+        "busca": "spacecraft deep space",
+        "acao": "The spacecraft flies steadily toward the distant spiral galaxy",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e quatro, a COMPACT estudou essa possibilidade",
+        "palavraChave": "COMPACT",
+        "visual": "close-up detail of the spacecraft cockpit window reflecting the faint tilted spiral disk against a softly lit cabin",
+        "busca": "spacecraft deep space",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A ideia é que certas trajetórias possam fechar no próprio espaço",
+        "palavraChave": "trajetórias",
+        "visual": "A tiny silver spacecraft above a broad field of distant warm galaxies, viewed along a straight unobstructed flight path",
+        "busca": "spacecraft deep space",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas se tem volta, em algum momento eu bato numa parede?",
+        "palavraChave": "parede",
+        "visual": "A long pale hallway opening into a bright wide courtyard with no door across the passage, eye level metaphor",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Ter volume finito e ter uma borda são coisas bem diferentes",
+        "palavraChave": "finito",
+        "visual": "close-up detail of the curved courtyard floor meeting open air beyond the long pale hallway, softly lit from outside",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Me dá uma pista que daria pra procurar daqui, sem viajar",
+        "palavraChave": "pista",
+        "visual": "A small white rooftop observatory under a blue dawn sky, an empty garden and quiet streets below, side view",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Dá pra usar o brilho antigo que chega de todo lado",
+        "palavraChave": "brilho",
+        "visual": "A metallic astronomical satellite beyond the pale Earth rim, pointing away from the sunlit hemisphere into deep space",
+        "busca": "spacecraft deep space",
+        "acao": "The satellite drifts gently past Earth's bright limb",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "É a radiação cósmica de fundo, mapeada pelo satélite Planck",
+        "palavraChave": "Planck",
+        "visual": "close-up detail of the metallic satellite detector housing and layered shielding, with the bright Earth rim reflected in it",
+        "busca": "spacecraft deep space",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Como essa radiação entrega uma volta tão grande assim?",
+        "palavraChave": "entrega",
+        "visual": "A clear glass globe on a sunny table, two oblique light beams illuminating patches on opposite sides, close perspective",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Se a luz tiver dois caminhos, pode trazer a mesma região duas vezes",
+        "palavraChave": "caminhos",
+        "visual": "Two luminous arcs crossing around an imagined repeated patch of early universe light, broad overhead space composition",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Na busca clássica, isso apareceria como pares de círculos com manchas parecidas",
+        "palavraChave": "círculos",
+        "visual": "close-up detail of two faint circular arcs bordering pale amber and blue patches of the same ancient light pattern",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Por que procurar círculos e não duas fotos inteiras iguais?",
+        "palavraChave": "inteiras",
+        "visual": "Two overlapping translucent spheres resting above a sunlit wooden desk, intersection highlighted by reflected white light",
+        "busca": "cosmic topology",
+        "acao": "A thin ring of reflected light moves around the glass intersection",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A linha comum onde duas superfícies esféricas se cruzam é circular",
+        "palavraChave": "cruzam",
+        "visual": "close-up detail of the curved contact line between the two glass spheres, with pale window reflections along their rims",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então se ninguém achou o par, a volta já foi descartada?",
+        "palavraChave": "descartada",
+        "visual": "A pale open sky above widely separated observatory domes, the distant landscape stretching beneath them, vertical framing",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A ausência exclui várias formas pequenas e simples, mas não todas",
+        "palavraChave": "exclui",
+        "visual": "A clear glass frame containing several offset transparent loops, brightly lit analytical tabletop metaphor seen from an oblique angle",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Algumas formas permitiriam voltas curtas longe daqui, sem passar pela Terra",
+        "palavraChave": "curtas",
+        "visual": "close-up detail of a small transparent loop offset toward one corner of the same glass frame, soft sunlight behind it",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então o endereço de quem olha também muda o teste?",
+        "palavraChave": "endereço",
+        "visual": "A single traveler seated inside a spacecraft beside a round window, pale light from distant space crossing the floor",
+        "busca": "spacecraft deep space",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "É por isso que o estudo testou outras combinações de sinais",
+        "palavraChave": "combinações",
+        "visual": "A clean white optics room with multiple faint colored reflections distributed across an unmarked curved surface",
+        "busca": "astronomical optics",
+        "acao": "A faint reflection slides slowly along the curved surface",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Certos padrões podem aparecer ligados mesmo sem formar um círculo completo",
+        "palavraChave": "ligados",
+        "visual": "close-up detail of several separate color patches on the curved optical surface, their reflected light overlapping at the edge",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Quer dizer que o céu pode esconder uma rima, sem mostrar cópia?",
+        "palavraChave": "rima",
+        "visual": "A wide field of faint blue and amber cosmic patches separated by dark space, seen through a pale spherical window",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Pode, mas ainda é preciso distinguir qualquer coincidência de um padrão real",
+        "palavraChave": "coincidência",
+        "visual": "A bright laboratory table with two patterned glass plates nearly aligned and sunlight making their differences easy to see",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "O resultado guarda possibilidades abertas, não uma forma confirmada do universo",
+        "palavraChave": "confirmada",
+        "visual": "close-up detail of the two patterned glass plates drifting apart visually where their translucent markings stop overlapping on the surface",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então a viagem continua sendo uma hipótese, não destino marcado",
+        "palavraChave": "destino",
+        "visual": "A silver spacecraft above a pale sunrise horizon, distant spiral galaxy just beyond its softly lit hull",
+        "busca": "spacecraft deep space",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem imagina uma parede no fim de tudo",
+        "palavraChave": "Manda",
+        "visual": "A bright empty corridor ending in an open doorway onto a large sunlit garden, centered vertical perspective metaphor",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você procuraria círculos iguais ou semelhanças mais discretas?",
+        "palavraChave": "discretas",
+        "visual": "A round observatory window looking over two faint groups of stars in a wide pale dawn sky",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "então volta pra pergunta da viagem",
+        "palavraChave": "viagem",
+        "visual": "close-up detail of the window edge framing the distant Andromeda spiral above a bright horizon with no visible boundary",
+        "busca": "cosmic topology",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": []
+      }
+    ]
+  }
+}

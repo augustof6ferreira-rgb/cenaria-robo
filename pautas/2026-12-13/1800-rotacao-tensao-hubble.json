@@ -1,0 +1,354 @@
+{
+  "tema": "Hipótese de rotação cósmica lenta para aliviar a tensão de Hubble no modelo Szigeti et al. (2025)",
+  "estrutura": "teoria",
+  "fonte": "https://academic.oup.com/mnras/article/538/4/3038/8090496",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O universo pode girar devagar demais pra gente notar?",
+    "descricao": "Duas maneiras de calcular a expansão do universo não dão a mesma resposta. Uma rotação quase imperceptível ajudaria a explicar a diferença?",
+    "hashtags": [
+      "universo",
+      "astronomia",
+      "espaco",
+      "cenaria",
+      "hubble"
+    ],
+    "comentario": "Você investigaria a rotação ou as réguas cósmicas primeiro?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "Hubble: e se o universo inteiro girasse devagar?",
+        "final": "e a pergunta que fica é"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Hubble: duas medidas, um universo que talvez gire",
+        "final": "e é por isso que essa ideia volta"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Em dois mil e vinte e cinco, testaram rotação na tensão de Hubble",
+        "final": "e o impasse que abriu essa pista foi"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Blue twilight mountain observatory by a lake and polished metallic instruments",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "Hubble: e se o universo inteiro girasse devagar?",
+        "palavraChave": "girasse",
+        "visual": "A mountain observatory beside a still lake at blue twilight, rich star fields reflected in the dark water, vertical view",
+        "busca": "astronomical telescope",
+        "acao": "The main telescope turns slowly inside the open dome",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Em dois mil e vinte e cinco, um artigo ensaiou essa rotação",
+        "palavraChave": "rotação",
+        "visual": "close-up detail of the observatory telescope mount silhouetted in the dome opening above the blue twilight lake",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "A ideia tenta explicar por que duas medidas de expansão discordam",
+        "palavraChave": "discordam",
+        "visual": "Two detached observatory telescopes on opposite sides of a dark rocky ridge under the same twilight star field",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Tá, mas que medidas são essas pra dar respostas diferentes?",
+        "palavraChave": "medidas",
+        "visual": "A bronze astronomical instrument beside a glass lens on a metal desk with starlight through an open window",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Uma estima a expansão atual com distâncias de galáxias relativamente próximas",
+        "palavraChave": "distâncias",
+        "visual": "close-up detail of the glass lens on a bronze astronomical instrument reflecting a field with a nearby spiral galaxy",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Supernovas do tipo um A ajudam a calibrar essas distâncias",
+        "palavraChave": "Supernovas",
+        "visual": "A tiny supernova point glowing inside a nearby spiral galaxy with fine dust across its arms, distant vertical view",
+        "busca": "cosmic expansion",
+        "acao": "Wisps of dust drift steadily across the galaxy foreground",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "E de onde vem o outro número, se não é dali?",
+        "palavraChave": "dali",
+        "visual": "A metallic space observatory above a blue Earth limb, warm twilight gleaming against a distant mottled sky behind it",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Do brilho antigo do universo, a radiação cósmica de fundo",
+        "palavraChave": "antigo",
+        "visual": "close-up detail of the space observatory body reflecting faint mottled light above the bright blue Earth limb",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Com o modelo padrão, aquele brilho ajuda a inferir a expansão atual",
+        "palavraChave": "inferir",
+        "visual": "A mottled early universe light field with warm and cool patches, seen beyond the edge of a large satellite shield",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Se as réguas discordam, eu desconfiaria primeiro das medições",
+        "palavraChave": "desconfiaria",
+        "visual": "An old metal measuring instrument beside a precise glass interferometer inside a rocky observatory under cool twilight light",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "É uma possibilidade, mas o estudo quis testar uma saída diferente",
+        "palavraChave": "saída",
+        "visual": "close-up detail of the interferometer glass reflecting a small starlike light and part of the same calibrated metal support",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "E por que girar mexeria no resultado se tudo já se afasta?",
+        "palavraChave": "afasta",
+        "visual": "A wide model of galaxies separated by deep space with a faint sweeping arc, viewed from above as a concept",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Na conta dos autores, a rotação altera como a expansão evolui",
+        "palavraChave": "altera",
+        "visual": "A physical tabletop model of loosely spaced luminous points projected across a transparent rotating disk, no lettering, oblique view",
+        "busca": "cosmic expansion",
+        "acao": "The transparent disk makes a slow continuous partial turn",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas a gente também vê estrelas dando voltas durante a noite",
+        "palavraChave": "noite",
+        "visual": "close-up detail of the transparent model disk catching reflections of stars against a nearly black laboratory wall",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Esse movimento aparente acontece porque a Terra gira sob o céu",
+        "palavraChave": "Terra",
+        "visual": "A rocky ridge and still water beneath concentric star trails centered above the ground, long exposure vertical view",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Aqui a proposta é sobre a matéria do próprio cosmos",
+        "palavraChave": "cosmos",
+        "visual": "A wide field of many faint galaxies separated by blue black voids, with a diffuse stellar foreground at an oblique angle",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas se o modelo deu certo, alguém mediu esse giro diretamente?",
+        "palavraChave": "diretamente",
+        "visual": "close-up detail of two faint galaxies against the same blue black void, a few sharp foreground stars framing the gap",
+        "busca": "cosmic expansion",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Não, o parâmetro entrou na conta, não saiu de uma observação direta",
+        "palavraChave": "parâmetro",
+        "visual": "A quiet dark observatory desk with an optical projection of a thin arc across unmarked black glass, low side angle",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Ele é pequeno o bastante pra ser difícil distinguir nos dados",
+        "palavraChave": "distinguir",
+        "visual": "A dim array of nearly still reflected pinpoints on a metallic optical surface, with one faint curved highlight off center",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Então a parte mais difícil é achar uma pista que só ele deixe",
+        "palavraChave": "pista",
+        "visual": "close-up detail of one faint curved highlight among nearly unchanged reflected pinpoints on the same metal optical surface",
+        "busca": "astronomical optics",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, o modelo teria que sobreviver a testes além das duas réguas",
+        "palavraChave": "testes",
+        "visual": "A silver telescope enclosure opening above a high blue mountain ridge, with pale predawn light glinting on the metal",
+        "busca": "astronomical telescope",
+        "acao": "The telescope enclosure rotates slowly against the fixed mountain ridge",
+        "continua": false,
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Porque encaixar dois números ainda não diz o que causou a diferença",
+        "palavraChave": "causou",
+        "visual": "close-up detail of the opening in the telescope enclosure, two glints on the steel and distant sky visible between them",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Por enquanto, o giro é uma hipótese matemática, não uma descoberta",
+        "palavraChave": "matemática",
+        "visual": "A dark highland lake reflecting a wide field of stars, without any visible motion in the water, distant rocky banks",
+        "busca": "observatory lake twilight",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "B",
+        "narracao": "Manda pra quem sempre achou que só as galáxias giravam",
+        "palavraChave": "Manda",
+        "visual": "A distant silver observatory under a tilted spiral galaxy high above a still lake, blue twilight along the horizon",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você testaria a rotação primeiro ou revisaria as réguas?",
+        "palavraChave": "revisaria",
+        "visual": "Two different telescope structures beside a dark blue lake with reflected stars, high oblique view from a nearby ridge",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": false,
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": []
+      },
+      {
+        "fala": "A",
+        "narracao": "e a pergunta que fica é",
+        "palavraChave": "pergunta",
+        "visual": "close-up detail of the lake reflecting one telescope dome and a small dense patch of the fixed star field",
+        "busca": "astronomical telescope",
+        "acao": "",
+        "continua": true,
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": []
+      }
+    ]
+  }
+}
