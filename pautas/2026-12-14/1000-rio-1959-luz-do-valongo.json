@@ -1,0 +1,366 @@
+{
+  "tema": "A luz relatada no Rio em 14 de julho de 1959 e a busca pelos documentos do Observatório do Valongo",
+  "estrutura": "caso",
+  "fonte": "https://www.gov.br/casacivil/pt-br/assuntos/colegiados/comissao-mista-de-reavaliacao-de-informacoes-cmri/decisoes-de-recurso-de-4a-instancia/deliberacoes-anteriores/2015/decisao-0208-2015-nup-23480-008038-2015-65.pdf#page=1",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A luz de 1959 e o arquivo que o Valongo não encontrou",
+    "descricao": "Uma luz entrou nos jornais do Rio em 1959, e décadas depois alguém pediu os registros do observatório. O que restou daquela noite?",
+    "comentario": "Você procuraria primeiro na torre ou no observatório?",
+    "hashtags": [
+      "ovnis",
+      "riodejaneiro",
+      "misterio",
+      "arquivonacional",
+      "astronomia"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Rio de Janeiro, 1959: astrônomos relataram uma luz.",
+        "final": "E a pergunta volta àquela noite…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Rio de Janeiro, 1959: o que os astrônomos viram?",
+        "final": "E o ponto de partida ainda é este…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Rio de Janeiro, 1959: uma luz, laudo não localizado.",
+        "final": "E tudo volta ao mesmo céu…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Rio de Janeiro at night in 1959, historic hilltop observatory and bay airfield, with later archival interiors",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Rio de Janeiro, 1959: astrônomos relataram uma luz.",
+        "visual": "a hilltop observatory dome turning above a dark Rio harbor, pale point high over the bay, low angle",
+        "busca": "hilltop observatory dome",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "luz",
+        "acao": "the observatory dome slowly rotates",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Foi na noite de catorze de julho, segundo o pedido oficial.",
+        "visual": "close-up detail of the hilltop observatory dome slit against the same harbor sky, pale point above its metal lip",
+        "busca": "hilltop observatory dome",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "catorze",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O pedido cita o Valongo e o Aeroporto Santos Dumont.",
+        "visual": "two distant vantage points across Rio harbor, hillside observatory and low waterfront airport, viewed from a dark ridge",
+        "busca": "distant vantage points",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Valongo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Dois lugares olhando pra cima, mas da mesma direção?",
+        "visual": "overhead view of Rio harbor shoreline with low runway lamps below and a solitary hilltop observatory inland",
+        "busca": "overhead rio harbor",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "direção",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Esse ângulo importa, e é justamente o que falta comparar.",
+        "visual": "close-up detail of the same curving shoreline and its runway lights seen from high above dark water",
+        "busca": "curving shoreline runway",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ângulo",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero entender por que a busca acabou dentro de caixas.",
+        "visual": "cardboard archive boxes on a metal trolley emerging from a dim records aisle, eye level",
+        "busca": "cardboard archive boxes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "caixas",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O pedido cita o Correio da Manhã do dia quinze.",
+        "visual": "a folded newspaper with blurred unreadable print sliding along a small printing press tray under a dim lamp",
+        "busca": "folded newspaper blurred",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quinze",
+        "acao": "the printing press feeds a folded newspaper forward",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O jornal noticiou o avistamento logo no dia seguinte.",
+        "visual": "close-up detail of the same folded newspaper edge and fresh ink texture on the printing press tray",
+        "busca": "folded newspaper edge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "avistamento",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas notícia de época não é medição do céu, né?",
+        "visual": "an old optical telescope eyepiece facing an open dome slit, a notebook closed beside it",
+        "busca": "old optical telescope",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "medição",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Por isso um cidadão pediu relatórios, laudos e croquis ao observatório.",
+        "visual": "three unlabeled paper folders spread across the observatory library desk, a desk light pooling over their edges",
+        "busca": "three unlabeled paper",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "laudos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O processo de dois mil e quinze guarda a resposta.",
+        "visual": "close-up detail of the same overlapping folder edges and brass desk lamp reflected on worn wood",
+        "busca": "overlapping folder edges",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "processo",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Se tinha astrônomo de plantão, alguém deve ter anotado tudo.",
+        "visual": "empty observatory workbench beside a dark telescope tube, pulled back chair and open dome window behind",
+        "busca": "empty observatory workbench",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "plantão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Um dos nomes citados no pedido foi Luiz Eduardo Machado.",
+        "visual": "side view of an empty telescope station with worn metal controls beside a black window overlooking the bay",
+        "busca": "side empty telescope",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Machado",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mesmo assim, o Valongo disse desconhecer registros daquele episódio.",
+        "visual": "close-up detail of the same metal controls under a narrow strip of cold window light",
+        "busca": "metal controls under",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "registros",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então aquela torre de controle ainda podia guardar uma pista.",
+        "visual": "historic airport control tower at the edge of Guanabara Bay, runway reflections beyond its dark windows",
+        "busca": "historic airport control",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "torre",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O requerente afirmou que o chefe da torre anotou a ocorrência.",
+        "visual": "a pencil rolling across an open airfield logbook with illegible marks under weak lamplight, tabletop view",
+        "busca": "pencil rolling open",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "chefe",
+        "acao": "a pencil rolls slowly across the open logbook",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A anotação seria ótima, mas apareceu junto com a resposta?",
+        "visual": "close-up detail of the same pencil beside the creased logbook gutter with marks completely out of focus",
+        "busca": "pencil creased logbook",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anotação",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Na decisão, essa informação aparece no pedido, não como documento anexado.",
+        "visual": "a stack of loose page corners under a lamp, an empty metal binder clip beside the stack",
+        "busca": "stack loose page",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "anexado",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E o que tinha naquelas caixas que a biblioteca mencionou?",
+        "visual": "a row of worn archive boxes in an unlit library aisle, narrow lamp glow near the far end",
+        "busca": "row worn archive",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "biblioteca",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Papéis soltos principalmente das décadas de sessenta e setenta.",
+        "visual": "close-up detail of the same archive box rim and uneven cream paper edges under the distant lamp",
+        "busca": "archive box rim",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Papéis",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A equipe explicou que não tinha arquivista para organizar aquele material.",
+        "visual": "tall shelving filled with stacked folders and dust, an unoccupied archivist chair in the foreground",
+        "busca": "tall shelving filled",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "arquivista",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Ou seja, procurar alguma coisa não garante que ela sobreviveu.",
+        "visual": "a thin folder sliding partway out of a deep shelf, low side angle with dark gaps between folders",
+        "busca": "thin folder sliding",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sobreviveu",
+        "acao": "a hand slowly pulls a thin folder forward",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a busca por um laudo não mede mais aquela aparição.",
+        "visual": "close-up detail of the same folder spine and empty gap behind it, hard sidelight revealing specks of dust",
+        "busca": "folder spine empty",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aparição",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Sem posição e duração comparáveis, aquela noite continua aberta.",
+        "visual": "dark panoramic view of Rio harbor from a hill, distant airport lights under a broad empty sky",
+        "busca": "dark panoramic rio",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "duração",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Manda pra quem gosta de um mistério que cabe num arquivo.",
+        "visual": "an archive drawer sliding shut in the lamplit library, tall black shelves fading into darkness",
+        "busca": "archive drawer sliding",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "mistério",
+        "acao": "an archive drawer slowly slides shut",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você buscaria primeiro na torre ou nas caixas?",
+        "visual": "close-up detail of the same metal archive drawer handle and reflected lamplight along its horizontal edge",
+        "busca": "metal archive drawer",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "buscaria",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a pergunta volta àquela noite…",
+        "visual": "distant airport control tower and observatory dome on opposite sides of the same dark bay, high angle",
+        "busca": "distant airport control",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}

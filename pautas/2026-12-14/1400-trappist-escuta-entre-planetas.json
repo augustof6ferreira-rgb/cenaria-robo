@@ -1,0 +1,366 @@
+{
+  "tema": "Busca real do SETI por vazamentos de rádio durante alinhamentos de planetas de TRAPPIST-1",
+  "estrutura": "misterio",
+  "fonte": "https://www.seti.org/news/scientists-use-allen-telescope-array-to-search-for-radio-signals-in-the-trappist-1-star-system",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O SETI tentou escutar uma conversa entre dois planetas",
+    "descricao": "O SETI apontou antenas para TRAPPIST-1 durante alinhamentos entre seus mundos, à procura de transmissões. O que vinte e oito horas de escuta conseguiram separar?",
+    "comentario": "Você procuraria um farol ou uma conversa vazando?",
+    "hashtags": [
+      "seti",
+      "trappist1",
+      "alienigenas",
+      "astronomia",
+      "misterio"
+    ],
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você, no SETI, escutasse dois planetas?",
+        "final": "E a próxima escuta começa com uma pergunta…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você, no SETI, captasse uma conversa distante?",
+        "final": "E antes de desligar o rádio, imagina…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "E se você, no SETI, mirasse um alinhamento planetário?",
+        "final": "E no próximo alinhamento, sobra esta pergunta…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Allen Telescope Array in northern California and illustrative views of the TRAPPIST-1 system",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você, no SETI, escutasse dois planetas?",
+        "visual": "one white Allen Telescope Array dish pivoting above pale California grass, an observer beside the base, eye level",
+        "busca": "white allen telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "SETI",
+        "acao": "the white telescope dish slowly pivots upward",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dois mil e vinte e quatro, publicaram vinte e oito horas de escuta.",
+        "visual": "close-up detail of the same white radio dish support and receiver against clear daylight from the grassy ground",
+        "busca": "white radio dish",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuta",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Miraram a TRAPPIST-1, uma estrela fria a quarenta e um anos-luz.",
+        "visual": "small reddish star at center with two rocky planets in the foreground, viewed from above their orbital plane",
+        "busca": "small reddish star",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fria",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Pera, eles esperavam uma mensagem endereçada pra gente?",
+        "visual": "a radio receiver on an observatory desk facing broad windows and distant antennas, side angle",
+        "busca": "radio receiver on",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "mensagem",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Dessa vez, miraram uma transmissão que poderia passar de raspão.",
+        "visual": "close-up detail of the same receiver's unlettered dial and braided cable under window light",
+        "busca": "receiver s unlettered",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "transmissão",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então me explica como dois mundos poderiam deixar a gente ouvir.",
+        "visual": "two rocky planets aligned in front of a faint red star, from an imagined off-axis telescope viewpoint",
+        "busca": "rocky planets aligned",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "mundos",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O sistema tem sete planetas rochosos, orbitando bem perto entre si.",
+        "visual": "several small rocky planets at differing apparent sizes around a cool red star, wide view from above",
+        "busca": "several small rocky",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sete",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em certos momentos, dois deles ficam alinhados pra quem observa daqui.",
+        "visual": "one rocky planet gliding across the face of another, edges backlit by a distant red star",
+        "busca": "rocky planet gliding",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "alinhados",
+        "acao": "the smaller rocky planet drifts across the distant planet",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tipo um eclipse, só que com outro mundo no fundo?",
+        "visual": "close-up detail of the same crossing rocky planetary rims, one edge in shadow and the other softly illuminated",
+        "busca": "crossing rocky planetary",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "eclipse",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, e uma emissão apontada nessa direção poderia seguir viagem até nós.",
+        "visual": "a rocky planetary horizon in the foreground and a second small planet straight ahead, low viewpoint over terrain",
+        "busca": "rocky planetary horizon",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "emissão",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A equipe observou previsões desses cruzamentos com as antenas Allen, na Califórnia.",
+        "visual": "a wide row of white Allen Telescope Array dishes pointing above dry California grass, eye level",
+        "busca": "wide row white",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Califórnia",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas um aparelho nosso também pode encher o rádio de chiado.",
+        "visual": "close-up detail of the same white antenna support, bundled cables and sunlit bolts against pale grass",
+        "busca": "white antenna support",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "chiado",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pode, e milhões de detecções brutas passaram pelo primeiro filtro.",
+        "visual": "an observatory control room desk with several out-of-focus data displays, hands resting beside a plain speaker",
+        "busca": "observatory control room",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Restaram cerca de onze mil candidatos para uma análise mais cuidadosa.",
+        "visual": "a scientist in profile at a console before unlabeled narrow traces, sunlight across the floor, eye level",
+        "busca": "scientist profile console",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "candidatos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E quantos apareceram bem na hora em que os planetas se cruzaram?",
+        "visual": "close-up detail of the same console surface and the scientist's resting hand, screen traces softly out of focus",
+        "busca": "console surface scientist",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quantos",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Dois mil duzentos e sessenta e quatro nas janelas previstas.",
+        "visual": "two silhouetted rocky planets partially overlapping above a dark cratered foreground, tight telescopic composition",
+        "busca": "silhouetted rocky planets",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "previstas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Coincidir assim já não é motivo pra desconfiar de alguém?",
+        "visual": "a pair of radio dishes aligned diagonally, cable visible between support structures under clear afternoon sky",
+        "busca": "pair radio dishes",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Coincidir",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "É motivo pra investigar, mas nenhuma detecção indicou origem extraterrestre.",
+        "visual": "close-up detail of the same two antenna support frames, distant dish softly blurred behind the near receiver",
+        "busca": "antenna support frames",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "extraterrestre",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O método também foi testado com orbitadores humanos lá em Marte.",
+        "visual": "a compact robotic orbiter moving above reddish Martian terrain, broad solar panels visible, high oblique angle",
+        "busca": "compact robotic orbiter",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "the robotic orbiter glides above the Martian terrain",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Aí vocês sabiam de onde vinha o que estavam procurando.",
+        "visual": "close-up detail of the same robotic orbiter's dish and solar panel hinge against softly blurred Martian terrain",
+        "busca": "robotic orbiter s",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "procurando",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Exato, e equipamento mais sensível pode captar transmissões mais fracas.",
+        "visual": "a radio antenna feed high above an empty grassy field, sunlight reflected from brushed metal, low angle",
+        "busca": "radio antenna feed",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sensível",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então aquele silêncio vale só pro intervalo e pras frequências observadas.",
+        "visual": "an empty outdoor bench in front of an array of white radio dishes, late afternoon field and pale sky",
+        "busca": "empty outdoor bench",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Vale, e o próximo cruzamento dá outro momento pra tentar.",
+        "visual": "close-up detail of the same quiet bench arm with the white dishes out of focus beyond it",
+        "busca": "quiet bench arm",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cruzamento",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "É estranho pensar que perder a hora pode mudar tudo.",
+        "visual": "a single radio dish silhouetted against a setting sun over gentle hills, distant array in the background",
+        "busca": "single radio dish",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "hora",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Manda pra quem acha que todo sinal precisa ser um recado.",
+        "visual": "a listening technician slowly turning a round tuning knob on an unmarked analog receiver by a sunlit window",
+        "busca": "listening technician slowly",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "recado",
+        "acao": "the technician steadily turns the round tuning knob",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você buscaria um farol ou uma conversa vazando?",
+        "visual": "close-up detail of the same tuning knob and fingertips, window reflections in the receiver's blank glass",
+        "busca": "tuning knob fingertips",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "farol",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E a próxima escuta começa com uma pergunta…",
+        "visual": "two white radio dishes scanning over a grassy California ridge, the darkening sky framed between both antennas",
+        "busca": "white radio dishes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pergunta",
+        "acao": "both radio dishes slowly pivot upward",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}

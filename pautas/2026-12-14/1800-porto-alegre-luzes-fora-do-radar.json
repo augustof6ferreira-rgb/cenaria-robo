@@ -1,0 +1,354 @@
+{
+  "tema": "Relatos de luzes no céu de Porto Alegre em novembro de 2022 e análise de órbitas pelo Exoss",
+  "estrutura": "caso",
+  "fonte": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/o-que-sao-os-fenomenos-aereos-nao-identificados-uaps-1",
+  "serie": null,
+  "roteiro": {
+    "titulo": "As luzes de Porto Alegre que ficaram fora do radar",
+    "descricao": "Em 2022, pilotos e moradores relataram pontos luminosos no Sul, e o Exoss comparou horários com dados de órbita. O que ainda ficou sem resposta?",
+    "comentario": "Qual pista você checaria primeiro: horário ou direção?",
+    "hashtags": [
+      "ovnis",
+      "portoalegre",
+      "astronomia",
+      "starlink",
+      "misterio"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Porto Alegre, 2022: pilotos relatam luzes fora do radar.",
+        "final": "E quando o painel fica quieto…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Porto Alegre, 2022: por que o radar ficou quieto?",
+        "final": "E tudo volta ao contraste daquela noite…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Porto Alegre, 2022: luzes no céu, silêncio no radar.",
+        "final": "E a estranheza começa assim…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Porto Alegre aircraft cabins and the Guaiba waterfront at dusk, with reconstructed views of the reported points",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Porto Alegre, 2022: pilotos relatam luzes fora do radar.",
+        "visual": "view past an airliner cockpit windshield over Porto Alegre at dusk, isolated pale point above a dark water horizon",
+        "busca": "airliner cockpit windshield",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "radar",
+        "acao": "a distant pale point drifts steadily along the horizon",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A equipe Exoss analisou as noites de nove e dez de novembro.",
+        "visual": "close-up detail of the same windshield corner and instrument glare, with the point visible above the water",
+        "busca": "windshield corner instrument",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "novembro",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O Observatório Nacional ouviu o astrônomo Marcelo de Cicco sobre aqueles casos.",
+        "visual": "a researcher at a desk next to a window overlooking a dark city, small telescope beside his silhouette",
+        "busca": "researcher desk next",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Marcelo",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E tinha gente vendo do chão também, fora dos aviões?",
+        "visual": "two waterfront pedestrians watching a point above the Guaiba from the stone embankment, rear three-quarter view",
+        "busca": "waterfront pedestrians watching",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "chão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Tinha, e as filmagens mostravam pontos com comportamentos diferentes.",
+        "visual": "close-up detail of the same pedestrians' hands holding a phone toward the point, screen details out of focus",
+        "busca": "pedestrians hands holding",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "filmagens",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero saber o que dá pra separar só cruzando os horários.",
+        "visual": "a researcher comparing an unlettered monitor with an analog clock above a desk, dusk at the window",
+        "busca": "researcher comparing unlettered",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horários",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O Exoss consultou dados do Norad sobre satélites Starlink em órbita.",
+        "visual": "a small flat satellite gliding above Earth's curved horizon with a rectangular panel reflecting sunlight, side view",
+        "busca": "small flat satellite",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Norad",
+        "acao": "the satellite glides steadily above the curved horizon",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Naquela consulta, a base trazia quase três mil e trezentos deles.",
+        "visual": "close-up detail of the same satellite panel edge catching sunlight with the dark limb of Earth in the distance",
+        "busca": "satellite panel edge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "consulta",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Em duas noites, quantos poderiam passar sobre a cidade?",
+        "visual": "a wide view over Porto Alegre rooftops and the Guaiba toward a large twilight sky, rooftop perspective",
+        "busca": "wide over porto",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cidade",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A análise preliminar contou cerca de dois mil seiscentos e noventa passagens.",
+        "visual": "a tabletop globe near a window with an unlit arc of metal arches above its southern hemisphere",
+        "busca": "tabletop globe near",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "passagens",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Pera, eram objetos diferentes ou o mesmo cruzando de novo?",
+        "visual": "close-up detail of the same globe's southern coastline and two overlapping metal arcs reflected in glass",
+        "busca": "globe s southern",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "diferentes",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O astrônomo avisou que o mesmo podia entrar na conta novamente.",
+        "visual": "a distant sunlit satellite moving diagonally against Earth's night limb, thin illuminated atmosphere below",
+        "busca": "distant sunlit satellite",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "conta",
+        "acao": "the satellite travels steadily across Earth's limb",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O período orbital citado era de cerca de noventa minutos.",
+        "visual": "close-up detail of the same satellite silhouette against the thin boundary between sunlight and darkness",
+        "busca": "satellite silhouette against",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "orbital",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E passar por cima também não quer dizer que deu pra ver.",
+        "visual": "an airliner wing above a dim western horizon, deep foreground clouds obscuring part of the sky",
+        "busca": "airliner wing dim",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "passar",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Com um filtro de visibilidade, o cálculo baixou para setecentos e catorze.",
+        "visual": "an astronomer looking through a tilted optical instrument by a wide window, sunset still visible along the lower edge",
+        "busca": "astronomer looking through",
+        "movimento": "afastar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "visibilidade",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então pelo menos alguns flashes podem ter sido reflexos em órbita?",
+        "visual": "close-up detail of the same instrument lens reflecting a thin ribbon of sunset and a tiny bright point",
+        "busca": "instrument lens reflecting",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "reflexos",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Essa foi uma hipótese da equipe, mas não explicava todos os casos.",
+        "visual": "two separated points at different elevations over the Guaiba, dark trees framing the waterfront, wide angle",
+        "busca": "separated points different",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "hipótese",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Nos vídeos de celular, alguns pontos pareciam ficar parados.",
+        "visual": "a seated passenger holds a phone toward an airliner window, one small light near the horizon",
+        "busca": "seated passenger holds",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "parados",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Do avião, o movimento relativo pode enganar quem tenta julgar distância.",
+        "visual": "close-up detail of the same phone edge and window reflection, distant horizon softly blurred beyond the glass",
+        "busca": "phone edge window",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E sem um retorno no radar, falta outra régua pra comparar.",
+        "visual": "a dark airport radar console with a dim circular sweep, no legible markings, straight-on view",
+        "busca": "dark airport radar",
+        "movimento": "panoramica",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "retorno",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Naquela análise, as luzes ficaram sem registro no equipamento.",
+        "visual": "close-up detail of the same dim radar screen glass, reflected cockpit-like glow but no readable symbols",
+        "busca": "dim radar screen",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "registro",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Dá pra fechar uma parte da história sem fechar a outra.",
+        "visual": "a narrow break in evening clouds above a shadowed river, isolated point visible beyond the water",
+        "busca": "narrow break evening",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "parte",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Pra separar cada caso, seria preciso cruzar hora, direção e posição.",
+        "visual": "an observer adjusts a tripod mounted camera at the waterfront, the horizon framed above dark ripples",
+        "busca": "observer adjusts tripod",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "posição",
+        "acao": "the observer slowly tilts the camera upward",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem já tentou adivinhar uma luz pela janela.",
+        "visual": "a passenger looking out a curved airplane window above a distant city, rear view with water glimmering below",
+        "busca": "passenger looking out",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "janela",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você checaria primeiro o horário ou a direção?",
+        "visual": "close-up detail of the same curved airplane window frame, distant coastline lights softly visible through the glass",
+        "busca": "curved airplane window",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horário",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "E quando o painel fica quieto…",
+        "visual": "quiet airliner cockpit looking out toward a single pale point above the dark Guaiba, centered view",
+        "busca": "quiet airliner cockpit",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quieto",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}
