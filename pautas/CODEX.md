@@ -13,7 +13,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - Entregue **até as 20h do dia anterior**: às 21h o Muse lê os roteiros para gerar o clipe da 1ª cena, e às 2h15 o Cenaria lê a pasta. O que chegar depois das 2h15 fica para o dia seguinte.
 - Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
 - **3 arquivos por dia, com 3 temas diferentes** dentro do tema do dia (ângulos distintos: ex. uma notícia, uma curiosidade e um mistério). Não repita assunto entre eles nem com os temas recentes.
-- Estilo por horário: **10h dreamcore escuro**, **14h anos 70 pastel, ensolarado e mágico**, **18h fantasia retrô** (filme de fantasia dos anos 70/80: cores vivas de película, azul-cobalto, verde-esmeralda, pôr do sol rosado, metal e água brilhando). Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha o tema e as cenas que funcionem nele: às 14h luz e cor; às 18h cenas noturnas ou de crepúsculo com céu forte, água, rochas, metal e luzes (naves, aviões, satélites, astronautas, observatórios, paisagens grandiosas). **Nada de cavaleiros, castelos ou monstros**: o assunto é o do roteiro, só filmado com cara de filme antigo de fantasia. **Os fatos continuam reais**: só a estética é de fantasia.
+- Estilo por horário: **10h realista cinematográfico** (foto real de documentário, cores naturais; o dreamcore saiu em 14/12/2026), **14h anos 70 pastel, ensolarado e mágico**, **18h fantasia retrô** (filme de fantasia dos anos 70/80: cores vivas de película, azul-cobalto, verde-esmeralda, pôr do sol rosado, metal e água brilhando). Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha o tema e as cenas que funcionem nele: às 14h luz e cor; às 18h cenas noturnas ou de crepúsculo com céu forte, água, rochas, metal e luzes (naves, aviões, satélites, astronautas, observatórios, paisagens grandiosas). **Nada de cavaleiros, castelos ou monstros**: o assunto é o do roteiro, só filmado com cara de filme antigo de fantasia. **Os fatos continuam reais**: só a estética é de fantasia.
 - Se um arquivo for recusado, o Cenaria usa a pauta normal naquele horário. Nada quebra.
 
 ## Antes de escrever
@@ -27,7 +27,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 ## Identidade do canal
 
 - O canal brasileiro que conta os segredos mais inquietantes do espaço, sempre com fatos reais.
-- Tom: misterioso, preciso e próximo, como um amigo que sabe demais e conta baixinho. Suspense investigativo com terror cósmico leve. Nada de tom de professor, sensacionalismo ou mentira.
+- Tom: misterioso, preciso e próximo, como um amigo que sabe demais e conta rápido, sem enrolar. Suspense investigativo com terror cósmico leve. Nada de tom de professor, sensacionalismo ou mentira.
 - Público: brasileiro de 18 a 40 anos, no celular, que decide em 3 segundos se fica.
 - O que mais prende: sons reais do espaço, sinais misteriosos, escala absurda, James Webb com descoberta concreta, o medo do vazio.
 
@@ -55,11 +55,22 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - Números curtos por extenso ("três", "dois mil"), como se fala.
 - **Final em loop:** a última cena termina com uma frase incompleta que emenda na 1ª frase do vídeo (ex.: "…e é por isso que"). A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
 
+## Explicar para qualquer pessoa (regra de 14/12/2026)
+
+O público é leigo, está no celular e é "instantâneo": se não entende uma frase, passa o vídeo.
+- **Todo conceito difícil ganha, logo na cena seguinte, UMA comparação do dia a dia**, numa frase curta.
+  Ex.: "Buraco negro." → "É tipo um ralo: o que passa da borda não volta, nem a luz."; "Estrela de nêutrons." → "Uma colher dela pesa mais que o Everest."; "Ano-luz." → "É a distância que a luz percorre num ano: nove trilhões de quilômetros."
+- **Ideia complexa é explicada por mais de um ângulo ao longo do vídeo** (primeiro a comparação, depois a consequência prática: "se a Terra caísse ali, viraria do tamanho de uma bolinha de gude"). É como série da Netflix que relembra o que importa.
+- **Mas nunca a mesma explicação duas vezes com outras palavras** (vira disco arranhado e o site apaga fala repetida). Cada retomada traz um ângulo novo.
+- Nenhum termo técnico sem tradução imediata. Prefira "ondas de rádio" a "emissão em banda L", "telescópio" a "instrumento".
+- A conversa ajuda: **A pergunta o que o leigo perguntaria** ("Tá, mas o que isso quer dizer na prática?") e **B responde com o exemplo**.
+- Fala rápida: frases curtas, sem pausas dramáticas, sem reticências no meio da frase.
+
 ## Regras das imagens (é aqui que se evita imagem sem nexo)
 
 - `visual`: prompt **EM INGLÊS**, de 12 a 35 palavras, com uma composição **concreta e fotografável** da cena, em enquadramento vertical.
   Diga o que aparece, onde e de que ângulo. Ex.: `"a lone radio telescope dish in a desert at night, tiny figure below, vast starfield above, low angle"`.
-- **Cada `visual` precisa ilustrar a frase da mesma cena.** Se a frase for abstrata ("ninguém sabe a resposta"), use uma metáfora visual dreamcore: corredor vazio infinito, porta entreaberta com luz, astronauta parado no escuro, antenas no deserto à noite, relógio antigo, cidade abandonada sob um sol estranho.
+- **Cada `visual` precisa ilustrar a frase da mesma cena.** Se a frase for abstrata ("ninguém sabe a resposta"), use uma metáfora visual concreta: corredor vazio infinito, porta entreaberta com luz, astronauta parado no escuro, antenas no deserto à noite, relógio antigo, cidade abandonada sob um sol estranho.
 - **Não repita o estilo** no `visual` (o estilo vai uma vez só em `guia.estilo`). **Nunca** peça texto, letras, números escritos, logotipos, desenho, cartoon, gore ou monstro explícito.
 - Coisas reais (Júpiter, a Lua, o James Webb, a sonda Voyager) têm que ser descritas como são de verdade.
 - `acao`: só em **4 a 6 cenas** de maior impacto. Em inglês, até 15 palavras, **um** movimento físico simples e contínuo para a frente (ex.: `"the planet slowly rotates, clouds drifting across its surface"`). Nada de transformação, explosão ou troca de cenário. Nas outras cenas, `""`.
@@ -132,7 +143,7 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 ```
 
 (O exemplo mostra só 1 cena; o arquivo real tem de 25 a 35.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
-Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (dreamcore escuro ou anos 70 pastel).
+Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (realista, anos 70 pastel ou fantasia retrô).
 
 ## Crítico automático (recusa o arquivo antes de gastar qualquer coisa)
 
@@ -159,5 +170,6 @@ O Cenaria passa todo roteiro por um crítico de conteúdo. Arquivo reprovado é 
 - [ ] 1 dos 3 arquivos abre com "E se você…" seguido do dado real na 2ª cena
 - [ ] Caso brasileiro abre com cidade e ano
 - [ ] Nos 3 arquivos: toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas
+- [ ] Todo conceito difícil tem uma comparação do dia a dia logo depois, sem repetir explicação
 - [ ] Passa no crítico: fato concreto em ~1/3 das cenas, clima em ~1/4, sem metanarração nem aula de desmentido
 - [ ] JSON válido, na pasta da data certa, commit direto no `main`
