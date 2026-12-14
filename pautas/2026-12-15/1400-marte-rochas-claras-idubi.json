@@ -1,0 +1,342 @@
+{
+  "tema": "Rochas claras com sílica hidratada em Idubi, fora da cratera Jezero",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/blog/perseverance-update-the-ghostly-rocks-of-idubi-bright-remnants-of-aqueous-systems-from-long-ago/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O que a água deixou nas pedras claras de Marte?",
+    "descricao": "O Perseverance encontrou sílica hidratada em rochas claras de Idubi. Por que esse material ajuda a procurar pistas do passado de Marte?",
+    "comentario": "Comenta: você apostaria em fonte quente ou água subterrânea?",
+    "hashtags": [
+      "planetas",
+      "astronomia",
+      "espaco",
+      "ciencia",
+      "marte"
+    ],
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você, em Marte, pisasse nessas pedras claras?",
+        "final": "E a busca começa por uma pergunta simples…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você, em Marte, caminhasse entre pedras brancas?",
+        "final": "E a próxima pergunta nasce no caminho…"
+      },
+      {
+        "tipo": "fato",
+        "texto": "E se você, em Marte, atravessasse esse chão salpicado?",
+        "final": "E antes do próximo passo, imagina…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você, em Marte, pisasse nessas pedras claras?",
+        "visual": "a pair of astronaut boots walking toward pale scattered stones on a rust red Martian plain, low viewpoint",
+        "acao": "the astronaut walks steadily toward the pale stones",
+        "continua": false,
+        "palavraChave": "pedras",
+        "busca": "pair astronaut boots",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Em outubro de dois mil e vinte e seis, o Perseverance fotografou Idubi.",
+        "visual": "close-up detail of the same pale scattered stones on rusty ground, sunlit faces and darker pebbles between them",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "Idubi",
+        "busca": "pale scattered stones",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "É uma área de rocha antiga fora da cratera Jezero.",
+        "visual": "a six wheeled Mars rover near a pale rock field beyond a broad weathered crater rim",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "cratera",
+        "busca": "six wheeled mars",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "O contraste parece sal jogado em cima de terra seca.",
+        "visual": "pale chips scattered over rough dark Martian soil beside a shadowed ledge, overhead view",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "contraste",
+        "busca": "pale chips scattered",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "A equipe também estranhou a cor perto das rochas escuras.",
+        "visual": "close-up detail of the same pale chips beside one larger dark stone and reddish grains",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "escuras",
+        "busca": "pale chips one",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas só de olhar dá pra saber o que sobrou ali?",
+        "visual": "a rover mast turning above a red plain with pale fragments, sunlit slopes in the background",
+        "acao": "the rover mast turns slowly toward the rock field",
+        "continua": false,
+        "palavraChave": "sobrou",
+        "busca": "rover mast turning",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "A SuperCam analisou a composição e encontrou sílica hidratada.",
+        "visual": "a pale mineral fragment on red Martian ground in front of the rover's mast, low angle",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "sílica",
+        "busca": "pale mineral fragment",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Pensa num mineral que guarda água na própria estrutura, como gesso.",
+        "visual": "close-up detail of the same pale mineral fragment, faint translucent grains among rough chalky pores",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "gesso",
+        "busca": "pale mineral fragment",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Então isso quer dizer que tinha um lago naquele pedaço?",
+        "visual": "a barren Martian basin with terraced edges and no standing water, distant ridge underneath pale sunlight",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "lago",
+        "busca": "barren martian basin",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Não dá pra escolher só um cenário com essa pista.",
+        "visual": "close-up detail of the same layered basin rim and a shallow dry channel cut into its flank",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "cenário",
+        "busca": "layered basin rim",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Aqui na Terra, esse material pode surgir perto de fontes quentes.",
+        "visual": "steam rising gently from a mineral spring edged by pale deposits, bright rocky landscape at ground level",
+        "acao": "steam rises steadily from the mineral spring",
+        "continua": false,
+        "palavraChave": "fontes",
+        "busca": "steam rising gently",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Também pode surgir onde água circula por baixo do solo.",
+        "visual": "a clear seep flowing from the base of a layered rock face into shallow gravel in daylight",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "solo",
+        "busca": "clear seep flowing",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas se a origem ainda é dúvida, o que empolgou a equipe?",
+        "visual": "close-up detail of the same rock face with pale layered deposits beside the tiny clear seep",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "empolgou",
+        "busca": "rock face pale",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "É que a sílica consegue guardar fósseis pequenos demais pro olho.",
+        "visual": "a pale polished mineral slice beneath a modern microscope in a sunlit geology laboratory",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "fósseis",
+        "busca": "pale polished mineral",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "É parecido com âmbar preservando um inseto, só que em miniatura.",
+        "visual": "a small amber fragment enclosing an insect on a plain laboratory tile, macro shot by window",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "âmbar",
+        "busca": "small amber fragment",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, mas o robô já tinha achado algo parecido antes?",
+        "visual": "a Mars rover parked near eroded pale deposits along the inner slope of a vast crater",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "robô",
+        "busca": "mars rover parked",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Na borda interna de Jezero, os fragmentos anteriores eram pequenos demais.",
+        "visual": "close-up detail of the same patch of eroded pale chips resting below the broad crater slope",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "fragmentos",
+        "busca": "patch eroded pale",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Faltava área pra encostar os aparelhos e mapear com precisão.",
+        "visual": "the Perseverance robotic arm slowly lowering toward a rocky surface, late afternoon sunlight across the wheels",
+        "acao": "the robotic arm lowers slowly toward the pale stone",
+        "continua": false,
+        "palavraChave": "aparelhos",
+        "busca": "perseverance robotic arm",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "E agora dá pra comparar pedaços diferentes sem sair dali?",
+        "visual": "several large pale rocks strewn along a Martian slope beside a rover wheel track, broad overhead view",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "comparar",
+        "busca": "several large pale",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Esse tamanho é o que tornou Idubi promissora pra estudar de perto.",
+        "visual": "close-up detail of the same unusually large pale rock beside the edge of a shallow wheel track",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "tamanho",
+        "busca": "unusually large pale",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Então temos pista de água antiga, não um fóssil anunciado.",
+        "visual": "an empty microscope viewing tray beside a pale mineral slice under neutral window light",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "pista",
+        "busca": "empty microscope viewing",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Dá pra examinar a textura antes de chutar de onde veio.",
+        "visual": "a pale mineral slab half buried in rusty Martian soil, tiny pores visible on one sunlit face",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "textura",
+        "busca": "pale mineral slab",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem acha que Marte foi sempre seco assim.",
+        "visual": "curving dry channel through a red Martian plain, bright pale outcrops on both sides",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "seco",
+        "busca": "curving dry channel",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você apostaria em fonte quente ou água subterrânea?",
+        "visual": "close-up detail of the same dry channel wall, mineral crust nestled under several narrow rock layers",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "subterrânea",
+        "busca": "dry channel wall",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "E a busca começa por uma pergunta simples…",
+        "visual": "pale rocks across an open Martian field and the Perseverance rover far back against a broad sunny horizon",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "pergunta",
+        "busca": "pale rocks across",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      }
+    ]
+  }
+}

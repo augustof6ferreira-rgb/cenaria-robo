@@ -1,0 +1,342 @@
+{
+  "tema": "O calor de WD 1856 b e a hipótese de migração depois da morte da estrela",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O gigante que sobreviveu à morte da própria estrela",
+    "descricao": "O Webb mediu o calor de um gigante que gira em torno de uma estrela morta. Como a temperatura ajudou a descobrir quando ele se aproximou dela?",
+    "comentario": "Comenta: ele escapou ficando longe ou aguentou ser engolido?",
+    "hashtags": [
+      "planetas",
+      "astronomia",
+      "espaco",
+      "ciencia",
+      "anabranca"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb mediu o calor de um sobrevivente cósmico.",
+        "final": "E a pista que sobrou foi esta…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como o Webb encontrou calor junto duma estrela morta?",
+        "final": "E tudo volta à mesma pergunta…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Webb achou um gigante quente junto duma estrela morta.",
+        "final": "E foi assim que veio a surpresa…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb mediu o calor de um sobrevivente cósmico.",
+        "visual": "an orange banded gas giant crossing a tiny brilliant white star, deep cobalt space beyond, oblique view",
+        "acao": "the gas giant moves steadily across the tiny star",
+        "continua": false,
+        "palavraChave": "sobrevivente",
+        "busca": "orange banded gas",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "WD 1856 b gira em torno de uma estrela morta.",
+        "visual": "close-up detail of the same crossing gas giant's limb with a narrow sliver of white starlight behind",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "morta",
+        "busca": "crossing gas giant",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "O resto é uma anã branca, só o miolo da antiga estrela.",
+        "visual": "a tiny white dwarf centered over dark space, its light reflected at the edge of an orange planet",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "miolo",
+        "busca": "tiny white dwarf",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Pensa numa brasa compacta que sobrou depois da fogueira.",
+        "visual": "a single white hot ember in a bed of dark ashes, close low angle at dusk",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "brasa",
+        "busca": "single white hot",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "E o gigante ficou tão perto que quase apaga essa brasa?",
+        "visual": "an oversized planet silhouette blocks a little white star, overhead angle above a thin illuminated atmospheric rim",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "apaga",
+        "busca": "oversized planet silhouette",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Daqui, a passagem dele bloqueia mais de metade da claridade.",
+        "visual": "close-up detail of the same planet's rim against the half-obscured white star, seen across empty space",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "metade",
+        "busca": "planet s rim",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero entender como ele escapou se chegou tão perto.",
+        "visual": "a wide view of a large gas giant outside a swollen red star's glow, no contact between them",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "escapou",
+        "busca": "wide view large",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "A estrela inchou antes de perder as camadas de fora.",
+        "visual": "wide red giant star with a diffuse reddish envelope, a dim orange planet far beyond its outer glow",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "camadas",
+        "busca": "wide red giant",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "É como um balão ocupando um espaço antes vazio.",
+        "visual": "a rust colored balloon slowly inflating in front of a dark blue wall, side view, softly lit",
+        "acao": "the balloon inflates gradually",
+        "continua": false,
+        "palavraChave": "balão",
+        "busca": "rust colored balloon",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Se já estivesse na órbita atual, podia ter sido engolido?",
+        "visual": "a small white moonlike ornament very near a large red balloon on a dark blue table",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "engolido",
+        "busca": "small white moonlike",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Era uma possibilidade, mas faltava um relógio pra testar a ideia.",
+        "visual": "a plain analog laboratory timer with unmarked dial beside a metal cooling tray, low amber light",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "relógio",
+        "busca": "plain analog laboratory",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, e como a gente mede tempo sem ter visto acontecer?",
+        "visual": "close-up detail of the same unmarked timer with an amber reflection across the edge of its dial",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "tempo",
+        "busca": "unmarked timer amber",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "O Webb estimou cento e vinte e seis graus no planeta.",
+        "visual": "an orange gas giant rotating slowly against a field of small stars, its sunward side softly illuminated",
+        "acao": "the orange gas giant rotates slowly",
+        "continua": false,
+        "palavraChave": "graus",
+        "busca": "orange gas giant",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas isso não pode ser só o calor vindo da vizinha?",
+        "visual": "tiny white dwarf shining weakly beside an orange gas giant's broad dark side, distant three-quarter view",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "vizinha",
+        "busca": "tiny white dwarf",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Era mais quente do que aquela estrela consegue explicar sozinha.",
+        "visual": "close-up detail of the same planet's faintly glowing dark cloud bands with the tiny star far behind",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "quente",
+        "busca": "planet s faintly",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Pensa numa panela que continua morna depois do fogo desligado.",
+        "visual": "a cast iron pan resting on a dark switched-off burner, twilight reflecting from its rim",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "panela",
+        "busca": "cast iron pan",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o calor que sobrou entrega quando ele se aproximou?",
+        "visual": "close-up detail of the same cast iron pan and dark burner rings beneath its warm reflected rim",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "aproximou",
+        "busca": "cast iron pan",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "A conta indica que o aquecimento veio bilhões de anos depois.",
+        "visual": "an orange planet alone on a wide trajectory far from a tiny white dwarf, sparse dark starfield",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "bilhões",
+        "busca": "orange planet alone",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "O cenário mais provável é que ele tenha chegado tarde.",
+        "visual": "an orange giant gliding inward toward a small white star, side perspective with scattered background stars",
+        "acao": "the orange giant moves steadily toward the far white star",
+        "continua": false,
+        "palavraChave": "tarde",
+        "busca": "orange giant gliding",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas o que conseguiria empurrar um mundo inteiro pra dentro?",
+        "visual": "three widely spaced stars seen from above an orange giant's orbital plane, faint blue outer haze",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "empurrar",
+        "busca": "three widely spaced",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "É um sistema triplo, e as outras estrelas podem ter influenciado.",
+        "visual": "close-up detail of two distant stars from the same system beside the giant's dark upper rim",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "triplo",
+        "busca": "two distant stars",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "E a luz filtrada pelo gás deu pistas de metano.",
+        "visual": "a thin crescent of atmosphere above orange cloud bands, small white star visible through the edge",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "metano",
+        "busca": "thin crescent atmosphere",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem acha que a morte da estrela encerra tudo.",
+        "visual": "a giant orange planet under stark dim light from a tiny bright remnant, deep space side view",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "morte",
+        "busca": "giant orange planet",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: ele escapou ficando longe ou aguentou ser engolido?",
+        "visual": "close-up detail of the same orange giant's shadowed cloud bands with an intense white pinprick beyond",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "escapou",
+        "busca": "orange giant s",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "E a pista que sobrou foi esta…",
+        "visual": "an orange gas giant moving past the tiny white dwarf, oblique view framed against distant stars",
+        "acao": "the giant glides steadily across the distant star",
+        "continua": false,
+        "palavraChave": "pista",
+        "busca": "orange gas giant",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      }
+    ]
+  }
+}

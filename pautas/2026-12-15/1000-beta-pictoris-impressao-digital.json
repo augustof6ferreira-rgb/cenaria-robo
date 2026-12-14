@@ -1,0 +1,342 @@
+{
+  "tema": "A descoberta de Beta Pictoris d pelo padrão químico e pelo movimento",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O Webb achou um planeta pela impressão digital do gás",
+    "descricao": "O Webb encontrou um terceiro gigante no sistema Beta Pictoris pelo padrão que seu gás deixou na luz. Como a equipe separou um planeta de uma mancha de poeira?",
+    "comentario": "Comenta: você confiaria primeiro na aparência ou no movimento?",
+    "hashtags": [
+      "planetas",
+      "astronomia",
+      "espaco",
+      "ciencia",
+      "jameswebb"
+    ],
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb achou um planeta pelo gás, não pela foto.",
+        "final": "E o achado começou quando ninguém esperava que…"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como o Webb achou um planeta escondido na poeira?",
+        "final": "E tudo volta à mesma pergunta…"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Webb achou linhas químicas onde esperava só poeira.",
+        "final": "E foi assim que veio a surpresa…"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb achou um planeta pelo gás, não pela foto.",
+        "visual": "an orange banded gas giant traveling beside a thin dusty ribbon around a young white star, wide side view",
+        "acao": "the gas giant glides steadily along its orbit",
+        "continua": false,
+        "palavraChave": "gás",
+        "busca": "orange banded gas",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Beta Pictoris d é o terceiro gigante conhecido naquele sistema.",
+        "visual": "close-up detail of the gas giant's orange cloud bands with the same dusty ribbon behind its sunlit rim",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "terceiro",
+        "busca": "gas giant s",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "A luz de lá leva sessenta e três anos pra chegar.",
+        "visual": "a small white star far beyond a shadowed Earth limb, deep space with broad empty foreground",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "sessenta",
+        "busca": "small white star",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a equipe mirou lá pra caçar um terceiro mundo?",
+        "visual": "James Webb telescope with gold mirror pointed away from its sunshield, white star in the far background",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "mirou",
+        "busca": "james webb telescope",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Em julho de dois mil e vinte e seis veio a surpresa.",
+        "visual": "close-up detail of the same gold mirror facets reflecting diffuse starlight above the layered silver sunshield",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "surpresa",
+        "busca": "gold mirror facets",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Quero saber o que separou aquele planeta da poeira.",
+        "visual": "edge-on dust disk split by a dark gap, a faint orange point embedded below its bright rim",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "poeira",
+        "busca": "edge on dust",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "O Webb estava analisando o ar de um gigante já conhecido.",
+        "visual": "a glowing orange clouded planet near the inner edge of a disk around a small white star",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "gigante",
+        "busca": "glowing orange clouded",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Em outro ponto, apareceu um padrão de monóxido de carbono.",
+        "visual": "a narrow beam of white light passing through a clear optical prism on a dark laboratory table",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "monóxido",
+        "busca": "narrow beam white",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Pensa num código de barras feito de faixas que o gás escurece.",
+        "visual": "close-up detail of the same prism casting closely spaced dim bands across a surface without labels",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "faixas",
+        "busca": "prism casting closely",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas uma mancha já tinha aparecido nos dados, certo?",
+        "visual": "a dim orange smudge on a telescope monitor displaying a dusty star system, over shoulder",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "mancha",
+        "busca": "dim orange smudge",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Tinha, só que poeira e falha do aparelho também fazem manchas.",
+        "visual": "close-up detail of the same monitor showing soft dust around a faint orange point without text",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "falha",
+        "busca": "monitor showing soft",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Então por que o desenho do gás mudou a aposta?",
+        "visual": "a lab prism splitting a moving pale beam across a plain matte wall, side view",
+        "acao": "a narrow beam slides steadily across the matte wall",
+        "continua": false,
+        "palavraChave": "aposta",
+        "busca": "lab prism splitting",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Daquelas faixas também dava pra medir movimento na nossa direção.",
+        "visual": "an orange gas giant seen from behind a distant observer's viewpoint along the edge-on dusty disk",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "movimento",
+        "busca": "orange gas giant",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "É como ouvir a sirene mudar de tom quando passa.",
+        "visual": "a single ambulance traveling along an empty road at dusk, viewed from a roadside shoulder",
+        "acao": "the ambulance moves steadily along the empty road",
+        "continua": false,
+        "palavraChave": "sirene",
+        "busca": "single ambulance traveling",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "E o movimento combinava com um mundo girando ali mesmo?",
+        "visual": "a faint planet beside a thin disk of dust, white star and dark space defining its orbital plane",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "combinava",
+        "busca": "faint planet thin",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, e a posição batia com o plano do disco.",
+        "visual": "close-up detail of the same faint planet sitting just inside the bright edge of the disk",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "posição",
+        "busca": "faint planet sitting",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Depois encontraram metano e vapor d’água no mesmo alvo.",
+        "visual": "sunlit cloud tops across an orange gas giant, tall portrait frame with a narrow crescent at right",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "metano",
+        "busca": "sunlit cloud tops",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas pra saber se outra equipe via aquilo mesmo?",
+        "visual": "an open Chilean telescope dome beneath a starry sky, dark mountain silhouettes behind it",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "equipe",
+        "busca": "open chilean telescope",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "Imagens do telescópio gigante no Chile ajudaram na confirmação independente.",
+        "visual": "close-up detail of the same open telescope dome and silver optical structure against the fading night",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "Chile",
+        "busca": "open telescope dome",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Ele é tão grande quanto os dois vizinhos já conhecidos?",
+        "visual": "three orange gas giants at different apparent sizes in a young planetary system, angled view above disk",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "vizinhos",
+        "busca": "three orange gas",
+        "movimento": "paralaxe",
+        "prioridade": 1,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "É o menor dos três, estimado em pelo menos duas massas de Júpiter.",
+        "visual": "close-up detail of the smallest of the same three orange giants, diffuse highlights on its banded clouds",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "Júpiter",
+        "busca": "smallest three orange",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "O caminho dele lembra a distância de Netuno ao Sol.",
+        "visual": "an outer gas giant moving inside a distant dusty ring, the white star small at upper left",
+        "acao": "the outer giant glides slowly along the dusty ring",
+        "continua": false,
+        "palavraChave": "Netuno",
+        "busca": "outer gas giant",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Manda pra quem acha que toda descoberta começa numa foto.",
+        "visual": "a pale optical spectrum projected alongside a blurred star field in a quiet observatory control room",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "descoberta",
+        "busca": "pale optical spectrum",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você confiaria primeiro na aparência ou no movimento?",
+        "visual": "close-up detail of the same control room projection where a streak of light meets the blurred star field",
+        "acao": "",
+        "continua": true,
+        "palavraChave": "aparência",
+        "busca": "control room projection",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      },
+      {
+        "narracao": "E o achado começou quando ninguém esperava que…",
+        "visual": "young white star illuminating a dusty disk with an orange gas giant near the edge, distant side view",
+        "acao": "",
+        "continua": false,
+        "palavraChave": "achado",
+        "busca": "young white star",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "fala": "A"
+      }
+    ]
+  }
+}
