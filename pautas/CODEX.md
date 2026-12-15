@@ -13,7 +13,7 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - Entregue **até as 20h do dia anterior**: às 21h o Muse lê os roteiros para gerar o clipe da 1ª cena, e às 2h15 o Cenaria lê a pasta. O que chegar depois das 2h15 fica para o dia seguinte.
 - Faça **commit direto no branch `main`** (sem pull request), mexendo **só** na pasta `pautas/`. Nunca altere `rodar.mjs`, `kaggle/` ou `.github/`.
 - **3 arquivos por dia, com 3 temas diferentes** dentro do tema do dia (ângulos distintos: ex. uma notícia, uma curiosidade e um mistério). Não repita assunto entre eles nem com os temas recentes.
-- Estilo por horário: **10h realista cinematográfico** (foto real de documentário, cores naturais; o dreamcore saiu em 14/12/2026), **14h anos 70 pastel, ensolarado e mágico**, **18h fantasia retrô** (filme de fantasia dos anos 70/80: cores vivas de película, azul-cobalto, verde-esmeralda, pôr do sol rosado, metal e água brilhando). Escreva os `visual` sem estilo (o Cenaria aplica), mas escolha o tema e as cenas que funcionem nele: às 14h luz e cor; às 18h cenas noturnas ou de crepúsculo com céu forte, água, rochas, metal e luzes (naves, aviões, satélites, astronautas, observatórios, paisagens grandiosas). **Nada de cavaleiros, castelos ou monstros**: o assunto é o do roteiro, só filmado com cara de filme antigo de fantasia. **Os fatos continuam reais**: só a estética é de fantasia.
+- **Estilo único nos 3 horários (desde 15/12/2026): natural**, foto real de documentário de astronomia, cores naturais e nítidas. **Saíram de vez** o dreamcore, o anos 70 pastel e a fantasia retrô: nada onírico, surreal, nebuloso, pastel, castelo ou objeto flutuando sem motivo. Escreva os `visual` sem estilo (o Cenaria aplica).
 - Se um arquivo for recusado, o Cenaria usa a pauta normal naquele horário. Nada quebra.
 
 ## Antes de escrever
@@ -70,9 +70,10 @@ O público é leigo, está no celular e é "instantâneo": se não entende uma f
 
 - `visual`: prompt **EM INGLÊS**, de 12 a 35 palavras, com uma composição **concreta e fotografável** da cena, em enquadramento vertical.
   Diga o que aparece, onde e de que ângulo. Ex.: `"a lone radio telescope dish in a desert at night, tiny figure below, vast starfield above, low angle"`.
-- **Cada `visual` precisa ilustrar a frase da mesma cena.** Se a frase for abstrata ("ninguém sabe a resposta"), use uma metáfora visual concreta: corredor vazio infinito, porta entreaberta com luz, astronauta parado no escuro, antenas no deserto à noite, relógio antigo, cidade abandonada sob um sol estranho.
+- **Cada `visual` precisa ilustrar a frase da mesma cena.** Se a frase for abstrata ("ninguém sabe a resposta"), mostre algo real do assunto: o planeta visto de outro ângulo, o telescópio apontado para o céu, antenas no deserto à noite, a sala de controle vazia, o céu estrelado do lugar do caso.
 - **Não repita o estilo** no `visual` (o estilo vai uma vez só em `guia.estilo`). **Nunca** peça texto, letras, números escritos, logotipos, desenho, cartoon, gore ou monstro explícito.
-- Coisas reais (Júpiter, a Lua, o James Webb, a sonda Voyager) têm que ser descritas como são de verdade.
+- Coisas reais (Júpiter, a Lua, o James Webb, a sonda Voyager) têm que ser descritas como são de verdade, **inteiras e intactas** (ex.: `"James Webb Space Telescope, complete, gold hexagonal mirror and silver sunshield, floating in deep space"`).
+- Pessoas só quando a frase pede, de costas ou à distância. **Nunca** mãos em destaque nem rosto em close: é onde a imagem sai deformada.
 - `acao`: só em **4 a 6 cenas** de maior impacto. Em inglês, até 15 palavras, **um** movimento físico simples e contínuo para a frente (ex.: `"the planet slowly rotates, clouds drifting across its surface"`). Nada de transformação, explosão ou troca de cenário. Nas outras cenas, `""`.
 - `continua`: `true` em cerca de 1 a cada 3 cenas, quando a cena reaproveita a imagem da anterior num enquadramento mais fechado (aí o `visual` começa com `"close-up detail of ..."`). Nunca na 1ª cena, nunca em duas seguidas, nunca junto com `acao`.
 - `movimento`: um destes: `aproximar`, `afastar`, `orbitar`, `panoramica`, `paralaxe`, `sutil`.
@@ -143,7 +144,15 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 ```
 
 (O exemplo mostra só 1 cena; o arquivo real tem de 34 a 42.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
-Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (realista, anos 70 pastel ou fantasia retrô).
+Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (natural, o mesmo nos 3).
+
+## Quem desenha o quê (para não gastar imagem à toa)
+
+Escrever o roteiro **não** autoriza gerar imagem ou clipe. Antes de desenhar qualquer coisa, abra
+`https://cenaria.cenaria-z2.workers.dev/robo/roteiros?dia=AAAA-MM-DD` (o dia em que o vídeo vai ao ar). Ali está só o que **vai mesmo ao ar**:
+- horário com `usar: false` = roteiro recusado: **não gere nada** para ele;
+- horário com `usar: true` = gere só os arquivos da lista `cenas`, com o `visual` de lá, no `estilo` informado, e salve em `pasta` com o nome do campo `arquivo`;
+- roteiro que não aparece na lista não será usado.
 
 ## Crítico automático (recusa o arquivo antes de gastar qualquer coisa)
 

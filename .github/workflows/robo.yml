@@ -22,7 +22,7 @@ on:
         description: 'só no modo teste: id da pauta (ex.: codex-2026-12-06-1000-a-luz-de-sao-jose)'
         default: ''
       estilo:
-        description: 'vazio = automático (10h dreamcore, 14h anos 70, 18h fantasy80); "dreamcore", "anos70" ou "fantasy80" força o estilo de todos'
+        description: 'vazio = natural nos 3 horários; "dreamcore", "anos70" ou "fantasy80" força o estilo de todos'
         default: ''
 
 concurrency: robo
