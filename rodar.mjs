@@ -38,11 +38,12 @@ page.on('download', async (d) => {
 
 const VITRINE = process.env.MODO === 'vitrine'; // vídeo de apresentação da landing (não vai para a fila de posts)
 const TESTE = process.env.MODO === 'teste'; // amostra: 1 vídeo de uma pauta já existente, fora da fila (vai para o branch amostras)
+const RESERVA = process.env.MODO === 'reserva'; // vídeos de pautas/reserva/<nome>.json, só com mídia do Drive: vão para a reserva, não para a fila de posts
 const PAUTA = encodeURIComponent(process.env.PAUTA || '');
 const ESTILO = /^(anos70|dreamcore|fantasy80)$/.test(process.env.ESTILO || '') ? `&estilo=${process.env.ESTILO}` : '';
 // nova tentativa: os horários que faltam (0 = 10h, 1 = 14h, 2 = 18h) mantêm horário e estilo certos
 const VAGAS = /^\d(,\d)*$/.test(process.env.VAGAS || '') ? `&vagas=${process.env.VAGAS}` : '';
-await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : TESTE ? `modo=teste&pauta=${PAUTA}${ESTILO}` : `qtd=${QTD}${ESTILO}${VAGAS}`}`, { waitUntil: 'domcontentloaded' });
+await page.goto(`${SITE}/?robo=1&${VITRINE ? 'modo=vitrine' : RESERVA ? `modo=reserva&pauta=${PAUTA}` : TESTE ? `modo=teste&pauta=${PAUTA}${ESTILO}` : `qtd=${QTD}${ESTILO}${VAGAS}`}`, { waitUntil: 'domcontentloaded' });
 const ini = Date.now();
 let estado;
 // cada vídeo vai para o cofre ASSIM QUE fica pronto (antes esperava o lote inteiro: se o 2º travasse, o 1º se perdia junto)
@@ -137,7 +138,8 @@ async function enviarVideo(v) {
   // só agora a pauta conta como feita (se o vídeo tivesse falhado, a pauta ficaria livre para a nova tentativa)
   if (v.pautaId) await fetch(`${SITE}/api/pautas/usada`, { method: 'POST', headers: { 'x-robo': TOKEN, 'content-type': 'application/json' }, body: JSON.stringify({ id: v.pautaId }) })
     .catch((e) => console.log(`pauta ${v.pautaId}: ${e.message}`));
-  console.log(`✔ vídeo ${v.ordem + 1} no cofre: ${j.titulo} · nota ${j.nota} · ${(statSync(final).size / 1048576).toFixed(1)} MB · posta ${j.quando}`);
+  if (v.reserva) console.log(`✔ RESERVA: ${j.titulo} · ${j.duracao} s · nota ${j.nota} · ${SITE}/robo/v/${j.id}.mp4`);
+  else console.log(`✔ vídeo ${v.ordem + 1} no cofre: ${j.titulo} · nota ${j.nota} · ${(statSync(final).size / 1048576).toFixed(1)} MB · posta ${j.quando}`);
   // textos exatos do post para a tarefa que agenda no Metricool (ela lê este log com `gh api` e decodifica com base64 -d;
   // a leitura pelo site resumia a legenda em vez de copiar)
   // capa dreamcore: quadro da abertura + título curto (Instagram usa; YouTube/TikTok só em contas verificadas/empresa)
@@ -160,7 +162,7 @@ async function enviarVideo(v) {
   } catch (e) { console.log(`capa ${v.ordem + 1}: ${e.message}`); }
   const tags = (j.hashtags || []).map((h) => `#${String(h).replace(/^#/, '')}`).join(' ');
   const post = { id: j.id, titulo: j.titulo || '', texto: [String(j.descricao || '').trim(), tags].filter(Boolean).join('\n\n'), comentario: j.comentario || '', capa };
-  console.log(`[post] ${j.id} ${Buffer.from(JSON.stringify(post)).toString('base64')}`);
+  if (!v.reserva) console.log(`[post] ${j.id} ${Buffer.from(JSON.stringify(post)).toString('base64')}`);
 }
 
 /** inspeção final do MP4 com os detectores do ffmpeg: tela preta, imagem congelada, buraco no áudio e duração.

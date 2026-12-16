@@ -19,7 +19,7 @@ on:
         description: 'vazio = robô diário; "vitrine" = vídeo da landing (branch vitrine); "teste" = 1 amostra fora da fila (branch amostras)'
         default: ''
       pauta:
-        description: 'só no modo teste: id da pauta (ex.: codex-2026-12-06-1000-a-luz-de-sao-jose)'
+        description: 'teste: id da pauta; reserva: nomes em pautas/reserva separados por vírgula; acervo: dias AAAA-MM-DD separados por vírgula. Ex. de teste (ex.: codex-2026-12-06-1000-a-luz-de-sao-jose)'
         default: ''
       estilo:
         description: 'vazio = natural nos 3 horários; "dreamcore", "anos70" ou "fantasy80" força o estilo de todos'
@@ -54,8 +54,21 @@ jobs:
           MODO: ${{ github.event.inputs.modo || '' }}
           ESTILO: ${{ github.event.inputs.estilo || '' }}
           PAUTA: ${{ github.event.inputs.pauta || '' }}
+        if: ${{ github.event.inputs.modo != 'acervo' }}
         working-directory: /tmp/robo
         run: node rodar.mjs
+      - name: Inventário da mídia do Drive no branch acervo
+        if: ${{ github.event.inputs.modo == 'acervo' }}
+        env:
+          ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
+          DIAS: ${{ github.event.inputs.pauta || '' }}
+        run: |
+          node acervo.mjs
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "cenaria-robo"; git config user.email "robo@cenariavideos.com"
+          git checkout --orphan acervo-tmp
+          git rm -rfq . ; cp /tmp/acervo/folha*.jpg /tmp/acervo/acervo.json . ; git add folha*.jpg acervo.json
+          git commit -qm "acervo $(date -u +%F' '%H:%M)"; git push -fq origin HEAD:acervo
       - name: Publicar a vitrine no branch vitrine
         if: ${{ success() && github.event.inputs.modo == 'vitrine' }}
         run: |
