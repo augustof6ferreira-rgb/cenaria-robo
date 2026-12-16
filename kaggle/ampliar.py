@@ -110,7 +110,10 @@ for c in CLIPES_HD:  # noqa: F821  (definido no topo pelo hd.sh)
     entrada = os.path.join(TMP, 'entrada.mp4')
     nome_saida = re.sub(r'\.mp4$', '', c['nome'], flags=re.I) + '-1080.mp4'
     try:
-        urllib.request.urlretrieve(c['url'], entrada)
+        # o Cloudflare do site bloqueia o 'navegador' padrão do Python: baixa como curl
+        req = urllib.request.Request(c['url'], headers={'user-agent': 'curl/8.5.0'})
+        with urllib.request.urlopen(req, timeout=300) as r, open(entrada, 'wb') as f:
+            f.write(r.read())
         dados = ampliar(entrada, os.path.join(SAIDA, nome_saida))
         relatorio['clipes'].append({'id': c['id'], 'tema': c['tema'], 'nome': c['nome'], 'arquivo': nome_saida,
                                     'segundos': round(time.time() - t, 1), **dados})
