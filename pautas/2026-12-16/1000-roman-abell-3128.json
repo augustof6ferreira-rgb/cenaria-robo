@@ -17,17 +17,17 @@
     "ganchos": [
       {
         "tipo": "fato",
-        "texto": "Roman fotografou galáxias que só parecem vizinhas.",
+        "texto": "Abell 3128 tem vizinhas que só parecem próximas.",
         "final": "Agora olha de novo e lembra que"
       },
       {
         "tipo": "pergunta",
-        "texto": "Roman achou galáxias vizinhas ou uma ilusão?",
+        "texto": "Abell 3128: quais galáxias só parecem vizinhas?",
         "final": "E a dúvida que sobra é:"
       },
       {
         "tipo": "misterio",
-        "texto": "Roman escondeu várias distâncias numa única fotografia.",
+        "texto": "Uma foto de Abell 3128 esconde quem é vizinho.",
         "final": "E a dúvida que sobra é:"
       }
     ],
@@ -38,7 +38,7 @@
     },
     "cenas": [
       {
-        "narracao": "Roman fotografou galáxias que só parecem vizinhas.",
+        "narracao": "Abell 3128 tem vizinhas que só parecem próximas.",
         "visual": "dense Abell 3128 deep field with large warm elliptical galaxies and faint reddish background galaxies, slow inward framing",
         "busca": "galaxy deep field",
         "movimento": "sutil",
@@ -74,13 +74,13 @@
         "fala": "B"
       },
       {
-        "narracao": "Aquelas milhares de manchas estão mesmo juntas?",
+        "narracao": "Então a NASA fotografou todas à mesma distância?",
         "visual": "a vertical deep sky exposure showing luminous ovals over a crowded field of much fainter distant smudges",
         "busca": "galaxy deep field",
         "movimento": "afastar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "juntas",
+        "palavraChave": "NASA",
         "acao": "",
         "continua": false,
         "fala": "A"
@@ -98,13 +98,13 @@
         "fala": "B"
       },
       {
-        "narracao": "Há objetos na frente e galáxias muito além.",
+        "narracao": "Entre nós e o aglomerado, há estrelas da Via Láctea.",
         "visual": "three layers of galaxies viewed obliquely through empty space with a blue foreground spiral partly overlapping distant pinpoints",
         "busca": "galaxy deep field",
         "movimento": "orbitar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "além",
+        "palavraChave": "Láctea",
         "acao": "",
         "continua": false,
         "fala": "B"
@@ -122,13 +122,13 @@
         "fala": "A"
       },
       {
-        "narracao": "Nessa fotografia do céu, acontece a mesma pegadinha de perspectiva.",
+        "narracao": "O Roman mirou a constelação do Relógio para esse registro.",
         "visual": "tall deep field view with a bright vertical spiral aligned in front of a single faint unresolved orange galaxy",
         "busca": "galaxy deep field",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "fotografia",
+        "palavraChave": "Relógio",
         "acao": "",
         "continua": false,
         "fala": "B"
@@ -146,7 +146,7 @@
         "fala": "A"
       },
       {
-        "narracao": "A câmera abrange mais céu que a Lua cheia.",
+        "narracao": "O campo cobre mais céu que a Lua cheia.",
         "visual": "full Moon centered over a dark starfield with faint galaxies in surrounding sky, illustrative scale comparison without overlays",
         "busca": "galaxy deep field",
         "movimento": "afastar",
@@ -158,13 +158,13 @@
         "fala": "B"
       },
       {
-        "narracao": "São trezentos megapixels pra ampliar sem perder detalhes.",
+        "narracao": "São 300 megapixels pra ampliar sem perder detalhes.",
         "visual": "complete Nancy Grace Roman Space Telescope with cylindrical reflective silver body and dark solar arrays against empty space",
         "busca": "galaxy deep field",
         "movimento": "panoramica",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "trezentos",
+        "palavraChave": "megapixels",
         "acao": "",
         "continua": false,
         "fala": "B"
@@ -182,13 +182,13 @@
         "fala": "A"
       },
       {
-        "narracao": "Por isso, uma peça da câmera espalha o brilho em faixas.",
+        "narracao": "O Roman abriu a luz desses objetos em faixas.",
         "visual": "laboratory optical prism dispersing a thin white beam across a matte plate in a dark optics workbench",
         "busca": "galaxy deep field",
         "movimento": "sutil",
         "prioridade": 3,
         "personagens": [],
-        "palavraChave": "espalha",
+        "palavraChave": "faixas",
         "acao": "a narrow beam sweeps steadily across the optical prism",
         "continua": false,
         "fala": "B"
@@ -218,13 +218,13 @@
         "fala": "A"
       },
       {
-        "narracao": "As marcas na faixa de luz seguem padrões conhecidos.",
+        "narracao": "Nas faixas aparecem, por exemplo, marcas de hidrogênio e oxigênio.",
         "visual": "dark optical bench with separated narrow glowing bands landing across a scientific detector in a vertical crop",
         "busca": "galaxy deep field",
         "movimento": "afastar",
         "prioridade": 3,
         "personagens": [],
-        "palavraChave": "padrões",
+        "palavraChave": "hidrogênio",
         "acao": "",
         "continua": false,
         "fala": "B"
@@ -242,13 +242,13 @@
         "fala": "B"
       },
       {
-        "narracao": "Qual ponto entregou essa ilusão de vizinhança?",
+        "narracao": "Qual foi o ponto que enganou até na foto da NASA?",
         "visual": "astronomical telescope deep field with a narrow upright spiral galaxy beside a bright compact dot near its upper rim",
         "busca": "space telescope observatory",
         "movimento": "orbitar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "ponto",
+        "palavraChave": "enganou",
         "acao": "",
         "continua": false,
         "fala": "A"
@@ -266,13 +266,13 @@
         "fala": "B"
       },
       {
-        "narracao": "O padrão revelou o centro ativo de outra galáxia bem atrás.",
+        "narracao": "O padrão revelou um buraco negro ativo numa galáxia bem atrás.",
         "visual": "oblique view of a luminous distant galaxy core aligned beyond an unrelated nearer spiral, expansive dark separation between them",
         "busca": "galaxy deep field",
         "movimento": "sutil",
         "prioridade": 3,
         "personagens": [],
-        "palavraChave": "atrás",
+        "palavraChave": "negro",
         "acao": "",
         "continua": false,
         "fala": "B"
@@ -290,25 +290,25 @@
         "fala": "A"
       },
       {
-        "narracao": "Um retrato ganha volume quando separamos os planos sobrepostos.",
+        "narracao": "O truque é parecido com separar os planos de um mapa 3D.",
         "visual": "three real looking galaxy groupings at progressively different viewing distances along a common axis, sparse foreground stars",
         "busca": "galaxy deep field",
         "movimento": "afastar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "volume",
+        "palavraChave": "planos",
         "acao": "",
         "continua": false,
         "fala": "B"
       },
       {
-        "narracao": "A imagem guarda outras pistas nítidas desse conjunto.",
+        "narracao": "O quadro cobre cerca de 15 milhões de anos-luz.",
         "visual": "close-up detail of the nearest galaxy grouping with sharply defined stellar cores and wispy outer light on black",
         "busca": "studio musical instruments",
         "movimento": "aproximar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "nítidas",
+        "palavraChave": "milhões",
         "acao": "",
         "continua": true,
         "fala": "B"
@@ -326,13 +326,13 @@
         "fala": "A"
       },
       {
-        "narracao": "Ali, os rastros ajudam a investigar o gás quente entre as galáxias.",
+        "narracao": "A água-viva galáctica perde material enquanto atravessa gás quente.",
         "visual": "close-up detail of thin pale trails extending below the spiral body of the same jellyfish galaxy crop",
         "busca": "galaxy deep field",
         "movimento": "aproximar",
         "prioridade": 3,
         "personagens": [],
-        "palavraChave": "gás",
+        "palavraChave": "material",
         "acao": "",
         "continua": true,
         "fala": "B"
@@ -350,19 +350,19 @@
         "fala": "B"
       },
       {
-        "narracao": "E nem todo brilho esquisito vem de gás arrancado.",
+        "narracao": "E naquele outro canto, o arco azul atravessa o vazio por quê?",
         "visual": "amber elliptical galaxy with a slim blue arc curling along its upper right in a deep sky crop",
         "busca": "galaxy deep field",
         "movimento": "paralaxe",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "brilho",
+        "palavraChave": "vazio",
         "acao": "",
         "continua": false,
         "fala": "A"
       },
       {
-        "narracao": "Exato, outro arco marca a gravidade curvando luz de mais longe.",
+        "narracao": "A gravidade de uma galáxia mais próxima desviou aquela luz.",
         "visual": "close-up detail of the thin blue arc beside the same amber elliptical without changing the relative geometry",
         "busca": "galaxy deep field",
         "movimento": "aproximar",
@@ -386,13 +386,13 @@
         "fala": "B"
       },
       {
-        "narracao": "Então usar só o tamanho do borrão seria um péssimo atalho.",
+        "narracao": "E os pontos cor de brasa podem estar a bilhões de anos-luz.",
         "visual": "two differently sized deep sky galaxies appearing nearly equal in brightness over sparse background sources and black sky",
         "busca": "galaxy deep field",
         "movimento": "orbitar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "atalho",
+        "palavraChave": "bilhões",
         "acao": "",
         "continua": false,
         "fala": "A"
@@ -410,39 +410,39 @@
         "fala": "B"
       },
       {
-        "narracao": "Uma foto vira um mapa de vizinhanças cósmicas.",
+        "narracao": "O levantamento da NASA vai repetir isso em áreas bem maiores.",
         "visual": "wide layered view of galaxies from bright nearby spirals to tiny distant red smudges in a single vertical field",
         "busca": "galaxy deep field",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "mapa",
+        "palavraChave": "levantamento",
         "acao": "the camera advances slowly between the aligned foreground galaxies",
         "continua": false,
         "fala": "A"
       },
       {
-        "narracao": "O arquivo fica público depois que processam os dados.",
+        "narracao": "A foto é de outubro de 2026 e os dados são públicos.",
         "visual": "telescope operations room with an astronomer seen from behind viewing unmarked galaxy images on two dark monitors",
         "busca": "space telescope observatory",
         "movimento": "paralaxe",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "arquivo",
+        "palavraChave": "2026",
         "acao": "",
         "continua": false,
         "fala": "B"
       },
       {
-        "narracao": "Até aquele canto pode esconder algo que ninguém notou.",
-        "visual": "close-up detail of the dim corner of the left monitor showing a compact distant galaxy among faint red dots",
+        "narracao": "A versão maior ocuparia mais de meio milhão de TVs 4K.",
+        "visual": "rows of unmarked television displays showing matching portions of a detailed galaxy survey across a dim exhibition hall",
         "busca": "galaxy deep field",
         "movimento": "aproximar",
         "prioridade": 2,
         "personagens": [],
-        "palavraChave": "canto",
+        "palavraChave": "4K",
         "acao": "",
-        "continua": true,
+        "continua": false,
         "fala": "A"
       },
       {
