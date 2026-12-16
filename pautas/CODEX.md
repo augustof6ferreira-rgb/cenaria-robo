@@ -27,13 +27,13 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 ## Identidade do canal
 
 - O canal brasileiro que conta os segredos mais inquietantes do espaço, sempre com fatos reais.
-- Tom: misterioso, preciso e próximo, como um amigo que sabe demais e conta rápido, sem enrolar. Suspense investigativo com terror cósmico leve. Nada de tom de professor, sensacionalismo ou mentira.
+- Tom: misterioso, preciso e próximo, como um amigo que sabe demais e conta sem enrolar. Suspense investigativo com terror cósmico leve. Nada de tom de professor, sensacionalismo ou mentira.
 - Público: brasileiro de 18 a 40 anos, no celular, que decide em 3 segundos se fica.
 - O que mais prende: sons reais do espaço, sinais misteriosos, escala absurda, James Webb com descoberta concreta, o medo do vazio.
 
 ## Regras do texto (narração)
 
-- **330 a 380 palavras no total**, o ideal é ~350. Com a fala acelerada (desde 14/12/2026) a voz sai a ~3,3 palavras por segundo: 288 palavras deram só 82 s, e abaixo de 91 s o vídeo fica segurado e não vai ao ar sozinho. Mais que 400 é recusado. O tamanho extra vem de **fatos novos**, nunca de repetição ou enchimento.
+- **330 a 380 palavras no total**, o ideal é ~350. A voz fala em velocidade normal, sem pausas (desde 15/12/2026). Abaixo de 91 s o vídeo fica segurado e não vai ao ar sozinho. Mais que 400 é recusado. O tamanho extra vem de **fatos novos**, nunca de repetição ou enchimento.
 - **34 a 42 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
 - **Gancho cronometrado:**
   - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa, e **com pelo menos um elemento concreto: número, ano, lugar ou nome real** (ex.: "Treze bilhões de anos: o James Webb achou o pontinho vermelho mais distante já visto.");
@@ -64,7 +64,7 @@ O público é leigo, está no celular e é "instantâneo": se não entende uma f
 - **Mas nunca a mesma explicação duas vezes com outras palavras** (vira disco arranhado e o site apaga fala repetida). Cada retomada traz um ângulo novo.
 - Nenhum termo técnico sem tradução imediata. Prefira "ondas de rádio" a "emissão em banda L", "telescópio" a "instrumento".
 - A conversa ajuda: **A pergunta o que o leigo perguntaria** ("Tá, mas o que isso quer dizer na prática?") e **B responde com o exemplo**.
-- Fala rápida: frases curtas, sem pausas dramáticas, sem reticências no meio da frase.
+- Fala natural, em ritmo de conversa: frases curtas, sem pausas dramáticas, sem reticências no meio da frase.
 
 ## Regras das imagens (é aqui que se evita imagem sem nexo)
 
