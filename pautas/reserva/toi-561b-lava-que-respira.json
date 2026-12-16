@@ -104,7 +104,7 @@
    },
    {
     "narracao": "Menos de onze horas. Cabe entre o café da manhã e o jantar.",
-    "visual": "space documentary still, archive media item 49",
+    "visual": "space documentary still, archive media item 117",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -114,7 +114,7 @@
     "continua": false,
     "fala": "B",
     "midia": {
-     "id": "1zW_gWA1KZF_A5nAUP8c4PBDQkTRpRmEw",
+     "id": "19cXyU14SJkrDJMf263pRX7nI_GpVRMTA",
      "video": false
     }
    },
@@ -280,7 +280,7 @@
    },
    {
     "narracao": "Você espera ele se esconder atrás da estrela.",
-    "visual": "space documentary still, archive media item 117",
+    "visual": "space documentary still, archive media item 122",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -290,7 +290,7 @@
     "continua": false,
     "fala": "B",
     "midia": {
-     "id": "19cXyU14SJkrDJMf263pRX7nI_GpVRMTA",
+     "id": "1be9OHFW_nLaTYmNPIdhUgroWAq07ntF4",
      "video": false
     }
    },
@@ -552,7 +552,7 @@
    },
    {
     "narracao": "E se até esse inferno segura uma atmosfera, imagina os outros.",
-    "visual": "space documentary still, archive media item 54",
+    "visual": "space documentary still, archive media item 289",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -562,13 +562,13 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1XlLm2ALYCsMJEYXRzsq-6MT973d-kaR_",
-     "video": false
+     "id": "1p-gljVRTHUChVBkqJXXW5FN7CMK3wNXX",
+     "video": true
     }
    },
    {
     "narracao": "Essa é a busca agora: achar ar num mundo mais calmo.",
-    "visual": "space documentary still, archive media item 41",
+    "visual": "space documentary still, archive media item 106",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -578,7 +578,7 @@
     "continua": false,
     "fala": "B",
     "midia": {
-     "id": "1Qr_LDWfawRdqjPiZ8zZyD1H2V_E2BHvi",
+     "id": "1rQEgud2lwV9sGhjAbhMPu7pSrce2EAOr",
      "video": false
     }
    },

@@ -40,7 +40,7 @@
   "cenas": [
    {
     "narracao": "Dois mil e sete: três cientistas imaginaram uma estrela impossível.",
-    "visual": "space documentary still, archive media item 161",
+    "visual": "space documentary still, archive media item 274",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 3,
@@ -50,8 +50,8 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1sgbJxrozwLmYq-H3JpFH1vEi_9d3jo06",
-     "video": false
+     "id": "15fmKXt8PLE2DrZBoRrksy0Ri131m4oND",
+     "video": true
     }
    },
    {
@@ -120,7 +120,7 @@
    },
    {
     "narracao": "Traduz isso pra quem nunca ouviu falar.",
-    "visual": "space documentary still, archive media item 44",
+    "visual": "space documentary still, archive media item 160",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -130,7 +130,7 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1xI4t7am0lDvvAHx79Ak_LtmS5W_gYDsV",
+     "id": "1nLNQjXvVD4VQtSfFyitpSS7XbS2jp63_",
      "video": false
     }
    },
@@ -216,7 +216,7 @@
    },
    {
     "narracao": "Longe disso. Teria o brilho de um bilhão de sóis.",
-    "visual": "space documentary still, archive media item 138",
+    "visual": "space documentary still, archive media item 264",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -226,8 +226,8 @@
     "continua": false,
     "fala": "B",
     "midia": {
-     "id": "1qUBB6rG_yFnYBy5Q3gRpL2sDYcFvI5Tl",
-     "video": false
+     "id": "1bp64KDZR1artQxkSmKexDuXkS-8X7BHP",
+     "video": true
     }
    },
    {
@@ -280,7 +280,7 @@
    },
    {
     "narracao": "Bonito no papel. Mas alguém já viu uma?",
-    "visual": "space documentary still, archive media item 50",
+    "visual": "space documentary still, archive media item 279",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -290,8 +290,8 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1zV7jZV3R9TpAaHMbN5dD9g5_9zBjfUJs",
-     "video": false
+     "id": "1yOsn0sa1a0aJVqcSvEs9zH8kmpgr4O1J",
+     "video": true
     }
    },
    {
@@ -328,7 +328,7 @@
    },
    {
     "narracao": "E onde eles ficam?",
-    "visual": "space documentary still, archive media item 41",
+    "visual": "space documentary still, archive media item 277",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -338,13 +338,13 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1Qr_LDWfawRdqjPiZ8zZyD1H2V_E2BHvi",
-     "video": false
+     "id": "1q1X9lhxO20bdYlt8NV4lXIudTTkSMtw2",
+     "video": true
     }
    },
    {
     "narracao": "Quase no começo de tudo, uns trezentos milhões de anos depois do Big Bang.",
-    "visual": "space documentary still, archive media item 45",
+    "visual": "space documentary still, archive media item 130",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -354,13 +354,13 @@
     "continua": false,
     "fala": "B",
     "midia": {
-     "id": "1MF9ZhSsk9rY-xEgi1Tpp0HKqZZ7ncTgG",
+     "id": "1-QTsuWfFAdq7H1Yk1RLzaCi_nxCtinOz",
      "video": false
     }
    },
    {
     "narracao": "Se o universo fosse uma pessoa de oitenta anos, que idade era essa?",
-    "visual": "space documentary still, archive media item 54",
+    "visual": "space documentary still, archive media item 137",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -370,7 +370,7 @@
     "continua": false,
     "fala": "A",
     "midia": {
-     "id": "1XlLm2ALYCsMJEYXRzsq-6MT973d-kaR_",
+     "id": "1jWzYJAi8Voo9avO__8yq41JsIatNEy2W",
      "video": false
     }
    },
