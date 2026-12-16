@@ -1,4 +1,4 @@
-// Inventário da mídia do Drive (modo "acervo"): baixa miniaturas do que ainda não foi usado e monta folhas de contato.
+// Inventário da mídia do Drive (modo "acervo"): baixa miniaturas do que ainda não foi usado.
 // Só leitura: não marca nada como usado. Sai no branch temporário "acervo".
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
@@ -25,18 +25,12 @@ const trab = async () => { while (k < livres.length) { const x = livres[k++], n 
     const jpg = `${OUT}/m/${String(n).padStart(3, '0')}.jpg`;
     if (x.video) { // 3 quadros lado a lado: começo, meio e fim
       const d = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `${f}${n}`]).toString()) || 5; x.dur = +d.toFixed(1);
-      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${f}${n}`, '-vf', `fps=3/${d},scale=150:266:force_original_aspect_ratio=increase,crop=150:266,tile=3x1`, '-frames:v', '1', jpg]);
-    } else execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${f}${n}`, '-vf', 'scale=450:266:force_original_aspect_ratio=decrease,pad=450:266:(ow-iw)/2:0', '-frames:v', '1', jpg]);
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${f}${n}`, '-vf', `fps=3/${d},scale=200:356:force_original_aspect_ratio=increase,crop=200:356,tile=3x1`, '-frames:v', '1', jpg]);
+    } else execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', `${f}${n}`, '-vf', 'scale=200:356:force_original_aspect_ratio=increase,crop=200:356', '-frames:v', '1', jpg]);
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', jpg, '-vf', `drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='${n}':fontsize=30:fontcolor=yellow:box=1:boxcolor=black@0.8:x=4:y=4`, `${jpg}.tmp.jpg`]);
     execFileSync('mv', [`${jpg}.tmp.jpg`, jpg]); execFileSync('rm', ['-f', `${f}${n}`]); x.n = n;
   } catch (e) { console.log('falhou', n, x.grupo, x.nome, String(e.message).slice(0, 120)); } } };
 await Promise.all([trab(), trab(), trab(), trab()]);
-// folhas 4 x 6 na ordem do índice
 const ok = livres.filter((x) => x.n !== undefined && existsSync(`${OUT}/m/${String(x.n).padStart(3, '0')}.jpg`));
-for (let p = 0; p * 24 < ok.length; p++) {
-  const lote = ok.slice(p * 24, p * 24 + 24); mkdirSync(`${OUT}/f${p}`, { recursive: true });
-  lote.forEach((x, i) => execFileSync('cp', [`${OUT}/m/${String(x.n).padStart(3, '0')}.jpg`, `${OUT}/f${p}/${String(i).padStart(2, '0')}.jpg`]));
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', '1', '-i', `${OUT}/f${p}/%02d.jpg`, '-vf', 'scale=450:266,tile=4x6:padding=4', '-frames:v', '1', '-q:v', '4', `${OUT}/folha${p}.jpg`]);
-}
 writeFileSync(`${OUT}/acervo.json`, JSON.stringify(ok, null, 0));
 console.log(`acervo: ${itens.length} arquivos, ${ok.length} livres com miniatura`);

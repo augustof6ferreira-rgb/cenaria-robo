@@ -67,7 +67,7 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           git config user.name "cenaria-robo"; git config user.email "robo@cenariavideos.com"
           git checkout --orphan acervo-tmp
-          git rm -rfq . ; cp /tmp/acervo/folha*.jpg /tmp/acervo/acervo.json . ; git add folha*.jpg acervo.json
+          git rm -rfq . ; cp -r /tmp/acervo/m /tmp/acervo/acervo.json . ; git add m acervo.json
           git commit -qm "acervo $(date -u +%F' '%H:%M)"; git push -fq origin HEAD:acervo
       - name: Publicar a vitrine no branch vitrine
         if: ${{ success() && github.event.inputs.modo == 'vitrine' }}
