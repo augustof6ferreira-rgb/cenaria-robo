@@ -1,12 +1,12 @@
-# Robô do Cenaria: todo dia às 2h56 (Brasília, disparado pelo cron do Cloudflare) monta os 3 vídeos de HOJE (10h, 14h, 18h) e guarda no cofre (R2).
+# Robô do Cenaria: todo dia às 5h05 (Brasília, disparado pelo cron do Cloudflare) monta os 3 vídeos de HOJE (10h, 14h, 18h) e guarda no cofre (R2).
 # Publicação automática: o vídeo que passa nas travas já entra aprovado e é agendado sozinho.
 # Repositório público = minutos ilimitados no GitHub Actions. Aqui só tem a rotina: nenhuma chave, nenhum código do site.
 # Nada fica salvo aqui: sem "artifacts"; o computador do GitHub é apagado ao terminar.
 name: Cenaria robô
 
 on:
-  # Sem "schedule": o agendamento do GitHub atrasava horas. Quem dispara às 2h56 (Brasília, madrugada)
-  # é o cron do Cloudflare (site cenaria), que também confere e tenta de novo até 6h30.
+  # Sem "schedule": o agendamento do GitHub atrasava horas. Quem dispara às 5h05 (Brasília, quando renova a cota da voz do Google)
+  # é o cron do Cloudflare (site cenaria), que também confere e tenta de novo até 8h30.
   workflow_dispatch:       # disparo pela tarefa do Claude ou pelo botão "Run workflow"
     inputs:
       qtd:
