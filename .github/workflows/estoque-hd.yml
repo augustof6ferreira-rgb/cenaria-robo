@@ -1,0 +1,33 @@
+# Estoque HD: amplia para 1080x1920 (Real-ESRGAN na GPU grátis do Kaggle) os clipes do estoque abaixo de 1080p
+# e devolve ao Drive pelo site. Só roda quando disparado. Segredo necessário: ROBO_TOKEN.
+name: Estoque HD (Kaggle)
+
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: 'quantos clipes ampliar nesta rodada (máx. 120)'
+        default: '40'
+
+concurrency: estoque-hd
+
+jobs:
+  ampliar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Ampliar no Kaggle e devolver ao Drive
+        env:
+          ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
+          N: ${{ github.event.inputs.n || '40' }}
+        run: bash kaggle/hd.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: estoque-hd-relatorio
+          path: /tmp/hd-resumo/
+          retention-days: 7
+          if-no-files-found: ignore
