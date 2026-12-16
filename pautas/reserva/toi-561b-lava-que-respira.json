@@ -1,0 +1,619 @@
+{
+ "tema": "TOI-561 b, o planeta de lava que deveria ser mais quente",
+ "temaDia": "PLANETAS",
+ "estrutura": "misterio",
+ "fonte": "https://science.nasa.gov/missions/webb/nasas-webb-detects-thick-atmosphere-around-broiling-lava-world/",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O planeta de lava que está frio demais",
+  "descricao": "Num mundo coberto de lava, o James Webb mediu novecentos graus a menos do que devia. Para onde você acha que foi esse calor?",
+  "hashtags": [
+   "espaco",
+   "jameswebb",
+   "planetas",
+   "astronomia",
+   "misterio"
+  ],
+  "comentario": "Você olharia pela janela num lugar desses? 🌋",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Mil e oitocentos graus, e isso é frio demais.",
+    "final": "E o mais estranho é que lá faz só"
+   },
+   {
+    "tipo": "pergunta",
+    "texto": "Mil e oitocentos graus: como isso pode ser frio?",
+    "final": "E o mais estranho é que lá faz só"
+   },
+   {
+    "tipo": "misterio",
+    "texto": "Novecentos graus sumiram de um planeta de lava.",
+    "final": "E é por isso que"
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "cenas": [
+   {
+    "narracao": "Mil e oitocentos graus, e isso é frio demais.",
+    "visual": "space documentary still, archive media item 122",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 3,
+    "personagens": [],
+    "palavraChave": "frio",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1be9OHFW_nLaTYmNPIdhUgroWAq07ntF4",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Frio? Em que lugar do universo isso é frio?",
+    "visual": "space documentary still, archive media item 107",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1QpZvAHT4Sr1bU_xY6TQArUCC9_lZRthk",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Num mundo de lava a duzentos e oitenta anos-luz daqui.",
+    "visual": "space documentary still, archive media item 120",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "lava",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "12TFWcl709OEdNSNXBagEGfDI3X1XmZdv",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E quanto dura um ano por lá?",
+    "visual": "space documentary still, archive media item 119",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1bgOkwOuEe4RYIz-aDZAzwkWd32ZrSbwm",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Menos de onze horas. Cabe entre o café da manhã e o jantar.",
+    "visual": "space documentary still, archive media item 49",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "onze",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1zW_gWA1KZF_A5nAUP8c4PBDQkTRpRmEw",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Dava pra fazer aniversário duas vezes no mesmo dia.",
+    "visual": "space documentary still, archive media item 114",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "aniversário",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1p3CfXoxi0eU7y4KSFIsUykZXSbwz_8hX",
+     "video": false
+    }
+   },
+   {
+    "narracao": "É que ele roda colado na estrela, muito mais perto que Mercúrio do Sol.",
+    "visual": "space documentary still, archive media item 162",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "colado",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1nenFK6SRSU9hLX7GGNrlqlFbxoJHNnF3",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Tão perto que um lado encara o fogo pra sempre.",
+    "visual": "space documentary still, archive media item 111",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sempre",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1q9qA8Z5RpmKATaSVNVkEauqtD12yLlEz",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E o outro lado vive numa noite que nunca acaba.",
+    "visual": "space documentary still, archive media item 121",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "noite",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1NYuLuRZq1xVmg-miUcn2iWn4GM96jzp5",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Tá, mas lava é quente mesmo. Qual é o problema?",
+    "visual": "space documentary still, archive media item 112",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1F4MueycGPPOvGNkyqcP4frl60r7y5M3W",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Pelas contas, uma rocha pelada ali bateria dois mil e setecentos graus.",
+    "visual": "space documentary still, archive media item 116",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "setecentos",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1AuXPiutIYocp23atdXgrKlLqoO84rBCM",
+     "video": false
+    }
+   },
+   {
+    "narracao": "O James Webb encontrou novecentos a menos.",
+    "visual": "space documentary still, archive media item 106",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "novecentos",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1rQEgud2lwV9sGhjAbhMPu7pSrce2EAOr",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Pera, sumiu calor de um planeta inteiro?",
+    "visual": "space documentary still, archive media item 108",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sumiu",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1kwyjY_s_-stj81O4TpWsCW8OcZMb8WP0",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Sumiu. É como abrir um forno no máximo e achar o pão morno.",
+    "visual": "space documentary still, archive media item 113",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "forno",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1th8raD9K3iCNjtBtLbX7CDG8iD-qazQK",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E como se tira a febre de um lugar tão distante?",
+    "visual": "space documentary still, archive media item 42",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1wBzalrqFN9bg61ltkQtMG5wcZfYKrzN3",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Você espera ele se esconder atrás da estrela.",
+    "visual": "space documentary still, archive media item 117",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "esconder",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "19cXyU14SJkrDJMf263pRX7nI_GpVRMTA",
+     "video": false
+    }
+   },
+   {
+    "narracao": "O brilho que desaparece naquele instante era o dele.",
+    "visual": "space documentary still, archive media item 115",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "brilho",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1bJIIMfYPf75CUW6Le5O-tme93Hy5R7hX",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Feito apagar uma lâmpada pra saber quanto ela clareava a sala.",
+    "visual": "space documentary still, archive media item 127",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "lâmpada",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1HtMxnelmotKxqKpuOw1XT9bpGl3yrZs9",
+     "video": false
+    }
+   },
+   {
+    "narracao": "O telescópio vigiou trinta e sete horas seguidas, sem piscar.",
+    "visual": "space documentary still, archive media item 56",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "trinta",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1bXY_2WUG6_-TKJAkG16KC2k8A_kUbnrn",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Deu quase quatro anos completos daquele mundo.",
+    "visual": "space documentary still, archive media item 118",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quatro",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1zCew1CKdrs4QXXEqDQhOvjqME1DBDdvm",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Então me diz: pra onde foi esse calor todo?",
+    "visual": "space documentary still, archive media item 120",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "12TFWcl709OEdNSNXBagEGfDI3X1XmZdv",
+     "video": false
+    }
+   },
+   {
+    "narracao": "A melhor pista é um cobertor grosso de gás em volta dele.",
+    "visual": "space documentary still, archive media item 105",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cobertor",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1ZKnsTehqFQFs9kDIrGj5FP5MqvIUJTau",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Mas cobertor não serve pra esquentar?",
+    "visual": "space documentary still, archive media item 109",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1XVwhyUVt1ph4krFb8BserlgiaYoGuSb4",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Esse tem vento, e o vento leva o calor pro lado escuro.",
+    "visual": "space documentary still, archive media item 111",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vento",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1q9qA8Z5RpmKATaSVNVkEauqtD12yLlEz",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Outra parte da luz fica presa no gás e não chega até nós.",
+    "visual": "space documentary still, archive media item 110",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "presa",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1mmm0FVbos8Ji-eh1mj112QTPK6156WIZ",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Uma estrela tão próxima não devia ter arrancado esse ar?",
+    "visual": "space documentary still, archive media item 162",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1nenFK6SRSU9hLX7GGNrlqlFbxoJHNnF3",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Devia, e teve tempo: ela tem o dobro da idade do Sol.",
+    "visual": "space documentary still, archive media item 48",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dobro",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1sIRDW9kU3nCOAQRYZ3SEMe-P84pPMH3d",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Então alguma coisa está repondo o gás escondida.",
+    "visual": "space documentary still, archive media item 112",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escondida",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1F4MueycGPPOvGNkyqcP4frl60r7y5M3W",
+     "video": false
+    }
+   },
+   {
+    "narracao": "O próprio chão. O oceano de lava solta gás e engole de volta.",
+    "visual": "space documentary still, archive media item 255",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "engole",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1TrdEt4IfFKeE31Kf-ajCXmQms-Av85hW",
+     "video": true
+    }
+   },
+   {
+    "narracao": "É um planeta que respira pela lava.",
+    "visual": "space documentary still, archive media item 108",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "respira",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1kwyjY_s_-stj81O4TpWsCW8OcZMb8WP0",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Um dos cientistas chamou aquilo de bola de lava molhada.",
+    "visual": "space documentary still, archive media item 119",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "molhada",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1bgOkwOuEe4RYIz-aDZAzwkWd32ZrSbwm",
+     "video": false
+    }
+   },
+   {
+    "narracao": "É o sinal mais forte de ar num mundo rochoso fora daqui.",
+    "visual": "space documentary still, archive media item 40",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sinal",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1z8LBqEi8zqYQL91k0vE-oAG2Q1djW60N",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E se até esse inferno segura uma atmosfera, imagina os outros.",
+    "visual": "space documentary still, archive media item 54",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "inferno",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1XlLm2ALYCsMJEYXRzsq-6MT973d-kaR_",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Essa é a busca agora: achar ar num mundo mais calmo.",
+    "visual": "space documentary still, archive media item 41",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "busca",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1Qr_LDWfawRdqjPiZ8zZyD1H2V_E2BHvi",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Comenta se você olharia pela janela, e segue pra próxima descoberta.",
+    "visual": "space documentary still, archive media item 109",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1XVwhyUVt1ph4krFb8BserlgiaYoGuSb4",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E o mais estranho é que lá faz só",
+    "visual": "space documentary still, archive media item 122",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 3,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1be9OHFW_nLaTYmNPIdhUgroWAq07ntF4",
+     "video": false
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "tema": "Beta Pictoris b, o planeta gigante cujo dia dura oito horas",
+ "temaDia": "PLANETAS",
+ "estrutura": "curiosidade",
+ "fonte": "https://www.eso.org/public/news/eso1414/",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O planeta gigante onde o dia dura só oito horas",
+  "descricao": "A sessenta e três anos-luz daqui, um gigante gira a cem mil quilômetros por hora no meio de uma nuvem de poeira. Você aguentaria um dia tão curto?",
+  "hashtags": [
+   "espaco",
+   "astronomia",
+   "planetas",
+   "exoplanetas",
+   "universo"
+  ],
+  "comentario": "O que você cortaria de um dia de oito horas? 🪐",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Oito horas: é quanto dura um dia ali.",
+    "final": "E tudo isso acontece num dia de"
+   },
+   {
+    "tipo": "pergunta",
+    "texto": "Oito horas de dia: dá pra viver num lugar assim?",
+    "final": "E tudo isso acontece num dia de"
+   },
+   {
+    "tipo": "misterio",
+    "texto": "Oito horas, e o sol já nasceu e sumiu outra vez.",
+    "final": "E tudo isso acontece num dia de"
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "cenas": [
+   {
+    "narracao": "Oito horas: é quanto dura um dia ali.",
+    "visual": "space documentary still, archive media item 228",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 3,
+    "personagens": [],
+    "palavraChave": "oito",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1qSYMDwP5wkjD2cJ-z8Ftxhtov6gn1boh",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Ali é um gigante de gás, a sessenta e três anos-luz daqui.",
+    "visual": "space documentary still, archive media item 239",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gigante",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1FkrWoFz0F7BX3r8omZpnWyHgrZdO_9dS",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Me lembra quanto é um ano-luz?",
+    "visual": "space documentary still, archive media item 13",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1ekwYyhNgQKG_fRpyCE-qhWuut3N8LcDD",
+     "video": false
+    }
+   },
+   {
+    "narracao": "É o caminho que a luz faz num ano: nove trilhões de quilômetros.",
+    "visual": "space documentary still, archive media item 229",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "trilhões",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1Rn1drdS_8AT3qO9-Nxk19DlZgaIfIK-0",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E esse mundo roda tão depressa por quê?",
+    "visual": "space documentary still, archive media item 19",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1WwwNKqqaLtYw-CWGqryolGlhmP4ZNaAg",
+     "video": false
+    }
+   },
+   {
+    "narracao": "A causa exata ninguém sabe, mas a velocidade já foi medida.",
+    "visual": "space documentary still, archive media item 227",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "medida",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1o5woTVKKOsbm21q510knWTSRt_ewCY3L",
+     "video": false
+    }
+   },
+   {
+    "narracao": "No equador, as nuvens correm a quase cem mil quilômetros por hora.",
+    "visual": "space documentary still, archive media item 2",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1-JXYI8rOhicyMaH_8_gO_KsJ_AwE0iTG",
+     "video": true
+    }
+   },
+   {
+    "narracao": "Cem mil é muito, mas compara com alguma coisa.",
+    "visual": "space documentary still, archive media item 5",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1PteUv0ls-3x_pK0-RrgQzvQsGRM9tC6H",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Um avião comum leva uns dois dias pra dar a volta na Terra.",
+    "visual": "space documentary still, archive media item 238",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "avião",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "14wRny2zm6XrSWK04FyazyCn1yF6na7mD",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Nesse ritmo, a volta inteira levaria menos de meia hora.",
+    "visual": "space documentary still, archive media item 250",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "meia",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1UaGKAfmxCJWCGN9YsLh5SAfVl6u3ZC3w",
+     "video": true
+    }
+   },
+   {
+    "narracao": "Tá, e como alguém mede o giro de um pontinho tão longe?",
+    "visual": "space documentary still, archive media item 9",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1kPlYdO4LII45x6xvmVCOAbr2MLDVddbi",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Pela cor. Um vidro espalha a luz branca em faixas coloridas.",
+    "visual": "space documentary still, archive media item 232",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cor",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1hgZ-P1m4OCb_J_Z_gQIiziYtLIxLqYX1",
+     "video": false
+    }
+   },
+   {
+    "narracao": "A borda que vem na nossa direção fica um tico mais azul.",
+    "visual": "space documentary still, archive media item 234",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "azul",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1_ov5CGlfkYThZGgxaCEZYL8EYWxLARzo",
+     "video": false
+    }
+   },
+   {
+    "narracao": "É igual à sirene que muda de tom quando passa na rua.",
+    "visual": "space documentary still, archive media item 230",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sirene",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1IMa_QlJpPNDp9EYEefK31qj8I8vQjOX8",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Então dá pra ouvir o planeta girando, só que com os olhos.",
+    "visual": "space documentary still, archive media item 15",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "olhos",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1wicXIFQSJhCmKOHqapJMq590i1MStmug",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Isso. Conseguiram no Chile, em dois mil e catorze.",
+    "visual": "space documentary still, archive media item 8",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Chile",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1ySmeAi9Y4kc1skzRXzHoDnRlHdJM7Z5e",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Foi o primeiro dia medido fora do Sistema Solar.",
+    "visual": "space documentary still, archive media item 17",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeiro",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1ng9KCDkBVb_Fstc0BRB1I7avEaNkgzPx",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E Júpiter, que é o nosso campeão, perde?",
+    "visual": "space documentary still, archive media item 6",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1w_EbhiqpbsnpKLfq6yL8GS1eldlpr2zK",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Perde feio. Ele não chega nem à metade dessa velocidade.",
+    "visual": "space documentary still, archive media item 231",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "metade",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1BXNsOPf1amnx5NqoaqUek1D34UJ8mEGa",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Mas tem um detalhe mais estranho: o lugar onde ele mora.",
+    "visual": "space documentary still, archive media item 225",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "estranho",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1nFbfPunAzPejBNgCnowbXQXffUoPdBFA",
+     "video": false
+    }
+   },
+   {
+    "narracao": "A estrela dele vive no meio de um disco imenso de poeira.",
+    "visual": "space documentary still, archive media item 223",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "poeira",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1EN0cVCVZU_3RsVfvZpqJpxHnMtGPhntd",
+     "video": false
+    }
+   },
+   {
+    "narracao": "São pedaços de rocha e gelo se batendo no escuro.",
+    "visual": "space documentary still, archive media item 236",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escuro",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1wdOJ6RdT5QSaUNdSj1zJpJtYgeL97xIP",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Tipo uma obra que ninguém terminou de limpar?",
+    "visual": "space documentary still, archive media item 226",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1RkLEgqXWHyxIk-jIT3tLsi7fXAo0JIkn",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Bem isso, e a obra começou há só vinte milhões de anos.",
+    "visual": "space documentary still, archive media item 235",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vinte",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1eyZ4h_fskMWeuIdTV5TpHiNwG6QBT0gK",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Só? Pra mim parece uma eternidade.",
+    "visual": "space documentary still, archive media item 14",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1wefkU-bpRgLMTtVfwR4PrDAE_OqVoNGP",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Quando aquela estrela acendeu, os dinossauros já tinham sumido fazia tempo.",
+    "visual": "space documentary still, archive media item 7",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dinossauros",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1tTwk9mKdI6abkH24jVRqNYOED5dMgkIY",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Então esse monstro ainda é um recém-nascido.",
+    "visual": "space documentary still, archive media item 16",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "monstro",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "13tum5_OAnskQU2KJsp0v655AcOvInOK2",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Um bebê mais pesado que sete Júpiteres, ainda quente do parto.",
+    "visual": "space documentary still, archive media item 19",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bebê",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1WwwNKqqaLtYw-CWGqryolGlhmP4ZNaAg",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E ele vai continuar nesse compasso pra sempre?",
+    "visual": "space documentary still, archive media item 18",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1XGZ0LtuheEEJQKiT6RTlI_ZMwd0zcmGu",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Vai piorar. Enquanto esfria, ele encolhe.",
+    "visual": "space documentary still, archive media item 3",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "encolhe",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "12QlTuEjumgmz3_5nOoDMiMLIenDX-GlI",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Como a bailarina que fecha os braços, vai rodar ainda mais rápido.",
+    "visual": "space documentary still, archive media item 10",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bailarina",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1dPZ7UTZkhh8LKTn4nUV3_NysuMOmvKdu",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E está sozinho nesse silêncio todo?",
+    "visual": "space documentary still, archive media item 12",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "silêncio",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1Eu_yRn9qLDLx15v0T4d0yy3hDMbPiajB",
+     "video": false
+    }
+   },
+   {
+    "narracao": "Não. O James Webb revelou um terceiro gigante escondido ali.",
+    "visual": "space documentary still, archive media item 237",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "terceiro",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1CAMN_SXpbNf6V7R3yn3N4hJqe2AzDNup",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E a estrela deles aparece a olho nu no céu do Brasil.",
+    "visual": "space documentary still, archive media item 38",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Brasil",
+    "acao": "",
+    "continua": false,
+    "fala": "B",
+    "midia": {
+     "id": "1M5ViDvTf-EbJEoNfVBlEeedRRSHg0Oyw",
+     "video": true
+    }
+   },
+   {
+    "narracao": "Comenta o que você faria com um dia desses, e segue pra próxima viagem.",
+    "visual": "space documentary still, archive media item 224",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1Vlrk0OdNXmkWF8SyNKiDWpLMR4ZcnPCY",
+     "video": false
+    }
+   },
+   {
+    "narracao": "E tudo isso acontece num dia de",
+    "visual": "space documentary still, archive media item 239",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 3,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false,
+    "fala": "A",
+    "midia": {
+     "id": "1FkrWoFz0F7BX3r8omZpnWyHgrZdO_9dS",
+     "video": false
+    }
+   }
+  ]
+ }
+}
