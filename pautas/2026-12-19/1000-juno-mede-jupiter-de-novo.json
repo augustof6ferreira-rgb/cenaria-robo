@@ -1,0 +1,441 @@
+{
+  "tema": "Juno refina a forma de Júpiter em 2026, com borda de rádio e correção por ventos",
+  "fonte": "https://www.nature.com/articles/s41550-026-02777-x",
+  "estrutura": "noticia",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Juno descobriu que Júpiter era menor do que se pensava",
+    "descricao": "Uma nova medida reduziu a largura de referência do maior planeta do Sistema Solar. Como a sonda mediu uma borda feita de gás?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "jupiter"
+    ],
+    "comentario": "Qual pista surpreendeu mais: o rádio ou os ventos?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Júpiter mede oito quilômetros a menos no equador.",
+        "final": "A nova régua ainda guarda esse detalhe:"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Júpiter ficou menor no mapa da NASA?",
+        "final": "A nova régua ainda guarda esse detalhe:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Júpiter escondia oito quilômetros nas contas antigas.",
+        "final": "A nova régua ainda guarda esse detalhe:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Júpiter mede oito quilômetros a menos no equador.",
+        "visual": "complete oblate Jupiter with equatorial cloud bands, rotating against black space, vertical composition with room above the poles",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "oito",
+        "acao": "the planet slowly rotates eastward",
+        "continua": false
+      },
+      {
+        "narracao": "O estudo da NASA refez a medida de lado a lado.",
+        "visual": "whole Jupiter seen from its equatorial plane, tan belts and the subtly widened middle clearly visible against black space",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Jupiter Juno JunoCam full disk",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "De polo a polo, a diferença chegou a vinte e quatro quilômetros.",
+        "visual": "complete oblate Jupiter with the polar axis vertical, dark surround and a softly lit northern limb",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "polo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em 2026, o mapa mudou; o planeta não encolheu.",
+        "visual": "Jupiter viewed above its north pole, visible cloud belt edges with black space beyond the limb",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "2026",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Jupiter Juno polar clouds",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "O segredo estava no limite que ninguém consegue tocar.",
+        "visual": "close-up detail of the upper atmospheric limb with fine cloud bands fading gradually against deep black space",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A sonda Juno obteve dados de treze passagens pelo maior planeta.",
+        "visual": "complete Juno spacecraft with three long solar wings approaching the clouded limb of Jupiter, wide vertical space view",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "treze",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NASA Juno spacecraft Jupiter",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A ferramenta foi um sinal de rádio passando rente à atmosfera.",
+        "visual": "complete three winged Juno spacecraft near the bright curve of the gas giant, distant Earth point behind",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rádio",
+        "acao": "the spacecraft glides steadily across the planetary limb",
+        "continua": false
+      },
+      {
+        "narracao": "As camadas de gás desviaram a onda rumo à Terra.",
+        "visual": "close-up detail of the gas giant's atmospheric edge with deep cloud layers at the horizon, far star field",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Terra",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É parecido com um canudo que parece entortar dentro do copo.",
+        "visual": "plain transparent glass filled halfway with water and a straight straw, side view on a bare tabletop",
+        "busca": "glass water experiment",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "canudo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A antena percebe desvios que desapareceriam numa fotografia.",
+        "visual": "large white Deep Space Network antenna under a dark desert sky, vertical ground level view with dry hills",
+        "busca": "NASA radio antenna",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desvios",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Pela frequência, a equipe estimou temperatura e densidade em diferentes alturas.",
+        "visual": "close-up detail of a radio dish receiving assembly against a clear night sky over a desert communications complex",
+        "busca": "NASA radio antenna",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "frequência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em Júpiter, o contorno usado fica onde a pressão vale um bar.",
+        "visual": "cloud layers on Jupiter seen from an oblique high altitude, atmosphere visibly thickening toward the rounded planet",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nos anos setenta, seis medições de Pioneer e Voyager viraram o padrão.",
+        "visual": "whole Jupiter photographed from deep space, classic striped disk and narrow black framing resembling an archival mission view",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Voyager",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Jupiter Voyager 1 1979",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "O novo estudo reuniu vinte e quatro perfis do contorno.",
+        "visual": "close-up detail of distinct bands crossing the cloudy planetary disk near the illuminated edge in a dark frame",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "perfis",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas medir mais vezes não resolveria sozinho o que acontece com os ventos.",
+        "visual": "adjacent tan and cream bands on Jupiter's visible atmosphere, natural turbulent boundaries seen from directly above",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ventos",
+        "acao": "the upper cream cloud band drifts steadily eastward",
+        "continua": false
+      },
+      {
+        "narracao": "Girando em cerca de dez horas, o gigante alarga o equador.",
+        "visual": "whole Jupiter tilted to show its oblate outline, tan bands across the lit hemisphere, stars behind",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Massa de pizza numa volta rápida também fica mais larga.",
+        "visual": "close-up detail of circular pizza dough stretched wide and flat on a wooden board, no hands in frame",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pizza",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas as correntes atmosféricas deslocam essa borda de maneira desigual.",
+        "visual": "layers of Jupiter clouds meeting at a sharp tan boundary, vertical planet detail showing adjacent streams",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "correntes",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Pense num rio correndo mais depressa no meio.",
+        "visual": "a winding river under natural light seen overhead, clear channel between two irregular banks, vertical natural geography image",
+        "busca": "science laboratory closeup",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Esses fluxos ajudam a entender o relevo invisível nas nuvens.",
+        "visual": "close-up detail of faster rippled water in the middle of a river, slow dark shallows along the edges",
+        "busca": "glass water experiment",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "São cerca de setenta e um mil quilômetros do centro ao equador.",
+        "visual": "full gas giant disk from a distant direct viewpoint with rounded edges and black sky above and below",
+        "busca": "science laboratory closeup",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "centro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Na direção de um polo, a distância fica perto de sessenta e sete mil.",
+        "visual": "high latitude view of an oblate gas giant, visible northern pole and alternating bands toward the equator",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "polo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A diferença entre os raios beira sete por cento, antes de qualquer detalhe fino.",
+        "visual": "Jupiter's wide striped hemisphere with a subtly flattened pole, scale consistent with NASA photography",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sete",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Jupiter Juno cloud bands",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A borda se perde no escuro sem uma referência comum de pressão.",
+        "visual": "close-up detail of Jupiter's shadowed limb and thin sunlit atmospheric crescent in otherwise black space",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Num gigante gasoso não existe uma praia separando o chão do céu.",
+        "visual": "deep stacked Jupiter clouds through a natural atmospheric haze, no solid horizon or terrain, low grazing view",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gigante",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso comparar planetas exige escolher o mesmo tipo de referência.",
+        "visual": "a small gas giant silhouette passing in front of a realistic bright star, wide black space framing",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "comparar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um trânsito lembra uma bolinha cruzando diante de uma lâmpada.",
+        "visual": "close-up detail of a small round bead silhouetted against a frosted lamp, clearly a tabletop analogy",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "trânsito",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um corpo maior apaga uma fração maior do brilho estelar.",
+        "visual": "a dark round gas giant silhouette on the bright disk of a distant star, both on a vertical field",
+        "busca": "science laboratory closeup",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "the small silhouette travels steadily across the stellar disk",
+        "continua": false
+      },
+      {
+        "narracao": "Mesmo uma correção local pode melhorar a régua usada fora do Sistema Solar.",
+        "visual": "complete distant gas giant with brown cloud belts orbiting a compact bright star, natural wide space framing",
+        "busca": "science laboratory closeup",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "régua",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E a forma importa tanto quanto a largura durante uma volta rápida.",
+        "visual": "close-up detail of the brown gas giant's oblate outline, slanting highlights along the equator and black behind",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "forma",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "No maior planeta do Sistema Solar, a margem é mais sutil que parece.",
+        "visual": "Jupiter's rounded horizon from a distance as its edge fades gradually into surrounding black space",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "margem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Compartilha com alguém que gosta de descobrir como se mede o invisível.",
+        "visual": "giant radio dish framed against the Milky Way, desert ground low in the frame under natural dark skies",
+        "busca": "NASA radio antenna",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta: você escolheria acompanhar a forma pelos ventos ou pelo rádio?",
+        "visual": "close-up detail of a radio antenna support against the dark sky, the lower reflector rim catching faint natural light",
+        "busca": "NASA radio antenna",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "acompanhar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A nova régua ainda guarda esse detalhe:",
+        "visual": "complete familiar striped Jupiter rotating as a single slightly flattened globe, screen filled with black space at the corners",
+        "busca": "Jupiter Juno JunoCam",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "detalhe",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

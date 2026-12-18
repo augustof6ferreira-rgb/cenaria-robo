@@ -1,0 +1,436 @@
+{
+  "tema": "Perseverance registra 55 descargas elétricas ligadas à poeira de Marte com o microfone da SuperCam",
+  "fonte": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasa-rover-detects-electric-sparks-in-mars-dust-devils-storms/",
+  "estrutura": "noticia",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A NASA ouviu pequenos choques dentro da poeira de Marte",
+    "descricao": "O microfone do Perseverance registrou descargas em redemoinhos e tempestades. Como um estalo ajuda a entender o clima marciano?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "marte"
+    ],
+    "comentario": "Qual seria sua prioridade: estudar a poeira ou proteger os próximos robôs?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Marte soltou cinquenta e cinco estalos elétricos.",
+        "final": "E tudo começou com o que o microfone captou:"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Marte escondeu cinquenta e cinco choques na poeira?",
+        "final": "E tudo começou com o que o microfone captou:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Marte revelou cinquenta e cinco choques no vento.",
+        "final": "E tudo começou com o que o microfone captou:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Marte soltou cinquenta e cinco estalos elétricos.",
+        "visual": "an intact Perseverance rover viewed from a distance on a dry rocky Martian plain with a thin approaching dust devil",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "estalos",
+        "acao": "the dust column moves steadily across the plain",
+        "continua": false
+      },
+      {
+        "narracao": "O Perseverance achou essas descargas em vinte e oito horas gravadas.",
+        "visual": "complete Perseverance rover on a rocky Mars plain, mast and six wheels clearly visible under a pale dusty sky",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gravadas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseverance SuperCam mast Mars",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "O primeiro registro veio em 2021, no dia marciano 215.",
+        "visual": "close-up detail of the rover mast, its circular SuperCam opening above the quiet line of the distant ridge",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "215",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Havia duas pistas: um ruído e uma perturbação elétrica.",
+        "visual": "an unlabelled acoustic monitor in a dim instrument laboratory, fine waveform peaks and soft reflections on its glass",
+        "busca": "glass water experiment",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Havia estalos em redemoinhos e em frentes de tempestade.",
+        "visual": "several thin dust devils crossing the distant rim of Jezero, low angle over gravel scattered on an arid Martian plain",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tempestade",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseverance Jezero crater dust devils",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Dezesseis aconteceram quando dois funis passaram sobre o rover.",
+        "visual": "complete Perseverance rover seen in profile with dusty trails curving toward it over a broad rust colored plain",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Dezesseis",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O vento podia encobrir o sinal que interessava à NASA.",
+        "visual": "close-up detail of the rover's mast silhouette against dusty sky, attached sensors on a dry rocky plain",
+        "busca": "dust particles air",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Na Terra, um choque parecido vem de andar de meia no tapete.",
+        "visual": "a plain wool rug and an old brass door knob in a dry home hallway, small foreground depth",
+        "busca": "science laboratory closeup",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "tapete",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Grãos em contato também trocam carga antes de se separar.",
+        "visual": "dry fine dust grains carried just above a rocky Martian surface, low close view in natural daylight",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Grãos",
+        "acao": "near ground dust drifts steadily to the right",
+        "continua": false
+      },
+      {
+        "narracao": "Como papel picado grudando num pente depois da fricção.",
+        "visual": "a plain comb beside tiny paper pieces on a wooden tabletop, clean side angle and natural window light",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "No ar rarefeito marciano, uma faísca exige menos carga.",
+        "visual": "winding rocky Mars landscape under a thin pale horizon haze seen from above, open sky in the upper third",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rarefeito",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A atmosfera de dióxido de carbono facilita esses choques no escuro.",
+        "visual": "close-up detail of a fine dusty horizon beyond Martian rock fragments, only faint warm atmospheric haze visible",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "choques",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas o ruído não vinha só dos funis mais próximos.",
+        "visual": "dark regional Martian dust front advancing across interconnected rocky basins, wide angled view with pale horizon beyond",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "the dust front advances steadily along the valley",
+        "continua": false
+      },
+      {
+        "narracao": "Trinta e cinco descargas coincidiram com frentes regionais de poeira.",
+        "visual": "close-up detail of the broad dust front crossing bands of low rocky ridges, thin lighter dusty air in front",
+        "busca": "dust particles air",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Trinta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A turbulência pode separar partículas carregadas dentro daquela nuvem escura.",
+        "visual": "soft layered dust streaming across a rocky orange plain beneath a broad cloudy horizon, seen from high ground",
+        "busca": "dust particles air",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "turbulência",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Lembra uma peneira que separa areia fina de pedrinhas.",
+        "visual": "a shallow sieve and several sizes of dry grains on a neutral laboratory tabletop, vertical photographic analogy",
+        "busca": "science laboratory closeup",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "peneira",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O microfone da SuperCam também ouve disparos do laser em rochas.",
+        "visual": "high detail Perseverance rover mast with SuperCam above the chassis, rocky Jezero setting and distant cliffs",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "SuperCam",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseverance Mars SuperCam microphone",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Nos arquivos da NASA, a pista veio do ambiente.",
+        "visual": "close-up detail of the microphone housing on the rover instrument mast, with an empty rock field behind",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ambiente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em outubro de 2024, um funil deixou três estalos numa gravação.",
+        "visual": "a thin dust devil seen from a stationary rover viewpoint among scattered pebbles in Jezero, bright dusty horizon",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "2024",
+        "acao": "the dust funnel travels slowly from left to right",
+        "continua": false
+      },
+      {
+        "narracao": "O som ficou entre a chegada e a saída do vendaval.",
+        "visual": "close-up detail of the moving dust column edge as fine suspended particles erase the contrast of distant rocks",
+        "busca": "dust particles air",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vendaval",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A detecção veio do microfone, não de uma filmagem de relâmpago.",
+        "visual": "small rover microphone assembly on a laboratory stand beneath a quiet window, neutral hardware and no readable marks",
+        "busca": "science laboratory closeup",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "detecção",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A escala lembra um estalo de maçaneta, não raios terrestres.",
+        "visual": "a small brass door handle on an otherwise ordinary wooden door, simple photographic analogy with warm natural light",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "maçaneta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mesmo pequenas, as descargas podem mudar a química perto do solo.",
+        "visual": "close-up detail of the lowest atmospheric haze resting over rust colored gravel on the Martian plain",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "química",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Outro efeito é a estática mudar onde o pó se deposita.",
+        "visual": "fine reddish dust collecting on a small unmarked metal surface beside a Martian pebble field",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "deposita",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Até uma fenda na carcaça pode acumular esse material.",
+        "visual": "close-up detail of dust adhering along a narrow protected seam on an unmarked rover hardware test piece",
+        "busca": "dust particles air",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fenda",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Por isso, a NASA vê utilidade para planejar missões futuras.",
+        "visual": "full Perseverance rover on a wide rocky Martian plain under soft afternoon light, hills behind the long horizon",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "missões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O total de 55 não mede quantos choques houve no planeta.",
+        "visual": "Mars viewed from orbit with dust haze around the limb and dark ocher surface features below",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "55",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Com o sensor longe, o sinal pode virar só silêncio.",
+        "visual": "close-up detail of thin orbital dust haze against the black sky above the curved planet surface",
+        "busca": "dust particles air",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Sondas em dois locais ajudariam a separar clima local de tendência global.",
+        "visual": "an intact Mars orbiter above a broad rust colored hemisphere, thin atmosphere and black space overhead",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Sondas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em Jezero, o vento invisível mostrou que grãos também produzem faíscas.",
+        "visual": "a Jezero landscape seen at rover height with a narrow active dust devil crossing the far ridge",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseverance Mars Jezero dust devil",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Compartilha com quem acha que só imagens revelam segredos de outro planeta.",
+        "visual": "close-up detail of a distant Jezero dust plume and its base against a flat rocky crest",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "segredos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta: é mais urgente estudar a química ou proteger as próximas máquinas?",
+        "visual": "a complete Perseverance rover climbing gently along a dusty track with a quiet Martian basin beyond",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "urgente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nesse chão avermelhado, o que parecia silêncio esconde pequenas faíscas.",
+        "visual": "close-up detail of the distant rover mast against the open sky, faint powder moving far across bare terrain",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "E tudo começou com o que o microfone captou:",
+        "visual": "a low ground view toward one distant dust column on an empty Martian plain, silent ridge in the background",
+        "busca": "Perseverance Jezero Mars",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "captou",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

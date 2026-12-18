@@ -1,0 +1,475 @@
+{
+  "tema": "Cassini: ondas no anel C de Saturno revelam um núcleo difuso no estudo de Mankovich e Fuller",
+  "fonte": "https://www.nature.com/articles/s41550-021-01448-3",
+  "estrutura": "misterio",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Os anéis entregaram o que Saturno esconde por dentro",
+    "descricao": "Ondulações no anel C carregam pistas do interior do gigante. Como o movimento de pedras de gelo denuncia um núcleo invisível?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "saturno"
+    ],
+    "comentario": "Qual pista você seguiria primeiro: as ondas ou a gravidade?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "E se você pousasse nos anéis de Saturno?",
+        "final": "A pista mais discreta começa com a pergunta:"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "E se você cruzasse os anéis de Saturno?",
+        "final": "A pista mais discreta começa com a pergunta:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você deslizasse pelos anéis de Saturno?",
+        "final": "A pista mais discreta começa com a pergunta:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "fala": "A",
+        "narracao": "E se você pousasse nos anéis de Saturno?",
+        "visual": "individual icy particles in orbit above Saturn's curved horizon, intact ring system in the distance and black space overhead",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anéis",
+        "acao": "nearby ice particles drift slowly in the same direction",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "No anel C, ondas entregam um segredo do interior do planeta.",
+        "visual": "wide Saturn ring plane viewed from a shallow angle, the dim C ring between the innermost haze and brighter bands",
+        "busca": "Cassini Saturn rings",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Em 2021, pesquisadores do Caltech publicaram o resultado usando medições da Cassini.",
+        "visual": "whole Saturn and its rings at a moderate tilt, the thin outer ring against dark space and ocher planet centered",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "2021",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Saturn rings Cassini natural color",
+          "midia": "imagem"
+        }
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas é uma ondulação ou só uma faixa de brilho?",
+        "visual": "close-up detail of the rings against the planet, multiple fine bands and a faint dim band nearer the disk",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Os grãos se comprimem em padrões que repetem seu ritmo.",
+        "visual": "a patch of Saturn ring particles at close range, subtle regions of different densities visible without giant exaggerated rocks",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ritmo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "O anel C é mais transparente que o B, logo ao lado.",
+        "visual": "Saturn's inner rings against dark space, gray semitransparent bands and gaps seen obliquely at natural scale",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "transparente",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Cassini Saturn C ring occultation",
+          "midia": "imagem"
+        }
+      },
+      {
+        "fala": "A",
+        "narracao": "No escuro, como alguém mede isso com precisão?",
+        "visual": "close-up detail of the partly transparent inner band, black behind it and bright dense stripes at the far edge",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A pista é o tremor que organiza esses traços.",
+        "visual": "complete Saturn viewed from above the ring plane, thin near rings curving around a softly shadowed hemisphere",
+        "busca": "Cassini Saturn rings",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "tremor",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Como se alguém escutasse o prédio pelo copo na mesa?",
+        "visual": "clear glass of water on a simple wooden tabletop, shallow concentric ripples and natural light, tight vertical crop",
+        "busca": "glass water experiment",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "copo",
+        "acao": "small concentric ripples expand across the water",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "No vazio, a gravidade move os grãos sem precisar de som.",
+        "visual": "small natural ice fragments aligned in thin ring arcs over an enormous dark curved horizon",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vazio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "A sonda mediu estrelas que sumiam atrás das faixas.",
+        "visual": "narrow Saturn ring bands backlit by a distant star behind the ring plane, oblique astronomical view without text",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sumiam",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Saturn rings Cassini stellar occultation",
+          "midia": "imagem"
+        }
+      },
+      {
+        "fala": "A",
+        "narracao": "Um teste tipo olhar uma lâmpada através de uma cortina fina?",
+        "visual": "close-up detail of faint starlight visible through a semitransparent stretch of Saturn's ring system, constrained vertical framing",
+        "busca": "Cassini Saturn rings",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "lâmpada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Exato, o brilho muda de acordo com a transparência.",
+        "visual": "a frosted household lamp glowing through thin curtains, side view in a dim room, illustration of light transmission",
+        "busca": "science laboratory closeup",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Os dados da Cassini localizam trechos de maior concentração.",
+        "visual": "several narrow bands of orbiting ice particles at different densities seen above the horizon, muted daylight reflection",
+        "busca": "science laboratory closeup",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "concentração",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Mas uma lua também puxa esses pedacinhos de gelo, não puxa?",
+        "visual": "a small intact icy Saturnian moon outside the rings, narrow bands crossing the distant background",
+        "busca": "Cassini Saturn rings",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lua",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Sim, mas certas ondas no anel C batem com pulsações do gigante.",
+        "visual": "the entire ringed Saturn with faint concentric bands crossing the front of the disk, realistic astronomy framing",
+        "busca": "Cassini Saturn rings",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pulsações",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "É como um alto-falante fazendo a água vibrar sem tocar o recipiente.",
+        "visual": "a small speaker beside a clear shallow water dish, realistic tabletop demonstration with no hands or visible writing",
+        "busca": "glass water experiment",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vibrar",
+        "acao": "gentle ripples expand outward across the shallow water",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "E onde entra a ideia de um núcleo com limites borrados?",
+        "visual": "whole Saturn viewed beside a restrained scientific interior cutaway showing a gradual central transition, no text or labels",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "núcleo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Saturn interior core Caltech Cassini",
+          "midia": "imagem"
+        }
+      },
+      {
+        "fala": "B",
+        "narracao": "No modelo de Mankovich e Fuller, ela ocupa sessenta por cento do raio.",
+        "visual": "close-up detail of the central transition in a restrained unlabeled Saturn cutaway, no sharply outlined ball",
+        "busca": "Cassini Saturn rings",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sessenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Da borda até o centro, parte desse caminho já seria mistura.",
+        "visual": "a tall glass with dense dark liquid grading into lighter liquid above, natural window light on a plain tabletop",
+        "busca": "glass water experiment",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mistura",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Tipo leite entrando no café antes de mexer com a colher?",
+        "visual": "close-up detail of softly feathered liquid layers inside a clear glass, the transition visible against a neutral wall",
+        "busca": "glass water experiment",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "café",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "No estudo do Caltech, a mistura escura muda com a profundidade.",
+        "visual": "unlabeled Saturn atmospheric cross section with wide soft color transitions, central dark region and outer curved cloud layers",
+        "busca": "Cassini Saturn rings",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "profundidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Gelo e rocha ali somariam cerca de dezessete massas da Terra.",
+        "visual": "Saturn ring wave fields at close range, thin stripes bending gently across the circular ice band under dark sky",
+        "busca": "Cassini Saturn rings",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "dezessete",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Saturn rings spiral waves Cassini",
+          "midia": "imagem"
+        }
+      },
+      {
+        "fala": "A",
+        "narracao": "Essa estimativa não põe dezessete Terras dentro de uma bola sólida.",
+        "visual": "several uneven rock specimens in a row on a dark laboratory counter, purely an illustration of material, no words",
+        "busca": "science laboratory closeup",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estimativa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Isso, o estudo combina dois dados: oscilações e medidas de gravidade.",
+        "visual": "close-up detail of mixed rock specimens lit from the side, different material densities suggested by their distinct textures",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dois",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "A",
+        "narracao": "Outros modelos poderiam bater com as ondulações de Saturno?",
+        "visual": "deep space view of two clean Saturn ring arcs crossing the same planet at different viewing angles",
+        "busca": "Cassini Saturn rings",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "modelos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "B",
+        "narracao": "Podem; o centro permanece escondido, longe de qualquer fotografia.",
+        "visual": "close-up detail of ring arcs threading through the immense shadow of the planet, only the illuminated edges visible",
+        "busca": "science laboratory closeup",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondido",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A sonda terminou sua missão em 2017; o arquivo ainda rende descobertas.",
+        "visual": "complete Cassini spacecraft with its white high gain antenna above Saturn's distant curved limb, viewed from behind",
+        "busca": "NASA radio antenna",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "2017",
+        "acao": "the spacecraft drifts steadily across the frame",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "A missão rendeu treze anos de dados; ainda podem surgir outras frequências.",
+        "visual": "close-up detail of Cassini's high gain antenna and compact gold body with Saturn's rings clearly behind",
+        "busca": "NASA radio antenna",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "frequências",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Seriam notas novas pra distinguir o núcleo de outros modelos.",
+        "visual": "simple piano keys partly lit in a quiet room, focus fading toward the dark end of the keyboard",
+        "busca": "piano ivory keys",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "notas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "O segredo não estava na cor, mas no ritmo das faixas.",
+        "visual": "close-up detail of alternating pale piano keys and dark gaps, simple visual analogy with natural shadows",
+        "busca": "piano ivory keys",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "Compartilha com quem achava que os anéis eram apenas enfeite.",
+        "visual": "complete Saturn with the far arc of the ring crossing behind the planet, photographed in a natural angled composition",
+        "busca": "Cassini Saturn rings",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "enfeite",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "fala": "A",
+        "narracao": "Comenta: você seguiria a gravidade ou as ondas pra olhar por dentro?",
+        "visual": "close-up detail of Saturn's front ring arc over the cloud bands, angular shadow contrast against deep black",
+        "busca": "Cassini Saturn rings",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "seguiria",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "fala": "B",
+        "narracao": "A pista mais discreta começa com a pergunta:",
+        "visual": "full Saturn with icy rings seen from above the plane, distant particles catching faint sunlight along the leading edge",
+        "busca": "Cassini Saturn rings",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
