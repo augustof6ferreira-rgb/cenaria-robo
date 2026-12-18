@@ -63,7 +63,7 @@ O público é leigo, está no celular e é "instantâneo": se não entende uma f
 - **Ideia complexa é explicada por mais de um ângulo ao longo do vídeo** (primeiro a comparação, depois a consequência prática: "se a Terra caísse ali, viraria do tamanho de uma bolinha de gude"). É como série da Netflix que relembra o que importa.
 - **Mas nunca a mesma explicação duas vezes com outras palavras** (vira disco arranhado e o site apaga fala repetida). Cada retomada traz um ângulo novo.
 - Nenhum termo técnico sem tradução imediata. Prefira "ondas de rádio" a "emissão em banda L", "telescópio" a "instrumento".
-- A conversa ajuda: **A pergunta o que o leigo perguntaria** ("Tá, mas o que isso quer dizer na prática?") e **B responde com o exemplo**.
+- No podcast (14h), **A pergunta o que o leigo perguntaria** ("Tá, mas o que isso quer dizer na prática?") e **B responde com o exemplo**. No documentário, o próprio narrador antecipa a dúvida ("Na prática, isso significa que…").
 - Fala natural, em ritmo de conversa: frases curtas, sem pausas dramáticas, sem reticências no meio da frase.
 
 ## Regras das imagens (é aqui que se evita imagem sem nexo)
@@ -81,23 +81,55 @@ O público é leigo, está no celular e é "instantâneo": se não entende uma f
 - `palavraChave`: a palavra mais forte da frase, escrita **exatamente** como está na `narracao` (vira destaque na legenda).
 - `busca`: 2 a 4 palavras em inglês.
 
-## Formato conversa (estilo podcast) — nos 3 arquivos
+## Formato da narração: documentário (10h e 18h) x podcast (14h) — teste A/B desde 18/12/2026
+
+O canal está testando dois formatos. **Siga o formato do horário:**
+
+| Horário | Formato | Campo `fala` |
+|---|---|---|
+| `1000` | **Documentário** | não use (nenhuma cena com `fala`) |
+| `1400` | **Podcast** (conversa A/B) | obrigatório em toda cena |
+| `1800` | **Documentário** | não use (nenhuma cena com `fala`) |
+
+O resumo de segunda compara views e retenção dos dois formatos. Não misture: arquivo de documentário com `fala` vira conversa.
+
+### Documentário (10h e 18h)
+
+Um **único narrador**, estilo documentário científico sério (Discovery, National Geographic): voz que conta, não que conversa.
+- Em **3ª pessoa**, contando os fatos em ordem, com tensão crescente. Nada de perguntas e respostas entre narradores, nada de "Espera… sério?".
+- Frases afirmativas e precisas, com o peso de um documentário: data, lugar, quem viu, o que o documento diz.
+- A comparação do dia a dia continua obrigatória, mas dita pelo narrador ("Para ter ideia: uma colher dessa estrela pesa mais que o Everest.").
+- O mistério vem do fato, não de exclamação: "O relatório oficial nunca explicou o que os radares viram." em vez de "Isso é muito estranho!".
+- O narrador muda entre os vídeos (voz fixa por tema, alternando homem e mulher); o roteiro não precisa indicar a voz.
+
+### Podcast (14h)
 
 Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, estilo podcast de mistério. Cada cena ganha o campo `fala`: `"A"` ou `"B"` (o robô dá uma voz feminina a um e masculina ao outro).
 
 - **A** é quem conduz e provoca: abre com o gancho, faz perguntas curtas, reage ("Espera… sério?", "E ninguém explicou isso?").
 - **B** é quem sabe e revela: responde com os fatos da fonte, traz o número absurdo, a reviravolta.
 - Troque de narrador a cada **1 a 3 cenas**. Nunca mais de 3 cenas seguidas com a mesma voz.
-- **Proibido um narrador repetir o que o outro acabou de dizer** com outras palavras (ex.: B "nenhuma hipótese exigia…" e A "nenhum cenário exigia…"). Repetição deixa o vídeo cansado; o site apaga a fala repetida. Quem responde **reage ou pergunta algo novo**.
-- **Caso com explicação oficial:** no máximo 3 cenas de explicação, e o vídeo termina no detalhe que **continua sem resposta** (o canal promete mistério; desmontar tudo no final mata o compartilhamento).
-- Soe como conversa de verdade, não leitura: frases faladas, curtas, com reação e réplica. Nada de "Olá, ouvintes" nem apresentação dos narradores.
-- Mesmas regras de sempre (fatos da fonte, 330–380 palavras, 34–42 cenas, 5–14 palavras por frase, gancho e final). A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
-- **O diálogo existe para prender, não para enfeitar.** Use a conversa a favor da retenção:
-  - **A é a voz de quem assiste:** diz em voz alta a dúvida que o público teria ("Mas isso não é só ruído?"). Isso segura quem ia passar o vídeo.
-  - **B nunca entrega tudo de uma vez:** responde com meia revelação e deixa uma ponta solta ("É aí que fica estranho…"), que A puxa na cena seguinte.
-  - **Discordância leve no meio do vídeo** (~45 s): A duvida, B traz a prova. É a virada do meio.
-  - **Penúltima cena:** A faz a pergunta para comentar escolhendo um lado ("Você acha que era um sinal ou um erro?") e B convida a seguir ("Segue o Cenaria, a parte dois é ainda pior.") ou a mandar para alguém ("Manda pra quem diz que não existe nada lá fora.").
-  - Proibido: os dois concordando o tempo todo, perguntas retóricas vazias, A só repetindo o que B falou.
+- **Proibido um narrador repetir o que o outro acabou de dizer** com outras palavras. Quem responde **reage ou pergunta algo novo**.
+- **Caso com explicação oficial:** no máximo 3 cenas de explicação, e o vídeo termina no detalhe que **continua sem resposta**.
+- Soe como conversa de verdade, não leitura. Nada de "Olá, ouvintes" nem apresentação dos narradores.
+- A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
+- **A é a voz de quem assiste** (diz a dúvida do público); **B nunca entrega tudo de uma vez**; discordância leve no meio (~45 s); na penúltima cena A pergunta para comentar escolhendo um lado e B convida a seguir.
+
+(As regras de tamanho, gancho, final em loop e explicação para leigos valem para os dois formatos.)
+
+## Mídia oficial: foto, vídeo e som reais (desde 18/12/2026)
+
+O robô agora busca **fotos, vídeos e sons oficiais** (NASA, ESA/Webb/Hubble, Wikimedia Commons só com licença livre, arquivos do Pentágono/Projeto Blue Book catalogados no Commons) para as cenas que você marcar. Isso dá credibilidade de documentário. Só entra mídia em **alta resolução** que passa numa inspeção de qualidade; se nada passar, a cena é feita por IA com o selo "Recriação artística".
+
+- Em **3 a 8 cenas por arquivo** (nunca a 1ª, que é o clipe animado da abertura), quando a frase fala de algo **real que foi fotografado ou filmado**, acrescente:
+  `"fonte": {"tipo": "oficial", "busca": "Carina Nebula Webb", "midia": "imagem"}`
+  - `busca`: **2 a 6 palavras em inglês com o nome exato** do objeto, missão ou caso (`"Pillars of Creation Webb"`, `"Jupiter Juno JunoCam"`, `"Voyager 1 spacecraft"`, `"Artemis I launch"`, `"Gimbal UAP video"`). Nome genérico ("galaxy", "space") traz imagem aleatória: evite.
+  - `midia`: `"imagem"` ou `"video"`.
+  - Material antigo de arquivo (foto de OVNI dos anos 50, documento, vídeo infravermelho da Marinha): acrescente `"arquivo": true` (aparece inteiro, numa moldura sobre fundo preto, como nos documentários).
+  - O `visual` continua obrigatório: é o que a IA desenha se a mídia oficial não passar.
+- Nas cenas de **casos reais** em que a imagem será criada por IA (o que ninguém fotografou: a testemunha na estrada, a luz sobre a fazenda), marque `"fonte": {"tipo": "recriacao"}`. O vídeo mostra o selo "Recriação artística". Isso protege a credibilidade do canal e segue as regras do YouTube/TikTok para conteúdo realista feito por IA.
+- **Som oficial (opcional):** no nível do `roteiro`, `"som": {"busca": "Voyager plasma waves sound"}` coloca uma gravação ou sonificação real da NASA baixinho por baixo da narração. Use quando o assunto tem som real (sondas, planetas, sinais). Sem `som`, entra o som ambiente de sempre.
+- Os créditos de cada foto/vídeo/som entram sozinhos na descrição do post. **Não escreva créditos na narração.**
 
 ## Pacote de publicação
 
@@ -137,13 +169,26 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
         "palavraChave": "dezesseis",
         "acao": "the red star slowly pulses brighter and dimmer",
         "continua": false
+      },
+      {
+        "narracao": "O James Webb fotografou a região em dois mil e vinte e dois.",
+        "visual": "James Webb infrared view of a dusty red dwarf star field, deep space",
+        "busca": "red dwarf webb",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Webb",
+        "acao": "",
+        "continua": false,
+        "fonte": { "tipo": "oficial", "busca": "red dwarf star Webb", "midia": "imagem" }
       }
-    ]
+    ],
+    "som": { "busca": "red dwarf star sonification" }
   }
 }
 ```
 
-(O exemplo mostra só 1 cena; o arquivo real tem de 34 a 42.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
+(O exemplo mostra só 2 cenas; o arquivo real tem de 34 a 42. `fonte` e `som` são opcionais. O exemplo é de documentário: no `1400`, toda cena leva também `"fala"`.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
 Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (natural, o mesmo nos 3).
 
 ## Quem desenha o quê (para não gastar imagem à toa)
@@ -178,7 +223,8 @@ O Cenaria passa todo roteiro por um crítico de conteúdo. Arquivo reprovado é 
 - [ ] 1ª cena de cada arquivo tem número, ano, lugar ou nome real (nada de "E se…" abstrato) e tem `acao`
 - [ ] 1 dos 3 arquivos abre com "E se você…" seguido do dado real na 2ª cena
 - [ ] Caso brasileiro abre com cidade e ano
-- [ ] Nos 3 arquivos: toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas
+- [ ] `1000` e `1800` em documentário (nenhuma cena com `fala`); `1400` em podcast (toda cena com `fala` `"A"` ou `"B"`, trocando a cada 1–3 cenas)
+- [ ] 3 a 8 cenas com `fonte` oficial (nome exato em inglês, nunca a 1ª cena) e `fonte` recriação nas cenas de caso real feitas por IA
 - [ ] Todo conceito difícil tem uma comparação do dia a dia logo depois, sem repetir explicação
 - [ ] Passa no crítico: fato concreto em ~1/3 das cenas, clima em ~1/4, sem metanarração nem aula de desmentido
 - [ ] JSON válido, na pasta da data certa, commit direto no `main`
