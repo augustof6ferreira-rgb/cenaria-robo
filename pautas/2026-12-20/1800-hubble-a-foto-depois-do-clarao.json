@@ -1,0 +1,436 @@
+{
+  "tema": "Supernova 2023ONO em ESO 480-G11: Hubble subtrai uma imagem posterior para medir as cores de uma explosão",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Por que o Hubble esperou uma supernova enfraquecer",
+    "descricao": "O Hubble fotografou a mesma galáxia com a supernova acesa e depois que ela enfraqueceu. Como uma segunda foto ajuda a medir a cor de algo que já passou?",
+    "hashtags": [
+      "hubble",
+      "supernova",
+      "astronomia",
+      "galaxias",
+      "universo"
+    ],
+    "comentario": "O melhor truque foi voltar depois ou observar em três faixas de luz?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Hubble esperou a supernova enfraquecer para medi-la.",
+        "final": "e foi por isso que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Hubble esperou a supernova apagar por quê?",
+        "final": "e a pista começa com a pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Hubble precisou voltar para medir um brilho apagado.",
+        "final": "o detalhe que explica o método é que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Hubble esperou a supernova enfraquecer para medi-la.",
+        "visual": "complete Hubble Space Telescope with silver body and flat solar panels drifting beside a distant edge on spiral galaxy",
+        "busca": "Hubble telescope galaxy",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Hubble",
+        "acao": "the complete Hubble telescope glides slowly across the fixed starfield",
+        "continua": false
+      },
+      {
+        "narracao": "O evento 2023ONO ocorreu numa galáxia vista de lado.",
+        "visual": "full Hubble observation of ESO 480-G11, edge on spiral with dark dust lane and a tiny blue source below center",
+        "busca": "ESO 480-G11 supernova",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "2023ONO",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble Supernova 2023ONO ESO 480-G11",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Foi um evento do tipo um A, usado como referência de distância.",
+        "visual": "close-up detail of one compact blue point distinct from the galaxy's broad white core and narrow dark dust band",
+        "busca": "2023ONO type Ia",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "referência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É a explosão de uma anã branca, o resto compacto de uma estrela.",
+        "visual": "small white dwarf star with a thin hot envelope in a sparse starfield, seen from far enough to show surroundings",
+        "busca": "white dwarf progenitor",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "explosão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Com a intensidade conhecida, uma dessas explosões ajuda a medir distâncias.",
+        "visual": "close-up detail of a bright compact point in the darkness beyond a foreground band of stars, realistic exposure",
+        "busca": "supernova distance marker",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "intensidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A lógica é a de uma lâmpada que parece fraca de longe.",
+        "visual": "full view of the Hubble telescope during separation from Atlantis, white silver structure intact against dark space and Earth",
+        "busca": "Hubble Atlantis release",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lâmpada",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble Released Conclusion Servicing Mission",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A poeira de ESO 480-G11 podia mascarar a intensidade registrada.",
+        "visual": "close-up detail of a dark particulate layer crossing in front of a luminous bulb in a controlled optical experiment",
+        "busca": "dust dims light",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "intensidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como enxergar uma luz através de um vidro escurecido.",
+        "visual": "unmarked optical filter mounted on a clean sliding rail between a compact warm bulb and a dark sensor housing",
+        "busca": "darkened optical filter",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escurecido",
+        "acao": "a dark optical filter slides slowly into the beam",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe de Ryan Foley quis isolar a cor do próprio evento.",
+        "visual": "moderately inclined spiral galaxy with a single small bright transient separated from the nucleus beyond the dusty lane",
+        "busca": "galaxy transient source",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "próprio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A câmera WFC3 registrou o ponto e a luminosidade atrás dele.",
+        "visual": "close-up detail of a point source superimposed on the soft luminous stellar background with no sharp boundary between them",
+        "busca": "supernova galaxy background",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "WFC3",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em dezembro de dois mil e vinte e seis, a NASA divulgou a observação.",
+        "visual": "empty astronomy control room with a clean large display showing a natural edge on galaxy, wide view from behind chairs",
+        "busca": "NASA observation release",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "observação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O disco de ESO 480-G11 parece uma faixa pela perspectiva.",
+        "visual": "close-up detail of the narrow dust lane running across an edge on spiral galaxy against a faint outer glow",
+        "busca": "edge on galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "perspectiva",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Nesse ângulo, material de vários pontos do disco pode aparecer sobreposto.",
+        "visual": "side view of a thin galactic disk with several stellar layers seen along the same line of sight",
+        "busca": "galactic line sight",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sobreposto",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É como olhar folhas pela beirada, onde várias camadas ficam sobrepostas.",
+        "visual": "close-up detail of aligned stacked translucent blank sheets viewed from the edge, with side illumination and no lettering",
+        "busca": "stacked sheets comparison",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sobrepostas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Por isso o telescópio marcou outra visita ao mesmo endereço no céu.",
+        "visual": "complete silver space telescope pointing into a faint distant galaxy field, clear vertical framing against an empty black background",
+        "busca": "repeat Hubble observation",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telescópio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Na segunda observação, a supernova já tinha perdido seu destaque.",
+        "visual": "paired astrophotography exposures concept of the same galaxy field, one with a faint isolated light point and one without",
+        "busca": "paired galaxy frames",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "observação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Restava o fundo, sem a explosão dominando o quadro.",
+        "visual": "close-up detail of one patch of diffuse galactic starlight near the disk with no dominant tiny foreground source",
+        "busca": "galaxy background template",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "dominando",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como fotografar um cômodo com e sem uma lanterna acesa.",
+        "visual": "dim ordinary room with airborne dust in a fixed sidelight, small flashlight positioned near one empty wall",
+        "busca": "flashlight room reference",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fotografar",
+        "acao": "suspended dust drifts slowly across the fixed sidelight",
+        "continua": false
+      },
+      {
+        "narracao": "Alinhados, dois registros permitem comparar a mesma região ponto a ponto.",
+        "visual": "full view of NASA Hubble separated from Atlantis, cylindrical structure and two flat solar panels clear against space",
+        "busca": "Hubble Atlantis separation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Alinhados",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble Servicing Mission Atlantis Separation",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "O que permanece nas duas exposições pode ser descontado como fundo.",
+        "visual": "close-up detail of aligned light patterns on two unmarked transparent plates near a lightbox, with same texture in both",
+        "busca": "aligned reference frames",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "exposições",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O que sobra revela melhor a luz emitida pela supernova.",
+        "visual": "isolated compact blue white source against a nearly empty dark field, faint residual background at the outer margins",
+        "busca": "isolated supernova signal",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "supernova",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas faltava separar dois efeitos: a cor própria e a influência da poeira.",
+        "visual": "close-up detail of dusty clumps partially obscuring a small luminous point, with uneven absorption across the dim frame",
+        "busca": "dust stellar color",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "influência",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O programa 17410 observa cem supernovas em ultravioleta, visível e infravermelho.",
+        "visual": "three adjacent photographic views of an inclined spiral galaxy observed with different light filters, centered galaxy in each unlabeled panel",
+        "busca": "supernova multiwavelength observations",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "infravermelho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "São bandas da mesma luz, separadas como as cores de um prisma.",
+        "visual": "single triangular optical prism on a dark laboratory table with a narrow ray emerging into compact separated colored bands",
+        "busca": "prism light bands",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "separadas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nas duas pontas do visível, a poeira costuma atenuar mais o azul.",
+        "visual": "close-up detail of blue and red light passing through the edge of one realistic dust sample chamber",
+        "busca": "wavelength dust absorption",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "visível",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "As três faixas foram usadas pelo programa de Ryan Foley para separar os efeitos.",
+        "visual": "three unlabeled exposures of a point source behind the same dust, with visibly different intensities across the frames",
+        "busca": "dust color comparison",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "programa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso melhora a estimativa de uma propriedade chamada brilho intrínseco.",
+        "visual": "full silver Hubble telescope above the blue Earth horizon after release, flat solar panels and dark space around it",
+        "busca": "Hubble Columbia release",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "propriedade",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble Space Telescope Columbia 2002",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É a intensidade real da fonte, não a que parece ter daqui.",
+        "visual": "close-up detail of a steady lamp viewed directly beside the darker view through a small transparent tinted panel",
+        "busca": "intrinsic lamp brightness",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "intensidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Essas distâncias ajudam a estimar a chamada constante de Hubble.",
+        "visual": "wide observatory under a clear extragalactic sky with sparse distant galaxies and a fixed tracking dome in the foreground",
+        "busca": "observatory expansion survey",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "distâncias",
+        "acao": "the tracking dome rotates slowly under the night sky",
+        "continua": false
+      },
+      {
+        "narracao": "Ela indica o ritmo de expansão, como marcas se afastando num balão inflado.",
+        "visual": "small equally spaced plain marks on the curved surface of an inflated dark balloon in a simple laboratory demonstration",
+        "busca": "expansion balloon analogy",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "afastando",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe planejou a comparação para cem alvos, não só para aquele clarão.",
+        "visual": "ordered exposures of distinct galaxy fields on an astronomy review wall with no writing, dim workspace seen from afar",
+        "busca": "supernova survey frames",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O quadro sem o clarão foi parte da solução, não descarte.",
+        "visual": "close-up detail of a faint patch of starlight beneath the core in a clean reference concept of an edge on galaxy",
+        "busca": "galaxy reference frame",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "descarte",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O canal convida a seguir e comentar: segunda foto ou três faixas?",
+        "visual": "static view of a complete edge on spiral galaxy with a clean dark sky beyond its narrow dusty plane",
+        "busca": "spiral galaxy profile",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "comentar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "e foi por isso que",
+        "visual": "complete Hubble telescope oriented toward a thin distant spiral galaxy with a dark dust lane, returning to the opening composition",
+        "busca": "Hubble repeat visit",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "isso",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

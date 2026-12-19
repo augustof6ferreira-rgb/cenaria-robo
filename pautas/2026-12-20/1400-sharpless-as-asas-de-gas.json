@@ -1,0 +1,470 @@
+{
+  "tema": "Sharpless 2-106: Chandra e Hubble revelam a estrela S106 IR e as bolhas de gás do Anjo de Neve",
+  "estrutura": "pergunta",
+  "fonte": "https://www.chandra.si.edu/photo/2026/winter/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A estrela escondida nas asas da nebulosa",
+    "descricao": "Em Sharpless 2-106, duas bolhas de gás parecem asas, mas os raios X revelam quem as esculpiu. Por que o centro fica escuro justamente onde a estrela está?",
+    "hashtags": [
+      "astronomia",
+      "nebulosa",
+      "chandra",
+      "hubble",
+      "universo"
+    ],
+    "comentario": "O que mais surpreende: duas bolhas imensas ou a estrela escondida no meio?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você cruzasse as asas de S106?",
+        "final": "e a imagem ganha outro sentido quando perguntam"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você voasse entre as asas de S106?",
+        "final": "é aí que vale mudar o ângulo e pensar"
+      },
+      {
+        "tipo": "fato",
+        "texto": "S106 tem duas asas feitas de gás quente.",
+        "final": "por trás do apelido está o fato de que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você cruzasse as asas de S106?",
+        "visual": "small unmarked spacecraft near the dark gap between two opposing lobes of glowing gas, distant forward view with both wings visible",
+        "busca": "Sharpless nebula wings",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "asas",
+        "acao": "the spacecraft glides steadily toward the gap between the lobes",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Elas ficam a quase dois mil anos-luz, na direção do Cisne.",
+        "visual": "wide astronomical field containing both lobes of the Sharpless nebula and its starry background toward Cygnus",
+        "busca": "Sharpless Cygnus nebula",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anos-luz",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Essa distância é quanto a claridade percorre em dois mil anos.",
+        "visual": "close-up detail of a faint luminous boundary in the starry nebula field with a deep background behind it",
+        "busca": "Cygnus luminous gas",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então aquelas pontas abertas parecem asas, mas são feitas de quê?",
+        "visual": "twin opposing lobes visible in full around an obscured center in the deep dark sky, balanced vertical composition",
+        "busca": "bipolar nebula wings",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aquelas",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "São duas bolhas quentes crescendo em sentidos opostos ao redor de um astro.",
+        "visual": "close-up detail of a bright curved edge of one hot gas lobe, with folds and knots in the gas",
+        "busca": "nebula hot bubble",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "crescendo",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tipo um balão inflando, só que em duas direções diferentes?",
+        "visual": "two softly lit transparent balloons expanding in opposite directions in a dark science demonstration, no people or markings",
+        "busca": "opposing balloons demonstration",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "diferentes",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, e o retrato do Hubble cobre quase dois anos-luz de largura.",
+        "visual": "close-up detail of paired nebular filaments within the Sharpless Hubble framing, hot gas walls curving around a dusty core",
+        "busca": "stellar wind lobe",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "anos-luz",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A cintura da nebulosa parece escura demais pra produzir tanto clarão.",
+        "visual": "full S106 Hubble frame with two blue lobes emerging above and below the dark central dense belt",
+        "busca": "Hubble S106 waist",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nebulosa",
+        "acao": "",
+        "continua": false,
+        "fala": "A",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Star Forming Region S106 Hubble",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É justamente o que a imagem nova do Chandra ajuda a investigar.",
+        "visual": "ground based observatory dome under a dark stretch of northern starfield, sparse foreground and clear astronomical night",
+        "busca": "Cygnus observatory dome",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "justamente",
+        "acao": "the observatory dome rotates smoothly beneath the fixed stars",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que esse observatório encontrou que o Hubble sozinho não mostrou?",
+        "visual": "complete Chandra X-ray Observatory spacecraft with deployed solar panels and long instrument body in dark Earth orbit",
+        "busca": "Chandra spacecraft orbit",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "observatório",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma emissão de raios X bem na cintura dessa estrutura.",
+        "visual": "close-up detail of a concentrated purple X ray source at the waist of opposing nebular lobes in the composite concept",
+        "busca": "Chandra central source",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "estrutura",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Raios X, como no exame que revela o que a pele esconde?",
+        "visual": "empty radiography room with a blank viewing panel and no people, side angle in neutral light",
+        "busca": "radiography empty room",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "exame",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A ideia é parecida: nessa faixa, o astro central aparece onde havia sombra.",
+        "visual": "full X ray composite of the Snow Angel nebula showing the compact source between two large lobes",
+        "busca": "Snow Angel composite",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "parecida",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Sharpless 2-106 Chandra Snow Angel",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Luz visível e infravermelho registram outras partes da região.",
+        "visual": "close-up detail of faint red brown dust filaments layered beside a cooler blue optical lobe of Sharpless nebula",
+        "busca": "Sharpless dust filaments",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "infravermelho",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas se tudo parte do centro, por que não vira uma bola?",
+        "visual": "nearly spherical cloud of illuminated diffuse gas surrounding a young point source, wide composition without jets",
+        "busca": "spherical expanding gas",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "centro",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O material que orbita o objeto central forma uma faixa espessa.",
+        "visual": "close-up detail of a dark band of dust and gas circling a point source, shown obliquely against dim light",
+        "busca": "young star dust belt",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "material",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Funciona como um cinto apertado no meio de uma roupa folgada.",
+        "visual": "simple plain cloth drawn inward by an unmarked belt at the waist of an anonymous mannequin seen from behind",
+        "busca": "belt tightens fabric",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Funciona",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o aperto no meio muda o caminho que o gás segue?",
+        "visual": "narrow uninterrupted beam of light in a dark laboratory with drifting dust and a visible constricted passage beyond",
+        "busca": "laboratory dust beam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "caminho",
+        "acao": "fine dust drifts slowly across the narrow laboratory beam",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Ele encontra menos resistência acima e abaixo desse cinturão.",
+        "visual": "two opposing expanding gas cavities stretching perpendicular to a central dusty belt, broad side view with both ends visible",
+        "busca": "bipolar expansion channel",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "resistência",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Isso explica os dois lóbulos da nebulosa, mas de onde vem tanta energia?",
+        "visual": "close-up detail of a narrowing dusty waist beneath one curved cavity, illuminated rim showing the transition between both structures",
+        "busca": "nebula hourglass waist",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "nebulosa",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Daquela estrela recém-nascida, muito quente, que chamam de Fonte Infravermelha Quatro.",
+        "visual": "compact newborn star embedded in a dense cloud at the waist of an hourglass nebula, distant side view",
+        "busca": "S106 infrared source",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "recém-nascida",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O Subaru reuniu dados que ajudam a delinear as paredes dessa nebulosa.",
+        "visual": "full ground based view of the Sharpless 2-106 emission nebula with two opposed lobes and faint surrounding dust",
+        "busca": "Sharpless nebula Subaru",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "delinear",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Sharpless 2-106 NASA SVS",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Como o jato de um secador abrindo espaço numa cortina leve?",
+        "visual": "close-up detail of a thin curtain bent away from a narrow steady air stream in a simple dark studio",
+        "busca": "airflow curtain analogy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "secador",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, a radiação aquece o gás e ajuda a desenhar as duas bordas.",
+        "visual": "detailed wide view of glowing gas walls around two hollow cavities embedded in thicker surrounding material",
+        "busca": "glowing gas walls",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "radiação",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Agora explica uma coisa: aquele roxo do Chandra seria visível pela janela?",
+        "visual": "close-up detail of a purple spot in an astronomical composite near reddish dust and blue optical emission",
+        "busca": "purple composite core",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "explica",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Não, essa cor indica os raios X no retrato.",
+        "visual": "complete Chandra spacecraft with its cylindrical body and gold solar panels against dark space, unobstructed technical view",
+        "busca": "Chandra observatory spacecraft",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "retrato",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Chandra X-ray Observatory Spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Cada tipo de luz vira uma camada, como mapas sobrepostos.",
+        "visual": "complete Chandra observatory gliding sideways against a fixed starfield, the spacecraft intact with its body and solar panels visible",
+        "busca": "Chandra telescope space",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sobrepostos",
+        "acao": "the complete Chandra spacecraft glides slowly across the fixed frame",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a foto é real, mas a paleta ajuda a ler os dados.",
+        "visual": "aligned layers of the same nebula on clear panels within a dark astronomical visualization with no lettering",
+        "busca": "nebula data layers",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "paleta",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Exato, e as bolhas continuam sendo gás apesar do apelido Anjo de Neve.",
+        "visual": "close-up detail of softly textured hot gas curved along a sharp edge, with sparse background stars beyond",
+        "busca": "Snow Angel nebula",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "continuam",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Nenhuma asa sólida pra tocar; são duas cavidades abertas no gás.",
+        "visual": "distant spacecraft silhouetted beside one vast nebular cavity, keeping the craft tiny against the full curved span",
+        "busca": "spacecraft nebula scale",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cavidades",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "E as camadas revelam tanto a fonte quanto o que ela esculpiu.",
+        "visual": "full hourglass nebula structure with the obscured young star between blue lobes and a dark encircling belt",
+        "busca": "hourglass gas cavities",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "esculpiu",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Segue o Cenaria pra descobrir outros detalhes escondidos no espaço.",
+        "visual": "close-up detail of a bright inner lobe edge tracing the curve of the gas into a much darker central lane",
+        "busca": "nebula illuminated edge",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escondidos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta o que te pegou mais: as bolhas ou a estrela escondida?",
+        "visual": "two balanced gas lobes and the faint central glow framed together in a wide star field toward Cygnus",
+        "busca": "Cygnus star nursery",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escondida",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "e a imagem ganha outro sentido quando perguntam",
+        "visual": "small unmarked spacecraft facing the dark waist of the distant nebula, both opposing wings visible beyond the nose",
+        "busca": "nebula flight path",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perguntam",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "tema": "Hebe: Webb separa dois aglomerados a 440 milhões de anos do Big Bang e testa se a luz vinha de GN-z11",
+  "estrutura": "noticia",
+  "fonte": "https://esawebb.org/news/weic2623/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Hebe: duas marcas levaram o Webb às primeiras estrelas",
+    "descricao": "O Webb identificou dois grupos em Hebe com sinais esperados das primeiras estrelas do universo. O que a luz entrega quando ninguém consegue enxergar uma estrela isolada?",
+    "hashtags": [
+      "astronomia",
+      "jameswebb",
+      "hebe",
+      "galaxias",
+      "universo"
+    ],
+    "comentario": "Qual pista pesa mais: o hélio forte ou a falta de metais detectáveis?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb achou duas pistas das primeiras estrelas.",
+        "final": "e foi assim que, olhando de perto,"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Webb achou estrelas da primeira geração?",
+        "final": "por isso a observação deixa uma pergunta aberta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Webb captou traços de uma infância cósmica.",
+        "final": "em Hebe, a busca chegou tão longe que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb achou duas pistas das primeiras estrelas.",
+        "visual": "complete James Webb Space Telescope with gold segmented mirror and silver sunshield, drifting laterally against a deep black starfield",
+        "busca": "Webb space telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Webb",
+        "acao": "the complete telescope glides slowly across the fixed starfield",
+        "continua": false
+      },
+      {
+        "narracao": "Ela já existia quatrocentos e quarenta milhões de anos após o Big Bang.",
+        "visual": "full deep field of faint reddish galaxies surrounding the early galaxy pair, preserving wide spacing and faint point sources",
+        "busca": "Hebe early universe",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quatrocentos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hebe GN-z11 NIRCam",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A luz viajou mais de treze bilhões de anos nesse vazio.",
+        "visual": "close-up detail of a very faint pale red galaxy amid tiny background points in the dark deep field",
+        "busca": "Hebe distant galaxy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O telescópio localizou a galáxia menor no halo de GN-z11.",
+        "visual": "two unequal young galaxies separated by black space, the brighter compact system above the much fainter companion",
+        "busca": "GN-z11 companion",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telescópio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Dois aglomerados concentravam a emissão na menor das duas.",
+        "visual": "close-up detail of two faint star forming knots within the same compact distant galaxy against a gently lit haze",
+        "busca": "Hebe star clusters",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "concentravam",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Desses pontos saía uma quantidade incomum de luz fora do visível.",
+        "visual": "small bright clusters embedded in thin hydrogen gas within a compact young galaxy, wide side view against black space",
+        "busca": "ultraviolet young galaxy",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quantidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O ultravioleta é a faixa invisível que também causa queimadura de sol.",
+        "visual": "close-up detail of soft sunlight passing beyond a transparent laboratory prism into a dark unmarked ultraviolet detector aperture",
+        "busca": "ultraviolet prism detector",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ultravioleta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "No escuro, uma dúvida: estrelas jovens ou uma fonte externa de energia?",
+        "visual": "wide night scene with two small distant galaxies above an empty observation platform, restrained pinpoints against black sky",
+        "busca": "two distant galaxies",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "estrelas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O instrumento NIRSpec separou aquela luz em diferentes comprimentos de onda.",
+        "visual": "large plain observatory dome under a starry sky, seen from a fixed rocky foreground with no people",
+        "busca": "observatory night dome",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "comprimentos",
+        "acao": "the rooftop observatory dome turns slowly toward the horizon",
+        "continua": false
+      },
+      {
+        "narracao": "O espectro funciona como um código de barras dos gases.",
+        "visual": "full astronomical spectrum of Hebe showing isolated peaks at several wavelengths, wide view with its major features clearly separated",
+        "busca": "Hebe Webb spectrum",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espectro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hebe Webb NIRSpec Spectrum",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Cada elemento deixa uma marca específica, como as listras de uma embalagem.",
+        "visual": "close-up detail of distinct narrow luminous bands separated by black gaps along a single spectrograph readout",
+        "busca": "spectral line spacing",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "específica",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Hélio e hidrogênio deixaram sinais fortes em ambos os aglomerados de Hebe.",
+        "visual": "two compact knots surrounded by faint glowing gas in a small young galaxy, medium view across a sparse starfield",
+        "busca": "hydrogen helium gas",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "aglomerados",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As marcas de elementos mais pesados ficaram abaixo da detecção.",
+        "visual": "close-up detail of subtle background noise between distinct lines on a compact astronomical spectrum against a dim gray field",
+        "busca": "faint spectral noise",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "elementos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Oxigênio, por exemplo, entra na categoria astronômica que recebe o nome de metais.",
+        "visual": "simple laboratory spectrum setup where a single glass tube faces a spectrometer slit, seen at eye level",
+        "busca": "laboratory gas spectrum",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "astronômica",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Era como achar uma receita antiga com pouquíssimos ingredientes detectáveis.",
+        "visual": "full science comparison graphic of Hebe and candidate stellar populations, preserve entire figure with all comparison points in frame",
+        "busca": "Hebe stellar models",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pouquíssimos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hebe Stars in Context Webb",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Mas uma fonte no centro de GN-z11 ameaçava confundir a leitura.",
+        "visual": "close-up detail of a bright nearby galactic nucleus beside a compact faint companion in the same telescope field",
+        "busca": "GN-z11 nucleus",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "confundir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Dali, um buraco negro ativo poderia lançar luz sobre uma nuvem próxima.",
+        "visual": "bright compact accretion region inside one galaxy, facing a faint cloud separated by broad dark space",
+        "busca": "active galactic nucleus",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "poderia",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Seria como clarear a janela do vizinho com um refletor.",
+        "visual": "close-up detail of a beam falling on a distant unoccupied window at night, with its own room dark",
+        "busca": "window reflected light",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "refletor",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A equipe de Hannah Übler comparou as medidas com as previsões.",
+        "visual": "precision astronomical spectrograph laboratory with a small calibration carriage on a rail and a sealed optical enclosure",
+        "busca": "spectrograph calibration rail",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "previsões",
+        "acao": "the spectrograph calibration carriage slides forward slowly on its rail",
+        "continua": false
+      },
+      {
+        "narracao": "Os picos encaixaram melhor nos modelos de corpos estelares muito quentes.",
+        "visual": "two compact clusters of hot bright points lighting nearby gas inside a primordial galaxy, distant view",
+        "busca": "hot primordial stars",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quentes",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Astros do tipo Wolf-Rayet eram outro suspeito para aquele brilho.",
+        "visual": "wide Webb field around the Hebe galaxy, with small brilliant objects scattered across the dark astronomical background",
+        "busca": "Hebe wide field",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Wolf-Rayet",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hebe Webb NIRCam Wide Field",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Eles deixariam traços extras que o instrumento não encontrou no escuro.",
+        "visual": "close-up detail of a short group of narrow measured emission peaks with dark gaps between the brightest lines",
+        "busca": "missing emission lines",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "instrumento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "As medidas favorecem a chamada População Três, o tipo estelar mais antigo.",
+        "visual": "young star cluster with dense luminous blue white points inside a faint gas envelope, seen in a broad black field",
+        "busca": "early star cluster",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "favorecem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Esses astros teriam nascido antes do enriquecimento químico do cosmos.",
+        "visual": "close-up detail of young compact star group embedded in relatively clear sparse gas, with no foreground objects",
+        "busca": "primordial stellar group",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "enriquecimento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como plantar numa terra que ainda quase não recebeu adubo.",
+        "visual": "bare patch of soil beside a spreading section of darker fertile ground, viewed at ground level under soft sunlight",
+        "busca": "soil enrichment comparison",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "plantar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Quando gerações posteriores morreram, espalharam outros elementos pelo espaço.",
+        "visual": "close-up detail of fine filamentary stellar debris crossing a dark gas cloud with small neighboring stars at different distances",
+        "busca": "stellar debris enrichment",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "posteriores",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O detector somou toda a claridade, sem isolar cada estrela.",
+        "visual": "complete space telescope facing a densely packed distant source, shown at an angle with its compact mirror array visible",
+        "busca": "distant star resolution",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "claridade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os modelos discutidos pela ESA apontam para uma população provavelmente muito massiva.",
+        "visual": "full Hebe spectrum comparison with measured helium and hydrogen features and the corresponding model peaks within one complete panel",
+        "busca": "Hebe emission measurements",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "provavelmente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso não identifica individualmente os astros mais antigos da história.",
+        "visual": "close-up detail of tightly packed star forming light merging into a single tiny source inside a realistic telescope field",
+        "busca": "unresolved astronomical source",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "individualmente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O próximo passo é procurar outros pontos com o mesmo sinal químico.",
+        "visual": "dark laboratory with a fixed light beam beside a clean instrument bench, tiny airborne dust visible over black surfaces",
+        "busca": "optical calibration darkness",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "procurar",
+        "acao": "fine dust moves slowly through the fixed laboratory light beam",
+        "continua": false
+      },
+      {
+        "narracao": "Um segundo alvo ajudaria a descobrir se essa infância cósmica era comum.",
+        "visual": "broad early universe field containing several faint compact galaxies separated by large stretches of darkness and scattered point sources",
+        "busca": "young universe galaxies",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por enquanto, o segredo está na combinação, não num detalhe sozinho.",
+        "visual": "close-up detail of two distinct luminous knots in the original dark field concept, each separated by black space",
+        "busca": "twin stellar knots",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "combinação",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O canal convida a seguir e comentar qual pista convence mais.",
+        "visual": "empty observatory viewing deck beneath a clear black sky with a faint haze of stars and distant horizon",
+        "busca": "observatory sky night",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "comentar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "e foi assim que, olhando de perto,",
+        "visual": "side view of the complete James Webb telescope in black space, gold mirror aimed toward a tiny pair of distant objects",
+        "busca": "Webb galaxy target",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perto",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
