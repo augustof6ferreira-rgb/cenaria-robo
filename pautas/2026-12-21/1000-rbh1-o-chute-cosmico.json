@@ -1,0 +1,436 @@
+{
+  "tema": "RBH-1: choque observado pelo Webb e mecanismos rivais para expulsar um buraco negro supermassivo",
+  "estrutura": "teoria",
+  "fonte": "https://doi.org/10.3847/2041-8213/ae3d0e",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O que pode expulsar um buraco negro de uma galáxia?",
+    "descricao": "O Webb mediu o gás na ponta de um rastro que o Hubble encontrou. Um terceiro buraco negro ou o recuo de uma fusão pôs o gigante em fuga?",
+    "hashtags": [
+      "astronomia",
+      "buraconegro",
+      "jameswebb",
+      "universo",
+      "cosmos"
+    ],
+    "comentario": "Qual hipótese convence mais: o encontro entre três gigantes ou o recuo de uma fusão?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Webb rastreou um buraco negro em fuga.",
+        "final": "e foi seguindo esse rastro que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Webb achou um gigante expulso da galáxia?",
+        "final": "e o rastro mantém aberta a pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Webb achou gás varrido por um gigante invisível.",
+        "final": "e foi naquele vazio que"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Webb rastreou um buraco negro em fuga.",
+        "visual": "complete James Webb Space Telescope with gold hexagonal mirror and silver sunshield, oriented toward a distant narrow stellar streak",
+        "busca": "Webb runaway black hole",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Webb",
+        "acao": "the complete telescope glides slowly across the fixed starfield",
+        "continua": false
+      },
+      {
+        "narracao": "O Hubble achou um risco de cerca de duzentos mil anos-luz.",
+        "visual": "wide actual Hubble field with a thin diagonal stellar streak outside a compact galaxy, keeping the full inset context visible",
+        "busca": "RCP28 Hubble streak",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "duzentos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Runaway Black Hole Near RCP28",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Ano-luz é o caminho que a luz percorre num ano.",
+        "visual": "close-up detail of a narrow luminous thread near scattered distant points inside the same black telescope field",
+        "busca": "stellar streak detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "percorre",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A NASA divulgou o primeiro registro em dois mil e vinte e três.",
+        "visual": "unoccupied astronomical workroom with the distant line and galaxy on a dark monitor, shown from behind the desk",
+        "busca": "NASA runaway discovery",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "divulgou",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A princípio, a faixa lembrava uma falha passageira no escuro.",
+        "visual": "close-up detail of one thin diagonal mark on a dark astronomical exposure, with the diffuse galactic background still visible",
+        "busca": "Hubble image artifact",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "passageira",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um raio cósmico pode riscar o detector, mesmo olhando para o vazio.",
+        "visual": "astronomical sensor assembly opened on a clean bench inside a dim laboratory with an empty viewing tray beside it",
+        "busca": "astronomical detector bench",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cósmico",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas Pieter van Dokkum encontrou um traço persistente no céu.",
+        "visual": "close-up detail of a faint blue thread crossing a field shared by two carefully aligned exposures without any markings",
+        "busca": "repeated sky feature",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "persistente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O observatório Keck mediu o gás e confirmou a estrutura.",
+        "visual": "full Hubble compass image of the runaway source field and narrow extended stellar trail beyond the host galaxy",
+        "busca": "runaway black hole compass",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "observatório",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Runaway Black Hole Compass Image",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Restava descobrir o que avançava naquela faixa de silêncio.",
+        "visual": "large intact observatory dome rotating under a dark clear sky, viewed from a fixed rocky ridge with distant mountains",
+        "busca": "observatory night tracking",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "the observatory dome rotates slowly beneath fixed stars",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe buscou um choque que entregasse a velocidade do fugitivo.",
+        "visual": "close-up detail of the faint leading end of a very thin trail surrounded by sparse intergalactic gas",
+        "busca": "runaway shock apex",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "entregasse",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O instrumento NIRSpec separou a luz da extremidade em faixas.",
+        "visual": "complete space observatory with mirror facing the distant field, silver layered sunshield and gold segments fully visible",
+        "busca": "Webb mirror array",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "instrumento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As medidas do Webb mostraram que o gás mudava de velocidade.",
+        "visual": "full image of the intact Webb telescope gold segmented primary mirror and sunshield hardware during a controlled inspection",
+        "busca": "Webb telescope mirror",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "James Webb Space Telescope mirror",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em vez de fluir reto, a matéria desviava para os lados.",
+        "visual": "close-up detail of a bright curved shock front deflecting diffuse gas to both sides of a narrow wake",
+        "busca": "bow shock deflection",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "desviava",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O desenho lembra a água que abre diante da proa de um barco.",
+        "visual": "tiny boat advancing on flat dark water beneath an overcast sky, with a clear broad wake opening ahead of its bow",
+        "busca": "boat bow wake",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desenho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ali, o fluxo aparente chegava a trezentos quilômetros por segundo.",
+        "visual": "close-up detail of curved ripples at the bow, seen obliquely just above dark water with the tip sharply visible",
+        "busca": "front water ripple",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quilômetros",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas isso media a matéria iluminada, não o objeto invisível.",
+        "visual": "thin intergalactic bow shock against a dark field, with no directly visible solid object at its tip",
+        "busca": "invisible moving source",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "iluminada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O modelo estimou novecentos e cinquenta e quatro quilômetros por segundo para RBH-1.",
+        "visual": "single narrow intergalactic streak and arcuate leading shock seen diagonally, with the compact parent galaxy far behind",
+        "busca": "RBH-1 shock front",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quilômetros",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nessa velocidade, São Paulo e Rio ficariam a menos de um segundo.",
+        "visual": "close-up detail of the narrow luminous trail peeling away from a distant galactic core, emphasizing the enormous gap",
+        "busca": "galaxy trail separation",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A compressão poderia acender estrelas novas pelo caminho.",
+        "visual": "wide dark intergalactic field with a gently curving bow shock at the end of a slender trail of compact stellar knots",
+        "busca": "stellar wake formation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "compressão",
+        "acao": "diffuse gas drifts steadily sideways along the curved front",
+        "continua": false
+      },
+      {
+        "narracao": "No rastro, parte desse conteúdo se misturaria com o halo.",
+        "visual": "close-up detail of delicate wisps spreading sideways from a narrow stellar wake into an extremely faint intergalactic medium",
+        "busca": "stellar wake mixing",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "misturaria",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O arco luminoso indica o viajante; a expulsão é outro problema.",
+        "visual": "wide view of one compact galaxy far behind a luminous diagonal trace with the leading arc toward the opposite edge",
+        "busca": "runaway galaxy distance",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "luminoso",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Numa hipótese da NASA, três gigantes se aproximaram após encontros galácticos.",
+        "visual": "close-up detail of three separated dark compact gravitational centers among faint luminous gas within a merged galaxy core",
+        "busca": "three black holes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aproximaram",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um deles poderia ter saído como uma pedra solta de um estilingue.",
+        "visual": "full NASA illustrative frame of the runaway giant leaving a narrow blue trail against dark surrounding intergalactic space",
+        "busca": "runaway black hole illustration",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estilingue",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Runaway Supermassive Black Hole Illustration",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Outro cenário dispensa um terceiro: a fusão de dois daria um tranco.",
+        "visual": "two cosmic compact silhouettes approaching within diffuse dust in a wide black field, away from any crowded foreground objects",
+        "busca": "black hole merger",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "dispensa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É como o recuo de um balão que solta ar por um lado.",
+        "visual": "close-up detail of an inflated plain balloon tilted sideways in a simple dim room with no human figures nearby",
+        "busca": "balloon recoil example",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "recuo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Nesse cenário, ondas gravitacionais carregam mais impulso numa direção que na outra.",
+        "visual": "distant double black hole environment with faint bent background starlight, wide oblique view of a quiet galactic nucleus",
+        "busca": "gravitational recoil merger",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravitacionais",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um estudo na Physical Review Letters testou esse recuo com simulações.",
+        "visual": "close-up detail of computer simulation points in curved paths on a black unmarked display, with no visible words",
+        "busca": "recoil model trajectories",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "simulações",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Os pesquisadores acharam combinações capazes de produzir o empurrão medido.",
+        "visual": "dim computational astrophysics workstation showing simple offset compact sources, no interface text, view from behind a vacant chair",
+        "busca": "recoil simulation workstation",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pesquisadores",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso torna a fusão plausível, mas não reconstitui a cena original.",
+        "visual": "two compact galaxies with disturbed outer structure across a quiet deep field, no visible collisions or foreground people",
+        "busca": "disturbed galaxy encounter",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "reconstitui",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Outras fugas poderiam revelar se o mesmo mecanismo se repete no cosmos.",
+        "visual": "tiny drifting particles crossing a narrow light beam over a fixed optical bench in a dark empty laboratory",
+        "busca": "detector dust beam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mecanismo",
+        "acao": "fine dust drifts sideways across a fixed beam",
+        "continua": false
+      },
+      {
+        "narracao": "No escuro, a pista mais sólida do fugitivo continua sendo o choque.",
+        "visual": "wide distant galactic field with compressed curved gas at one end of a luminous thin stellar line, black starfield beyond",
+        "busca": "bow shock evidence",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fugitivo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O arco discreto virou a melhor pista de movimento.",
+        "visual": "close-up detail of the dim arc where the slender streak starts, surrounded by sharply separated distant star points",
+        "busca": "leading shock edge",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "movimento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O canal convida a seguir e comentar: trio ou recuo da fusão?",
+        "visual": "compact galaxy left behind a slim streak of faint stars shown in full, with both ends visible in a vertical frame",
+        "busca": "runaway black hole",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "comentar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "e foi seguindo esse rastro que",
+        "visual": "complete Webb telescope seen beside a distant diagonal trace, a black field matching the opening composition and framing",
+        "busca": "Webb tracks runaway",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "seguindo",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

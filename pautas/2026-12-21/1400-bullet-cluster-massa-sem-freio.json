@@ -1,0 +1,470 @@
+{
+  "tema": "Bullet Cluster: colisão de aglomerados testa se a matéria escura freia ao interagir consigo mesma",
+  "estrutura": "teoria",
+  "fonte": "https://science.nasa.gov/missions/webb/nasa-webb-pierces-bullet-cluster-refines-its-mass/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "A colisão que testou se a matéria escura freia",
+    "descricao": "No Bullet Cluster, Chandra registrou onde o gás parou e Webb refinou o mapa da massa. Se a matéria escura também freasse, onde ela apareceria?",
+    "hashtags": [
+      "astronomia",
+      "materiaescura",
+      "jameswebb",
+      "chandra",
+      "universo"
+    ],
+    "comentario": "Qual pista ajuda mais a entender a batida: o gás marcado ou a gravidade?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você cruzasse o Bullet Cluster?",
+        "final": "e a batida muda de sentido quando perguntam"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você passasse pelo Bullet Cluster?",
+        "final": "o contraste fica mais claro quando perguntam"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Webb mapeou massa que atravessou uma colisão.",
+        "final": "a pista que faltava aparece porque"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você cruzasse o Bullet Cluster?",
+        "visual": "tiny unmarked spacecraft in the foreground with two separated galaxy clusters ahead, a deep black gap between compact stellar groups",
+        "busca": "Bullet Cluster flythrough",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Bullet",
+        "acao": "the spacecraft glides between the two distant galaxy groups",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "São dois aglomerados em colisão, a bilhões de anos-luz da Terra.",
+        "visual": "full wide Webb infrared field preserving both large concentrations of galaxies and numerous small distorted sources in the background",
+        "busca": "Bullet Cluster NIRCam",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "aglomerados",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Bullet Cluster NIRCam Webb",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É como duas cidades estelares atravessando uma à outra no vazio.",
+        "visual": "close-up detail of overlapping pale spiral and elliptical galaxies on the edge of a densely packed deep field",
+        "busca": "cluster galaxy groups",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atravessando",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Nessa batida gigante, o que cruza o Bullet Cluster sem frear?",
+        "visual": "two extended groups of galaxies on opposite sides of a narrow cloud of heated material, distant wide astronomical view",
+        "busca": "galaxy cluster collision",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gigante",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "As galáxias tendem a atravessar; o gás dos dois grupos freia.",
+        "visual": "full Bullet Cluster multiwavelength composite with pink X ray gas and blue mass overlay, both outer clumps visible",
+        "busca": "Bullet Cluster composite",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "atravessar",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Bullet Cluster Webb Chandra Composite",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Tipo fumaça encontrando vento contrário, em vez de duas multidões trombando?",
+        "visual": "close-up detail of the curved hot gas front between scattered elliptical galaxies with a comparatively clear field beyond",
+        "busca": "cluster gas front",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "encontrando",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Só que a maior parte do peso não está no gás.",
+        "visual": "wide deep sky view with luminous galaxies encircling black regions where there are few visible points of light",
+        "busca": "cluster hidden mass",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "maior",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Como é que dá pra pesar algo que continua no escuro?",
+        "visual": "close-up detail of a thin blue background galaxy arc stretched between foreground points in a deep black field",
+        "busca": "gravitational lens arc",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "continua",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "A gravidade curva a luz que vem de trás desses aglomerados.",
+        "visual": "small clear droplet crawling across a laboratory glass pane in front of a soft point of light at night",
+        "busca": "water optical lens",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aglomerados",
+        "acao": "the clear water droplet slides slowly across the glass",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Igual a ver um poste torto através de um vidro irregular?",
+        "visual": "plain glowing streetlamp seen through the distorted edge of a transparent curved window, no lettering or people",
+        "busca": "distorted glass lamp",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "irregular",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A equipe de Sangjun Cha usou essas distorções pra pesar os aglomerados.",
+        "visual": "close-up detail of a lensed galaxy arc pulled into a narrow curve beside faint points and the outer light of a large galaxy",
+        "busca": "galaxy arc distortion",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "aglomerados",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O Hubble já mostrava separação entre gás quente e gravidade mais forte.",
+        "visual": "full Hubble image of the Bullet Cluster showing the two galaxy groups and lensed background without a foreground crop",
+        "busca": "Bullet Cluster Hubble",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "separação",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Bullet Cluster Hubble ACS",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Mas se o invisível também batesse com ele mesmo, o que mudaria?",
+        "visual": "close-up detail of one bright elliptical galaxy on the periphery of the collision field next to sparse background points",
+        "busca": "cluster elliptical foreground",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Se a interação fosse forte, esse componente poderia ficar para trás.",
+        "visual": "broad cluster collision concept with two prominent groups in black space and diffuse clouds lagging behind their leading galaxies",
+        "busca": "dark matter drag",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "componente",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tipo dois corredores livres e um terceiro preso numa multidão?",
+        "visual": "empty arena track with one narrow dense lane of marker posts beside an unobstructed lane, seen from overhead",
+        "busca": "running track obstacle",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "corredores",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Esse atraso faria o pico de massa se afastar das galáxias.",
+        "visual": "close-up detail of separate bright central points and faint displaced contours in a plain tabletop optical modeling display",
+        "busca": "offset mass analogy",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "galáxias",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "O NIRCam observou a região em janeiro de dois mil e vinte e cinco.",
+        "visual": "intact James Webb telescope isolated in black space, hexagonal gold primary mirror and broad silver sunshield shown at an angle",
+        "busca": "Webb infrared telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "observou",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que apareceu quando o Webb conseguiu medir alvos mais fracos?",
+        "visual": "close-up detail of several extremely faint background galaxies behind larger foreground systems, revealing stretched outer shapes at varying positions",
+        "busca": "faint lensed galaxies",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "conseguiu",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Eles mediram milhares de galáxias, incluindo fontes fracas lá no fundo.",
+        "visual": "wide view of tiny faint background galaxies across deep black space behind a well separated group of larger foreground galaxies",
+        "busca": "background galaxy field",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "incluindo",
+        "acao": "a bank of faint stars drifts slowly across the fixed frame",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E os dois picos do mapa foram parar onde depois da colisão?",
+        "visual": "wide view of two separated cluster sides with distinct galaxy concentrations and a central gap containing displaced hot gas",
+        "busca": "cluster mass distribution",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "colisão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "As duas concentrações ficaram junto dos grupos brilhantes, longe do gás freado.",
+        "visual": "close-up detail of a bright cluster of elliptical galaxies near a large lensed arc, with empty dark space beside it",
+        "busca": "cluster mass peak",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "concentrações",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o azul da NASA é só a cor escolhida pro mapa?",
+        "visual": "wide layered astronomical view with two blue mapped concentrations offset from pink gas profiles, preserve broad spatial relationships",
+        "busca": "dark matter overlay",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escolhida",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, pra marcar onde a gravidade colocou mais matéria escura.",
+        "visual": "two softly lit transparent layers separated above a plain black optical bench, with displaced light spots and no markings",
+        "busca": "mapped mass layers",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "No retrato de junho de 2025, o rosa é luz ou mapa?",
+        "visual": "close-up detail of the narrow hot gas ridge at the front of a pink cluster plume, no overlay added",
+        "busca": "cluster X ray ridge",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rosa",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O Chandra captou raios X vindos da matéria aquecida pela batida.",
+        "visual": "intact Chandra X-ray Observatory spacecraft visible in full against black orbit with cylindrical optical instrument and deployed gold panels",
+        "busca": "Chandra X-ray observatory",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aquecida",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Chandra X-ray Observatory Spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Na montagem, os dois sinais foram coloridos pra mostrar a separação.",
+        "visual": "two photographic layers of the same collision displayed with hot gas and mapped mass visibly displaced from each other",
+        "busca": "cluster image overlays",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "coloridos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então o teste já diz exatamente do que esse material é feito?",
+        "visual": "close-up detail of a dark slit between the layers of a simple detector model on a black tabletop surface",
+        "busca": "particle identity detector",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "exatamente",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O resultado dá um limite, sem identificar do que é feita.",
+        "visual": "wide astronomical field with two visible clusters framing a broad intervening shadow, no projected symbols or labels",
+        "busca": "dark matter constraints",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "identificar",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E o mapa do Webb ainda deixaria escapar uma interação fraca?",
+        "visual": "faint elongated background galaxy at the edge of a dense dark field, surrounded by sharply resolved neighboring points",
+        "busca": "weak interaction limits",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "interação",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então a lista de suspeitos diminuiu, mas a identidade continua um segredo?",
+        "visual": "large observatory housing rotating slowly beneath a clear starry sky with a quiet fixed foreground and distant rock ridge",
+        "busca": "telescope night observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "identidade",
+        "acao": "the telescope housing turns slowly beneath the fixed night sky",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, e outras colisões podem testar se esse alinhamento se repete no universo.",
+        "visual": "two faraway galaxy clusters in a quiet dark field with areas of warped background light surrounding both centers",
+        "busca": "colliding galaxy clusters",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "alinhamento",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Segue o Cenaria pra acompanhar as próximas pistas da matéria escura.",
+        "visual": "close-up detail of faint background arcs wrapping around a compact galaxy grouping with the entire glowing rim unobscured",
+        "busca": "dark matter arcs",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "acompanhar",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: pra entender a batida, você começa pelo gás ou pela gravidade?",
+        "visual": "distant cluster collision with hot gas between widely separated galaxy concentrations, the central view balanced in a tall frame",
+        "busca": "gas gravity comparison",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "e a batida muda de sentido quando perguntam",
+        "visual": "small unmarked spacecraft on course toward the dark gap, two clusters matching the beginning visible beyond the craft",
+        "busca": "Bullet Cluster approach",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perguntam",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}

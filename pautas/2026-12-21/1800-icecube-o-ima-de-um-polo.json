@@ -1,0 +1,436 @@
+{
+  "tema": "Monopolos magnéticos relativísticos: IceCube testa um possível fóssil de partícula do universo primordial no gelo antártico",
+  "estrutura": "teoria",
+  "fonte": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.051101",
+  "serie": null,
+  "roteiro": {
+    "titulo": "O IceCube procurou no gelo um ímã de um polo só",
+    "descricao": "O IceCube vasculhou oito anos de dados do Polo Sul atrás de uma partícula hipotética com um único polo magnético. Que rastro ela deixaria no gelo?",
+    "hashtags": [
+      "astronomia",
+      "icecube",
+      "fisica",
+      "antartida",
+      "universo"
+    ],
+    "comentario": "Um rastro forte parece mais fácil de encontrar ou mais fácil de confundir?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Na Antártida, procuraram um ímã de polo único.",
+        "final": "e foi assim que, em pleno silêncio,"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Na Antártida, daria pra achar norte sem sul?",
+        "final": "e o gelo mantém aberta a pergunta"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Na Antártida, buscaram rastros de um ímã impossível.",
+        "final": "e a busca voltou ao mesmo lugar"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Na Antártida, procuraram um ímã de polo único.",
+        "visual": "wide silhouette of the IceCube laboratory at the geographic South Pole with low windblown snow crossing a fixed dark foreground",
+        "busca": "IceCube South Pole",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "procuraram",
+        "acao": "windblown snow slides steadily across the fixed station view",
+        "continua": false
+      },
+      {
+        "narracao": "No Polo Sul, a equipe analisou cerca de oito anos de dados.",
+        "visual": "wide view of the IceCube South Pole observatory laboratory surrounded by flat snow and a completely open Antarctic horizon",
+        "busca": "IceCube Antarctic laboratory",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "analisou",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "IceCube South Pole Observatory",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A procura usou um quilômetro cúbico de gelo sob a neve.",
+        "visual": "close-up detail of thick snowbank beside the base of the polar laboratory, with the ice sheet stretching into darkness",
+        "busca": "polar ice volume",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quilômetro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Um ímã de geladeira tem duas extremidades magnéticas, norte e sul.",
+        "visual": "plain rectangular bar magnet against a kitchen refrigerator door, angled side view with the rest of the surface blank",
+        "busca": "refrigerator bar magnet",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "extremidades",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Quebrá-lo só produz dois pedaços, cada qual com o próprio par.",
+        "visual": "close-up detail of two halves of a broken plain bar magnet resting close together on a dark wooden table",
+        "busca": "broken bar magnet",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Quebrá-lo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A hipótese do monopolo troca essa dupla por uma carga magnética isolada.",
+        "visual": "single tiny simulated source centered above a plain dark optics bench, luminous patterns gently receding in all directions",
+        "busca": "magnetic monopole concept",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "magnética",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Seria como encontrar uma moeda que só tivesse uma face.",
+        "visual": "close-up detail of the thin edge of a plain unmarked metal disc standing upright on a dark table",
+        "busca": "coin edge analogy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "encontrar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O observatório da Antártida foi construído para captar luz sob a superfície.",
+        "visual": "wide photograph of IceCube deployment equipment on the Antarctic surface, optical strings held above the snow near the boring platform",
+        "busca": "IceCube sensor deployment",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "observatório",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "IceCube Detector Cable Deployment",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Os cabos levam esferas sensíveis até quase dois quilômetros e meio de profundidade.",
+        "visual": "one glass optical module suspended from a vertical black cable above a narrow ice shaft in a dim deployment rig",
+        "busca": "optical module lowering",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "profundidade",
+        "acao": "the optical module descends slowly on the vertical cable",
+        "continua": false
+      },
+      {
+        "narracao": "Cada esfera funciona como um olho esperando um clarão no escuro.",
+        "visual": "close-up detail of the complete clear glass optical sensor housing suspended against a wall of blue polar ice",
+        "busca": "optical module glass",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "esperando",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "No fim de dois mil e dez, a instalação original foi concluída.",
+        "visual": "isolated IceCube laboratory under the pale Antarctic sky with the surrounding snowfield extending far beyond the building",
+        "busca": "IceCube laboratory completion",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "instalação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mais de cinco mil sensores compunham a rede congelada.",
+        "visual": "wide scientific cross section of a vast blue ice volume with gently separated vertical rows of small optical detectors",
+        "busca": "IceCube sensor array",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "compunham",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O alvo inicial era o neutrino, mensageiro do espaço que raramente interage.",
+        "visual": "full optical module of the original IceCube detector, intact transparent spherical housing with contained sensitive light detector visible",
+        "busca": "IceCube optical module",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mensageiro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "IceCube Digital Optical Module",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É como uma bolinha que atravessa uma multidão quase sem encostar.",
+        "visual": "close-up detail of a very small plain ball between a series of widely spaced translucent objects in a quiet demonstration",
+        "busca": "particle passage analogy",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atravessa",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Às vezes, uma colisão invisível produz um fragmento carregado dentro do instrumento.",
+        "visual": "single thin luminous track crossing an open blue ice volume with rows of small separate detector points at a distance",
+        "busca": "neutrino secondary track",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "instrumento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas o grupo também procurava passagens quase à velocidade da luz.",
+        "visual": "deep dark interstellar field with a straight faint trace crossing one narrow sector, extremely distant star points at the edges",
+        "busca": "fast cosmic particle",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "No gelo, certos objetos podem ultrapassar a velocidade local da claridade.",
+        "visual": "close-up detail of a faint conical blue trace crossing a transparent ice sample, its sharp front pointing through clear material",
+        "busca": "Cherenkov cone example",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ultrapassar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como a onda em V que uma lancha forma na água.",
+        "visual": "small motorboat moving forward on a still dark lake, symmetrical V opening behind it under a fixed high viewpoint",
+        "busca": "boat wake analogy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lancha",
+        "acao": "the boat glides steadily across the still water",
+        "continua": false
+      },
+      {
+        "narracao": "Esse brilho recebe o nome de luz Cherenkov e tem direção definida.",
+        "visual": "close-up detail of the sharp wake opening behind the bow across quiet water under subtly reflected blue light",
+        "busca": "directional wake example",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Cherenkov",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Para monopolos muito rápidos, os cálculos preveem um traço especialmente intenso.",
+        "visual": "long straight luminous path inside a vast blue ice volume, delicate nearby sensor rows fully visible from an oblique angle",
+        "busca": "bright monopole track",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "especialmente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os cálculos apontam brilho milhares de vezes maior que o de múons semelhantes.",
+        "visual": "close-up detail of dim and brighter separate traces within a transparent detector volume, no lettering or markers beside them",
+        "busca": "monopole track intensity",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "semelhantes",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O múon é um visitante comum, como passos familiares num corredor escuro.",
+        "visual": "full IceCube comparison figure with distinct event traces shown within transparent blue ice detector volumes, entire frame visible",
+        "busca": "IceCube event comparison",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "familiares",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "IceCube Magnetic Monopole Signature",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A passagem procurada também deveria manter um brilho mais uniforme pelo caminho.",
+        "visual": "isolated evenly luminous straight track crossing the full transparent volume of a stylized optical detector with no visible text",
+        "busca": "uniform detector track",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "procurada",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe comparou formato e intensidade por quase dois mil e novecentos dias.",
+        "visual": "close-up detail of tiny sequential sensor flashes along a straight path inside translucent blue ice, each separated from the next",
+        "busca": "IceCube flash sequence",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "intensidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas a seleção terminou sem sinal convincente do viajante cósmico.",
+        "visual": "empty blue detector volume with faint isolated sensor points, seen at a distance from outside the instrumented region",
+        "busca": "empty ice detector",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "convincente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O resultado limita quantos desses objetos poderiam cruzar determinada área.",
+        "visual": "close-up detail of a sparse array of glass points in dark blue ice, the clear path between vertical segments visible",
+        "busca": "detector flux limit",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "determinada",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A nova busca apertou o limite anterior em cerca de dez vezes.",
+        "visual": "dark Antarctic laboratory with isolated screens showing faint simple detector traces, view from an empty rear corridor",
+        "busca": "IceCube analysis room",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anterior",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso vale para as velocidades testadas, não para todos os cenários.",
+        "visual": "several possible trajectories through a clear blue test volume, distantly viewed without scales, text or arrows",
+        "busca": "particle speed range",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "velocidades",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Alguns modelos situam o nascimento dessas partículas perto do Big Bang.",
+        "visual": "fine snow moving across the dark surface of the South Pole beneath a fixed horizon and faint sky glow",
+        "busca": "South Pole blowing snow",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nascimento",
+        "acao": "fine snow moves steadily across the dark Antarctic foreground",
+        "continua": false
+      },
+      {
+        "narracao": "Se fossem estáveis, rastros delas ainda poderiam atravessar a Terra.",
+        "visual": "close-up detail of the blue curve of Earth above a dark limb with a dim polar glow against black space",
+        "busca": "Earth polar horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atravessar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Por isso o silêncio no detector obriga algumas previsões a encolher.",
+        "visual": "wide view of a quiet field of buried optical sensors indicated by faint blue points beneath a dark frozen surface",
+        "busca": "IceCube silent detector",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "previsões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O ímã de um polo continua sendo hipótese, não descoberta.",
+        "visual": "close-up detail of a plain bar magnet on a refrigerator edge with subdued light reflecting on both intact ends",
+        "busca": "ordinary magnet poles",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "descoberta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O canal convida a seguir e comentar: brilho forte ou caminho uniforme?",
+        "visual": "empty South Pole laboratory against a broad Antarctic snowfield, subtle scattered instrument lights visible below a long dark skyline",
+        "busca": "IceCube Antarctic night",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "comentar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "e foi assim que, em pleno silêncio,",
+        "visual": "wide return to the IceCube laboratory silhouette under dark sky, open snow plain and the same low Antarctic horizon",
+        "busca": "IceCube polar station",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
