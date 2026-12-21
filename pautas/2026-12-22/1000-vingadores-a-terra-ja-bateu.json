@@ -1,0 +1,467 @@
+{
+  "tema": "Vingadores e a incursão: a colisão de planetas ASASSN-21qj, o impacto de Theia e os restos dela no manto da Terra",
+  "estrutura": "comparacao",
+  "fonte": "https://bristol.ac.uk/news/2023/october/exoplanet-collision.html",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Vingadores: a colisão de planetas que já aconteceu aqui",
+    "descricao": "O filme mostra Terras se chocando, e a ciência já encontrou os sinais de uma batida de verdade, sem spoiler. Qual planeta você não queria ver crescendo no céu?",
+    "hashtags": [
+      "vingadores",
+      "doutordestino",
+      "espaco",
+      "planetas",
+      "astronomia",
+      "marvel"
+    ],
+    "comentario": "Você sabia que a Lua pode ser resto de uma batida? 🌕",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Vingadores mostra duas Terras colidindo. A nossa já bateu.",
+        "final": "O cinema inventou os heróis, não a batida, e é por isso que"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "E se a colisão de Vingadores já tivesse acontecido com a Terra?",
+        "final": "e a resposta está debaixo dos nossos pés, porque"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Debaixo da África pode existir um pedaço de outro planeta.",
+        "final": "e o resto dele continua lá embaixo, porque"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "deep space, young Earth, giant planetary impacts",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Vingadores mostra duas Terras colidindo. A nossa já bateu.",
+        "visual": "two blue Earth-like planets very close together in black space, thin atmospheres almost touching, sunlight from the left, wide view",
+        "busca": "blue Earth like",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Terras",
+        "acao": "the two planets drift slowly toward each other, clouds moving across both",
+        "continua": false
+      },
+      {
+        "narracao": "O novo filme fez quase um bilhão de dólares na estreia mundial.",
+        "visual": "crowded dark movie theater seen from the back row, silhouettes of the audience facing a glowing blank blue screen",
+        "busca": "crowded dark movie",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhão",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Nos quadrinhos, o desastre tem nome: incursão.",
+        "visual": "a second Earth looming enormous above a city skyline at dusk, reddish sky, tiny buildings below, low angle",
+        "busca": "second Earth looming",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "incursão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É quando dois universos se tocam, e o ponto de contato somos nós.",
+        "visual": "close-up detail of the second planet edge above dark rooftops, cloud bands and ocean visible through red haze",
+        "busca": "close detail second",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "universos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Longe do cinema, astrônomos já flagraram algo parecido.",
+        "visual": "large white observatory dome open at night on a dry mountain ridge, dense starfield above, view from the path",
+        "busca": "large white observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "astrônomos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em dois mil e vinte e um, uma estrela distante começou a apagar.",
+        "visual": "a sun-like star partly dimmed by an uneven veil of brown dust in deep black space, wide composition",
+        "busca": "like star partly",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "apagar",
+        "acao": "dark dust slowly drifts across the face of the star, dimming it",
+        "continua": false
+      },
+      {
+        "narracao": "Ela fica a mil e oitocentos anos-luz daqui.",
+        "visual": "dense Milky Way star field with one slightly yellow star near the center, seen from space, crisp points of light",
+        "busca": "dense Milky star",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mil",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um astrônomo amador achou a pista em dados da NASA.",
+        "visual": "WISE infrared space telescope, complete spacecraft with solar panel, floating above the dark curve of Earth",
+        "busca": "WISE infrared space",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "WISE spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Três anos antes do apagão, o brilho infravermelho dela tinha dobrado.",
+        "visual": "a glowing reddish star with a warm diffuse infrared halo around it, black space, faint background stars",
+        "busca": "glowing reddish star",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "dobrado",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Infravermelho é calor: alguma coisa ali estava fervendo.",
+        "visual": "close-up detail of glowing red hot dust and molten fragments drifting near a bright star",
+        "busca": "close detail glowing",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "calor",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A explicação mais provável: dois planetas gigantes gelados se chocaram.",
+        "visual": "two pale blue ice giant planets at the moment of contact, bright orange glow along the line between them, deep space",
+        "busca": "pale blue giant",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gelados",
+        "acao": "the two ice giants press together as glowing material spreads outward",
+        "continua": false
+      },
+      {
+        "narracao": "O que sobrou da pancada brilhou a uns setecentos graus.",
+        "visual": "a swollen dull red glowing body wrapped in a thick doughnut-shaped cloud of vapor, dark space around it",
+        "busca": "swollen dull glowing",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "setecentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Depois, a nuvem de destroços passou na frente e escureceu tudo.",
+        "visual": "long curved stream of dust and rocky debris stretching across a star, backlit edges, seen from the side",
+        "busca": "long curved stream",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "destroços",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É como fumaça de incêndio tapando a luz de um poste.",
+        "visual": "single street lamp at night half hidden by thick drifting grey smoke, empty road, wide view",
+        "busca": "single street lamp",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fumaça",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas existe uma batida muito mais perto de casa.",
+        "visual": "the full Earth seen from deep space, blue oceans and white clouds, lit from the right, black background",
+        "busca": "full Earth seen",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "perto",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Blue Marble Earth Apollo 17",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Há quatro bilhões e meio de anos, nosso mundo ainda era jovem.",
+        "visual": "young volcanic Earth with dark crust, glowing lava cracks and thin hazy atmosphere, seen from orbit",
+        "busca": "young volcanic Earth",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um corpo do tamanho de Marte vinha na direção dele.",
+        "visual": "a rust-colored rocky planet approaching a larger young volcanic planet, seen from behind the smaller one",
+        "busca": "rust colored rocky",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "the smaller rocky planet moves steadily toward the larger young planet",
+        "continua": false
+      },
+      {
+        "narracao": "Os cientistas chamam esse invasor de Theia.",
+        "visual": "close-up detail of a rust-colored cratered rocky planet surface, long shadows along the day-night edge",
+        "busca": "close detail rust",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Theia",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O impacto teve cem milhões de vezes a energia do asteroide dos dinossauros.",
+        "visual": "giant impact between two rocky planets, white-hot flash at the contact point, molten rock spraying outward",
+        "busca": "giant impact between",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "energia",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A superfície inteira derreteu e virou um oceano de lava.",
+        "visual": "endless glowing lava ocean under a black sky full of falling embers, horizon view from the surface",
+        "busca": "endless glowing lava",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lava",
+        "acao": "glowing lava waves roll slowly forward while embers fall",
+        "continua": false
+      },
+      {
+        "narracao": "Parte dos destroços subiu, se juntou e formou a Lua.",
+        "visual": "ring of glowing rubble around a molten planet with a small bright moon gathering inside the ring",
+        "busca": "ring glowing rubble",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Lua",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Toda noite, a cicatriz dessa pancada aparece no céu.",
+        "visual": "full Moon with sharp craters and dark plains against a pure black sky, whole disc visible",
+        "busca": "full Moon with",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cicatriz",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "full Moon",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "E o invasor? Talvez ele nunca tenha ido embora.",
+        "visual": "the shadowed night side of Earth from orbit with a thin blue line of atmosphere, mysterious dark surface",
+        "busca": "shadowed night side",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "embora",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em dois mil e vinte e três, um estudo olhou para baixo da África.",
+        "visual": "the African continent seen from space, golden Sahara and green center, clear sky, whole continent in frame",
+        "busca": "African continent seen",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "África",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Africa from space Earth",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Lá no fundo, perto do núcleo, há uma massa do tamanho de um continente.",
+        "visual": "cutaway of Earth interior showing a bright core and one huge darker mass resting on it, realistic rock textures",
+        "busca": "cutaway Earth interior",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "continente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Existe outra dessas escondida debaixo do Oceano Pacífico.",
+        "visual": "vast empty dark blue ocean seen from high orbit, scattered clouds, sun glint near the horizon",
+        "busca": "vast empty dark",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Pacífico",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Cada uma tem cerca de duas vezes o tamanho lunar.",
+        "visual": "close-up detail of a huge dense dark rock mass glowing at its edges inside the deep mantle",
+        "busca": "close detail huge",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "duas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A hipótese: são pedaços daquele mundo, engolidos e guardados até hoje.",
+        "visual": "jagged dark rock fragment embedded in glowing orange mantle rock, deep underground, dramatic side light",
+        "busca": "jagged dark rock",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "engolidos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Na prática, você pode estar andando sobre restos de outro planeta.",
+        "visual": "lone person walking away on an empty dirt road at dusk, seen from behind at a distance, wide sky",
+        "busca": "lone person walking",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "restos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Poderia acontecer de novo? Em dois mil e nove, astrônomos testaram.",
+        "visual": "rows of supercomputer cabinets in a dark hall with small blue lights, long corridor perspective",
+        "busca": "rows supercomputer cabinets",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "testaram",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Simularam dois mil e quinhentos futuros para o Sistema Solar.",
+        "visual": "the inner solar system seen from above, bright Sun and four small rocky planets at different distances",
+        "busca": "inner solar system",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "futuros",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em um por cento, Mercúrio perde o rumo e pode atingir Vênus.",
+        "visual": "Mercury, grey and heavily cratered, complete planet against black space, strong sunlight from the left",
+        "busca": "Mercury grey heavily",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Mercúrio",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Mercury MESSENGER planet",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Num único cenário, até a Terra entra na rota de colisão.",
+        "visual": "a red rocky planet looming above the curved blue horizon of Earth, seen from low orbit, tense lighting",
+        "busca": "rocky planet looming",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rota",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Só que isso levaria mais de três bilhões de anos.",
+        "visual": "quiet sunrise over the curved Earth horizon from orbit, thin glowing atmosphere, dark foreground",
+        "busca": "quiet sunrise over",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "três",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Qual planeta você não queria ver crescendo no céu? Comenta e segue o Cenaria.",
+        "visual": "small silhouette of a person on a hill at night facing an oversized ringed planet above the horizon",
+        "busca": "small silhouette person",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "crescendo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O cinema inventou os heróis, não a batida, e é por isso que",
+        "visual": "two Earth-like planets seen from afar as small bright spheres approaching in an immense dark starfield",
+        "busca": "Earth like planets",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "batida",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

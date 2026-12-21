@@ -1,0 +1,491 @@
+{
+  "tema": "E se a incursão de Vingadores fosse real? Outra Terra surge à distância da Lua: marés, terremotos e a colisão em três dias e meio",
+  "estrutura": "pergunta",
+  "fonte": "https://comicbookclublive.com/2026/12/10/incursions-the-worlds-shattering-events-explained-before-avengers-doomsday/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Vingadores na vida real: outra Terra caindo na nossa",
+    "descricao": "Fizemos a conta da incursão com a física de verdade: três dias e meio entre o susto e a batida, sem spoiler. Você fugia ou ficava olhando?",
+    "hashtags": [
+      "vingadores",
+      "doutordestino",
+      "espaco",
+      "fisica",
+      "planetas",
+      "marvel"
+    ],
+    "comentario": "Três dias e meio: você fugia ou ficava olhando? 🌍",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se outra Terra surgisse ao lado da Lua?",
+        "final": "Agora olha pela janela hoje à noite e imagina:"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Três dias e meio: é o tempo até outra Terra bater aqui.",
+        "final": "e quando o relógio zerar, lembra que"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Uma segunda Terra no céu, e o mar começa a subir.",
+        "final": "e tudo começaria assim:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Earth with a second Earth approaching, realistic skies",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se outra Terra surgisse ao lado da Lua?",
+        "visual": "a second blue Earth hanging beside the Moon in the night sky above a quiet coastal city, wide view",
+        "busca": "second blue Earth",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Terra",
+        "acao": "the blue planet slowly grows in the night sky as clouds drift past",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "É a incursão de Vingadores na vida real: três dias e meio.",
+        "visual": "distant silhouettes of people on a dark beach facing a huge blue planet low over the sea",
+        "busca": "distant silhouettes people",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "três",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só isso? Nos quadrinhos eram oito horas, não eram?",
+        "visual": "empty city avenue at night under a red-tinted sky with a planet rising between buildings",
+        "busca": "empty city avenue",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "oito",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Eram. Aqui a gravidade puxa desde trezentos e oitenta mil quilômetros.",
+        "visual": "Earth and Moon seen together from deep space, small bright spheres separated by wide black emptiness",
+        "busca": "Earth Moon seen",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Earth and Moon from space",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "E o que eu veria na primeira noite?",
+        "visual": "view through an apartment balcony door toward a bright blue planet over dark rooftops",
+        "busca": "view through apartment",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "noite",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma bola azul quase quatro vezes mais larga que a Lua cheia.",
+        "visual": "a large blue cloudy planet next to a much smaller full moon in a clear dark sky, trees below",
+        "busca": "large blue cloudy",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "azul",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E tão brilhante que a madrugada ficaria clara, sem poste nenhum.",
+        "visual": "rural landscape lit by strong bluish planet light at night, sharp tree shadows across a field",
+        "busca": "rural landscape strong",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "brilhante",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Bonito. E quando é que começa a dar errado?",
+        "visual": "close-up detail of long bluish shadows over grass and a wooden fence under a glowing sky",
+        "busca": "close detail long",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "errado",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Na hora. A maré ficaria oitenta e uma vezes mais forte.",
+        "visual": "sea water rushing far up a wide beach at night toward empty kiosks, blue planet light on the waves",
+        "busca": "water rushing wide",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "oitenta",
+        "acao": "dark sea water surges forward across the beach",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Oitenta e uma? Traduz isso pra quem mora em Santos.",
+        "visual": "Brazilian coastal city with a long curved beach and apartment towers at night, aerial view",
+        "busca": "Brazilian coastal city",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Santos",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Onde a água hoje sobe um metro, subiriam dezenas.",
+        "visual": "towering wall of dark water rising behind a row of beachfront buildings, seen from far inland",
+        "busca": "towering wall dark",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "dezenas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quem vive no litoral teria poucas horas para correr ao interior.",
+        "visual": "long line of car lights climbing a mountain highway at night, dark ocean far below",
+        "busca": "long line lights",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "horas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, eu subo a serra. Estou a salvo?",
+        "visual": "misty green mountain road at dawn with a giant pale planet above the ridge, low angle",
+        "busca": "misty green mountain",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "serra",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Por pouco tempo. O chão também tem maré, só que ninguém percebe.",
+        "visual": "layered rock cliff in cold morning light with thin cracks running across it, tiny trees on top",
+        "busca": "layered rock cliff",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "chão",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Hoje a rocha sobe uns trinta centímetros por dia, em silêncio.",
+        "visual": "close-up detail of layered rock with fine cracks and dust, strong side light",
+        "busca": "close detail layered",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E com um gigante desses puxando?",
+        "visual": "huge cloudy planet filling the upper half of the sky above a bare rocky plain",
+        "busca": "huge cloudy planet",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gigante",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Vira terremoto no mundo todo, com vulcões acordando juntos.",
+        "visual": "chain of erupting volcanoes at night with glowing lava rivers, ash columns rising, distant aerial view",
+        "busca": "chain erupting volcanoes",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vulcões",
+        "acao": "lava flows down the slopes while ash columns rise",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E a Lua, coitada, no meio dessa briga?",
+        "visual": "the grey cratered Moon small between two large blue planets in deep black space",
+        "busca": "grey cratered Moon",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "briga",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Poderia ser arremessada para longe ou despencar em um dos lados.",
+        "visual": "the Moon drifting away alone into dark space with two blue planets behind it, wide view",
+        "busca": "Moon drifting away",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "arremessada",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Chega o último dia. Como fica a vista?",
+        "visual": "wide desert at midday darkened by an immense planet covering much of the sky, tiny lone figure",
+        "busca": "wide desert midday",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "último",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Nos minutos finais, dá para enxergar furacões do outro lado.",
+        "visual": "spiral hurricane over blue ocean seen from orbit, bright white cloud arms, whole storm visible",
+        "busca": "spiral hurricane over",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "furacões",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "hurricane from International Space Station",
+          "midia": "imagem",
+          "cenario": true
+        }
+      },
+      {
+        "narracao": "E o contorno dos continentes, a olho nu, tomando o horizonte.",
+        "visual": "inverted continents and oceans of another Earth hanging above a mountain horizon, very close and detailed",
+        "busca": "inverted continents oceans",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "continentes",
+        "acao": "the enormous planet turns slowly above the mountain horizon",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Dá arrepio. Aí elas encostam e pronto?",
+        "visual": "dark silhouette of a mountain ridge under a blue planet edge glowing with thin atmosphere",
+        "busca": "dark silhouette mountain",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "arrepio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Antes, perto de quinze mil quilômetros, as duas começam a se deformar.",
+        "visual": "two blue planets stretched slightly toward each other into egg shapes, seen from the side in space",
+        "busca": "blue planets stretched",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "deformar",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tipo massa de pão puxada pelas pontas.",
+        "visual": "stretched bread dough on a floured wooden table, warm kitchen light, no people, overhead angle",
+        "busca": "stretched bread dough",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "massa",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso. Aí vem a batida, a quarenta mil quilômetros por hora.",
+        "visual": "two Earth-like planets touching, blinding white-orange line at the contact, shock waves in the clouds",
+        "busca": "Earth like planets",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "batida",
+        "acao": "the bright contact line widens as the planets press together",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quarenta mil? Avião comercial nem chega a mil.",
+        "visual": "single passenger airplane high above clouds leaving thin white trails, seen from far below",
+        "busca": "single passenger airplane",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Avião",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A crosta derrete, os oceanos evaporam e chove rocha em brasa.",
+        "visual": "glowing molten rocks raining over a burning horizon with steam rising from a boiling sea",
+        "busca": "glowing molten rocks",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "crosta",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Sobra um mundo só, quase duas vezes mais pesado e vazio de cidades.",
+        "visual": "one large molten glowing planet alone in space surrounded by a faint ring of debris",
+        "busca": "large molten glowing",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pesado",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E explodir a outra antes, resolve?",
+        "visual": "close-up detail of planet fragments with glowing edges scattered in black space",
+        "busca": "close detail planet",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "explodir",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Não: seriam seis sextilhões de toneladas de pedaços caindo aqui.",
+        "visual": "countless rocky fragments heading toward the blue Earth, seen from behind the debris field",
+        "busca": "countless rocky fragments",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sextilhões",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas tem algum mundo vindo pra cá de verdade?",
+        "visual": "person standing beside a small telescope on a dark hill, seen from behind, starry sky",
+        "busca": "person standing beside",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "verdade",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Nenhum conhecido. E um desse tamanho apareceria anos antes nos telescópios.",
+        "visual": "large observatory telescopes on a desert mountain under the Milky Way, wide night view",
+        "busca": "large observatory telescopes",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telescópios",
+        "acao": "",
+        "continua": false,
+        "fala": "B",
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Vera Rubin Observatory night",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Três dias e meio: você fugia ou ficava olhando? Comenta aí.",
+        "visual": "small group of friends on a rooftop from behind watching a giant planet at dusk",
+        "busca": "small group friends",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fugia",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Eu ficava olhando. Segue o Cenaria e manda pra quem viu o filme.",
+        "visual": "empty movie theater entrance at night with blank lit panels and wet pavement reflections",
+        "busca": "empty movie theater",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "filme",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Agora olha pela janela hoje à noite e imagina:",
+        "visual": "dark bedroom window with half-open curtains and faint blue light coming from the sky outside",
+        "busca": "dark bedroom window",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "janela",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      }
+    ]
+  }
+}

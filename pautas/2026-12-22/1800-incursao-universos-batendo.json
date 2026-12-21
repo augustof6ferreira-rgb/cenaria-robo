@@ -1,0 +1,465 @@
+{
+  "tema": "Incursão de Vingadores x ciência: a busca da University College London por marcas de colisão com outros universos nos dados do WMAP",
+  "estrutura": "teoria",
+  "fonte": "https://phys.org/news/2011-08-multiverse.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Incursão: a busca real por universos que bateram no nosso",
+    "descricao": "O que Vingadores chama de incursão já foi procurado por cientistas no mapa da luz mais antiga do cosmos. Colisão lenta ou fim sem aviso: qual assusta mais?",
+    "hashtags": [
+      "vingadores",
+      "multiverso",
+      "espaco",
+      "universo",
+      "teoria",
+      "marvel"
+    ],
+    "comentario": "Você acredita que existem outros universos? 🌌",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Londres, dois mil e onze: caçada a outros universos.",
+        "final": "As quatro manchas seguem no mapa, esperando resposta, desde"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "E se outro universo já tivesse batido no nosso?",
+        "final": "e o mapa do céu ainda guarda a dúvida:"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Quatro manchas no céu podem ser marcas de outro universo.",
+        "final": "e ninguém apagou do mapa as"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "cosmic background light, deep space, physics laboratories",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Londres, dois mil e onze: caçada a outros universos.",
+        "visual": "London skyline at night along the river under an unusually clear deep starry sky, wide low view",
+        "busca": "London skyline night",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Londres",
+        "acao": "stars slowly wheel above the skyline while the river flows",
+        "continua": false
+      },
+      {
+        "narracao": "Em Vingadores, o choque entre eles se chama incursão e destrói tudo.",
+        "visual": "two enormous spiral galaxies pressing into each other, bright cores, streams of stars between them",
+        "busca": "enormous spiral galaxies",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "incursão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Fora da tela, uma equipe quis saber se isso já aconteceu aqui.",
+        "visual": "university physics office at night with a desk lamp and blank papers, empty chair, window to stars",
+        "busca": "university physics office",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "aqui",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "A ideia nasce de uma teoria chamada inflação eterna.",
+        "visual": "brilliant burst of light expanding through darkness with fine glowing particles, seen from a distance",
+        "busca": "brilliant burst light",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "inflação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Pense numa panela de água fervendo, cheia de bolhas.",
+        "visual": "boiling water in a dark metal pot, many clear bubbles rising, side light, overhead angle",
+        "busca": "boiling water dark",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "panela",
+        "acao": "bubbles rise and burst across the boiling water",
+        "continua": false
+      },
+      {
+        "narracao": "Cada bolha seria um cosmos inteiro, com suas próprias estrelas.",
+        "visual": "a transparent sphere filled with tiny galaxies floating in darkness, other faint spheres far behind",
+        "busca": "transparent sphere filled",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cosmos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A nossa seria só mais uma, crescendo no escuro.",
+        "visual": "close-up detail of galaxies and stars inside a clear curved sphere edge, darkness outside",
+        "busca": "close detail galaxies",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Às vezes, na fervura, duas delas se encostam.",
+        "visual": "two clear water bubbles touching underwater, light refracting along their shared wall, dark background",
+        "busca": "clear water bubbles",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "encostam",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Se isso ocorreu conosco, o céu pode guardar o hematoma.",
+        "visual": "wide desert under the full Milky Way arch, one faint darker round patch among the stars",
+        "busca": "wide desert under",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "hematoma",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O lugar para procurar é a luz mais antiga que existe.",
+        "visual": "soft mottled orange and blue glow filling the whole frame like ancient light, fine grain, deep space",
+        "busca": "soft mottled orange",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "antiga",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "cosmic microwave background WMAP",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Ela tem treze bilhões e oitocentos milhões de anos.",
+        "visual": "extremely distant tiny red galaxies scattered across a black deep field, crisp points of light",
+        "busca": "extremely distant tiny",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "treze",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Webb First Deep Field",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Nas TVs antigas, uma pequena parte do chiado vinha dela.",
+        "visual": "old tube television glowing with grey static in a dark living room, view from the doorway",
+        "busca": "tube television glowing",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "chiado",
+        "acao": "grey static flickers steadily on the old television",
+        "continua": false
+      },
+      {
+        "narracao": "Um satélite da NASA, o WMAP, mapeou esse brilho por nove anos.",
+        "visual": "WMAP spacecraft, complete, round sunshield and twin dish antennas, floating in deep space",
+        "busca": "WMAP spacecraft complete",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "satélite",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "WMAP spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "No mapa, uma colisão deixaria um disco, como marca de copo na mesa.",
+        "visual": "wet round ring left by a glass on a dark wooden table, warm side light, overhead view",
+        "busca": "round ring left",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "disco",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Stephen Feeney, então doutorando, criou um programa para achar esses círculos.",
+        "visual": "silhouette of a young researcher from behind facing glowing blank monitors in a dark room",
+        "busca": "silhouette young researcher",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Feeney",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O computador varreu o firmamento inteiro, pedaço por pedaço.",
+        "visual": "long rows of dark server racks with small green lights, narrow corridor, low angle",
+        "busca": "long rows dark",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "computador",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Então surgiram quatro manchas suspeitas.",
+        "visual": "deep starry sky with four subtle round darker regions far apart, wide view from space",
+        "busca": "deep starry with",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quatro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O desenho delas era compatível com uma batida.",
+        "visual": "close-up detail of one round faint patch with a slightly brighter rim among countless stars",
+        "busca": "close detail round",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "batida",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Só que o acaso também cria formas, como nuvem com cara de bicho.",
+        "visual": "single fluffy cumulus cloud vaguely shaped like an animal in a blue sky above fields",
+        "busca": "single fluffy cumulus",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "acaso",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A conta fria mostrou que os dados não bastavam para confirmar.",
+        "visual": "empty university lecture hall with a clean dark blackboard and dim lights, view from the back seats",
+        "busca": "empty university lecture",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "dados",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em dois mil e vinte e cinco, o assunto voltou, num laboratório.",
+        "visual": "dark modern laboratory with a tall black cooled machine cabinet at the center, cold blue light",
+        "busca": "dark modern laboratory",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "laboratório",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma máquina quântica com mais de cinco mil peças imitou esse processo.",
+        "visual": "golden layered quantum computer cooling structure hanging in a dark room, complete, seen from below",
+        "busca": "golden layered quantum",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quântica",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As bolhas nasciam, cresciam e mexiam umas com as outras.",
+        "visual": "many clear glowing bubbles of different sizes drifting in darkness, some touching, soft side light",
+        "busca": "many clear glowing",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cresciam",
+        "acao": "small glowing bubbles grow and push gently against larger ones",
+        "continua": false
+      },
+      {
+        "narracao": "Era um modelo simples, numa linha só, como contas num fio.",
+        "visual": "row of small glass beads on a thin string against black fabric, soft side light, diagonal view",
+        "busca": "small glass beads",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "contas",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mesmo assim, revelou algo estranho: as pequenas influenciam as gigantes.",
+        "visual": "tiny clear bubble pressing against an enormous one, light bending at the contact, black background",
+        "busca": "tiny clear bubble",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estranho",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "E se uma parede dessas viesse na nossa direção hoje?",
+        "visual": "immense faint curved wall of light spanning the starfield far behind the small blue Earth",
+        "busca": "immense faint curved",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "parede",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O cinema mostra um planeta crescendo no céu durante horas.",
+        "visual": "large blue planet rising behind dark city towers under a reddish evening sky, street level view",
+        "busca": "large blue planet",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "planeta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Na física, ela chegaria quase à velocidade da luz.",
+        "visual": "streaks of starlight converging toward the center of black space, strong sense of forward speed",
+        "busca": "streaks starlight converging",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "São trezentos mil quilômetros por segundo.",
+        "visual": "close-up detail of thin bright light streaks crossing deep dark space diagonally past tiny stars",
+        "busca": "close detail thin",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "trezentos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Nessa incursão, nenhum telescópio avisaria: o alerta chegaria junto.",
+        "visual": "James Webb Space Telescope, complete, gold hexagonal mirror and silver sunshield, floating in deep space",
+        "busca": "James Webb Space",
+        "movimento": "orbitar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telescópio",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "James Webb Space Telescope",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Sem céu vermelho, sem contagem regressiva, sem tempo para heróis.",
+        "visual": "quiet suburban street at night with lit windows and a calm starry sky, nobody around",
+        "busca": "quiet suburban street",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "heróis",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Num instante, estrelas brilhando; no seguinte, outras leis da natureza.",
+        "visual": "starfield half filled with bright stars and half completely black, sharp curved boundary between them",
+        "busca": "starfield half filled",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "leis",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os físicos consideram esse fim improvável na escala da vida humana.",
+        "visual": "sunrise above a calm ocean horizon with a few last stars fading in the upper sky",
+        "busca": "sunrise above calm",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "improvável",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O silêncio lá fora já dura bilhões de anos.",
+        "visual": "lone small galaxy surrounded by an immense black void, very few distant points of light",
+        "busca": "lone small galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Colisão lenta ou fim sem aviso: qual assusta mais? Comenta e segue o Cenaria.",
+        "visual": "person sitting on a car hood seen from behind on a dark road, watching the Milky Way",
+        "busca": "person sitting hood",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "assusta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As quatro manchas seguem no mapa, esperando resposta, desde",
+        "visual": "vast star-filled sky over a dark river city horizon with subtle round shadows between the stars",
+        "busca": "vast star filled",
+        "movimento": "orbitar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "manchas",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
