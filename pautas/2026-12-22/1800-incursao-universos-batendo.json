@@ -76,7 +76,7 @@
       },
       {
         "narracao": "A ideia nasce de uma teoria chamada inflação eterna.",
-        "visual": "brilliant burst of light expanding through darkness with fine glowing particles, seen from a distance",
+        "visual": "brilliant burst of light expanding and filling the frame with fine glowing particles, seen from a distance",
         "busca": "brilliant burst light",
         "movimento": "afastar",
         "prioridade": 2,
@@ -98,7 +98,7 @@
       },
       {
         "narracao": "Cada bolha seria um cosmos inteiro, com suas próprias estrelas.",
-        "visual": "a transparent sphere filled with tiny galaxies floating in darkness, other faint spheres far behind",
+        "visual": "a transparent sphere filled with bright glowing galaxies, filling most of the frame, other luminous spheres behind",
         "busca": "transparent sphere filled",
         "movimento": "orbitar",
         "prioridade": 3,
@@ -109,7 +109,7 @@
       },
       {
         "narracao": "A nossa seria só mais uma, crescendo no escuro.",
-        "visual": "close-up detail of galaxies and stars inside a clear curved sphere edge, darkness outside",
+        "visual": "close-up detail of galaxies and stars inside a clear curved sphere edge, luminous purple glow filling the frame",
         "busca": "close detail galaxies",
         "movimento": "aproximar",
         "prioridade": 2,
@@ -120,7 +120,7 @@
       },
       {
         "narracao": "Às vezes, na fervura, duas delas se encostam.",
-        "visual": "two clear water bubbles touching underwater, light refracting along their shared wall, dark background",
+        "visual": "two clear water bubbles touching underwater, light refracting along their shared wall, bright blue water background",
         "busca": "clear water bubbles",
         "movimento": "sutil",
         "prioridade": 2,
@@ -158,8 +158,8 @@
       },
       {
         "narracao": "Ela tem treze bilhões e oitocentos milhões de anos.",
-        "visual": "extremely distant tiny red galaxies scattered across a black deep field, crisp points of light",
-        "busca": "extremely distant tiny",
+        "visual": "extremely distant red and gold galaxies crowded across a bright deep field, crisp points of light",
+        "busca": "extremely distant gold",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
@@ -237,8 +237,8 @@
       },
       {
         "narracao": "Então surgiram quatro manchas suspeitas.",
-        "visual": "deep starry sky with four subtle round darker regions far apart, wide view from space",
-        "busca": "deep starry with",
+        "visual": "dense bright Milky Way star clouds with four subtle round darker regions far apart, wide view from space",
+        "busca": "dense bright Milky",
         "movimento": "sutil",
         "prioridade": 3,
         "personagens": [],
@@ -303,7 +303,7 @@
       },
       {
         "narracao": "As bolhas nasciam, cresciam e mexiam umas com as outras.",
-        "visual": "many clear glowing bubbles of different sizes drifting in darkness, some touching, soft side light",
+        "visual": "many clear glowing bubbles of different sizes filling the frame, some touching, soft side light",
         "busca": "many clear glowing",
         "movimento": "sutil",
         "prioridade": 2,
@@ -314,7 +314,7 @@
       },
       {
         "narracao": "Era um modelo simples, numa linha só, como contas num fio.",
-        "visual": "row of small glass beads on a thin string against black fabric, soft side light, diagonal view",
+        "visual": "row of small glass beads on a thin string against light grey fabric, soft side light, diagonal view",
         "busca": "small glass beads",
         "movimento": "orbitar",
         "prioridade": 2,
@@ -325,7 +325,7 @@
       },
       {
         "narracao": "Mesmo assim, revelou algo estranho: as pequenas influenciam as gigantes.",
-        "visual": "tiny clear bubble pressing against an enormous one, light bending at the contact, black background",
+        "visual": "tiny clear bubble pressing against an enormous one, light bending at the contact, bright blue background",
         "busca": "tiny clear bubble",
         "movimento": "aproximar",
         "prioridade": 2,
@@ -358,7 +358,7 @@
       },
       {
         "narracao": "Na física, ela chegaria quase à velocidade da luz.",
-        "visual": "streaks of starlight converging toward the center of black space, strong sense of forward speed",
+        "visual": "streaks of starlight converging toward a bright glowing center, strong sense of forward speed",
         "busca": "streaks starlight converging",
         "movimento": "afastar",
         "prioridade": 2,
@@ -369,7 +369,7 @@
       },
       {
         "narracao": "São trezentos mil quilômetros por segundo.",
-        "visual": "close-up detail of thin bright light streaks crossing deep dark space diagonally past tiny stars",
+        "visual": "close-up detail of thin bright light streaks filling the frame diagonally with white and blue glow",
         "busca": "close detail thin",
         "movimento": "sutil",
         "prioridade": 2,
@@ -407,7 +407,7 @@
       },
       {
         "narracao": "Num instante, estrelas brilhando; no seguinte, outras leis da natureza.",
-        "visual": "starfield half filled with bright stars and half completely black, sharp curved boundary between them",
+        "visual": "starfield half filled with dense bright stars and half glowing deep red, sharp curved boundary between them",
         "busca": "starfield half filled",
         "movimento": "sutil",
         "prioridade": 3,
@@ -429,8 +429,8 @@
       },
       {
         "narracao": "O silêncio lá fora já dura bilhões de anos.",
-        "visual": "lone small galaxy surrounded by an immense black void, very few distant points of light",
-        "busca": "lone small galaxy",
+        "visual": "lone large bright spiral galaxy filling the center, surrounded by a soft glowing halo of stars",
+        "busca": "lone large bright",
         "movimento": "afastar",
         "prioridade": 2,
         "personagens": [],

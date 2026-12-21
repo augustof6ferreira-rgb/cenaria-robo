@@ -40,7 +40,7 @@
     "cenas": [
       {
         "narracao": "Vingadores mostra duas Terras colidindo. A nossa já bateu.",
-        "visual": "two blue Earth-like planets very close together in black space, thin atmospheres almost touching, sunlight from the left, wide view",
+        "visual": "two blue Earth-like planets very close together in space before a bright dense Milky Way, thin atmospheres almost touching, sunlight from the left, wide view",
         "busca": "blue Earth like",
         "movimento": "aproximar",
         "prioridade": 3,
@@ -98,7 +98,7 @@
       },
       {
         "narracao": "Em dois mil e vinte e um, uma estrela distante começou a apagar.",
-        "visual": "a sun-like star partly dimmed by an uneven veil of brown dust in deep black space, wide composition",
+        "visual": "a sun-like star partly dimmed by an uneven veil of brown dust in front of a bright glowing nebula, wide composition",
         "busca": "like star partly",
         "movimento": "orbitar",
         "prioridade": 2,
@@ -136,7 +136,7 @@
       },
       {
         "narracao": "Três anos antes do apagão, o brilho infravermelho dela tinha dobrado.",
-        "visual": "a glowing reddish star with a warm diffuse infrared halo around it, black space, faint background stars",
+        "visual": "a glowing reddish star with a warm diffuse infrared halo around it, rich colorful star clouds behind",
         "busca": "glowing reddish star",
         "movimento": "paralaxe",
         "prioridade": 2,
@@ -158,7 +158,7 @@
       },
       {
         "narracao": "A explicação mais provável: dois planetas gigantes gelados se chocaram.",
-        "visual": "two pale blue ice giant planets at the moment of contact, bright orange glow along the line between them, deep space",
+        "visual": "two pale blue ice giant planets at the moment of contact, bright orange glow along the line between them, bright star clouds behind",
         "busca": "pale blue giant",
         "movimento": "sutil",
         "prioridade": 3,
@@ -169,7 +169,7 @@
       },
       {
         "narracao": "O que sobrou da pancada brilhou a uns setecentos graus.",
-        "visual": "a swollen dull red glowing body wrapped in a thick doughnut-shaped cloud of vapor, dark space around it",
+        "visual": "a swollen dull red glowing body wrapped in a thick doughnut-shaped cloud of vapor, bright dense star field around it",
         "busca": "swollen dull glowing",
         "movimento": "orbitar",
         "prioridade": 2,
@@ -300,8 +300,8 @@
       },
       {
         "narracao": "E o invasor? Talvez ele nunca tenha ido embora.",
-        "visual": "the shadowed night side of Earth from orbit with a thin blue line of atmosphere, mysterious dark surface",
-        "busca": "shadowed night side",
+        "visual": "Earth at sunrise from orbit, half in shadow, wide glowing blue atmosphere, moonlit clouds",
+        "busca": "Earth sunrise from",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
@@ -453,7 +453,7 @@
       },
       {
         "narracao": "O cinema inventou os heróis, não a batida, e é por isso que",
-        "visual": "two Earth-like planets seen from afar as small bright spheres approaching in an immense dark starfield",
+        "visual": "two Earth-like planets seen from afar as large bright spheres approaching before a glowing Milky Way",
         "busca": "Earth like planets",
         "movimento": "orbitar",
         "prioridade": 3,

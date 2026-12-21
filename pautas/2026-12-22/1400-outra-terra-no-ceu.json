@@ -76,7 +76,7 @@
       },
       {
         "narracao": "Eram. Aqui a gravidade puxa desde trezentos e oitenta mil quilômetros.",
-        "visual": "Earth and Moon seen together from deep space, small bright spheres separated by wide black emptiness",
+        "visual": "Earth and Moon seen together from deep space, large bright spheres separated by a dense glowing star field",
         "busca": "Earth Moon seen",
         "movimento": "afastar",
         "prioridade": 2,
@@ -249,7 +249,7 @@
       },
       {
         "narracao": "E a Lua, coitada, no meio dessa briga?",
-        "visual": "the grey cratered Moon small between two large blue planets in deep black space",
+        "visual": "the grey cratered Moon between two large bright blue planets filling the frame",
         "busca": "grey cratered Moon",
         "movimento": "orbitar",
         "prioridade": 2,
@@ -261,8 +261,8 @@
       },
       {
         "narracao": "Poderia ser arremessada para longe ou despencar em um dos lados.",
-        "visual": "the Moon drifting away alone into dark space with two blue planets behind it, wide view",
-        "busca": "Moon drifting away",
+        "visual": "the Moon large in the foreground drifting away, two bright blue planets filling the background",
+        "busca": "Moon large foreground",
         "movimento": "aproximar",
         "prioridade": 2,
         "personagens": [],
@@ -315,8 +315,8 @@
       },
       {
         "narracao": "Dá arrepio. Aí elas encostam e pronto?",
-        "visual": "dark silhouette of a mountain ridge under a blue planet edge glowing with thin atmosphere",
-        "busca": "dark silhouette mountain",
+        "visual": "mountain ridge under a huge bright blue planet edge glowing with thin atmosphere",
+        "busca": "mountain ridge under",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
@@ -387,8 +387,8 @@
       },
       {
         "narracao": "Sobra um mundo só, quase duas vezes mais pesado e vazio de cidades.",
-        "visual": "one large molten glowing planet alone in space surrounded by a faint ring of debris",
-        "busca": "large molten glowing",
+        "visual": "one huge molten glowing planet filling most of the frame surrounded by a faint ring of debris",
+        "busca": "huge molten glowing",
         "movimento": "sutil",
         "prioridade": 2,
         "personagens": [],
@@ -399,7 +399,7 @@
       },
       {
         "narracao": "E explodir a outra antes, resolve?",
-        "visual": "close-up detail of planet fragments with glowing edges scattered in black space",
+        "visual": "close-up detail of planet fragments with glowing edges scattered across a bright dusty nebula",
         "busca": "close detail planet",
         "movimento": "orbitar",
         "prioridade": 2,
