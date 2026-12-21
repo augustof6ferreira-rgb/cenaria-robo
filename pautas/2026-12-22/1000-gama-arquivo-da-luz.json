@@ -1,0 +1,543 @@
+{
+  "tema": "Gama, 1978: o relatório da Aeronáutica e os depoimentos sobre uma luz em noites distintas no Sítio do Gama",
+  "estrutura": "caso",
+  "fonte": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0187/BR_DFANBSB_ARX_0_0_0187_d0001de0001.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Gama, 1978: o que ficou no arquivo da luz",
+    "descricao": "Um relatório da Aeronáutica registrou uma luz no Sítio do Gama e reuniu depoimentos de outras noites. O que essas páginas permitem separar?",
+    "hashtags": [
+      "ovni",
+      "arquivonacional",
+      "brasil",
+      "casosreais",
+      "misterio"
+    ],
+    "comentario": "O que ajudaria mais: uma foto da luz ou o registro do radar?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Gama, 1978: uma luz sobrevoou o destacamento, segundo testemunhas.",
+        "final": "Para encontrar a origem desse arquivo, basta voltar a"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Gama, 1978: que luz cruzou o céu do destacamento?",
+        "final": "A pergunta que sobrou começa no mesmo lugar, em"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Gama, 1978: o arquivo guardou uma luz sem origem.",
+        "final": "A primeira peça desse quebra-cabeça foi registrada em"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Gama, Federal District, Brazil, 1978, modest telecommunications compound surrounded by dark cerrado at night",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Gama, 1978: uma luz sobrevoou o destacamento, segundo testemunhas.",
+        "visual": "a faint luminous point above a modest 1970s telecommunications compound in Brazil's cerrado, low angle from the quiet courtyard at night",
+        "busca": "Gama telecommunications site",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Gama",
+        "acao": "the single luminous point drifts steadily across the night sky",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "O relatório de dezessete de outubro marca oito e meia da noite.",
+        "visual": "the first page of a historical aviation report resting flat on a dark archival mat, complete document visible from directly above",
+        "busca": "Gama October 1978",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "outubro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Brazil Gama ARX 0187",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "No Distrito Federal, ali funcionava uma estação da Aeronáutica.",
+        "visual": "a modest isolated compound beyond dark cerrado grass and low trees, scattered distant buildings, wide view from a dirt track before nightfall",
+        "busca": "Gama cerrado landscape",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Aeronáutica",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O primeiro parágrafo cita um brilho sobre o destacamento militar.",
+        "visual": "close-up detail of the isolated compound roofline, one pale point projected against dark sky above the low buildings, no visible hull",
+        "busca": "Gama compound sky",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "O Sexto Comando lista onze depoentes, entre militares e civis.",
+        "visual": "a pile of separate blank statement folders in an aviation archive, on a dark desk beneath a metal reading lamp",
+        "busca": "Gama witness list",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "onze",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "A capa sugere uma noite; os anexos guardam episódios de meses diferentes.",
+        "visual": "an old paper folder open on a plain archival table, off-white document corners separated into several stacks under a desk lamp",
+        "busca": "Gama case folder",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "anexos",
+        "acao": "one loose paper corner lifts gently in a steady draft",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "As datas permitem separar o que cada pessoa disse ter visto.",
+        "visual": "close-up detail of stacked worn document corners on the table, with dates obscured and no legible text, soft shadow between sheets",
+        "busca": "Gama report dates",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "datas",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Um anexo de vinte e um de junho recua ao começo do ano.",
+        "visual": "complete handwritten witness statement from the Gama archive displayed upright on a black backing, period paper with edge wear",
+        "busca": "Gama June statement",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "junho",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gama ARX 187 testimony",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "No mesmo ano, trinta de janeiro aparece numa declaração da Aeronáutica.",
+        "visual": "single low telecommunications station beside a metal gate in the Brazilian cerrado, night exterior seen from the path, antenna in background",
+        "busca": "Gama January station",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "janeiro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Na madrugada citada, os ruídos vieram antes de qualquer clarão.",
+        "visual": "close-up detail of the closed station gate latch and an unlit doorway behind it, ground-level angle, empty surroundings",
+        "busca": "station gate night",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ruídos",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Um vigilante disse ter ouvido sons no silêncio da estação.",
+        "visual": "distant silhouette of a night watchman from behind beside the side of a low station building, dark grass beyond",
+        "busca": "Gama night watch",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vigilante",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Depois, um grupo teria visto um ponto brilhante perto da antena.",
+        "visual": "distant rear silhouettes by a tall antenna at night, a small undefined point of light projected beside the structure without a visible outline",
+        "busca": "Gama antenna light",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "antena",
+        "acao": "the undefined point moves slowly sideways beyond the antenna",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Um depoimento o coloca visualmente abaixo do topo da estrutura metálica.",
+        "visual": "a tall communications mast silhouetted against the dark sky above a small observer from behind, compressed view from the far side of the yard",
+        "busca": "antenna sightline night",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "topo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Altura aparente é como ver um avião passar abaixo do telhado.",
+        "visual": "close-up detail of the silhouette of the same antenna and the tiny light projected against its lower metal lattice",
+        "busca": "airplane roof perspective",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "telhado",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Mas a posição perto da antena, sozinha, não dá a altura.",
+        "visual": "two separate fence lines at visibly different distances in open terrain, aligned from one viewing point beneath a dark sky",
+        "busca": "night sightline comparison",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "altura",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Em janeiro, a luminosidade teria se deslocado até sumir.",
+        "visual": "the dark empty sightline toward cerrado trees beyond the station, over the shoulder of a small witness silhouette",
+        "busca": "Gama light departure",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sumir",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "As luzes, segundo o depoente, ocultavam o contorno do objeto.",
+        "visual": "close-up detail of a witness account page corner beside an empty rectangular viewing slide on a dark work surface",
+        "busca": "Gama witness appendix",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "contorno",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Em vinte de junho, o dossiê ARX 187 passa a outra ocorrência.",
+        "visual": "complete June incident report from the Gama archive mounted on black, with date area near the upper margin",
+        "busca": "Gama June 20 file",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ocorrência",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gama June 1978 report",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "A anotação sobre junho descreve uma aparência alongada, com brilho intenso.",
+        "visual": "a narrow bright patch with diffuse edges near a small isolated station, distant ground view across dark Brazilian grassland",
+        "busca": "June Gama elongated light",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "alongada",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "A descrição não equivale a um desenho nítido do que estava ali.",
+        "visual": "close-up detail of one soft edge of the bright patch from the previous view, no structure or mechanical features visible",
+        "busca": "diffuse light edge",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nítido",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Naquela noite, um oficial comparou o brilho a uma estrela intensa.",
+        "visual": "a distant bright point well above the cerrado horizon beside a few faint stars, seen through the edge of a compound window",
+        "busca": "bright point Gama",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estrela",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Ele escreveu que percebeu uma mudança de direção no céu escuro.",
+        "visual": "low roof silhouette and a single small glowing point beyond the roof in a wide night sky, no drawn trajectory",
+        "busca": "Gama apparent path",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "direção",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Nesse anexo, o clarão teria assumido tonalidades diferentes durante a observação.",
+        "visual": "close-up detail of the distant glowing point with subdued color fringes against a black sky, no visible solid surface",
+        "busca": "Gama glimmer colors",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "tonalidades",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "No Distrito Federal, segundo o anexo, houve uma consulta à torre.",
+        "visual": "a period desk telephone beside a dark aviation control window, equipment seen obliquely without readable markings",
+        "busca": "Gama tower contact",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "torre",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Um telefonema, sozinho, não deixa um eco gravado de radar.",
+        "visual": "a dim circular radar screen with no emphasized contact, period control room seen over an empty chair",
+        "busca": "radar data absence",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "eco",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Sem a medição, a conversa não informa distância nem rumo.",
+        "visual": "close-up detail of an unmarked paper recording strip lying beside the radar console, unlit metal knobs at the edge",
+        "busca": "control record detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distância",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Em outubro, o Sexto Comando Aéreo reuniu os depoimentos.",
+        "visual": "wide view across an archive shelf toward an open folder with two separated groups of pages and a simple bookmark",
+        "busca": "Gama October report",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Comando",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O relatório encerrou a análise sem identificar a origem da luminosidade.",
+        "visual": "complete second page of the declassified Gama Air Force report on a black background, front-facing archival display",
+        "busca": "Gama report conclusion",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "origem",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gama ARX 187 conclusion",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "O ARX 187 tem vinte e duas páginas, mas reúne noites diferentes.",
+        "visual": "close-up detail of the lower edge of the report display beside a thick stack of differently aged paper sheets",
+        "busca": "Gama 22 pages",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "páginas",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O arquivo do Gama não demonstra uma causa comum para os episódios.",
+        "visual": "three separated archival folders on a plain table, with room between them, overhead view and no visible labels",
+        "busca": "separate Gama episodes",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Gama",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Com uma foto calibrada, referências do terreno ajudariam a estimar o tamanho.",
+        "visual": "a viewfinder framing an antenna and a fixed distant hilltop over the same quiet tract of dry grass",
+        "busca": "landmark scale night",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "calibrada",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Sem referência, a escala desse fenômeno se perde na escuridão.",
+        "visual": "close-up detail of the upper viewfinder area containing only dark sky, with its landmark now outside the crop",
+        "busca": "unscaled sky point",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escala",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Foto ou radar: qual ajudaria mais nesse caso? Comente e siga o Cenaria.",
+        "visual": "edge of a period film camera and an unlit radar scope separated by a closed case folder in an archive display",
+        "busca": "Gama archive ending",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "radar",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Para encontrar a origem desse arquivo, basta voltar a",
+        "visual": "a quiet view of the Gama compound roof beside cerrado brush, only a small section of yard lit at night",
+        "busca": "Gama compound darkness",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "arquivo",
+        "acao": "dry grass sways gently in a steady breeze",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      }
+    ]
+  }
+}

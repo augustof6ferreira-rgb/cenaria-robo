@@ -1,0 +1,534 @@
+{
+  "tema": "Campinas, 1972: um objeto circular visto a oeste da cidade e as duas fotografias mencionadas no registro aéreo ARX 0144",
+  "estrutura": "caso",
+  "fonte": "https://imagem.sian.an.gov.br/acervo/derivadas/BR_DFANBSB_ARX/0/0/0144/BR_DFANBSB_ARX_0_0_0144_d0001de0001.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Campinas, 1972: as duas fotos que o relatório menciona",
+    "descricao": "Em dezembro de 1972, um registro aéreo citou duas fotos de um objeto avistado no interior paulista. O que sobrou para conferir no arquivo?",
+    "hashtags": [
+      "ovni",
+      "arquivonacional",
+      "brasil",
+      "casosreais",
+      "misterio"
+    ],
+    "comentario": "Bastam as anotações ou você procuraria os negativos?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Campinas, 1972: um relatório mencionou duas fotos do OVNI.",
+        "final": "Para encontrar o começo da pista, o arquivo volta a"
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Campinas, 1972: onde estão as duas fotos do OVNI?",
+        "final": "A busca pelos originais começa no interior paulista, em"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Campinas, 1972: duas fotos citadas, nenhuma na cópia pública.",
+        "final": "A primeira indicação daquele vazio leva a"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Western Campinas region, Brazil, December 1972, daylight over the São Paulo countryside and period aviation records",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Campinas, 1972: um relatório mencionou duas fotos do OVNI.",
+        "visual": "a period contact sheet sleeve with two empty slots on an aviation clerk's desk, tall late afternoon window in the background",
+        "busca": "Campinas archival photographs",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Campinas",
+        "acao": "one corner of the loose sleeve flutters gently in a steady draft",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Em quatorze de dezembro, a primeira anotação marca dezesseis horas e vinte.",
+        "visual": "the complete first page of Brazil's ARX 0144 aviation transcript on dark archival backing, full sheet and margins visible",
+        "busca": "Campinas December 1972",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Campinas ARX 0144 transcript",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "O aviso veio do céu a oeste de Campinas, no interior paulista.",
+        "visual": "wide aerial view west of Campinas over rolling agricultural fields and small roads, horizon softly lit by late afternoon sun",
+        "busca": "Campinas countryside aerial",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "oeste",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "No índice da Aeronáutica, a forma aparece como circular.",
+        "visual": "the original government summary page listing observations in 1972, displayed as a complete document on black backing",
+        "busca": "Campinas UFO summary",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "circular",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Campinas 1972 OVNI survey",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "O levantamento cita dois modos de observação: vista direta e binóculo.",
+        "visual": "old aviation binoculars on a bare observation desk overlooking a pale patch of open sky, angled away from the viewer",
+        "busca": "period aviation binoculars",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "binóculo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Mas a pista mais estranha veio numa transcrição separada.",
+        "visual": "close-up detail of the binoculars beside a closed folder and an unmarked negative sleeve in the observation room",
+        "busca": "Campinas document trail",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "estranha",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O documento ARX 144 preserva a ordem das chamadas daquela tarde.",
+        "visual": "period aviation logbook resting open beside an airfield landline telephone, no legible writing, low overhead view",
+        "busca": "Campinas traffic log",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tarde",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Uma aeronave de patrulha saiu para verificar o alvo indicado naquela tarde.",
+        "visual": "a distant period patrol airplane with intact wings against bright sky above farmland, long perspective from a neighboring cloud level",
+        "busca": "1972 Brazil patrol",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "patrulha",
+        "acao": "the distant airplane cruises steadily forward on a level path",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "No céu claro, a tripulação descreveu algo esbranquiçado e arredondado.",
+        "visual": "a tiny white rounded point outside a period cockpit side window above hazy São Paulo farmland, without defined mechanical details",
+        "busca": "Campinas white object",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "esbranquiçado",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "A observação ocorreu à luz do Sol, segundo a cronologia da tarde.",
+        "visual": "close-up detail of the side window edge beside the small rounded pale point, no face or cockpit instruments readable",
+        "busca": "airborne witness window",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Sol",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "A página anota uma estimativa de quarenta mil pés para o alvo.",
+        "visual": "high altitude view over a layered cloud deck seen beside an aircraft window frame, distant horizon and no visible object",
+        "busca": "Campinas altitude estimate",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estimativa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Isso equivale a uns doze quilômetros, escala de voo de cruzeiro.",
+        "visual": "a distant civil jet cruising above a low cloud sheet, with the horizon visible and no markings on the fuselage",
+        "busca": "airliner cruise altitude",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quilômetros",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Era uma estimativa na imensidão do céu, sem uma régua no horizonte.",
+        "visual": "close-up detail of a faint cloud boundary just beyond the aircraft window edge, showing no obvious scale markers",
+        "busca": "distance without scale",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "O comandante disse que a figura distante parecia se mover sozinha.",
+        "visual": "a distant white rounded point above the same farmland in the field of view of a period airborne observer",
+        "busca": "Campinas reported movement",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "distante",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "O objeto teria subido e depois sumido do campo de visão.",
+        "visual": "a small white rounded point in pale afternoon sky beyond the wingline, above rolling green farmland with no contrail",
+        "busca": "Campinas reported ascent",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sumido",
+        "acao": "the small white point rises steadily above the distant horizon",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Houve um telefonema ao controle de tráfego, segundo a transcrição.",
+        "visual": "period rotary telephone on a control room desk next to an open transcript, dark instruments farther back",
+        "busca": "1972 air traffic contact",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telefonema",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Ligar para o radar e ter um eco correspondente são coisas diferentes.",
+        "visual": "close-up detail of the period telephone cord alongside an unmarked sheet of paper in the control room",
+        "busca": "control radar context",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "eco",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "É como avisar de um carro distante sem conseguir fotografar a placa.",
+        "visual": "rear view of a distant car passing on a rural road, with the plate too far away to read",
+        "busca": "car identification analogy",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "placa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "No ARX 144, o telefonema aparece sem resolver o enigma.",
+        "visual": "another complete folio from the Campinas aviation transcript displayed flat against a simple dark archival surface",
+        "busca": "Campinas aviation transcript",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "enigma",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Campinas ARX 0144 log",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "Mas a tripulação disse que tinha duas fotografias à disposição.",
+        "visual": "a period film sleeve next to a typed archival sheet, two empty pockets visible and a lamp directly above",
+        "busca": "Campinas photo mention",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fotografias",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "As quatro páginas guardam a menção, mas não reproduzem as fotos.",
+        "visual": "close-up detail of an empty period photographic negative sleeve held flat by one corner under a darkroom lamp",
+        "busca": "aviation film sleeve",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "páginas",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Um negativo inteiro poderia incluir o horizonte em volta da figura.",
+        "visual": "view through a plane window with horizon, distant hills, and a tiny out-of-focus brightness in the same frame",
+        "busca": "airborne reference landmarks",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Com dois quadros, seria possível comparar o deslocamento entre as fotografias.",
+        "visual": "two unmarked photographic frame outlines beside one another on a dark viewing plate, each with a line of hills",
+        "busca": "paired frame comparison",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "deslocamento",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Sem o intervalo entre cliques, a velocidade permanece um ponto cego.",
+        "visual": "close-up detail of the gap between two film frame edges on the viewing plate, no time stamp visible",
+        "busca": "photo time unknown",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "velocidade",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "No papel, resta um brilho descrito, sem imagem para conferir a escala.",
+        "visual": "four separate page mounts on a dark archival table with no photographs attached and a blank sleeve kept apart",
+        "busca": "Campinas public file",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escala",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Isso não prova que os negativos tenham sumido de outro acervo.",
+        "visual": "unopened archival film canister next to a plain document box, overhead view with the paper edges visible",
+        "busca": "1972 archive negatives",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "negativos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "A folha de quinze de dezembro reúne chamadas feitas no dia anterior.",
+        "visual": "close-up detail of the document mount around the edge of a typed date line, the entire page blurred behind it",
+        "busca": "Campinas dated transcript",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quinze",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "A compilação da Aeronáutica separa a data do avistamento da data da assinatura.",
+        "visual": "an airfield desk with consecutive leaves of a bound daily log, soft light from a high industrial window",
+        "busca": "sao paulo aircraft log",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "assinatura",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "As anotações situam o aviso no interior de São Paulo.",
+        "visual": "separate archival mounts showing a tabular summary next to a prose transcript, seen across a dark exhibit table",
+        "busca": "Campinas records crosscheck",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Paulo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Identificar o que cruzou Campinas exigiria localizar os originais.",
+        "visual": "close-up detail of the edge of a document mount beside a recessed slot for a separate period negative holder",
+        "busca": "aviation archival search",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "originais",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "A Aeronáutica preservou a descrição; a origem ficou oculta.",
+        "visual": "a pale round point nearly lost in glare above distant farmland, viewed from the side of an aircraft cabin",
+        "busca": "unidentified round point",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "oculta",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        }
+      },
+      {
+        "narracao": "Entre a pista no papel e as fotos, sobra esse silêncio.",
+        "visual": "close-up detail of a single empty glassine film pocket on a shadowed plain desk, its translucent seams visible",
+        "busca": "empty archival photo sleeve",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Comente qual documento buscaria primeiro e siga o Cenaria.",
+        "visual": "a closed aviation archive file and separate empty film case on a desk, very shallow top-down perspective",
+        "busca": "Campinas archive records",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "documento",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      },
+      {
+        "narracao": "Para encontrar o começo da pista, o arquivo volta a",
+        "visual": "two empty film sleeve slots from a standing clerk's perspective, late afternoon through the tall window of an aviation office",
+        "busca": "Campinas empty sleeve dusk",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "arquivo",
+        "acao": "the near edge of the sleeve stirs in a steady draft",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        }
+      }
+    ]
+  }
+}

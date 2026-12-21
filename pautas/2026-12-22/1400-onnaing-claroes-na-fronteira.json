@@ -1,0 +1,552 @@
+{
+  "tema": "Onnaing, 2023: a investigação do GEIPAN sobre clarões filmados na fronteira entre França e Bélgica",
+  "estrutura": "caso",
+  "fonte": "https://www.cnes-geipan.fr/sites/default/files/Compte%20rendu%20enquete747.pdf",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Onnaing: os clarões que cruzaram a fronteira",
+    "descricao": "Dois vídeos registraram clarões no céu da França em novembro de 2023. Como os investigadores seguiram a pista até outro país?",
+    "hashtags": [
+      "ovni",
+      "geipan",
+      "franca",
+      "casosreais",
+      "misterio"
+    ],
+    "comentario": "Nuvem ou giroflex: qual seria sua primeira pista?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você filmasse clarões sobre Onnaing?",
+        "final": "Agora imagina chegar à calçada naquela noite, porque"
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você visse clarões imóveis sobre Onnaing?",
+        "final": "A mesma surpresa voltaria naquela rua francesa:"
+      },
+      {
+        "tipo": "fato",
+        "texto": "Na França, Onnaing filmou clarões de origem inesperada.",
+        "final": "Pra voltar à imagem que abriu a investigação:"
+      }
+    ],
+    "guia": {
+      "estilo": "",
+      "ambiente": "Onnaing, northern France, residential streets under low cloud at night in November 2023",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você filmasse clarões sobre Onnaing?",
+        "visual": "a dark residential street in northern France, wet roadway under low solid cloud, distant figure from behind looking up at a pale patch",
+        "busca": "Onnaing night flashes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Onnaing",
+        "acao": "a diffuse pale glow slowly rises and fades across the low cloud patch",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dezenove de novembro de dois mil e vinte e três, saíram dois vídeos.",
+        "visual": "opening page of the official CNES Onnaing inquiry shown complete against a plain black surface, straight-on view",
+        "busca": "Onnaing GEIPAN record",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vídeos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "CNES Onnaing 2023 report",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Foi com um celular mesmo, no escuro, ou com equipamento profissional?",
+        "visual": "a distant man in dark clothing holding a phone at chest height on a French sidewalk, seen from behind across the street",
+        "busca": "street phone at night",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "No primeiro vídeo são trinta e quatro segundos de céu noturno.",
+        "visual": "one dark street seen from the left side with low clouds above distant lampposts, over the shoulder of a distant witness",
+        "busca": "Onnaing GEIPAN figure",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "segundos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "O outro tem trinta e nove segundos e mantém o mesmo enquadramento geral.",
+        "visual": "a street-level view looking northeast through rows of buildings under dark clouds, a brief pale reflection beyond the rooftops",
+        "busca": "Onnaing second recording",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "enquadramento",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Dava pra cruzar as referências das gravações olhando os telhados?",
+        "visual": "close-up detail of the right-hand row of rooftops and a lamppost at the corner of the same northeast view",
+        "busca": "video landmark match",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "telhados",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Dava, e em Onnaing os postes ajudaram a situar a rua.",
+        "visual": "street lamps leading toward a long receding row of brick houses at night in northern France, framed from the road edge",
+        "busca": "Onnaing street orientation",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "postes",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O que fez o morador sair de casa naquela noite?",
+        "visual": "close-up detail of one doorway below those street lamps, small unidentifiable witness silhouette facing the empty road",
+        "busca": "Onnaing house doorway",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "morador",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "O primeiro palpite dele foi um giroflex perto dos vizinhos.",
+        "visual": "a side view from inside a modest dark hallway toward a window with a brief pale reflection, no emergency vehicle present",
+        "busca": "night window reflections",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "giroflex",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Lá fora, o brilho insistiu no mesmo trecho do céu.",
+        "visual": "close-up detail of the pale glow concentrated at one edge of the window reflection, with the adjoining roofline beyond",
+        "busca": "localized cloud light",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas durou segundos ou deu tempo de olhar melhor?",
+        "visual": "a long empty side street in Onnaing beneath overcast sky, lit windows in distant houses and an uninterrupted row of low rooflines",
+        "busca": "fixed sky patch",
+        "movimento": "sutil",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "olhar",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "O morador estimou de dois a três minutos até o céu apagar.",
+        "visual": "a straight French residential street at night extending toward a dark horizon and multiple distant light sources",
+        "busca": "night line sight",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "minutos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Era tipo ver o brilho da lanterna sem enxergar quem segura?",
+        "visual": "a pale flashlight patch on a plain hallway wall with the lamp outside the frame, faint baseboard visible",
+        "busca": "flashlight wall analogy",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lanterna",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Os vídeos mostram isso: o foco do clarão ficou no mesmo lugar.",
+        "visual": "cloud banks above a row of small brick houses, white light temporarily brightening a localized distant section",
+        "busca": "cloud flashes rhythm",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "foco",
+        "acao": "a faint cloud patch brightens and fades slowly above the rooftops",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "E ele piscava num ritmo certo ou pegava todo mundo de surpresa?",
+        "visual": "close-up detail of the upper roof tiles beneath the pale cloud patch, dark muted scene with no visible passing vehicles",
+        "busca": "quiet street flashes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ritmo",
+        "acao": "",
+        "continua": true,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Irregular, e no segundo vídeo o único som perceptível era o vento.",
+        "visual": "a brown hedge beside an empty residential road, branches visible under a low cloud deck across a northern French streetscape",
+        "busca": "Onnaing quiet footage",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vento",
+        "acao": "thin hedge branches flutter gently in the wind",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "E tem mais alguém que viu além de quem pegou o telefone?",
+        "visual": "rear silhouettes of one adult and two children at a distance outside a modest home, dim residential street behind them",
+        "busca": "Onnaing family silhouettes",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "telefone",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Eram três testemunhas da mesma família, mas só um depoimento formal.",
+        "visual": "an unmarked evidence envelope beside a single paper questionnaire and an empty document tray, overhead view in a quiet office",
+        "busca": "Onnaing witness file",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "testemunhas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas como saber onde começa um clarão que ilumina o céu?",
+        "visual": "close-up detail of the corner of a street photograph emerging from the open evidence envelope, roof silhouettes against a dark sky",
+        "busca": "Onnaing alignment check",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O GEIPAN usou o eixo da rua como referência no mapa.",
+        "visual": "the full published GEIPAN report page showing Onnaing and Mons connected by a direction line, flat against black",
+        "busca": "Onnaing GEIPAN map",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "mapa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "GEIPAN Onnaing Mons map",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Em Onnaing, a rua dava para nordeste, além do último telhado.",
+        "visual": "a view along Onnaing's main street toward a low dark northeastern horizon, sloping rooftops in silhouette",
+        "busca": "Onnaing northeast horizon",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nordeste",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Ali acaba a rua, mas não acaba a linha de visão.",
+        "visual": "close-up detail of the horizon beyond the last visible rooftops, low dark cloud covering the upper half of the image",
+        "busca": "distant street horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "linha",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Dava mesmo pra ver tão longe com nuvens baixas?",
+        "visual": "dark farmland between northern France and Belgium beneath a low ceiling of clouds, distant horizon visible below the cover",
+        "busca": "low cloud horizon",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nuvens",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Segundo o GEIPAN, dava pra enxergar longe por baixo da cobertura.",
+        "visual": "faraway village lights visible below a low uniform cloud layer, open fields in silhouette and clear air beneath the cloud base",
+        "busca": "clear air low clouds",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cobertura",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Como ver longe por baixo de um toldo que esconde o alto.",
+        "visual": "close-up detail of the visible horizon below the edge of the low cloud deck, framed along the same sightline as the preceding view",
+        "busca": "awning distance analogy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "toldo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "E do outro lado da fronteira, o que havia?",
+        "visual": "close-up detail of distant buildings visible below the lower edge of the awning, in the same sidewalk view",
+        "busca": "Belgian horizon direction",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "fronteira",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "A vinte e sete quilômetros, Mons, na Bélgica, tinha uma feira funcionando.",
+        "visual": "wide overhead view of an autumn fair in the Grand Place of Mons at night, old Belgian facades surrounding the square",
+        "busca": "Mons autumn fair",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Mons",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "O GEIPAN achou na feira luzes fortes, capazes de piscar.",
+        "visual": "a distant fair ride light glowing beneath a low cloud bank over the square, no people close by",
+        "busca": "Mons fair lights",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fortes",
+        "acao": "a fairground carousel turns steadily beneath the overcast sky",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "A conclusão: reflexos dos brinquedos nas nuvens baixas sobre aquela região.",
+        "visual": "complete official report conclusion page mounted flat on black, containing the original classification and a clean paper border",
+        "busca": "GEIPAN Onnaing conclusion",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "reflexos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "GEIPAN Onnaing final classification",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Tá, mas qual brinquedo produziu aquele pulso que apareceu no vídeo?",
+        "visual": "close-up detail of the edge of the published conclusion page near the dark frame, with the remainder out of focus",
+        "busca": "specific fair ride",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "brinquedo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "A investigação ligou os clarões à feira, sem apontar uma lâmpada específica.",
+        "visual": "several separate fair ride silhouettes across a square with subtle ground lighting and low clouds, seen from a distant window",
+        "busca": "Mons fair multiple rides",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lâmpada",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Segue o Cenaria pra ver outros casos com a investigação aberta por dentro.",
+        "visual": "an unmarked folder beside a street photograph and a separate night weather image on a dark archive table",
+        "busca": "Onnaing investigative documents",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Cenaria",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Qual pista você seguiria primeiro? Comenta: nuvem ou giroflex.",
+        "visual": "close-up detail of the plain photograph corner showing a lamp above a wall and clouds beyond a French roofline",
+        "busca": "French skyline clue",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "pista",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Agora imagina chegar à calçada naquela noite, porque",
+        "visual": "a quiet Onnaing sidewalk seen from a low angle between a brick wall and the curve of the road under dark clouds",
+        "busca": "Onnaing night sidewalk",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "calçada",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "recriacao",
+          "relato": true
+        },
+        "fala": "A"
+      }
+    ]
+  }
+}
