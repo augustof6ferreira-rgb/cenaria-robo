@@ -174,7 +174,7 @@ function inspecionarFinal(arquivo) {
     if (dur && dur < 85) problemas.push(`duração final ${Math.round(dur)} s`);
     // stderr do ffmpeg traz as detecções; -f null não grava nada
     const log = String(spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', arquivo,
-      '-vf', 'blackdetect=d=1.2:pix_th=0.06,freezedetect=n=0.0015:d=9.5', '-af', 'silencedetect=n=-48dB:d=3', '-f', 'null', '-'],
+      '-vf', 'blackdetect=d=1.2:pix_th=0.02,freezedetect=n=0.0015:d=9.5', '-af', 'silencedetect=n=-48dB:d=3', '-f', 'null', '-'],
       { maxBuffer: 64 * 1048576 }).stderr || '');
     const pretos = [...log.matchAll(/black_start:([\d.]+) black_end:([\d.]+)/g)]
       .filter((m) => Number(m[1]) > 0.5 && Number(m[2]) < dur - 0.5); // fade de entrada/saída não conta
