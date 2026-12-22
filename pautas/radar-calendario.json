@@ -1,6 +1,6 @@
 {
   "sobre": "Calendário do radar de hits do Cenaria: estreias e eventos no céu. antes/depois = dias em volta da data em que o assunto vale; forca = 0 a 10 (só entra com 7 ou mais); vezes = quantos vídeos pode render, um ângulo por vez. jaFeitos = hits que o canal já cobriu, para não repetir. Confirme a data numa fonte antes de acrescentar.",
-  "jaFeitos": ["Avengers: Doomsday", "Avengers: Secret Wars", "Vingadores: Doutor Destino", "Doutor Destino"],
+  "jaFeitos": ["Avengers: Doomsday", "Avengers: Secret Wars", "Vingadores: Doutor Destino", "Doutor Destino", "Dune: Part Three", "Dune: Part Two"],
   "eventos": [
     {
       "nome": "Duna: Parte Três", "tipo": "filme em cartaz", "data": "2026-12-17", "antes": 0, "depois": 14, "forca": 8, "vezes": 2,
