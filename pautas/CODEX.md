@@ -71,12 +71,12 @@ Em `https://cenaria.cenaria-z2.workers.dev/robo/temas-recentes`, o campo `radar`
 - **Dias de PLANETAS e UNIVERSO:** prefira descobertas **recordes** com dado concreto (o mais distante, o mais antigo, o maior), de preferência do James Webb: é o formato que mais trouxe views, retenção e seguidores no canal.
 - A 1ª cena sempre tem `acao` (movimento real): ela vira um clipe animado feito só para essa abertura.
 - A cada 4 ou 5 cenas, uma **virada** (revelação, "mas tem um detalhe…", número surpreendente).
-- O nome do assunto é dito **de 3 a 5 vezes**: no começo, no meio e no fim. Entre uma e outra, use "ela", "esse sinal", "a estrela vizinha" etc.
+- O nome do assunto é dito **de 3 a 5 vezes**: no começo, no meio e no fim. Categoria não vale como nome: "esse mundo", "um planeta" ou "gigante de gás" reprovam; diga "Beta Pictoris b", "Titã", "Varginha". Entre uma e outra, use "ela", "esse sinal", "a estrela vizinha" etc.
 - Nenhuma palavra de conteúdo se repete em cenas seguidas, nem aparece em mais de 3 cenas. **Vale para palavra curta também** ("dia", "luz", "gás"). Só o nome do assunto pode passar disso.
 - A narração **não descreve o que a imagem já mostra**: conta o que ela não mostra.
 - **Proibido:** "você não vai acreditar", "prepare-se", "isso vai mudar tudo", "incrível", "inexplicável", "hoje vamos falar", "você sabia", emojis e hashtags na fala.
 - Números curtos por extenso ("três", "dois mil"), como se fala.
-- **Final completo:** a última cena é uma frase inteira, com ponto, que fecha a ideia da abertura (ex.: "É por isso que, em Beta Pictoris b, amanhã chega mais cedo."). Frase que termina no ar é **recusada**. A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
+- **Final completo:** a última cena é uma frase inteira, com ponto, que fecha a ideia da abertura (ex.: "É por isso que, em Beta Pictoris b, amanhã chega mais cedo."). Frase que termina no ar ou com reticências é **recusada**. A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
 
 ## Explicar para qualquer pessoa (regra de 14/12/2026)
 
