@@ -1,0 +1,42 @@
+{
+  "sobre": "Calendário do radar de hits do Cenaria: estreias e eventos no céu. antes/depois = dias em volta da data em que o assunto vale; forca = 0 a 10 (só entra com 7 ou mais); vezes = quantos vídeos pode render, um ângulo por vez. jaFeitos = hits que o canal já cobriu, para não repetir. Confirme a data numa fonte antes de acrescentar.",
+  "jaFeitos": ["Avengers: Doomsday", "Avengers: Secret Wars", "Vingadores: Doutor Destino", "Doutor Destino"],
+  "eventos": [
+    {
+      "nome": "Duna: Parte Três", "tipo": "filme em cartaz", "data": "2026-12-17", "antes": 0, "depois": 14, "forca": 8, "vezes": 2,
+      "fonte": "https://antihype.com.br/c/cultura-digital/duna-parte-3-bilheteria-estreia-mundial-brasil/",
+      "angulos": [
+        { "ponte": "planetas desertos de verdade: Marte e suas tempestades de areia que cobrem o planeta inteiro", "pergunta": "Existe um planeta como o deserto de Duna de verdade?", "busca": "Mars global dust storm NASA, dunes on Mars" },
+        { "ponte": "Titã, a lua de Saturno com dunas gigantes que não são de areia comum", "pergunta": "Do que são feitas as dunas da lua Titã?", "busca": "Titan dunes Cassini organic sand, Dragonfly mission" }
+      ]
+    },
+    {
+      "nome": "Chuva de meteoros Quadrântidas", "tipo": "evento no céu", "data": "2027-01-04", "antes": 1, "depois": 0, "forca": 7, "vezes": 1,
+      "fonte": "https://catracalivre.com.br/noticias/chuva-meteoros-quadrantidas-abre-2027-quando-ela-acontece/",
+      "angulos": [ { "ponte": "a primeira chuva de meteoros do ano, que quase não dá para ver do Brasil", "pergunta": "De onde vem a chuva de meteoros que o Brasil quase não vê?", "busca": "Quadrantids 2003 EH1 origin, visibilidade no Brasil" } ]
+    },
+    {
+      "nome": "O Problema dos 3 Corpos", "tipo": "série, 2ª temporada na Netflix", "data": "2027-01-14", "antes": 2, "depois": 10, "forca": 9, "vezes": 2,
+      "fonte": "https://www.reporterdiario.com.br/noticia/3947041/veja-os-livros-que-vao-virar-filmes-e-series-em-2027-com-datas-de-estreia/",
+      "angulos": [
+        { "ponte": "planetas em sistemas com três estrelas, como Alfa Centauri, o sistema vizinho do Sol", "pergunta": "Como seria viver num planeta com três sóis?", "busca": "Alpha Centauri triple star system, planet in triple star system" },
+        { "ponte": "a hipótese da floresta sombria: por que uma civilização alienígena ficaria em silêncio", "pergunta": "E se ninguém responde do espaço porque todos têm medo?", "busca": "dark forest hypothesis, Fermi paradox, Arecibo message" }
+      ]
+    },
+    {
+      "nome": "Superlua do Lobo", "tipo": "evento no céu", "data": "2027-01-22", "antes": 1, "depois": 0, "forca": 7, "vezes": 1,
+      "fonte": "https://starwalk.space/pt/news/full-moon-calendar-2027",
+      "angulos": [ { "ponte": "a maior Lua cheia de 2027 e a Lua que se afasta da Terra um pouco todo ano", "pergunta": "Por que a Lua parece maior em algumas noites?", "busca": "supermoon perigee January 2027, Moon receding from Earth" } ]
+    },
+    {
+      "nome": "Eclipse solar anular de Carnaval", "tipo": "evento no céu", "data": "2027-02-06", "antes": 7, "depois": 1, "forca": 10, "vezes": 4,
+      "fonte": "https://olhardigital.com.br/2026/02/17/ciencia-e-espaco/carnaval-de-2027-tera-eclipse-solar-com-anel-de-fogo-no-brasil/",
+      "angulos": [
+        { "ponte": "o eclipse solar que o Brasil inteiro vê ao menos em parte no sábado de Carnaval", "pergunta": "O que vai acontecer com o Sol no sábado de Carnaval?", "busca": "eclipse solar anular 6 fevereiro 2027 Brasil horários por cidade" },
+        { "ponte": "por que a Lua às vezes não cobre o Sol e deixa um anel de fogo", "pergunta": "Por que sobra um anel de fogo no eclipse?", "busca": "annular eclipse apparent size Moon apogee" },
+        { "ponte": "o dia em que os eclipses totais vão acabar, porque a Lua está se afastando", "pergunta": "Quando vai acontecer o último eclipse total da Terra?", "busca": "last total solar eclipse Earth Moon receding NASA" },
+        { "ponte": "como olhar o eclipse solar sem queimar os olhos e o que muda na luz do dia", "pergunta": "O que você vai ver e sentir na hora do eclipse?", "busca": "observar eclipse solar com segurança filtro ISO 12312-2" }
+      ]
+    }
+  ]
+}

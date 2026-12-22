@@ -5,6 +5,20 @@ O robô do Cenaria pega o seu arquivo de madrugada e monta o vídeo: voz, imagen
 **Ele não reescreve o seu texto.** O que você escrever é o que vai ao ar, e cada `visual` vira a imagem daquela cena.
 Por isso o roteiro e as imagens precisam ser pensados juntos.
 
+## O que mudou em 21/12/2026 (vale para vídeos de 23/12 em diante)
+
+O público estava se perdendo: vídeos com 36 fatos soltos, que nunca diziam o nome do planeta e terminavam no meio da frase. Agora:
+
+1. **Uma pergunta por vídeo.** Preencha `roteiro.fio` antes de escrever: `{"assunto": "Beta Pictoris b", "pergunta": "Como um planeta consegue ter um dia de só oito horas?", "resposta": "Ele gira mais rápido que Júpiter, e por que é tão veloz ainda ninguém sabe."}`. Fato que não ajuda a responder essa pergunta **fica de fora**, por mais impressionante que seja.
+2. **Diga o nome.** O `assunto` é falado na 1ª ou na 2ª cena e volta no meio e no fim. "Ali", "ele" e "esse mundo" só depois do nome.
+3. **260 a 310 palavras, 26 a 34 cenas** (antes 330 a 380).
+4. **Uma frase puxa a outra** (por isso, só que, então). Se a frase puder trocar de lugar sem ninguém notar, está solta: corte ou ligue. Uma ideia importante pode ocupar 2 ou 3 cenas.
+5. **Final completo.** Acabou o final em loop: a última cena é uma frase inteira, com ponto, que fecha a ideia do começo.
+6. **Dois críticos leem o texto como o público** (ver "Crítico automático"), e o **radar de hits** pode reservar um horário (ver "Radar de hits").
+
+Exemplo de abertura boa: "Beta Pictoris b gira tão rápido que o dia dura oito horas." → "Júpiter, o mais veloz daqui, leva dez." → "E esse planeta ainda vai acelerar."
+Exemplo recusado: "Oito horas: é quanto dura um dia ali." → "Ali é um gigante de gás." (ninguém sabe onde é "ali").
+
 ## Onde e quando entregar
 
 - Arquivos: `pautas/AAAA-MM-DD/<HHMM>-<tema-curto>.json`, onde a data é **o dia em que o vídeo vai ao ar** (horário de Brasília)
@@ -24,6 +38,15 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 3. Pesquise uma **notícia real e recente** do tema do dia (NASA, ESA, JPL, Space.com, G1 Ciência, Olhar Digital etc.) ou, nos dias de teoria/caso, uma fonte séria.
    Ponha em `fonte` o link **da notícia ou do comunicado exato** (não a página geral da missão). **Não invente números, nomes nem datas.** Hipótese é dita como hipótese, e relato como relato ("segundo as testemunhas").
 
+## Radar de hits (o que está bombando)
+
+Em `https://cenaria.cenaria-z2.workers.dev/robo/temas-recentes`, o campo `radar` diz se amanhã tem hit (filme, série, evento no céu) com ciência real por trás.
+- `radar.usar: true` → no horário de cada item de `radar.hits`, escreva sobre aquele hit **no lugar** do tema do dia, respondendo a `pergunta`. Os outros horários seguem o rodízio.
+- `radar.usar: false` → siga o tema do dia nos três horários.
+- O hit entra em 1 ou 2 frases e no título; **o resto é espaço de verdade**. O canal não vira canal de cinema.
+- Use `busca` para pesquisar e **confirme cada fato** numa fonte séria (`fonte` = o link científico, não o do filme).
+- Nada de personagem, ator, logotipo, pôster ou cena do filme nos `visual`.
+
 ## Identidade do canal
 
 - O canal brasileiro que conta os segredos mais inquietantes do espaço, sempre com fatos reais.
@@ -33,13 +56,13 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 
 ## Regras do texto (narração)
 
-- **330 a 380 palavras no total**, o ideal é ~350. A voz fala em velocidade normal, sem pausas (desde 15/12/2026). Abaixo de 91 s o vídeo fica segurado e não vai ao ar sozinho. Mais que 400 é recusado. O tamanho extra vem de **fatos novos**, nunca de repetição ou enchimento.
-- **34 a 42 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras**, uma ideia por cena (corte a cada ~3 s).
+- **260 a 310 palavras no total**, o ideal é ~280 (perto de 1min50). A voz fala em velocidade normal, sem pausas. Abaixo de 91 s (~240 palavras) o vídeo fica segurado e não vai ao ar sozinho. Mais que 400 é recusado. Menos fatos, mais bem explicados.
+- **26 a 34 cenas.** Cada `narracao` é **UMA frase curta de 5 a 14 palavras** (corte a cada ~3 s). Cenas seguidas continuam a mesma ideia; não troque de assunto a cada frase.
 - **Gancho cronometrado:**
   - 0–3 s (1ª cena): o fato mais chocante, numa frase que funciona sozinha como capa, e **com pelo menos um elemento concreto: número, ano, lugar ou nome real** (ex.: "Treze bilhões de anos: o James Webb achou o pontinho vermelho mais distante já visto.");
   - **a 1ª cena tem no máximo 9 palavras (≈3 s falando)** e o elemento concreto aparece nas 4 primeiras palavras. Frase de 14 palavras leva ~5,6 s e a pessoa passa antes do fato;
   - 3–15 s: mais um número ou detalhe concreto que prova que é real;
-  - 15–30 s: a promessa do que a pessoa vai descobrir se ficar até o fim;
+  - até ~18 s (5ª cena): a pessoa já sabe o que vai descobrir. Mostre a pergunta em aberto; nada de "fique até o fim";
   - no meio (~45 s): uma virada (contradição ou pergunta nova);
   - no fim, a promessa é cumprida.
 - **Proibido gancho abstrato:** "E se…" ou mistério vago sem número, ano, lugar ou nome (ex.: "E se o nosso mundo fosse só mais uma cópia?" é recusado). Os dados do canal mostram que fato extremo e específico prende e traz seguidores; mistério genérico não.
@@ -48,12 +71,12 @@ Por isso o roteiro e as imagens precisam ser pensados juntos.
 - **Dias de PLANETAS e UNIVERSO:** prefira descobertas **recordes** com dado concreto (o mais distante, o mais antigo, o maior), de preferência do James Webb: é o formato que mais trouxe views, retenção e seguidores no canal.
 - A 1ª cena sempre tem `acao` (movimento real): ela vira um clipe animado feito só para essa abertura.
 - A cada 4 ou 5 cenas, uma **virada** (revelação, "mas tem um detalhe…", número surpreendente).
-- O nome principal do assunto aparece **no máximo 2 vezes**. Nas outras cenas, use "ela", "esse sinal", "a estrela vizinha" etc.
-- Nenhuma palavra forte se repete em cenas seguidas, nem aparece mais de 3 vezes no total.
+- O nome do assunto é dito **de 3 a 5 vezes**: no começo, no meio e no fim. Entre uma e outra, use "ela", "esse sinal", "a estrela vizinha" etc.
+- Nenhuma palavra de conteúdo se repete em cenas seguidas, nem aparece em mais de 3 cenas. **Vale para palavra curta também** ("dia", "luz", "gás"). Só o nome do assunto pode passar disso.
 - A narração **não descreve o que a imagem já mostra**: conta o que ela não mostra.
 - **Proibido:** "você não vai acreditar", "prepare-se", "isso vai mudar tudo", "incrível", "inexplicável", "hoje vamos falar", "você sabia", emojis e hashtags na fala.
 - Números curtos por extenso ("três", "dois mil"), como se fala.
-- **Final em loop:** a última cena termina com uma frase incompleta que emenda na 1ª frase do vídeo (ex.: "…e é por isso que"). A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
+- **Final completo:** a última cena é uma frase inteira, com ponto, que fecha a ideia da abertura (ex.: "É por isso que, em Beta Pictoris b, amanhã chega mais cedo."). Frase que termina no ar é **recusada**. A pergunta que gera comentários e o convite para seguir ficam na **penúltima** cena.
 
 ## Explicar para qualquer pessoa (regra de 14/12/2026)
 
@@ -115,7 +138,7 @@ Todo vídeo é um **diálogo entre dois narradores, uma mulher e um homem**, est
 - A 1ª cena é sempre `"A"`; a última pode ser de qualquer um.
 - **A é a voz de quem assiste** (diz a dúvida do público); **B nunca entrega tudo de uma vez**; discordância leve no meio (~45 s); na penúltima cena A pergunta para comentar escolhendo um lado e B convida a seguir.
 
-(As regras de tamanho, gancho, final em loop e explicação para leigos valem para os dois formatos.)
+(As regras de tamanho, gancho, final completo e explicação para leigos valem para os dois formatos.)
 
 ## Mídia oficial: foto, vídeo e som reais (desde 18/12/2026)
 
@@ -157,10 +180,11 @@ O robô agora busca **fotos, vídeos e sons oficiais** (NASA, ESA/Webb/Hubble, W
     "hashtags": ["espaco", "astronomia", "misterio", "universo", "sinal"],
     "comentario": "Natural ou alguém tentando falar? 👀",
     "ganchos": [
-      { "tipo": "fato", "texto": "Uma estrela a dezesseis anos-luz pisca no mesmo ritmo há cinco anos.", "final": "e o mais estranho é que" },
-      { "tipo": "pergunta", "texto": "Por que uma estrela repetiria o mesmo sinal a cada quarenta minutos?", "final": "e ninguém sabe dizer por que" },
-      { "tipo": "misterio", "texto": "Existe um ponto no céu que não para de chamar a Terra.", "final": "e ele continua chamando" }
+      { "tipo": "fato", "texto": "Uma estrela a dezesseis anos-luz pisca no mesmo ritmo há cinco anos.", "final": "É esse compasso que mantém os telescópios apontados para lá." },
+      { "tipo": "pergunta", "texto": "Por que uma estrela repetiria o mesmo sinal a cada quarenta minutos?", "final": "Por enquanto, a estrela repete e a Terra escuta." },
+      { "tipo": "misterio", "texto": "Existe um ponto no céu que não para de chamar a Terra.", "final": "O ponto continua lá, chamando." }
     ],
+    "fio": { "assunto": "a estrela que pisca", "pergunta": "O que faz essa estrela piscar sempre no mesmo ritmo?", "resposta": "Provavelmente o giro lento de uma estrela morta." },
     "guia": { "estilo": "", "ambiente": "", "personagens": [] },
     "cenas": [
       {
@@ -192,7 +216,7 @@ O robô agora busca **fotos, vídeos e sons oficiais** (NASA, ESA/Webb/Hubble, W
 }
 ```
 
-(O exemplo mostra só 2 cenas; o arquivo real tem de 34 a 42. `fonte` e `som` são opcionais. O exemplo é de documentário: no `1400`, toda cena leva também `"fala"`.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
+(O exemplo mostra só 2 cenas; o arquivo real tem de 26 a 34. `fonte` e `som` são opcionais. O exemplo é de documentário: no `1400`, toda cena leva também `"fala"`.) `estrutura` pode ser: `curiosidade`, `misterio`, `noticia`, `lista`, `mito`, `teoria`, `pergunta`, `caso`, `comparacao`.
 Deixe `guia.estilo` vazio: o Cenaria aplica o estilo do horário (natural, o mesmo nos 3).
 
 ## Quem desenha o quê (para não gastar imagem à toa)
@@ -215,12 +239,25 @@ O Cenaria passa todo roteiro por um crítico de conteúdo. Arquivo reprovado é 
 - Também tiram pontos: menos de 2 viradas, mais de 35% das cenas negando ("não", "nada") — isso **desmonta o mistério** em vez de alimentá-lo — e o assunto do título sumir na 2ª metade.
 - **Não faça aula de desmentido.** O canal é de mistério: apresente o fato real, a dúvida que ele deixa e o que continua sem resposta; ceticismo entra em 1 ou 2 falas, não no vídeo inteiro.
 
+### Críticos 1 e 2 (desde 23/12/2026)
+
+Depois das contas acima, duas IAs leem só as falas, como alguém no ônibus que não viu o título:
+- **Crítico 1 (5 primeiras cenas):** precisa dizer do que se trata, o **nome** do assunto (tem que estar na fala) e o que vai descobrir.
+- **Crítico 2 (meio e fim):** precisa dizer o que aprendeu em uma frase. Reprova se a pergunta do começo não for respondida, se houver 3 ou mais frases confusas, informação repetida ou final no ar.
+
+Reprovado, o Cenaria conserta as falas mantendo as imagens; se não der, usa outro roteiro. O que eles entenderam aparece em `https://cenaria.cenaria-z2.workers.dev/robo/criticos?dia=AAAA-MM-DD`. O Augusto pode mudar as regras deles a qualquer momento na esteira.
+
 ## Checklist antes do commit
 
 - [ ] 3 arquivos (`1000`, `1400`, `1800`) com 3 temas diferentes
 - [ ] Tema do dia certo e não repetido (`cenaria.cenaria-z2.workers.dev/robo/temas-recentes`)
 - [ ] Link da notícia exata em `fonte`, nenhum fato inventado
-- [ ] 330–380 palavras (vídeo entre 91 s e 3 min), 34–42 cenas, cada frase com 5–14 palavras
+- [ ] `radar` conferido em `/robo/temas-recentes`
+- [ ] `fio` preenchido; todo fato do texto ajuda a responder a pergunta
+- [ ] Nome do assunto na 1ª ou 2ª cena, e de novo no meio e no fim
+- [ ] Alguém leigo conta o vídeo para um amigo em uma frase
+- [ ] 260–310 palavras (perto de 1min50), 26–34 cenas, cada frase com 5–14 palavras
+- [ ] Última cena é uma frase completa, com ponto
 - [ ] Todo `visual` em inglês, concreto, ilustrando a própria frase, sem texto na imagem
 - [ ] `acao` em 4–6 cenas, `continua` em ~1/3, `palavraChave` presente na frase
 - [ ] 1ª cena = gancho 1 e última cena = `final` do gancho 1
