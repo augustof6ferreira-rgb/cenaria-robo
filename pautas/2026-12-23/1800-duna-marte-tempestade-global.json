@@ -1,0 +1,375 @@
+{
+  "tema": "Radar Duna Parte Três: Marte e a tempestade global de 2018 que bloqueou a energia solar do Opportunity",
+  "estrutura": "noticia",
+  "fonte": "https://www.nasa.gov/missions/storm-chasers-on-mars-searching-for-dusty-secrets/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Duna na vida real: a tempestade que escureceu Marte",
+    "descricao": "O deserto de Duna tem um paralelo real no Sistema Solar: em 2018 Marte ficou envolto por poeira. Como uma tempestade conseguiu silenciar um robô?",
+    "hashtags": [
+      "marte",
+      "duna",
+      "espaco",
+      "nasa",
+      "astronomia"
+    ],
+    "comentario": "Numa missão ao deserto marciano, energia solar ou nuclear?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Marte já mergulhou um robô na escuridão.",
+        "final": "Em Marte, o risco da tempestade global foi perder energia."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Em Marte, uma nuvem silenciou o robô Opportunity.",
+        "final": "O deserto de Marte mostrou que a escuridão também pode encerrar missões."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Marte tem tempestades que conseguem esconder o planeta inteiro.",
+        "final": "Em Marte, o escurecimento planetário pode encerrar uma missão."
+      }
+    ],
+    "fio": {
+      "assunto": "Marte",
+      "pergunta": "Existe um planeta desértico como Duna, capaz de ser envolvido por tempestades planetárias?",
+      "resposta": "Marte teve uma tempestade planetária real em 2018; a baixa densidade atmosférica limita a força do vento, mas a poeira bloqueia a luz e silenciou o Opportunity."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "Mars, natural red ochre dusty surface and global dust storm observed in 2018",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Marte já mergulhou um robô na escuridão.",
+        "visual": "complete NASA Opportunity rover with intact six wheels, shallow solar arrays and mast standing in dense copper-colored Martian dust haze at ground level",
+        "busca": "Mars Opportunity dust",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "fine dust streams continuously past the stationary rover",
+        "continua": false
+      },
+      {
+        "narracao": "Em Duna, o deserto domina a vida de um planeta inteiro.",
+        "visual": "wide natural view across the dry plains and dunes of Mars beneath a muted dusty sky, from a high ridge",
+        "busca": "Mars vast desert",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Duna",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em 2018, a NASA registrou algo semelhante em escala global.",
+        "visual": "complete NASA Mars global dust storm before and after comparison, two full red planetary disks displayed against black",
+        "busca": "Mars global dust storm",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "2018",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Mars 2018 global dust storm",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Mas por que a nuvem foi tão perigosa para o Opportunity?",
+        "visual": "complete Opportunity rover standing among low rocky ridges with solar arrays unfolded, a darkening dusty sky rising behind it",
+        "busca": "Opportunity rover desert",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Opportunity",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O veículo pousou no solo marciano em dois mil e quatro.",
+        "visual": "complete official Opportunity rover mission image, an intact solar-powered machine with six wheels surrounded by Martian rocks",
+        "busca": "Opportunity NASA mission",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quatro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Opportunity rover Mars NASA",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em trinta de maio, a Mars Reconnaissance Orbiter detectou poeira localizada.",
+        "visual": "full NASA map of the initial Martian dust storm observed by Mars Reconnaissance Orbiter, complete disk within frame",
+        "busca": "MRO dust May",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Orbiter",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "MRO May 2018 dust storm",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Vinte de junho: a cobertura já havia se tornado planetária.",
+        "visual": "the intact globe of Mars mostly shrouded in a diffuse tan dust veil above deep black space",
+        "busca": "Mars June dust map",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "planetária",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "De longe, grandes regiões do relevo ficaram escondidas sob a neblina.",
+        "visual": "close-up detail of the hazy dark surface markings barely visible underneath the same diffuse dust cover on Mars",
+        "busca": "dust obscured terrain",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "relevo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O ar marciano tem cerca de um por cento da densidade terrestre.",
+        "visual": "low orbital view across the thin tenuous atmospheric rim of Mars, reddish desert surface beneath clear black space",
+        "busca": "Mars thin atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "densidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É uma ventania que empurra menos que outra igualmente rápida.",
+        "visual": "a lightweight fabric windsock on a scientific test stand with empty space around it and a broad dry landscape beyond",
+        "busca": "thin air wind analogy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ventania",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Só que grãos finos conseguem ser arrastados nessas condições.",
+        "visual": "close-up detail of fine rust-colored grains rolling along a bare rocky desert surface near a low ridge",
+        "busca": "Martian fine dust",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "grãos",
+        "acao": "a thin layer of fine dust drifts steadily across the ground",
+        "continua": false
+      },
+      {
+        "narracao": "Em Marte, partículas suspensas absorvem radiação solar e aquecem a atmosfera.",
+        "visual": "wide landscape with a low sun casting muted orange rays through a suspended layer of fine airborne dust",
+        "busca": "Mars dust heating",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Essas diferenças térmicas podem mudar a circulação e alimentar novas rajadas.",
+        "visual": "close-up detail of the same airborne dust layer over the plain, fine streamers of particles visible along its lower edge",
+        "busca": "Martian dust circulation",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "rajadas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mais material suspenso significa novo aquecimento, ampliando o fenômeno.",
+        "visual": "wide view across a pale dust bank extending from rocky valley slopes into a distant hazy plain",
+        "busca": "Mars expanding haze",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "aquecimento",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A concentração em altitude diminui o brilho que alcança o chão.",
+        "visual": "close-up detail of a muted solar disk barely visible through thick tawny dust over the same desert valley",
+        "busca": "Mars sky sunlight blocked",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "chão",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O funcionamento daquele robô dependia de painéis solares.",
+        "visual": "complete Opportunity rover under dark dust haze, low solar arrays and all six wheels clearly intact",
+        "busca": "Opportunity solar array",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "solares",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Com menos iluminação, as operações foram suspensas para economizar bateria.",
+        "visual": "close-up detail of dust coating the dark blue solar array of the same rover, partial mast in soft background",
+        "busca": "Opportunity survival mode",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "bateria",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Era como um celular sem recarga esperando a tomada voltar.",
+        "visual": "small portable solar charging panel lying beneath a heavily overcast sky, a disconnected charging cable beside it",
+        "busca": "low solar energy analogy",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "recarga",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Enquanto isso, o Curiosity continuou coletando dados dentro da tempestade.",
+        "visual": "full official Curiosity Mastcam image of thickening 2018 dust haze at Gale crater, original landscape framed intact",
+        "busca": "Curiosity dust storm",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Curiosity",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Curiosity 2018 dust storm Mastcam",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Ele tinha uma fonte nuclear, independente daquela claridade.",
+        "visual": "complete Curiosity rover on rocky Gale crater ground with its intact rear radioisotope power unit seen from a distance",
+        "busca": "Curiosity power system",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nuclear",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso, conseguiu acompanhar alterações do ambiente ao redor.",
+        "visual": "close-up detail of the mast and environmental sensors on the same intact Curiosity rover, authentic mechanical structures",
+        "busca": "Curiosity weather instruments",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ambiente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em junho, o Opportunity perdeu contato e jamais voltou a responder.",
+        "visual": "wide aerial landscape of Perseverance Valley in Mars under dim dusty skies, no rover wreckage or invented damage visible",
+        "busca": "Opportunity last landscape",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "contato",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em Marte, cientistas ainda investigam o gatilho dos maiores eventos.",
+        "visual": "complete Mars Reconnaissance Orbiter above a partially dust-covered Mars globe with both solar arrays intact",
+        "busca": "Mars orbital observation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gatilho",
+        "acao": "the orbiter glides slowly across the fixed curved horizon",
+        "continua": false
+      },
+      {
+        "narracao": "Nem todo evento regional cresce até encobrir o globo.",
+        "visual": "close-up detail of a local ochre dust bank on the globe near the limb, neighboring terrain still visible",
+        "busca": "Mars regional weather",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "globo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O maior risco demonstrado naquele caso não foi o empurrão do vento.",
+        "visual": "complete solar-powered rover standing intact on flat red regolith with faint dust drifting across its wheels",
+        "busca": "Mars stationary rover",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "risco",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O escurecimento prolongado encerrou uma missão de quinze anos.",
+        "visual": "close-up detail of the rover's dusty solar panels beneath a dim amber sky, no broken equipment present",
+        "busca": "Opportunity dust silence",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escurecimento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comente: painéis solares ou gerador nuclear nesses desertos? Siga o Cenaria.",
+        "visual": "wide Martian terrain viewed beside two different intact rover designs at a distance, solar array and rear power unit visible",
+        "busca": "Mars rover engineering",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desertos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em Marte, o risco da tempestade global foi perder energia.",
+        "visual": "low-angle view from behind a stationary intact Opportunity rover toward a dark red dust-covered Martian horizon",
+        "busca": "Mars dust covered horizon",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Marte",
+        "acao": "fine suspended dust drifts slowly across the fixed horizon",
+        "continua": false
+      }
+    ]
+  }
+}

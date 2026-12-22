@@ -1,0 +1,425 @@
+{
+  "tema": "Titã: Dragonfly ganhou em novembro de 2026 instrumento DraGNS para avaliar a composição e a profundidade do gelo sob materiais orgânicos",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Titã: como Dragonfly vai descobrir o que existe sob o chão",
+    "descricao": "A NASA instalou um instrumento capaz de avaliar a composição do solo de Titã. Como ele vai escolher os melhores lugares para investigar?",
+    "hashtags": [
+      "espaco",
+      "tita",
+      "dragonfly",
+      "nasa",
+      "astronomia"
+    ],
+    "comentario": "Você prefere investigar as dunas ou o terreno rico em gelo?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você pousasse num deserto gelado de Titã?",
+        "final": "Em Titã, a escolha de cada pouso começa pela química do chão."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você atravessasse as dunas geladas de Titã?",
+        "final": "A missão procura em Titã os lugares mais promissores para estudar química."
+      },
+      {
+        "tipo": "fato",
+        "texto": "Titã tem dunas escuras num deserto congelado.",
+        "final": "Em Titã, os sensores vão ajudar a escolher quais terrenos investigar."
+      }
+    ],
+    "fio": {
+      "assunto": "Titã",
+      "pergunta": "Como a missão Dragonfly vai descobrir a composição do terreno de Titã antes de escolher onde analisar?",
+      "resposta": "O instrumento DraGNS estudará sinais de raios gama e nêutrons para identificar elementos, diferenciar materiais superficiais e estimar camadas de gelo, antes de análises detalhadas."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "Titan's cold orange atmospheric haze, icy terrain and Dragonfly rotorcraft scientific mission",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você pousasse num deserto gelado de Titã?",
+        "visual": "long dark equatorial dunes on Titan beneath opaque orange atmospheric haze, low distant viewpoint with a single icy outcrop",
+        "busca": "Titan dunes landscape",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Titã",
+        "acao": "fine dark grains drift gently across the dune surface",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Lá faz cerca de cento e setenta e nove graus negativos.",
+        "visual": "complete Huygens probe surface photograph showing rounded ice pebbles under a muted orange sky, framed without invented details",
+        "busca": "Titan surface Huygens",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "negativos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Huygens Titan surface photograph",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Como a NASA pretende descobrir o que existe debaixo daquele chão?",
+        "visual": "complete Dragonfly rotorcraft concept above a flat icy dune field, eight rotors intact and orange horizon, distant viewpoint",
+        "busca": "Dragonfly Titan terrain",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NASA Dragonfly Titan concept",
+          "midia": "imagem"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "O Dragonfly recebeu um instrumento em novembro de 2026.",
+        "visual": "complete NASA cleanroom image of the DraGNS installation on Dragonfly, distant technicians and actual instrument visible",
+        "busca": "Dragonfly DraGNS installation",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Dragonfly",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Dragonfly DraGNS installation NASA",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Por que medir a composição antes de recolher amostras?",
+        "visual": "two contrasting terrain patches beside a low dune ridge, dark organic sand and pale ice-rich stones in muted daylight",
+        "busca": "Dragonfly terrain choice",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "composição",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em Titã, até uma pedra pode ser de gelo.",
+        "visual": "close-up detail of pale water-ice stones emerging from the darker granular surface at the edge of the dune",
+        "busca": "Titan water ice",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Titã",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Espera, então o que corre pelos rios não é água?",
+        "visual": "a winding channel flowing into a distant dark hydrocarbon lake on Titan, viewed from high above under hazy sky",
+        "busca": "Titan river lake",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rios",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Metano e etano são líquidos naquele frio extremo.",
+        "visual": "close-up detail of the smooth dark hydrocarbon shore with scattered icy pebbles beneath the orange haze, elevated viewpoint",
+        "busca": "Titan methane lakes",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Metano",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A água congelada faz o papel das nossas pedras.",
+        "visual": "intact rounded water-ice pebbles scattered on a dark Titan plain, seen at ground level under dim orange illumination",
+        "busca": "Titan Huygens pebbles",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "congelada",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Aquela areia das dunas pode ter ingredientes completamente diferentes?",
+        "visual": "complete Cassini radar image of dark longitudinal dunes on Titan, displayed flat within a dark surround",
+        "busca": "Titan Cassini dunes",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "areia",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Cassini Titan equatorial dunes",
+          "midia": "imagem"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, há depósitos orgânicos que interessam à missão espacial.",
+        "visual": "dark granular organic sediment bank covering pale icy ground, low-angle viewpoint across the edge of adjacent dune ridges",
+        "busca": "Titan organic deposits",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "orgânicos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que a espessura dessa cobertura escura pode variar entre lugares.",
+        "visual": "close-up detail of a naturally eroded dark sediment edge exposing a lighter underlying icy layer, photographed from the side",
+        "busca": "Titan sediment layers",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "espessura",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Como um robô voador descobre isso sem escavar primeiro?",
+        "visual": "complete Dragonfly rotorcraft flying level across Titan's low dunes, eight rotors and two landing skids intact",
+        "busca": "Dragonfly future flight",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escavar",
+        "acao": "the intact rotorcraft advances steadily above the dune field",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Ele vai medir raios gama e nêutrons refletidos pelo terreno.",
+        "visual": "complete photograph of Dragonfly's DraGNS scientific detector components in the clean laboratory, instrument mounted on its landing skid",
+        "busca": "DraGNS sensor hardware",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nêutrons",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Dragonfly gamma ray spectrometer",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Esses sinais variam de acordo com os elementos presentes na amostra.",
+        "visual": "close-up detail of the instrument housing mounted to a landing skid, with a plain protective casing and metallic fasteners",
+        "busca": "Dragonfly detector concept",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "elementos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Como reconhecer materiais pelo jeito que respondem a um teste?",
+        "visual": "several distinct rock and ice samples on a simple science laboratory tray beside a compact non-specific measuring instrument",
+        "busca": "material test analogy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "materiais",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, em Titã os resultados podem revelar camadas escondidas.",
+        "visual": "side view of a small natural ice exposure beneath dark sediment, with the overlying layer still covering most of it",
+        "busca": "Titan buried ice",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "escondidas",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Dá até para estimar a profundidade do gelo próximo da superfície.",
+        "visual": "close-up detail of the uneven boundary between dark overburden and a pale icy layer on the same exposure",
+        "busca": "Titan shallow ice",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "profundidade",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas o frio não vai atrapalhar o detector?",
+        "visual": "complete Dragonfly rotorcraft standing on intact landing skids on a cold flat Titan surface, instrument located low on its side",
+        "busca": "Dragonfly Titan landing",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "frio",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O instrumento foi desenvolvido para suportar as temperaturas de Titã.",
+        "visual": "complete NASA image of a Dragonfly detector being fitted into its mount in the cleanroom, workers small in frame",
+        "busca": "Dragonfly detector integration",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Titã",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Dragonfly DraGNS integration 2026",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Ele aproveita o frio do ambiente, sem precisar de refrigeração mecânica.",
+        "visual": "close-up detail of the compact external instrument housing in cold orange atmospheric conditions, part of the intact skid visible",
+        "busca": "Titan cold instrument",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "refrigeração",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E quando essa procura sai dos laboratórios?",
+        "visual": "wide cleanroom photograph of equipment and spacecraft assembly stands during Dragonfly construction, all equipment intact",
+        "busca": "Dragonfly spacecraft preparation",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "laboratórios",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A NASA planeja lançar a sonda em julho de 2028.",
+        "visual": "close-up detail of the Dragonfly spacecraft assembly hardware and protective components within the same cleanroom, mounted on a support stand",
+        "busca": "Dragonfly spacecraft concept",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "2028",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "A chegada à lua de Saturno está prevista para o fim de 2034.",
+        "visual": "Titan crossing below distant Saturn and its thin visible rings, viewed from space across a black background",
+        "busca": "Titan Saturn destination",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "2034",
+        "acao": "Titan moves steadily across the distant ringed planet",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Primeiro escolhem os locais e depois investigam a química?",
+        "visual": "complete Dragonfly rotorcraft standing on a level sediment patch with an icy ridge behind it and unobstructed landing skids",
+        "busca": "Dragonfly sampling site",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "química",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, os dados guiarão análises mais detalhadas das substâncias disponíveis.",
+        "visual": "close-up detail of the dark granular ground beside one of the rotorcraft's landing skids, no drilling action or damage",
+        "busca": "Dragonfly soil investigation",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "substâncias",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Segue o Cenaria pra acompanhar essa viagem espacial.",
+        "visual": "complete Dragonfly rotorcraft above a distant ridge of Titan with an orange hazy horizon, seen from behind at altitude",
+        "busca": "Dragonfly Titan horizon",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espacial",
+        "acao": "the intact rotorcraft flies smoothly forward along the ridge",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: prefere investigar dunas ou terreno rico em gelo?",
+        "visual": "wide view of a dark longitudinal dune lying beside patches of pale icy material in the same cold Titan plains",
+        "busca": "Titan ice dune contrast",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "dunas",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em Titã, a escolha de cada pouso começa pela química do chão.",
+        "visual": "complete Dragonfly rotorcraft in level flight above a flat area of contrasting sediments and icy ground at twilight",
+        "busca": "Dragonfly Titan terrain",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Titã",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "tema": "Roman: o coronógrafo da NASA suprime brilho estelar em mais de dez milhões de vezes para preparar imagens de exoplanetas",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Roman bloqueou o brilho estelar dez milhões de vezes",
+    "descricao": "O observatório Roman superou a meta de redução de brilho estelar em dezembro. Como isso ajuda a fotografar planetas?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "roman",
+      "exoplanetas",
+      "nasa"
+    ],
+    "comentario": "Qual seria a descoberta mais emocionante: um gigante ou outra Terra?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "O Roman bloqueou brilho estelar dez milhões de vezes.",
+        "final": "Ao reduzir o ofuscamento, o Roman prepara a próxima geração de fotografias planetárias."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Como o Roman escondeu tanto brilho de uma estrela?",
+        "final": "O Roman está aprendendo a separar um mundo do clarão vizinho."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Roman abriu um caminho para enxergar planetas ocultos.",
+        "final": "Com o Roman, apagar o ofuscamento pode revelar mundos hoje escondidos."
+      }
+    ],
+    "fio": {
+      "assunto": "Roman",
+      "pergunta": "Como o Roman está vencendo o brilho das estrelas para fotografar exoplanetas?",
+      "resposta": "Bloqueia o centro luminoso, corrige imperfeições com espelhos flexíveis e separa reflexos do instrumento por meio de imagens em ângulos diferentes."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "Roman Space Telescope in space during commissioning, optical laboratory and distant planetary systems",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "O Roman bloqueou brilho estelar dez milhões de vezes.",
+        "visual": "complete Nancy Grace Roman Space Telescope floating in black space with intact cylindrical silver body and extended solar arrays, distant starfield",
+        "busca": "Roman coronagraph telescope",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "the intact telescope slowly turns against a fixed starfield",
+        "continua": false
+      },
+      {
+        "narracao": "Na estrela Onze da Ursa Menor, a redução foi ainda maior.",
+        "visual": "complete NASA comparison image of the treated star eleven Ursae Minoris within the coronagraph field, shown on dark backing",
+        "busca": "Roman Ursa Minoris",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Ursa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Roman 11 Ursae Minoris coronagraph",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A NASA anunciou o resultado em vinte e dois de dezembro.",
+        "visual": "complete Roman observatory cleanroom image showing the telescope before launch inside its tall cylindrical enclosure, distant technicians",
+        "busca": "Roman NASA commissioning",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Roman telescope cleanroom NASA",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Mas é difícil fotografar um exoplaneta junto ao astro vizinho.",
+        "visual": "bright star surrounded by faint glare with a small distant unresolved companion in a realistic optical illustration, deep space",
+        "busca": "exoplanet star glare",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "exoplaneta",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O desafio é encontrar o pontinho escondido pelo ofuscamento.",
+        "visual": "close-up detail of the faint point partly obscured by the bright star's broad diffuse halo in the same optical view",
+        "busca": "faint planet glare",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escondido",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como tentar distinguir um vaga-lume aceso ao lado de um farol.",
+        "visual": "a tiny firefly close to the edge of a distant car headlamp at night, low angle beside dark grass",
+        "busca": "firefly headlight analogy",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vaga-lume",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma máscara intercepta o centro mais intenso do feixe recebido.",
+        "visual": "optical test bench with a small circular occulting mask centered on a beam inside a dark laboratory",
+        "busca": "stellar occulting mask",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "máscara",
+        "acao": "the optical bench stage slides slowly forward beneath fixed laboratory illumination",
+        "continua": false
+      },
+      {
+        "narracao": "Já existe esse instrumento no Hubble: chama-se coronógrafo.",
+        "visual": "complete Hubble Space Telescope orbiting above Earth's curved horizon, cylindrical silver body and two blue solar wings intact",
+        "busca": "Hubble coronagraph spacecraft",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Hubble",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble space telescope orbit",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Só que pequenos defeitos ainda espalham reflexos pela imagem.",
+        "visual": "an optical detector view with a masked central spot surrounded by uneven faint speckles of stray scattered starlight",
+        "busca": "residual starlight glare",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "reflexos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um espelho aparentemente perfeito pode espalhar pequenas manchas pelo campo escuro.",
+        "visual": "close-up detail of a few residual speckles within the dark optical field, the occulted central region outside the crop",
+        "busca": "telescope optical speckles",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "manchas",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Dois pequenos espelhos deformáveis ajudam o Roman a corrigir essas imperfeições.",
+        "visual": "two small circular reflective optical components mounted within a large instrument assembly viewed from slightly above inside a clean laboratory",
+        "busca": "Roman deformable mirrors",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espelhos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Cada superfície tem cerca de mil e seiscentos atuadores.",
+        "visual": "close-up detail of one thin reflective mirror mounted above its compact precision support assembly inside the instrument",
+        "busca": "Roman optical mirror",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "atuadores",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como alisar uma ondulação quase invisível antes de refletir uma lanterna.",
+        "visual": "a narrow beam reflected across a slightly uneven metallic test surface, with the reflected pattern falling on a dark wall",
+        "busca": "smooth mirror analogy",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ondulação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Foram dezenas de ajustes demorados usando a estrela Beta Carinae como alvo.",
+        "visual": "the complete public Roman coronagraph comparison of Beta Carinae with successive reductions in scattered starlight, placed against black",
+        "busca": "Roman Beta Carinae",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Carinae",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Roman Beta Carinae coronagraph",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Diante de um astro mais fraco, as correções continuaram funcionando.",
+        "visual": "a dark detector field with a small central occulting mask and very faint surrounding optical speckles, directly front facing",
+        "busca": "coronagraph faint field",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "correções",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas ainda havia uma maneira de distinguir o que restava ali.",
+        "visual": "close-up detail of the edge of a dark central occulting region and several isolated residual speckles beyond it",
+        "busca": "Roman residual glare",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distinguir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A equipe girou o observatório para registrar ângulos ligeiramente diferentes.",
+        "visual": "complete Roman Space Telescope rotating gently, cylindrical body and solar array intact with a fixed distant star beyond it",
+        "busca": "Roman telescope rotation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ângulos",
+        "acao": "the complete telescope performs a slow controlled roll in place",
+        "continua": false
+      },
+      {
+        "narracao": "Uma mancha da própria lente acompanha a rotação da câmera fotográfica.",
+        "visual": "an old camera on a tripod aimed at distant lights, with soft reflections on its front lens, oblique close view",
+        "busca": "camera smudge analogy",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rotação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Já o ponto celeste mantém sua posição após alinhar as fotos.",
+        "visual": "two aligned optical fields showing the same distant star position and differing instrument artifacts, without labels or axes",
+        "busca": "stellar image alignment",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "posição",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Assim, o processamento ajuda a retirar o ruído óptico restante.",
+        "visual": "close-up detail of the coincident faint points within the aligned fields, surrounding residual speckles smaller and less prominent",
+        "busca": "optical comparison detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "ruído",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comparada à do Hubble, a supressão do clarão é cem vezes melhor.",
+        "visual": "full official Roman coronagraph starlight reduction graphic showing the progressive optical comparison, presented on a plain dark background",
+        "busca": "Roman coronagraph result",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Roman coronagraph starlight reduction",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Isso poderá ajudar a fotografar gigantes parecidos com Júpiter.",
+        "visual": "a gas giant analog with subtle natural cloud bands orbiting widely around a distant sunlike star, unobscured deep space view",
+        "busca": "Jupiter analog orbit",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Júpiter",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas detectar mundos rochosos como o nosso exige um contraste maior.",
+        "visual": "close-up detail of the tiny reflective crescent of a distant rocky Earth analog beside much brighter scattered stellar light",
+        "busca": "Earth distant star",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "contraste",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A Terra parece dez bilhões de vezes mais tênue que o Sol.",
+        "visual": "a wide view of the small Earth near the edge of the immense Sun at a physically plausible distant viewpoint",
+        "busca": "Earth Sun comparison",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Chegar a essa diferença ainda exigirá novas tecnologias.",
+        "visual": "close-up detail of the thin reflected crescent of the same distant Earth analog, tiny compared with the luminous star beyond",
+        "busca": "future exoplanet optics",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tecnologias",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Essa meta técnica não equivale à descoberta de uma nova Terra.",
+        "visual": "complete orbiting Roman Space Telescope seen from behind its extended solar panels in black space, distant crescent Earth",
+        "busca": "Roman in deep space",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "meta",
+        "acao": "the spacecraft glides slowly to the right across the fixed field",
+        "continua": false
+      },
+      {
+        "narracao": "Gigante ou rochoso: qual foto seria mais emocionante? Comente e siga.",
+        "visual": "one distant gas giant and one tiny rocky world in separate viewing directions within a plausible planetary system",
+        "busca": "exoplanet comparison still",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rochoso",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ao reduzir o ofuscamento, o Roman prepara a próxima geração de fotografias planetárias.",
+        "visual": "close-up detail of the faint rocky world in the preceding planetary system, a tiny illuminated crescent set against black space",
+        "busca": "Roman telescope planet search",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Roman",
+        "acao": "",
+        "continua": true
+      }
+    ]
+  }
+}
