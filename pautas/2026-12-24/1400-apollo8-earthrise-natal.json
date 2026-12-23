@@ -1,0 +1,421 @@
+{
+  "tema": "Apollo 8: o nascer da Terra fotografado no Natal de 1968 e a perspectiva que Artemis II repetiu em 2026",
+  "estrutura": "curiosidade",
+  "fonte": "https://science.nasa.gov/earth/earth-observatory/earthrise-revisited-82693/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Apollo 8: por que a Terra nasceu no céu na véspera do Natal?",
+    "descricao": "Em 1968, a Apollo 8 registrou o nascer da Terra sobre a Lua e a Artemis II viu o movimento inverso em 2026. Por que esse fenômeno depende da posição de quem observa?",
+    "hashtags": [
+      "espaco",
+      "apollo8",
+      "artemis",
+      "lua",
+      "astronomia"
+    ],
+    "comentario": "Você fotografaria a paisagem lunar ou a Terra aparecendo?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você visse a Terra nascer?",
+        "final": "A Apollo 8 viu nosso lar aparecer porque contornava a Lua."
+      },
+      {
+        "tipo": "fato",
+        "texto": "E se você orbitasse a Lua no Natal?",
+        "final": "Foi o movimento da Apollo 8 que fez nosso lar aparecer."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Apollo 8 encontrou um amanhecer diferente na véspera natalina.",
+        "final": "A Apollo 8 fotografou nosso lar surgindo sobre a paisagem lunar."
+      }
+    ],
+    "fio": {
+      "assunto": "Apollo 8",
+      "pergunta": "Por que os astronautas da Apollo 8 viram a Terra nascer sobre a Lua?",
+      "resposta": "O movimento da nave ao redor da Lua fez a Terra surgir acima da borda lunar, e a rotação da cápsula abriu a visão pelas janelas."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você visse a Terra nascer?",
+        "visual": "view from a spacecraft window of a small blue Earth rising above the curved gray lunar horizon",
+        "busca": "lunar Earthrise orbit",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nascer",
+        "acao": "Earth slowly rises over the lunar horizon",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Na véspera do Natal de 1968, Apollo 8 contornava a Lua.",
+        "visual": "Apollo 8 complete command and service module flying above rugged lunar terrain, viewed against black space",
+        "busca": "Apollo 8 spacecraft",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "1968",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Apollo 8 spacecraft",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Era a quarta volta, quando nosso planeta apareceu no horizonte.",
+        "visual": "the small partly illuminated blue Earth emerges beyond the barren curved gray surface seen from lunar orbit",
+        "busca": "Apollo 8 Earthrise",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Apollo 8 Earthrise",
+          "midia": "imagem",
+          "arquivo": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas por que surgiu justamente naquela posição da nave?",
+        "visual": "close-up detail of the distant blue globe just above the curved gray lunar rim, empty black background",
+        "busca": "Earthrise lunar limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "posição",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "O segredo estava na trajetória e na orientação das janelas.",
+        "visual": "Apollo command module interior seen from behind seated astronauts gazing through side windows into the black void",
+        "busca": "Apollo command cabin",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "orientação",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Frank Borman iniciou uma rotação para ajustar o veículo.",
+        "visual": "complete white Apollo 8 command and service module rotating gently over the cratered lunar surface",
+        "busca": "Apollo command module",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rotação",
+        "acao": "the spacecraft rolls slowly around its long axis",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Aí William Anders encontrou aquele clarão azul onde esperava fotografar rochas.",
+        "visual": "astronaut in vintage Apollo flight suit seen from behind looking out a small cabin window towards Earth",
+        "busca": "William Anders Earthrise",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "A primeira fotografia ficou em preto e branco?",
+        "visual": "close-up detail of the rectangular black and white Earthrise photograph resting on an unmarked dark surface",
+        "busca": "Apollo Earthrise monochrome",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fotografia",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Apollo 8 black white Earthrise",
+          "midia": "imagem",
+          "arquivo": true
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, depois colocou película colorida para eternizar aquele instante raro.",
+        "visual": "vintage medium format Hasselblad space camera on a spacecraft interior shelf beside a film magazine, no lettering",
+        "busca": "Apollo Hasselblad camera",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "película",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O contraste daquele brilho contra um deserto silencioso parece impossível.",
+        "visual": "the iconic half illuminated blue planet suspended above a gray cratered horizon in the deep black of space",
+        "busca": "Apollo 8 Earthrise",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "contraste",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Apollo 8 color Earthrise",
+          "midia": "imagem",
+          "arquivo": true
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que eu imaginava um amanhecer assim diariamente.",
+        "visual": "close-up detail of the curved barren lunar limb beneath the distant globe, black sky surrounding both",
+        "busca": "Earthrise lunar surface",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "amanhecer",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Na maior parte do lado próximo, o globo permanece quase parado.",
+        "visual": "view from a fixed point on the lunar nearside plain, blue Earth hanging high in a clear black sky",
+        "busca": "Earth lunar nearside",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "parado",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "É porque a Lua praticamente mantém a mesma face voltada para nós.",
+        "visual": "Earth and Moon shown in true spherical form against deep space, near side of the satellite oriented towards Earth",
+        "busca": "tidally locked Moon",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "face",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então é como enxergar uma cidade de um carro andando?",
+        "visual": "view from the passenger window of a moving car as a hillside obscures an urban skyline in daylight",
+        "busca": "car hill skyline",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "carro",
+        "acao": "the car moves slowly past the hill",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Exatamente, a colina encobre os prédios até mudarmos nosso ponto de vista.",
+        "visual": "close-up detail of building rooftops beginning to emerge beyond a green hillside seen through a side window",
+        "busca": "hill hidden buildings",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "prédios",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "No caso da Apollo 8, o horizonte mudou durante a viagem.",
+        "visual": "complete Apollo 8 spacecraft travelling past a curved gray landscape with Earth partly visible beyond the lunar limb",
+        "busca": "Apollo lunar orbit",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "viagem",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas teria sido possível registrar o mesmo fenômeno bem mais cedo?",
+        "visual": "close-up detail of a small side window on a historic Apollo command module, gray terrain reflected in its glass",
+        "busca": "Apollo side window",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cedo",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, a NASA reconstituiu as voltas usando imagens e mapas lunares.",
+        "visual": "Lunar Reconnaissance Orbiter complete spacecraft above a gray cratered surface, solar panels and instruments intact",
+        "busca": "Lunar Reconnaissance Orbiter",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "reconstituiu",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Lunar Reconnaissance Orbiter",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Nas três primeiras, nenhuma janela estava apontada para o lugar certo.",
+        "visual": "Apollo capsule interior viewed from behind a seated astronaut, side window framing the gray terrain rather than Earth",
+        "busca": "Apollo cabin windows",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "três",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "E neste ano nós conseguimos ver aquilo acontecer ao contrário?",
+        "visual": "close-up detail of a small window frame with a dark lunar rim partly covering a distant blue globe",
+        "busca": "spacecraft window Earth",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "contrário",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em seis de abril, a Artemis II fotografou a Terra se pondo.",
+        "visual": "crescent Earth sinking behind the cratered lunar far side as photographed from Orion, composition with deep black sky",
+        "busca": "Artemis II Earthset",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "abril",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Artemis II Earthset",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "O voo passou atrás do satélite, interrompendo temporariamente o contato direto.",
+        "visual": "complete Orion spacecraft with four solar array wings moving behind the gray spherical Moon, deep space perspective",
+        "busca": "Orion lunar flyby",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "contato",
+        "acao": "Orion glides slowly past the lunar limb",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Quarenta minutos depois, outra foto registrou o reaparecimento do nosso lar.",
+        "visual": "the blue white crescent Earth emerging over the dark rugged lunar horizon, viewed from Orion in deep space",
+        "busca": "Artemis II Earthrise",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Quarenta",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Artemis II Earthrise",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Que estranho, mudar a perspectiva faz nosso mundo sumir.",
+        "visual": "close-up detail of the tiny illuminated crescent Earth beyond dark crater rims, vast black area around it",
+        "busca": "crescent Earth horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "perspectiva",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "A distância transformou bilhões de vidas num único ponto luminoso.",
+        "visual": "distant crescent Earth appearing very small beside an enormous rugged lunar limb, empty black space dominating",
+        "busca": "distant blue Earth",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilhões",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Segue o Cenaria para outras viagens pelas imagens reais do universo.",
+        "visual": "close-up detail of the partially illuminated blue crescent with a thin glowing atmospheric edge against black space",
+        "busca": "Earth blue crescent",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Cenaria",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você fotografaria o chão lunar ou esse pedacinho de casa?",
+        "visual": "view from inside a spacecraft window with gray craters below and a tiny bright blue globe above",
+        "busca": "lunar window view",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fotografaria",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "A Apollo 8 viu nosso lar aparecer porque contornava a Lua.",
+        "visual": "wide view from lunar orbit of a blue half illuminated Earth suspended over a deserted gray curved surface",
+        "busca": "Apollo 8 Earthrise",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "lar",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

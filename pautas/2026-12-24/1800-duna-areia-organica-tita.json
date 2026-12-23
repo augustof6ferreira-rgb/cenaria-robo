@@ -1,0 +1,379 @@
+{
+  "tema": "Radar Duna Parte Três: a composição das dunas escuras equatoriais de Titã observadas pelo radar de Cassini",
+  "estrutura": "curiosidade",
+  "fonte": "https://science.nasa.gov/photojournal/titan-t17-viewed-by-cassinis-radar-sept-7-2006/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Duna na vida real: de que é feita a areia de Titã?",
+    "descricao": "O radar da Cassini revelou campos de dunas gigantes em Titã, possivelmente feitas de compostos orgânicos. De onde vêm os grãos escuros que cobrem esse mundo?",
+    "hashtags": [
+      "duna",
+      "tita",
+      "saturno",
+      "astronomia",
+      "universo"
+    ],
+    "comentario": "Qual hipótese você acha mais curiosa: grãos orgânicos ou gelo revestido?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Titã tem dunas gigantes de material escuro.",
+        "final": "Titã provavelmente esconde nas dunas os produtos químicos fabricados no céu."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Titã: o que forma suas dunas escuras?",
+        "final": "A composição das dunas de Titã ainda precisa ser confirmada."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Titã guarda um terreno sombrio de química celeste.",
+        "final": "As dunas de Titã podem conter produtos fabricados na atmosfera."
+      }
+    ],
+    "fio": {
+      "assunto": "Titã",
+      "pergunta": "De que são feitas as dunas escuras de Titã?",
+      "resposta": "Provavelmente de partículas orgânicas sólidas ou gelo revestido de compostos orgânicos formados na atmosfera; a composição exata ainda precisa ser confirmada."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Titã tem dunas gigantes de material escuro.",
+        "visual": "vast dark parallel dunes stretching towards an orange hazy horizon on Saturn's moon Titan, low viewpoint between ridges",
+        "busca": "Titan dark dunes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gigantes",
+        "acao": "wind carries fine dark grains along the ridge",
+        "continua": false
+      },
+      {
+        "narracao": "Duna: Parte Três lembra um deserto real, mas muito diferente do Saara.",
+        "visual": "wide arid Sahara landscape with pale golden dunes extending towards the horizon under bright blue daylight",
+        "busca": "Sahara desert dunes",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "deserto",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em fevereiro de dois mil e cinco, Cassini identificou essas formações.",
+        "visual": "Cassini spacecraft complete with white high gain antenna and extended instrument boom flying above hazy orange Titan",
+        "busca": "Cassini Titan flyby",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Cassini",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Cassini Titan spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Algumas chegam a cem metros de altura e ultrapassam cem quilômetros.",
+        "visual": "vast linear dark dune crests across a flat alien plain, distant ridges fading into the orange haze",
+        "busca": "Titan longitudinal dunes",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "altura",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Titan dunes Cassini radar",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Só que a composição dessa areia pode revelar uma química incomum.",
+        "visual": "close-up detail of dark granular material covering the crest of an elongated dune, hazy amber sky behind",
+        "busca": "Titan sand grains",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "composição",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A atmosfera densa escondia o relevo das fotografias comuns.",
+        "visual": "Titan as a complete orange hazy sphere viewed from orbit, thick atmospheric layers soften the distant limb",
+        "busca": "Titan atmosphere haze",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "atmosfera",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Titan haze Cassini",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A sonda então enviou pulsos de rádio para mapear o relevo.",
+        "visual": "Cassini spacecraft complete white dish antenna directed towards the orange moon surface, viewed from high lunar orbit",
+        "busca": "Cassini radar instrument",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "pulsos",
+        "acao": "the spacecraft glides above the hazy moon",
+        "continua": false
+      },
+      {
+        "narracao": "Funciona como ouvir um grito retornando das paredes de cavernas.",
+        "visual": "a lone figure seen from behind at the entrance of a vast rocky cavern, distant walls fading into darkness",
+        "busca": "cavern acoustic echo",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "grito",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O eco revelou faixas escuras paralelas no equador de Titã.",
+        "visual": "black and white radar map of Titan equatorial terrain showing long parallel dark bands between brighter regions",
+        "busca": "Titan equatorial dunes",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "equador",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Titan T17 Cassini radar",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Algumas faixas desviam de obstáculos altos em vez de atravessá-los.",
+        "visual": "close-up detail of long dark radar bands curving around an irregular bright elevated region, grainy scientific radar texture",
+        "busca": "Titan dunes obstacles",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "obstáculos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Esse padrão lembra campos de dunas terrestres esculpidos pelo vento.",
+        "visual": "parallel linear sand ridges in Namibian desert surrounding a rocky hill, aerial photograph showing distinctive curves",
+        "busca": "Namibia linear dunes",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "esculpidos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Namibia Titan Cassini comparison",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Porém, os grãos do nosso planeta são frequentemente ricos em silicatos.",
+        "visual": "close-up detail of pale quartz sand surrounding tiny broken mineral crystals under a laboratory microscope, shallow depth of field",
+        "busca": "quartz sand microscope",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silicatos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "São minerais presentes nas rochas que se desfazem com o tempo.",
+        "visual": "weathered granite outcrop with small fragments and sand accumulating at its base in harsh desert sunlight",
+        "busca": "weathered granite sand",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "minerais",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Naquele satélite, pesquisadores suspeitam de partículas formadas por compostos orgânicos sólidos.",
+        "visual": "small dark organic granules in an unmarked sample dish under laboratory side lighting, realistic hypothetical material",
+        "busca": "organic sand particles",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "orgânicos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Outra possibilidade é gelo de água recoberto por material rico em carbono.",
+        "visual": "close-up detail of several pale ice grains coated with dark brown organic material, on a cold laboratory surface",
+        "busca": "coated ice grains",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "gelo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É parecido com pedrinhas brancas cobertas de pó de café escuro.",
+        "visual": "small white pebbles partly covered with dark coffee grounds on a clean stone countertop under natural daylight",
+        "busca": "coffee coated pebbles",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "café",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A hipótese começa bem acima da superfície, num céu de névoa sombria.",
+        "visual": "complete Titan globe with layers of orange haze and a detached thin upper atmospheric layer against black space",
+        "busca": "Titan atmospheric layers",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "névoa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Titan haze layers Cassini",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Raios solares ajudam a desencadear reações envolvendo metano e nitrogênio.",
+        "visual": "close-up detail of sunlit upper atmospheric layers above Titan, faint golden haze along the edge of the sphere",
+        "busca": "Titan upper atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "metano",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "As moléculas resultantes podem formar um pó escuro que desce lentamente.",
+        "visual": "tiny dark particles descending through thick amber atmospheric haze towards an indistinct distant rocky surface",
+        "busca": "Titan aerosol particles",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "moléculas",
+        "acao": "fine particles drift slowly downward",
+        "continua": false
+      },
+      {
+        "narracao": "Ao chegar embaixo, parte desse depósito pode alimentar o terreno arenoso.",
+        "visual": "barren dark plain beneath orange clouds on Titan, small granules collected around low icy boulders at ground level",
+        "busca": "Titan organic deposits",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "depósito",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas o mistério é descobrir como os grãos crescem até virar areia.",
+        "visual": "close-up detail of isolated dark grains in different sizes on the alien ground, several tiny granules clustered together",
+        "busca": "organic grain clusters",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "descobrir",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em setembro de dois mil e seis, os mapas revelaram cristas colossais.",
+        "visual": "wide Cassini radar view of long dark parallel ridges near a circular impact crater in Titan equatorial terrain",
+        "busca": "Titan T17 radar",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cristas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Titan T17 Cassini radar",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Essas montanhas de sedimentos chegam a mais de um quilômetro de largura.",
+        "visual": "close-up detail of an enormous longitudinal dark dune crest, gently sloping sides spanning a broad shadowed plain",
+        "busca": "Titan dune ridge",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "largura",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O vento pode transportar seus ingredientes e rearranjar tudo durante muito tempo.",
+        "visual": "ground level view of a long dark dune under orange mist, a thin stream of loose particles passing along the slope",
+        "busca": "Titan wind dunes",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "transportar",
+        "acao": "dark sediment drifts steadily across the slope",
+        "continua": false
+      },
+      {
+        "narracao": "A confirmação dependerá de amostras analisadas diretamente no solo desse mundo.",
+        "visual": "close-up detail of a patch of fine dark granular sediment in the foreground, distant icy stones beneath amber haze",
+        "busca": "Titan surface samples",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "amostras",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta: gelo revestido ou grãos orgânicos, e segue o Cenaria.",
+        "visual": "two different plausible dark granular laboratory samples placed side by side in shallow unmarked dishes, overhead view",
+        "busca": "Titan grain candidates",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "orgânicos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Titã provavelmente esconde nas dunas os produtos químicos fabricados no céu.",
+        "visual": "enormous dark parallel sand ridges fading into thick amber atmospheric haze beneath the distant pale orange horizon",
+        "busca": "Titan organic dunes",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "químicos",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

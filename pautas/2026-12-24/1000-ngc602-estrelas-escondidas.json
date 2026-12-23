@@ -1,0 +1,395 @@
+{
+  "tema": "NGC 602: nova imagem MIRI do Webb em dezembro de 2026 revela astros jovens envoltos em poeira e candidato a aglomerado nascente",
+  "estrutura": "noticia",
+  "fonte": "https://esawebb.org/images/potm2612a/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "NGC 602: o Webb revelou estrelas escondidas na poeira",
+    "descricao": "A nova imagem infravermelha revela o que se esconde em um berçário estelar. Como Webb encontra estrelas que outros registros mal mostram?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "jameswebb",
+      "universo",
+      "estrelas"
+    ],
+    "comentario": "O que mais surpreende: a idade dos astros ou o tamanho do berçário?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "NGC 602 esconde estrelas que o Hubble mal enxerga.",
+        "final": "Em NGC 602, o infravermelho abre uma janela para nascimentos ocultos."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "NGC 602: por que tantas estrelas estavam escondidas?",
+        "final": "Em NGC 602, o infravermelho revelou astros que a poeira ocultava."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "NGC 602 guarda um berçário quase invisível.",
+        "final": "O segredo de NGC 602 está na radiação que atravessa a poeira."
+      }
+    ],
+    "fio": {
+      "assunto": "NGC 602",
+      "pergunta": "Como Webb encontra astros recém-nascidos escondidos na poeira de NGC 602?",
+      "resposta": "O instrumento MIRI detecta radiação infravermelha que atravessa melhor a poeira, revelando objetos jovens ocultos."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "NGC 602 esconde estrelas que o Hubble mal enxerga.",
+        "visual": "a remote star cluster surrounded by thick interstellar dust, tiny luminous points emerge at the edges of a dark cloud",
+        "busca": "hidden star cluster",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "esconde",
+        "acao": "dust drifts slowly across the cluster",
+        "continua": false
+      },
+      {
+        "narracao": "A duzentos mil anos-luz, James Webb encontrou centenas de astros jovens.",
+        "visual": "NGC 602 star cluster in the Small Magellanic Cloud, a broad cavity surrounded by filamentary ridges and pinpoint stars",
+        "busca": "NGC 602 Webb",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "centenas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 602 MIRI",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A região fica nos arredores da Pequena Nuvem de Magalhães.",
+        "visual": "Small Magellanic Cloud against a sparse black star field, entire irregular dwarf galaxy seen from a distant viewpoint",
+        "busca": "Small Magellanic Cloud",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Magalhães",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Small Magellanic Cloud",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Há oito milhões de anos, duas conchas de hidrogênio provavelmente colidiram.",
+        "visual": "two enormous curved hydrogen gas shells meeting in the outskirts of a dwarf galaxy, wide astronomical reconstruction",
+        "busca": "hydrogen gas shells",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "colidiram",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas como encontrar os recém-nascidos por trás daquela muralha escura?",
+        "visual": "close-up detail of the dense overlapping gas shell edges, narrow dark ridges obscuring a few points of starlight",
+        "busca": "star forming dust",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escura",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Uma nuvem espessa esconde o brilho visível dos objetos mais novos.",
+        "visual": "dense dust cloud surrounding an infant protostar, its dim central glow barely visible through layers of dusty material",
+        "busca": "embedded young star",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espessa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso, a solução do telescópio foi buscar radiação infravermelha.",
+        "visual": "James Webb Space Telescope, complete gold hexagonal mirror and silver layered sunshield, pointed towards a distant dwarf galaxy",
+        "busca": "Webb space telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "infravermelha",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "James Webb Space Telescope",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Funciona como um sensor térmico encontrando alguém no escuro absoluto.",
+        "visual": "a thermal imaging device on a tripod facing a distant human silhouette in a pitch black room",
+        "busca": "thermal infrared sensor",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "térmico",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Os olhos humanos jamais percebem diretamente esse tipo de energia.",
+        "visual": "close-up detail of the thermal imaging device screen showing a distant human silhouette against a cooler dark background",
+        "busca": "thermal camera screen",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "energia",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O instrumento MIRI detecta comprimentos de onda que atravessam melhor poeira.",
+        "visual": "James Webb MIRI instrument housed within its engineering support structure, laboratory cleanroom wide view under overhead lighting",
+        "busca": "Webb MIRI instrument",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "MIRI",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Webb MIRI instrument",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Assim, o gás deixa de ser apenas uma cortina opaca.",
+        "visual": "thin filaments of gas surrounding a young stellar object, diffuse warm glow emerging between irregular dusty layers",
+        "busca": "protostar gas filaments",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "opaca",
+        "acao": "faint warm emission brightens slowly behind the dust",
+        "continua": false
+      },
+      {
+        "narracao": "Algumas fontes identificadas têm no máximo quinhentos mil anos de idade.",
+        "visual": "close-up detail of an embedded infant stellar object within an irregular dense filament, bright tiny core surrounded by dust",
+        "busca": "young stellar object",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quinhentos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A matéria continua caindo sobre esses corpos, que crescem lentamente.",
+        "visual": "a young protostar surrounded by a flattened disk of gas and dust, visible spiral streams flowing inward",
+        "busca": "protostar accretion disk",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "crescem",
+        "acao": "gas streams spiral slowly inward around the protostar",
+        "continua": false
+      },
+      {
+        "narracao": "Em NGC 602, o Webb registrou diferentes fases dessa formação.",
+        "visual": "wide mid infrared view of NGC 602, glowing filamentary edges enclosing a cavity filled with numerous compact stellar sources",
+        "busca": "NGC 602 infrared",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "fases",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 602 MIRI",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Os mais maduros já saem do casulo e ganham discos.",
+        "visual": "a young star emerging from a diffuse cloud, a flattened ring of dust surrounding the glowing central sphere",
+        "busca": "young star disk",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "discos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É como um redemoinho juntando sujeira ao redor de um centro.",
+        "visual": "close-up detail of dusty particles forming a flattened circular ring around a luminous young stellar core, angled view",
+        "busca": "stellar dust ring",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "redemoinho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Só que uma área específica guarda uma surpresa ainda maior.",
+        "visual": "wide NGC 602 cloud cavity with an elongated orange patch just above a dark band, several bright points nearby",
+        "busca": "NGC 602 protocluster",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "surpresa",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 602 protocluster Webb",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em registros anteriores, uma estrela de quarenta e seis massas solares dominava.",
+        "visual": "a brilliant massive blue white star near a dust lane in NGC 602, surrounding faint stars at great distance",
+        "busca": "NGC 602 NIRCam",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 602 NIRCam",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "No novo retrato, esse farol quase desapareceu diante da emissão difusa.",
+        "visual": "an orange elongated patch above a dark lane within NGC 602, dim pinpoint source among surrounding grains of dust",
+        "busca": "NGC 602 MIRI",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desapareceu",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 602 MIRI",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "O pontinho deu lugar ao provável berçário de vários outros astros.",
+        "visual": "elongated dense cloud core with several tiny embedded points of heat, dark molecular filaments surrounding the clump",
+        "busca": "stellar protocluster core",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "berçário",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A estrutura tem cerca de oito anos-luz de largura estimada.",
+        "visual": "close-up detail of the extended dense cloud core with compact bright sources separated by broad dark gaps",
+        "busca": "cold gas clump",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oito",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Isso equivale a aproximadamente duas viagens até a estrela mais próxima.",
+        "visual": "two distant stars separated by a broad empty black expanse, very wide perspective with subtle sparse background stars",
+        "busca": "nearest star distance",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "viagens",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A temperatura desses casulos pode atingir cento e setenta graus negativos.",
+        "visual": "cold dense dust cloud with a few faint warm cores partially obscured by thick dark ridges",
+        "busca": "cold stellar nursery",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "negativos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Porém, o calor escondido denuncia onde novos corpos estão crescendo.",
+        "visual": "close-up detail of a faint warm pinpoint buried in an opaque cold gas filament, soft glowing edges",
+        "busca": "embedded warm protostar",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "calor",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A observação permite investigar se gerações anteriores estimulam outras a nascer.",
+        "visual": "bright mature stars illuminate the inner edge of a distant molecular cloud lined with newly forming stars",
+        "busca": "stellar feedback cloud",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gerações",
+        "acao": "the surrounding cloud slowly expands outward",
+        "continua": false
+      },
+      {
+        "narracao": "O possível aglomerado nascente ainda precisa ser confirmado com mais medições.",
+        "visual": "close-up detail of several faint compact sources within a dense dusty clump, dark spaces separating each point",
+        "busca": "protocluster candidate",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "confirmado",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta: observar o brilho ou o invisível, e segue o Cenaria.",
+        "visual": "a large observatory dome beneath the clear southern night sky, small scattered stars above the distant horizon",
+        "busca": "southern sky observatory",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "invisível",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em NGC 602, o infravermelho abre uma janela para nascimentos ocultos.",
+        "visual": "a distant star forming cavity with myriad faint newborn stars within glowing clouds, slightly oblique deep space view",
+        "busca": "NGC 602 nursery",
+        "movimento": "afastar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nascimentos",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
