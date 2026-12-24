@@ -1,0 +1,364 @@
+{
+  "tema": "Hipótese de flutuações fundamentais do espaço-tempo: Fermilab Holometer testou correlações previstas e torções entre 2015 e 2021",
+  "estrutura": "teoria",
+  "fonte": "https://news.fnal.gov/2021/02/random-twists-of-place-how-quiet-is-quantum-space-time-at-the-planck-scale/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Holômetro: o teste que procurou um tremor no próprio universo",
+    "descricao": "Fermilab investigou possíveis oscilações muito pequenas na estrutura do espaço-tempo. O que a ausência do sinal realmente revelou?",
+    "hashtags": [
+      "espaco",
+      "fisica",
+      "universo",
+      "holometro",
+      "teorias"
+    ],
+    "comentario": "O espaço é contínuo ou possui uma estrutura ainda desconhecida?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "Em 2015, Holômetro testou se o universo treme.",
+        "final": "O Holômetro encontrou limites para o tremor, não uma resposta definitiva."
+      },
+      {
+        "tipo": "fato",
+        "texto": "2015: Holômetro procurou um tremor no tecido cósmico.",
+        "final": "O Holômetro restringiu certas flutuações, deixando a questão fundamental aberta."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Quarenta metros: Holômetro investigou tremores no universo.",
+        "final": "O Holômetro mostrou quão silencioso é o espaço nas condições investigadas."
+      }
+    ],
+    "fio": {
+      "assunto": "Holômetro",
+      "pergunta": "O Holômetro encontrou flutuações previstas em certas hipóteses sobre o espaço-tempo?",
+      "resposta": "Não detectou os tremores e torções específicos investigados, estabelecendo limites para alguns modelos sem resolver a natureza fundamental do espaço."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Em 2015, Holômetro testou se o universo treme.",
+        "visual": "a long experimental physics laboratory corridor with aligned optical equipment, narrow reflected laser light and dark instrument enclosures",
+        "busca": "Fermilab Holometer laser",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "treme",
+        "acao": "the viewpoint glides slowly down the laboratory corridor",
+        "continua": false
+      },
+      {
+        "narracao": "Em Illinois, Fermilab buscava um possível tremor microscópico do espaço.",
+        "visual": "low industrial Fermilab experiment building with long enclosed laboratory arms viewed from outside on an overcast day",
+        "busca": "Fermilab Holometer building",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Illinois",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Fermilab Holometer experiment",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Craig Hogan propôs um modelo de estrutura fundamental do cosmos.",
+        "visual": "a wide deep space view of distant galaxies separated by enormous empty black regions, sparse faint stars in foreground",
+        "busca": "cosmic space structure",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "estrutura",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Nessa proposta, posições poderiam apresentar uma incerteza imensamente pequena.",
+        "visual": "close-up detail of a dark star field containing tiny faint distant points separated by broad black gaps",
+        "busca": "distant star positions",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "incerteza",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas como investigar algo tão diminuto que jamais apareceria num microscópio?",
+        "visual": "a modern optical microscope on an otherwise empty laboratory bench with a single illuminated specimen holder",
+        "busca": "optical microscope bench",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "diminuto",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A escala de Planck é absurdamente menor que um próton.",
+        "visual": "close-up detail of a microscope objective and empty glass slide with narrow pale reflections against a dark background",
+        "busca": "microscope objective lens",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "Planck",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como comparar a extensão do cosmo com um grão microscópico.",
+        "visual": "a single tiny speck of dust on a dark surface beneath a distant night sky, extreme macro foreground",
+        "busca": "dust cosmic scale",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "grão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A hipótese previa um sinal de flutuações correlacionadas entre lugares distintos.",
+        "visual": "two separated optical mirrors and two plain metal measuring bars on a dark laboratory workbench, angled close view",
+        "busca": "separated optical mirrors",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "flutuações",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Imagine duas réguas cujas medidas oscilassem juntas sem ninguém encostando nelas.",
+        "visual": "close-up detail of two plain unmarked metal measuring bars aligned on the same laboratory bench, overhead composition",
+        "busca": "two metal rulers",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oscilassem",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O Holômetro reuniu dois instrumentos de laser com braços de quarenta metros.",
+        "visual": "wide interior of Fermilab Holometer with long vacuum tubes and parallel experimental equipment mounted carefully on steel structures",
+        "busca": "Holometer laser arms",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quarenta",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Fermilab Holometer interferometer",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Cada aparelho divide um feixe em trajetos perpendiculares, depois reúne ambos.",
+        "visual": "close-up detail of a glass beam splitter and two optical paths on an enclosed precision laboratory optical bench",
+        "busca": "laser beam splitter",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "perpendiculares",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Se um percurso variar, pode surgir uma alteração no brilho combinado.",
+        "visual": "two visible narrow red illumination paths meeting at a glass optical element inside a dark enclosed laboratory",
+        "busca": "recombined optical beams",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "brilho",
+        "acao": "the recombined light flickers very gently",
+        "continua": false
+      },
+      {
+        "narracao": "É como duas ondas de água que se encontram numa piscina.",
+        "visual": "overhead view of two circular ripple patterns meeting on a shallow pool, clear water reflecting natural sunlight",
+        "busca": "water ripple interference",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ondas",
+        "acao": "water ripples spread gently across the pool",
+        "continua": false
+      },
+      {
+        "narracao": "Às vezes as cristas se reforçam, às vezes se cancelam.",
+        "visual": "close-up detail of overlapping curved ripples on shallow water, alternating prominent crests and almost flat regions",
+        "busca": "overlapping water ripples",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "cancelam",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Porém, ruído do tráfego nas proximidades também interfere nessas medições.",
+        "visual": "a quiet roadside beside an industrial research building as a distant vehicle passes, overcast Illinois landscape",
+        "busca": "laboratory road traffic",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "tráfego",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso os pesquisadores buscaram oscilações compartilhadas pelos dois conjuntos.",
+        "visual": "wide view of two neighboring precision optical instrument enclosures in Fermilab's research laboratory, several long cylindrical vacuum tubes",
+        "busca": "Holometer paired experiments",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "compartilhadas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Fermilab Holometer optics",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A primeira busca terminou em silêncio, eliminando a previsão daquele modelo.",
+        "visual": "close-up detail of the optical apparatus inside its enclosure, carefully mounted mirror and quiet dark vacuum tube",
+        "busca": "Holometer optical enclosure",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas em 2016 começou a montagem para investigar torções microscópicas.",
+        "visual": "a small mounted gyroscope inside a dark science laboratory, metal rings centered around a suspended rotor",
+        "busca": "precision gyroscope lab",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "torções",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma rotação diminuta deslocaria os espelhos lateralmente, mantendo o comprimento dos trajetos.",
+        "visual": "a solid precision optical mirror on a laboratory mount with its polished surface angled slightly sideways",
+        "busca": "precision optical mirror",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lateralmente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É parecido com girar uma folha sem aproximá-la do próprio rosto.",
+        "visual": "a plain white paper sheet rotated at an angle on a dark table, viewed directly from above",
+        "busca": "rotated paper sheet",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "girar",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Fermilab então mudou o trajeto da luz para testar essa segunda ideia.",
+        "visual": "research laboratory with reconfigured Holometer vacuum pipes arranged around a steel optical platform, wide documentary view",
+        "busca": "reconfigured Holometer laboratory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "trajeto",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Fermilab Holometer reconfigured",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em 2021, o resultado final voltou a revelar silêncio nesse regime.",
+        "visual": "close-up detail of a precise mirror mount and angled vacuum pipe in a reconfigured optical instrument enclosure",
+        "busca": "reconfigured optical mirror",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O instrumento detectaria deslocamentos de um bilionésimo de bilionésimo de metro.",
+        "visual": "a precision optics research bench with stable mounted mirrors and enclosed equipment, dim lab lighting against black background",
+        "busca": "precision laboratory optics",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "bilionésimo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Resta o mistério de conciliar gravidade e fenômenos da física quântica.",
+        "visual": "a complete dark massive black hole surrounded by a thin glowing accretion disk in an otherwise empty region of space",
+        "busca": "black hole gravity",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "quântica",
+        "acao": "the luminous disk slowly circles the black hole",
+        "continua": false
+      },
+      {
+        "narracao": "Outros testes precisarão procurar padrões diferentes ou efeitos ainda menores no vazio.",
+        "visual": "close-up detail of a precision instrument mounting plate with a small glass optical element and dim reflected light",
+        "busca": "precision optical element",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "padrões",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta: espaço contínuo ou estrutura microscópica, e segue o Cenaria.",
+        "visual": "wide astronomical panorama of the Milky Way above a distant research observatory in a dark open landscape",
+        "busca": "Milky Way observatory",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "contínuo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O Holômetro encontrou limites para o tremor, não uma resposta definitiva.",
+        "visual": "quiet dark experimental laboratory with long optical paths and sealed metallic tubes, wide view toward the far end",
+        "busca": "Holometer optical laboratory",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "limites",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

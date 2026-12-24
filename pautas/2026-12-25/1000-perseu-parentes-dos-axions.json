@@ -1,0 +1,379 @@
+{
+  "tema": "Teoria das cordas e partículas semelhantes a áxions: Chandra buscou conversão entre fótons e partículas no aglomerado de Perseu em 2020",
+  "estrutura": "teoria",
+  "fonte": "https://chandra.harvard.edu/press/20_releases/press_031920.html",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Chandra procurou parentes dos áxions entre galáxias",
+    "descricao": "Um aglomerado serviu de laboratório para testar partículas previstas por certas teorias. Por que um telescópio procurou marcas que poderiam denunciar matéria escura?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "materiaescura",
+      "chandra",
+      "universo"
+    ],
+    "comentario": "A matéria escura pode ser feita de partículas tão leves?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Chandra caçou parentes dos áxions entre galáxias.",
+        "final": "Os parentes dos áxions seguem candidatos, mas Perseu estreitou suas possibilidades."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Chandra poderia encontrar parentes dos áxions no cosmo?",
+        "final": "A investigação restringiu as propriedades possíveis dos parentes dos áxions."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Chandra investigou parentes dos áxions no vazio cósmico.",
+        "final": "A caça aos parentes dos áxions prossegue com limites mais estreitos."
+      }
+    ],
+    "fio": {
+      "assunto": "parentes dos áxions",
+      "pergunta": "Como Chandra testou a existência de partículas semelhantes a áxions?",
+      "resposta": "Procurou distorções nos raios X de uma galáxia central, previstas pela conversão em campos magnéticos; a ausência do sinal restringiu alguns modelos."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Chandra caçou parentes dos áxions entre galáxias.",
+        "visual": "a dense galaxy cluster with a luminous central galaxy surrounded by hot diffuse gas and vast dark intergalactic space",
+        "busca": "Perseus galaxy cluster",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "áxions",
+        "acao": "the viewpoint glides slowly toward the central galaxy",
+        "continua": false
+      },
+      {
+        "narracao": "São partículas hipotéticas minúsculas que talvez expliquem a matéria escura.",
+        "visual": "Chandra X-ray Observatory complete with gold insulation and solar panels, floating above Earth's blue limb in deep space",
+        "busca": "Chandra xray observatory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "hipotéticas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Chandra X Ray Observatory",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em 2020, Christopher Reynolds publicou resultados sobre o aglomerado de Perseu.",
+        "visual": "wide X ray view of the Perseus galaxy cluster with its swirling hot gas, bright central region and diffuse outer halo",
+        "busca": "Perseus cluster Xray",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Perseu",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseus Cluster Chandra",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A mais de duzentos milhões de anos-luz, ele reúne centenas de galáxias.",
+        "visual": "a crowded distant cluster containing numerous elliptical and spiral galaxies surrounded by a faint diffuse halo of hot material",
+        "busca": "Perseus galaxy swarm",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "duzentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas como encontrar algo tão leve observando um espaço tão distante?",
+        "visual": "close-up detail of the faint galaxy cluster outskirts, scattered distant galaxies surrounded by broad black gaps and dim gas",
+        "busca": "dark galaxy cluster",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "distante",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Alguns modelos preveem que esses candidatos interagem com campos magnéticos.",
+        "visual": "an illustrative astronomical scene of faint curved magnetic field lines permeating hot gas between several distant galaxies",
+        "busca": "cluster magnetic fields",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "magnéticos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em condições específicas, elas poderiam se converter em fótons, pacotes luminosos.",
+        "visual": "a tiny faint pinpoint travelling beside subtle curved magnetic field lines within a broad dark intergalactic cloud",
+        "busca": "particle photon conversion",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fótons",
+        "acao": "a single faint pinpoint travels along the field",
+        "continua": false
+      },
+      {
+        "narracao": "Seria como uma moeda que alternasse entre duas faces durante uma viagem.",
+        "visual": "a single silver coin standing on its edge on a dark wooden tabletop, soft side lighting and shallow depth",
+        "busca": "coin two faces",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "moeda",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O processo também poderia acontecer no sentido contrário, retirando radiação detectável.",
+        "visual": "close-up detail of a silver coin balanced sideways with dark background and two contrasting metallic faces barely visible",
+        "busca": "balanced silver coin",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "contrário",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Assim, uma passagem por regiões magnetizadas deixaria pequenas falhas no espectro.",
+        "visual": "a scientific spectrometer on a dark optical laboratory bench with several separate narrow beams of different colors",
+        "busca": "light spectrum device",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "espectro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É parecido com decompor o brilho usando um prisma de vidro.",
+        "visual": "close-up detail of a triangular glass prism dispersing a narrow beam into distinct colors on an unmarked dark surface",
+        "busca": "glass prism spectrum",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "prisma",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O recorte de Perseu abrangia cerca de 550 mil anos-luz.",
+        "visual": "wide view of the Perseus cluster with its bright central galaxy and surrounding intricate gas structures seen in X rays",
+        "busca": "Chandra Perseus cluster",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "550",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Perseus Galaxy Cluster Chandra",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Nela, a gravidade mantém enormes quantidades de gás quente entre estrelas.",
+        "visual": "close-up detail of the cluster's central hot gas filaments and cavities, diffuse emission surrounding the brightest core",
+        "busca": "Perseus hot gas",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "quente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "No centro, um buraco negro supermassivo oferece a emissão intensa necessária.",
+        "visual": "NGC 1275 active galaxy with a bright compact galactic center and reddish surrounding filaments, deep space view",
+        "busca": "NGC 1275 galaxy",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "supermassivo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 1275 Chandra",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Essa fonte permite testar parentes dos áxions ao longo do caminho.",
+        "visual": "a narrow stream of faint points travelling outward from an active galaxy through an extensive intergalactic gas cloud",
+        "busca": "axion light path",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "parentes",
+        "acao": "the luminous points travel slowly outward",
+        "continua": false
+      },
+      {
+        "narracao": "A previsão é que apareçam ondulações irregulares em certas faixas energéticas.",
+        "visual": "a laboratory optical spectrometer with multiple narrow colored beams of unequal brightness falling on a dark unmarked screen",
+        "busca": "uneven spectrum beams",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ondulações",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Como um rádio perdendo algumas frequências ao atravessar uma região distante.",
+        "visual": "close-up detail of an unmarked portable radio receiver on a desk beside its antenna, softly lit dark room",
+        "busca": "radio receiver signal",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "frequências",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O Chandra reuniu mais de cinco dias de raios X desse núcleo.",
+        "visual": "complete Chandra space telescope with cylindrical gold body and blue solar arrays, floating in a dark star field",
+        "busca": "Chandra space telescope",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "núcleo",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Chandra Xray Telescope",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Mas o sinal esperado permaneceu ausente nos dados publicados em fevereiro de 2020.",
+        "visual": "professional astronomical laboratory workstation with a researcher seen from behind examining an unmarked smooth curve on a monitor",
+        "busca": "astronomical data analysis",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ausente",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O estudo restringiu combinações de massa e intensidade dessa interação.",
+        "visual": "close-up detail of the research workstation monitor showing several faint smooth curves against a black background, no labels",
+        "busca": "xray data curves",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "restringiu",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A busca ultrapassou em três a quatro vezes a sensibilidade anterior em M87.",
+        "visual": "Messier 87 elliptical galaxy with its distinctive luminous jet extending outward from the central region, distant view",
+        "busca": "Messier 87 jet",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "M87",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "M87 Galaxy Chandra",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "A hipótese continua aberta para candidatos ainda mais difíceis de perceber.",
+        "visual": "close-up detail of the base of the luminous jet emerging from the elliptical galaxy center, dark background",
+        "busca": "M87 jet base",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "hipótese",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Uma interação raríssima poderia exigir medições mais delicadas naquele aglomerado distante.",
+        "visual": "astronomical observatory control room with a distant researcher facing softly illuminated displays, black windows looking towards the stars",
+        "busca": "observatory control room",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "raríssima",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Também o ADMX procura famílias relacionadas de partículas em laboratório.",
+        "visual": "a university particle physics laboratory with an enclosed large cylindrical magnet and instrument racks, wide view from doorway",
+        "busca": "axion detector laboratory",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ADMX",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "ADMX Axion Experiment",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É uma busca pela natureza de algo que influencia a gravidade galáctica.",
+        "visual": "a spiral galaxy viewed from above surrounded by a faint broad conceptual halo against deep black space",
+        "busca": "dark matter halo",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "galáctica",
+        "acao": "the spiral galaxy slowly rotates",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta: partículas desconhecidas ou outra explicação, e segue o Cenaria.",
+        "visual": "close-up detail of the spiral galaxy's outer arm and sparse distant stars against black space, subtle dusty structure",
+        "busca": "spiral galaxy outskirts",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "explicação",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Os parentes dos áxions seguem candidatos, mas Perseu estreitou suas possibilidades.",
+        "visual": "wide distant view of the Perseus galaxy cluster, scattered galaxies surrounding a glowing central region against the darkness",
+        "busca": "Perseus galaxy cluster",
+        "movimento": "panoramica",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "possibilidades",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
