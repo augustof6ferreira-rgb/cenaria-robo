@@ -2,6 +2,7 @@
 # calcula a fatia $1 de $2 dos quadros do vídeo $VIDEO (cena.c recebe: largura altura quadro_inicial quadro_final passo planos.txt)
 set -euo pipefail
 [[ "$VIDEO" =~ ^[a-z0-9-]+$ ]]; cd "$(dirname "$0")/../videos/$VIDEO"; p=$1; n=$2
+shopt -s nullglob; for f in *.jpg; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done # mapas para a cena.c
 gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm
 total=$(awk '!/^#/{t=$2}END{print int(t*30)}' planos.txt)
 a=$((total*p/n)); b=$((total*(p+1)/n)); mkdir -p /tmp/render; echo "quadros $a a $b de $total"

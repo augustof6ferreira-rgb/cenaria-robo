@@ -1,0 +1,6 @@
+*.ppm
+voz/
+voz
+*.wav
+*.mp4
+__pycache__/
