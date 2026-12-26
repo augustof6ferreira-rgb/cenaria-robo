@@ -7,6 +7,9 @@ on:
       etapa:
         description: 'voz ou render'
         default: 'voz'
+      video:
+        description: 'pasta em especial/videos (ex.: jupiter)'
+        required: true
 permissions:
   contents: read
 jobs:
@@ -21,7 +24,8 @@ jobs:
           node-version: 22
       - env:
           ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
-        run: node especial/voz.mjs
+          VIDEO: ${{ github.event.inputs.video }}
+        run: node especial/ferramentas/voz.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -39,7 +43,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: bash especial/render.sh ${{ matrix.parte }} 20
+      - run: bash especial/ferramentas/render.sh ${{ matrix.parte }} 20
+        env:
+          VIDEO: ${{ github.event.inputs.video }}
       - uses: actions/upload-artifact@v4
         with:
           name: parte-${{ matrix.parte }}

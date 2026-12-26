@@ -1,6 +1,6 @@
-// Vídeo especial: grava as falas de especial/voz.json com a voz do canal (pelo site, que confere cada fala com o roteiro).
+// Vídeo especial: grava as falas de especial/videos/<VIDEO>/voz.json com a voz do canal (pelo site, que confere cada fala com o roteiro).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-const { voz, falas } = JSON.parse(readFileSync('especial/voz.json', 'utf8'));
+const { voz, falas } = JSON.parse(readFileSync(`especial/videos/${process.env.VIDEO}/voz.json`, 'utf8'));
 const estilo = 'como narrador de documentário científico de TV: voz firme, segura e envolvente, tom sério, dicção clara, na velocidade normal da fala, mesmo ritmo do começo ao fim, emendando as frases sem pausas, sem sussurrar, sem arrastar, sem acelerar e sem exagerar emoção';
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync('/tmp/voz', { recursive: true });
