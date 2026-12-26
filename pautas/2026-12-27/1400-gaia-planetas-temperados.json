@@ -1,0 +1,408 @@
+{
+  "tema": "Gaia DR4: censo de candidatos a exoplanetas gigantes temperados e descoberta pela oscilação de estrelas",
+  "estrutura": "noticia",
+  "fonte": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Gaia: milhares de mundos escondidos no balanço das estrelas",
+    "descricao": "O catálogo de dezembro de 2026 reuniu milhares de possíveis exoplanetas. Como detectar um gigante que mal se consegue enxergar?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "cenaria"
+    ],
+    "comentario": "O que te impressiona mais: encontrar um gigante invisível ou um mundo parecido com a Terra?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "Gaia flagrou milhares de possíveis mundos escondidos.",
+        "final": "Os movimentos medidos por Gaia revelam candidatos ocultos na Via Láctea."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Gaia encontrou milhares de possíveis planetas escondidos?",
+        "final": "Gaia abriu um mapa de mundos que antes escapavam dos telescópios."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Gaia detectou milhares de mundos no escuro.",
+        "final": "Os movimentos medidos por Gaia revelam candidatos escondidos na Via Láctea."
+      }
+    ],
+    "fio": {
+      "assunto": "Gaia",
+      "pergunta": "Como Gaia encontrou milhares de possíveis planetas sem precisar fotografá-los?",
+      "resposta": "A missão mede o pequeno deslocamento de estrelas provocado por companheiras em órbita, além de outros sinais; centenas têm evidência muito forte e os demais ainda exigem confirmação."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "Gaia flagrou milhares de possíveis mundos escondidos.",
+        "visual": "A bright distant star with a dim gas giant companion moving around their shared center against a black starfield",
+        "busca": "Gaia exoplanet survey",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Gaia",
+        "acao": "the dim planet smoothly orbits the bright star",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Em dezembro, a missão europeia liberou cinco anos e meio de medições.",
+        "visual": "A complete Gaia spacecraft with its cylindrical structure and broad circular sunshield facing deep space against distant stars",
+        "busca": "Gaia spacecraft ESA",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "medições",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gaia spacecraft ESA",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "São cerca de nove mil e seiscentos candidatos a exoplanetas.",
+        "visual": "A dense Milky Way star field viewed from space with many discrete points of light spread across the frame",
+        "busca": "Gaia exoplanet sky",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "seiscentos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gaia exoplanets map",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas como encontrar tantos se ficam perdidos naquele clarão estelar?",
+        "visual": "A bright sunlike star overwhelming a very faint companion nearby with realistic optical glare and a black surrounding sky",
+        "busca": "exoplanet stellar glare",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Uma das pistas principais é o balanço minúsculo de cada estrela.",
+        "visual": "A bright sunlike star and unseen dim companion in a scientific illustration of both circling a shared center",
+        "busca": "stellar wobble planet",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "balanço",
+        "acao": "the star moves in a small steady circular path",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "É igual ao centro de uma gangorra com pesos diferentes?",
+        "visual": "A playground seesaw with two differently sized weights on opposing seats viewed from the side in natural daylight",
+        "busca": "weighted seesaw",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gangorra",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Mais parecido com dois patinadores girando juntos, um muito mais pesado.",
+        "visual": "Two distant ice skaters rotating together on a wide icy rink viewed from the stands under soft overhead lights",
+        "busca": "ice skaters rotation",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "patinadores",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "O maior também se desloca, embora por um caminho curtinho.",
+        "visual": "close-up detail of the previous two distant skaters centered on the larger skater and the pair's circular skate tracks",
+        "busca": "skating circular tracks",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "curtinho",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Então Gaia precisou rastrear aqueles pontos no escuro por anos.",
+        "visual": "A complete Gaia spacecraft in deep space scanning a rich field of distant stars with its broad circular sunshield visible",
+        "busca": "Gaia sky scanning",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "O telescópio registrou posições com precisão ao longo de sessenta e seis meses.",
+        "visual": "close-up detail of the previous Gaia spacecraft showing its two optical viewing openings and cylindrical instrument module",
+        "busca": "Gaia optical telescope",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sessenta",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Certos sóis desenharam oscilações periódicas, como um discreto sinal de companhia.",
+        "visual": "A scientific illustration of a luminous star near a dim companion in a wide sparse star field",
+        "busca": "star periodic motion",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "sinal",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Só que o catálogo não identifica todos com certeza absoluta?",
+        "visual": "close-up detail of the previous bright star in the sparse field with a barely visible faint neighboring companion",
+        "busca": "uncertain gas giant",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "absoluta",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Exato, também existem companheiros escuros mais pesados que podem produzir movimentos parecidos.",
+        "visual": "Two scientifically plausible objects, a faint brown dwarf and a gas giant, seen separately in dark space with subtle illumination",
+        "busca": "brown dwarf companion",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escuros",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Segundo a ESA, cerca de quinhentos e cinquenta têm confirmação muito forte.",
+        "visual": "close-up detail of the previous illustrated gas giant showing its curved limb and a faint bright stellar point beyond",
+        "busca": "confirmed giant exoplanets",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quinhentos",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "E o resto precisa de futuras observações para separar cada possibilidade?",
+        "visual": "A deep black view of a single faint planetary companion in orbit around a sharp luminous stellar point",
+        "busca": "distant planet candidate",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "possibilidade",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Isso, e o mapa de Gaia revelou outra coisa interessante.",
+        "visual": "A wide scientific visualization of the Milky Way and its stellar disk with scattered candidate planet systems",
+        "busca": "Gaia Milky Way",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "revelou",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Gaia Milky Way map",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Muitos gigantes detectados ficam entre uma e três distâncias Terra Sol.",
+        "visual": "A scientific illustrative planetary system with a large gas giant orbiting its sunlike host at a moderate orbital distance",
+        "busca": "temperate giant exoplanet",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "gigantes",
+        "acao": "the giant slowly travels along its orbit",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Tão perto comparados com Júpiter, que fica bem mais afastado?",
+        "visual": "A scientifically accurate wide view of Jupiter and the distant Sun across the dark vastness of the outer Solar System",
+        "busca": "Jupiter solar orbit",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "Júpiter",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Jupiter Juno JunoCam",
+          "midia": "imagem"
+        },
+        "fala": "A"
+      },
+      {
+        "narracao": "Sim, seriam geralmente mais quentes que os gigantes gasosos daqui.",
+        "visual": "A gas giant illuminated by a nearby sunlike host with gentle cloud bands and a dark surrounding sky",
+        "busca": "warm gas giant",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quentes",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Mas proximidade, sozinha, jamais define todas as condições naquele mundo.",
+        "visual": "close-up detail of the previous warm gas giant's sunlit atmosphere showing diffuse cloud bands and its curved limb",
+        "busca": "giant planet atmosphere",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "condições",
+        "acao": "",
+        "continua": true,
+        "fala": "A"
+      },
+      {
+        "narracao": "Aí entram futuras análises para investigar suas massas e atmosferas.",
+        "visual": "A complete James Webb Space Telescope with gold segmented mirror and silver sunshield in deep space examining a distant star",
+        "busca": "James Webb telescope",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "atmosferas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "James Webb Space Telescope",
+          "midia": "imagem"
+        },
+        "fala": "B"
+      },
+      {
+        "narracao": "Outra surpresa: um candidato escondido ao redor de duas estrelas.",
+        "visual": "Two sunlike stars in a physically plausible binary system with a distant possible giant planet silhouetted in the foreground",
+        "busca": "binary star planet",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "candidato",
+        "acao": "the two stars slowly revolve around each other",
+        "continua": false,
+        "fala": "B"
+      },
+      {
+        "narracao": "Um lugar onde existiriam dois nasceres do sol, dependendo da órbita?",
+        "visual": "A hypothetical gas giant near the horizon of one of its moons with two distant suns above the dark landscape",
+        "busca": "binary planet sunrise",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "nasceres",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Seria possível, mas essa detecção específica também aguarda confirmação independente.",
+        "visual": "close-up detail of the previous paired stellar disks above a dim rocky moon horizon with no artificial features",
+        "busca": "binary star horizon",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "independente",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Impressiona que o arquivo tenha revelado tanta coisa depois da missão.",
+        "visual": "An ESA Gaia spacecraft drifting in deep space against a vast starfield with original solar shield intact",
+        "busca": "Gaia spacecraft stars",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "arquivo",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Segue o Cenaria para acompanhar as próximas descobertas desses sistemas.",
+        "visual": "close-up detail of the previous Gaia spacecraft's broad circular sunshield and instrument housing against the dense Milky Way",
+        "busca": "Milky Way systems",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "descobertas",
+        "acao": "",
+        "continua": true,
+        "fala": "B"
+      },
+      {
+        "narracao": "Comenta: você prefere investigar gigantes ou procurar pequenos mundos rochosos?",
+        "visual": "Two illustrative exoplanets at contrasting sizes, a large gas giant and a much smaller rocky world under distant starlight",
+        "busca": "giant rocky planets",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rochosos",
+        "acao": "",
+        "continua": false,
+        "fala": "A"
+      },
+      {
+        "narracao": "Os movimentos medidos por Gaia revelam candidatos ocultos na Via Láctea.",
+        "visual": "A beautiful broad field of distant star systems scattered through the Milky Way against the blackness of interstellar space",
+        "busca": "Milky Way exoplanets",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ocultos",
+        "acao": "",
+        "continua": false,
+        "fala": "B"
+      }
+    ]
+  }
+}

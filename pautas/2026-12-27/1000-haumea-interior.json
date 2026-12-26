@@ -1,0 +1,375 @@
+{
+  "tema": "Haumea: Hubble mediu a gravidade do planeta anão por meio das órbitas de suas duas luas e encontrou indícios de camadas internas",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Haumea: duas luas revelaram o interior do planeta-ovo",
+    "descricao": "Vinte anos de medições ajudaram astrônomos a investigar o interior de Haumea. Será que esse planeta anão já teve água líquida?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "cenaria"
+    ],
+    "comentario": "Você acha que Haumea já teve um oceano subterrâneo?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "O Hubble desvendou o interior de Haumea.",
+        "final": "As companheiras de Haumea revelaram sua estrutura sem sequer tocá-la."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "Em Haumea, por que duas luas revelam seu interior?",
+        "final": "As companheiras de Haumea revelaram camadas que telescópios jamais enxergaram diretamente."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "O Hubble revelou o segredo enterrado em Haumea.",
+        "final": "O movimento das companheiras de Haumea entregou sua estrutura escondida."
+      }
+    ],
+    "fio": {
+      "assunto": "Haumea",
+      "pergunta": "Como duas luas revelaram o interior de Haumea?",
+      "resposta": "As órbitas indicam como a massa está distribuída e favorecem um interior rochoso rodeado por gelo, com possibilidade de água líquida no passado."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "O Hubble desvendou o interior de Haumea.",
+        "visual": "A flattened elongated icy dwarf planet rotating against dark deep space with distant tiny moons and faint sunlight grazing its edge",
+        "busca": "Haumea dwarf planet",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "interior",
+        "acao": "the elongated dwarf planet steadily rotates",
+        "continua": false
+      },
+      {
+        "narracao": "Esse planeta anão gira em menos de quatro horas terrestres.",
+        "visual": "Wide view of a small elongated icy body moving through the distant Kuiper belt with the Sun as a faint point",
+        "busca": "Haumea rotation",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "quatro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "É praticamente o limite antes que a rotação o desmonte.",
+        "visual": "close-up detail of the previous elongated icy body showing its extended equatorial limb and pale rough frozen surface against black space",
+        "busca": "icy dwarf planet",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "limite",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Duas luas denunciaram um segredo que estava enterrado nele.",
+        "visual": "Two small natural satellites at different distances circling an elongated pale dwarf planet in the darkness of the Kuiper belt",
+        "busca": "Haumea moons",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "segredo",
+        "acao": "the two moons slowly travel along their separate orbits",
+        "continua": false
+      },
+      {
+        "narracao": "Mas como astros tão pequenos revelaram suas entranhas sem perfuração?",
+        "visual": "A distant view of the icy elongated dwarf planet and its two satellites against a scattered field of pinpoints",
+        "busca": "Haumea satellites",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "perfuração",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A primeira pista veio quando o astro ocultou estrelas distantes.",
+        "visual": "A distant icy elongated dwarf planet silhouetted as it passes directly in front of a single bright background star",
+        "busca": "stellar occultation Haumea",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ocultou",
+        "acao": "the dwarf planet steadily passes across the background star",
+        "continua": false
+      },
+      {
+        "narracao": "Em observatórios separados, astrônomos cronometraram quanto durava aquele apagão.",
+        "visual": "Ground based astronomy observatory with a complete telescope pointed through an open dome toward a dark star filled night",
+        "busca": "Haumea occultation observatory",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "apagão",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Haumea stellar occultation",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É como medir um ônibus pelo tempo que atravessa uma janela.",
+        "visual": "A long bus viewed in profile through a rectangular apartment window with its front and rear visible beyond the frame",
+        "busca": "bus window timing",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "janela",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "De diferentes posições, reconstruíram o contorno irregular de Haumea.",
+        "visual": "A scientifically plausible elongated icy dwarf planet viewed from above its equator against a sparse dark background of distant stars",
+        "busca": "Haumea shape model",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "contorno",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O diâmetro maior chega perto de dois mil quilômetros.",
+        "visual": "close-up detail of the previous dwarf planet's broad equatorial limb with dim sunlight falling across dusty pale ice",
+        "busca": "Haumea equatorial limb",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "mil",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "De cima a baixo, porém, a medida cai pela metade.",
+        "visual": "Side view of the elongated dwarf planet emphasizing its flattened polar height with restrained sunlight and a black distant sky",
+        "busca": "Haumea flattened shape",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "metade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A aparência externa sozinha jamais diria o que há abaixo.",
+        "visual": "close-up detail of the previous flattened object's opaque frozen crust with delicate surface variations and no visible interior",
+        "busca": "Haumea icy crust",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "abaixo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O telescópio Hubble acompanhou as companheiras durante vinte anos de observações.",
+        "visual": "Complete Hubble Space Telescope above the Earth with cylindrical silver body and solar panels extended toward a dark starfield",
+        "busca": "Hubble space telescope",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "vinte",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Hubble Space Telescope",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em trajetórias ligeiramente ovais, ambas respondem ao puxão gravitacional do astro.",
+        "visual": "A scientifically plausible small moon on an elliptical path around a distant strongly elongated icy dwarf planet in black space",
+        "busca": "Haumea satellite orbit",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravitacional",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Haumea Hubble moons",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "É como perceber um ímã oculto pelos desvios de uma bússola.",
+        "visual": "A small magnetic compass beside a concealed magnet under a thin wooden tabletop with ordinary household objects nearby",
+        "busca": "compass hidden magnet",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ímã",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As perturbações nas órbitas indicam onde está concentrada a massa.",
+        "visual": "A close view from above of an icy dwarf planet with a nearby tiny moon crossing the sunlit limb",
+        "busca": "Haumea gravity moon",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "massa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Daí veio a descoberta: Haumea possui camadas de materiais diferentes.",
+        "visual": "An illustrative scientific cutaway of the elongated Haumea with a rock rich center and thick ice rich outer layer",
+        "busca": "Haumea interior cutaway",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "camadas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Haumea Interior Illustration",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Um modelo homogêneo não reproduzia os dados daquele sistema gelado.",
+        "visual": "close-up detail of the previous scientific cutaway where the boundary separates pale thick ice from a darker rocky central region",
+        "busca": "Haumea interior detail",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "homogêneo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "As simulações favoreceram um núcleo denso, provavelmente rico em rocha.",
+        "visual": "A scientific illustration of an elongated dwarf planet interior with a compact dark rocky core beneath the pale exterior",
+        "busca": "Haumea rock core",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "núcleo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Acima, o manto congelado teria cerca de cento e sessenta quilômetros.",
+        "visual": "close-up detail of the previous illustrative cutaway showing the thick icy mantle surrounding its elongated rocky center",
+        "busca": "Haumea ice mantle",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sessenta",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A surpresa é que sua forma pode guardar um passado quente.",
+        "visual": "A hypothetical early elongated dwarf planet under dim sunlight with its interior depicted as warmer under an opaque frozen crust",
+        "busca": "Haumea early evolution",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "surpresa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Uma possibilidade é que girasse mais depressa antes de esfriar.",
+        "visual": "Illustrative rapidly rotating early Haumea as a smooth elongated body in the distant Solar System against a sparse starfield",
+        "busca": "Haumea ancient rotation",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "depressa",
+        "acao": "the elongated icy body smoothly rotates",
+        "continua": false
+      },
+      {
+        "narracao": "Quando endureceu, teria preservado o formato adquirido naquela época remota.",
+        "visual": "close-up detail of the previous elongated dwarf planet's frozen pale surface with subtle irregular textures under distant sunlight",
+        "busca": "Haumea frozen surface",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "endureceu",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A energia interna também pode ter derretido parte da água congelada.",
+        "visual": "Scientific illustrative cutaway showing a hypothetical liquid layer between a rocky interior and thick solid ice shell",
+        "busca": "Haumea ocean hypothesis",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "derretido",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em dezembro de dois mil e vinte e seis, a possibilidade continuava aberta.",
+        "visual": "An illustrative distant Haumea rotating quietly with its small satellites under extremely faint sunlight and surrounding blackness",
+        "busca": "Haumea dwarf planet",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "possibilidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Resta verificar se existiu realmente um oceano sob aquela couraça.",
+        "visual": "close-up detail of the previous icy dwarf planet surface revealing the opaque frozen terrain with its dark sunless horizon",
+        "busca": "Haumea ice shell",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "oceano",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta se você apostaria em água antiga e segue nosso canal.",
+        "visual": "A broad unbroken shot of distant Kuiper belt objects under scant sunlight and an elongated pale dwarf planet",
+        "busca": "Kuiper belt objects",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "apostaria",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "As companheiras de Haumea revelaram sua estrutura sem sequer tocá-la.",
+        "visual": "The elongated dwarf planet and its two tiny natural moons lit from the same direction against a dark deep space background",
+        "busca": "Haumea two moons",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "estrutura",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

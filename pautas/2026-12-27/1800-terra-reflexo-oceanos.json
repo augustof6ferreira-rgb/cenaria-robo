@@ -1,0 +1,380 @@
+{
+  "tema": "OSIRIS-APEX: teste de observação da Terra como um exoplaneta para identificar oceanos pelo reflexo de luz solar",
+  "estrutura": "noticia",
+  "fonte": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "E se você procurasse oceanos na Terra como um alienígena?",
+    "descricao": "A OSIRIS-APEX observou a Terra à distância e conseguiu identificar reflexos de seus oceanos. O mesmo método pode ajudar na busca de mundos habitáveis?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "planetas",
+      "ciencia",
+      "cenaria"
+    ],
+    "comentario": "Você procuraria primeiro água, atmosfera ou outros sinais de habitabilidade?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você observasse a Terra de longe?",
+        "final": "Um brilho da Terra pode ensinar a reconhecer mares distantes."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você visse a Terra na escuridão?",
+        "final": "O reflexo da Terra ajuda a reconhecer oceanos em outros mundos."
+      },
+      {
+        "tipo": "fato",
+        "texto": "Terra à distância: um brilho denunciou seus mares.",
+        "final": "Um brilho da Terra pode ensinar a reconhecer mares distantes."
+      }
+    ],
+    "fio": {
+      "assunto": "Terra",
+      "pergunta": "Como identificar oceanos de um planeta quando só se consegue enxergar um ponto luminoso?",
+      "resposta": "A luz solar refletida pela água produz um brilho característico em certos ângulos; a OSIRIS-APEX o detectou na Terra e ajuda a testar modelos para outros mundos."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você observasse a Terra de longe?",
+        "visual": "A tiny blue Earth crescent suspended against immense black space with a concentrated specular highlight and sparse distant stars",
+        "busca": "Earth distant crescent",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Terra",
+        "acao": "the distant Earth crescent slowly rotates",
+        "continua": false
+      },
+      {
+        "narracao": "A OSIRIS-APEX investigou nosso mundo a dezesseis milhões de quilômetros.",
+        "visual": "A complete OSIRIS APEX spacecraft with two extended rectangular solar arrays approaching a tiny distant Earth crescent in dark space",
+        "busca": "OSIRIS APEX Earth",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "dezesseis",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "OSIRIS APEX spacecraft",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Seria como buscar um planeta desconhecido perdido no vazio do cosmos.",
+        "visual": "close-up detail of the previous distant blue Earth crescent against near black space with its thin sunlit rim",
+        "busca": "Earth distant cosmos",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "vazio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O objetivo era descobrir se um brilho denunciava oceanos distantes.",
+        "visual": "A distant crescent Earth with a small bright sunlight reflection over a cloudless ocean patch viewed from interplanetary space",
+        "busca": "Earth ocean glint",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "oceanos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A aproximação começou em agosto de dois mil e vinte e cinco.",
+        "visual": "A wide image of OSIRIS APEX on its approach toward Earth with sunlight illuminating one side of the spacecraft",
+        "busca": "OSIRIS APEX approach",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "agosto",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "OSIRIS APEX PolyCam",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Com o Sol atrás do globo, o restante ficava escuro.",
+        "visual": "close-up detail of the previous thin crescent Earth showing the day night boundary and subtle blue atmospheric rim",
+        "busca": "Earth crescent sunlight",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O ângulo era ideal para procurar reflexos em superfícies líquidas.",
+        "visual": "A low angle view of a distant ocean at sunset with a narrow bright reflection stretching across the water",
+        "busca": "ocean sunset glint",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "reflexos",
+        "acao": "the ocean waves gently ripple",
+        "continua": false
+      },
+      {
+        "narracao": "É como observar o mar ao entardecer, quando parece um espelho.",
+        "visual": "close-up detail of the previous ocean's small ripples reflecting a concentrated sunlit glint near the visible horizon",
+        "busca": "ocean mirror sunset",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "espelho",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Mas à distância, nuvens poderiam confundir aquele clarão com outro fenômeno.",
+        "visual": "High altitude view of bright white scattered clouds over a blue ocean with a concentrated glint in clear water",
+        "busca": "ocean glint clouds",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "clarão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe separou os diferentes comprimentos de onda recebidos pelos instrumentos.",
+        "visual": "A complete compact spacecraft telescope instrument looking outward from a scientific spacecraft toward a tiny crescent far below",
+        "busca": "OSIRIS APEX spectrometer",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "instrumentos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Funciona como um prisma decompondo a iluminação branca em cores.",
+        "visual": "A clear optical glass prism on a dark laboratory bench splitting a white light beam into a natural spectrum",
+        "busca": "optical prism spectrum",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "prisma",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O aparelho analisou componentes visíveis e infravermelhos daquela luz tênue.",
+        "visual": "close-up detail of the previous laboratory optical setup where the prism creates a broad spectrum across the bench",
+        "busca": "visible infrared spectrum",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "infravermelhos",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O interessante foi contrastar o sinal da Terra com fotos próximas.",
+        "visual": "A spacecraft view of Earth with detailed ocean and clouds filling one side and darkness surrounding the planet",
+        "busca": "Earth OSIRIS APEX",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sinal",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "OSIRIS APEX Earth image",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Assim, foi possível identificar as regiões responsáveis pela assinatura luminosa.",
+        "visual": "close-up detail of the previous full disk Earth showing sunlight reflected over ocean through gaps in cloud cover",
+        "busca": "Earth ocean signature",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "assinatura",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A própria câmera confirmou o reflexo solar associado às águas superficiais.",
+        "visual": "A real looking scientific view of the Earth crescent from space with shimmering sun glint on exposed blue ocean",
+        "busca": "Earth ocean reflection",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "solar",
+        "acao": "the Earth slowly rotates under sunlight",
+        "continua": false
+      },
+      {
+        "narracao": "Em setembro, a nave estava a cinquenta e nove mil quilômetros.",
+        "visual": "A spacecraft perspective showing blue Earth and its small distant Moon against deep black space with instrument hardware in foreground",
+        "busca": "OSIRIS APEX Earth Moon",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "setembro",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "OSIRIS APEX StowCam",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Nesse momento, havia detalhes suficientes para conferir as interpretações feitas remotamente.",
+        "visual": "close-up detail of the previous Earth's blue atmosphere, white swirling clouds, and dark exposed ocean seen from space",
+        "busca": "Earth cloud patterns",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "interpretações",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em outros sistemas, os planetas seriam pontos diminutos no abismo cósmico.",
+        "visual": "A distant sunlike star beside a barely visible tiny pale planet point surrounded by dark interstellar space",
+        "busca": "distant rocky exoplanet",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "abismo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso, o teste oferece um padrão conhecido para comparar.",
+        "visual": "A distant view of a blue Earth as a small point beside an illustrative very faint rocky exoplanet against black space",
+        "busca": "Earth exoplanet comparison",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "padrão",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O estudo saiu em dezembro de dois mil e vinte e seis.",
+        "visual": "A scientific optical observatory in a clean room with large mirror hardware and engineers standing at a distance",
+        "busca": "planet observation research",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "dezembro",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A NASA planeja um observatório capaz de estudar mundos rochosos semelhantes.",
+        "visual": "A scientific artist style illustration of the proposed Habitable Worlds Observatory in deep space with a shielded optical telescope",
+        "busca": "Habitable Worlds Observatory",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "NASA",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Habitable Worlds Observatory concept",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Se encontrasse um pico luminoso parecido, haveria uma boa pista.",
+        "visual": "An illustrative distant rocky planet showing a tiny reflective glint along its illuminated crescent against a starfield",
+        "busca": "exoplanet surface glint",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pico",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Claro, seria preciso descartar outras causas para aquele fenômeno.",
+        "visual": "close-up detail of the previous hypothetical exoplanet's thin illuminated rim showing hazy clouds and a dim reflective surface",
+        "busca": "exoplanet cloud haze",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "descartar",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A OSIRIS-APEX prevê novas passagens em dois mil e vinte e sete.",
+        "visual": "A complete OSIRIS APEX spacecraft moving past the distant sunlit Earth in the darkness of interplanetary space",
+        "busca": "OSIRIS APEX flyby",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "passagens",
+        "acao": "the spacecraft steadily travels past the distant Earth",
+        "continua": false
+      },
+      {
+        "narracao": "Essas visitas ajudariam a calibrar variações de vegetação, gelo e nebulosidade.",
+        "visual": "A wide scientific view of the blue Earth from above with polar sea ice and scattered cloud cover over continents",
+        "busca": "Earth seasonal changes",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "variações",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Líquido superficial indicaria potencial habitabilidade, sem garantir vida extraterrestre.",
+        "visual": "close-up detail of the previous Earth's blue open water beside pale ice and scattered clouds lit by the Sun",
+        "busca": "Earth liquid water",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "habitabilidade",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta se procuraria água ou ar primeiro e segue o Cenaria.",
+        "visual": "A distant blue rocky planet crescent viewed from interstellar darkness with a reflective circle of ocean and white clouds",
+        "busca": "habitable exoplanet search",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "água",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Um brilho da Terra pode ensinar a reconhecer mares distantes.",
+        "visual": "A tiny blue Earth glowing amid the vast blackness of space with a thin sunlit crescent and distant stars",
+        "busca": "Earth beyond stars",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ensinar",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
