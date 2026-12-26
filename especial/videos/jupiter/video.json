@@ -1,18 +1,128 @@
-{"telas":["Quem cai em Júpiter nunca chega ao chão, porque lá não existe chão. O maior planeta do Sistema Solar é feito quase todo de gás.",
-"Mas alguma coisa acaba com a sua queda, e eu vou te mostrar o quê.",
-"Comece bem acima das nuvens, onde faixas coloridas parecem pintadas à mão. Cada faixa é um rio de vento, mais veloz que qualquer furacão da Terra.",
-"Você mergulha a 170 mil km por hora. O ar na frente da nave brilha como fogo e freia tudo em poucos minutos.",
-"O paraquedas abre, e surge um mar de nuvens cor de creme. São cristais de amônia, aquele cheiro forte de produto de limpeza.",
-"Mais abaixo, tudo fica marrom, depois cinza, e os raios começam.",
-"Será que algo humano já passou por aqui? Já. Em 1995, a sonda Galileo fez essa mesma descida. Ela aguentou 58 minutos, menos que um jogo de futebol.",
-"O calor e a pressão calaram o rádio.",
-"E você? Continua descendo, agora no escuro total. A cada quilômetro, mais gás pesa sobre a sua cabeça, como um oceano sem fundo.",
-"Devagar, sem nenhuma linha no caminho, ele vira líquido. Não tem praia, nem onda, nem superfície: só uma sopa cada vez mais grossa.",
-"Mais fundo ainda, o hidrogênio fica tão espremido que conduz eletricidade, como um metal. É esse metal líquido que cria o campo magnético gigante do planeta.",
-"E lá no centro? Talvez haja rocha, mas misturada e sem borda, segundo a sonda Juno. Nada feito por nós chegaria inteiro até ali.",
-"Muito antes disso, sua nave já teria amassado, derretido e sumido. Então, o que termina a queda em Júpiter não é um chão: é o aperto do próprio gás.",
-"Você toparia esse mergulho? Comenta e segue o Cenaria."],
-"chaves":["gás","queda","vento","fogo","amônia","raios","Galileo","calaram","oceano","líquido","metal","centro","derretido",""],
-"selos":[[0,"Mapa real de Júpiter: NASA/JPL (Cassini)"],[3,"Simulação artística em 3D"],[7,"Recriação: sonda Galileo, 1995"],[9,"Simulação artística em 3D"],[12,"Simulação artística em 3D"],[15,"Mapa real de Júpiter: NASA/JPL (Cassini)"]],
-"escurecer":[[9,0.4,0.3],[15,0.3,0.15]],
-"som":{"tom":-2,"batidas":[[3,1.0],[4,0.9],[6,0.8],[9,1.1],[11,0.9],[12,0.8],[15,1.0]],"subidas":[[3,2.5,1.0],[11,3.0,0.9],[15,3.5,1.1]],"abafar":[9,15],"semente":11}}
+{
+ "id": "0220bf47-ccd8-5cdf-98c3-a68e469429cd",
+ "telas": [
+  "Quem cai em Júpiter nunca chega ao chão, porque lá não existe chão. O maior planeta do Sistema Solar é feito quase todo de gás.",
+  "Mas alguma coisa acaba com a sua queda, e eu vou te mostrar o quê.",
+  "Comece bem acima das nuvens, onde faixas coloridas parecem pintadas à mão. Cada faixa é um rio de vento, mais veloz que qualquer furacão da Terra.",
+  "Você mergulha a 170 mil km por hora. O ar na frente da nave brilha como fogo e freia tudo em poucos minutos.",
+  "O paraquedas abre, e surge um mar de nuvens cor de creme. São cristais de amônia, aquele cheiro forte de produto de limpeza.",
+  "Mais abaixo, tudo fica marrom, depois cinza, e os raios começam.",
+  "Será que algo humano já passou por aqui? Já. Em 1995, a sonda Galileo fez essa mesma descida. Ela aguentou 58 minutos, menos que um jogo de futebol.",
+  "O calor e a pressão calaram o rádio.",
+  "E você? Continua descendo, agora no escuro total. A cada quilômetro, mais gás pesa sobre a sua cabeça, como um oceano sem fundo.",
+  "Devagar, sem nenhuma linha no caminho, ele vira líquido. Não tem praia, nem onda, nem superfície: só uma sopa cada vez mais grossa.",
+  "Mais fundo ainda, o hidrogênio fica tão espremido que conduz eletricidade, como um metal. É esse metal líquido que cria o campo magnético gigante do planeta.",
+  "E lá no centro? Talvez haja rocha, mas misturada e sem borda, segundo a sonda Juno. Nada feito por nós chegaria inteiro até ali.",
+  "Muito antes disso, sua nave já teria amassado, derretido e sumido. Então, o que termina a queda em Júpiter não é um chão: é o aperto do próprio gás.",
+  "Você toparia esse mergulho? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "gás",
+  "queda",
+  "vento",
+  "fogo",
+  "amônia",
+  "raios",
+  "Galileo",
+  "calaram",
+  "oceano",
+  "líquido",
+  "metal",
+  "centro",
+  "derretido",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Mapa real de Júpiter: NASA/JPL (Cassini)"
+  ],
+  [
+   3,
+   "Simulação artística em 3D"
+  ],
+  [
+   7,
+   "Recriação: sonda Galileo, 1995"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   12,
+   "Simulação artística em 3D"
+  ],
+  [
+   15,
+   "Mapa real de Júpiter: NASA/JPL (Cassini)"
+  ]
+ ],
+ "escurecer": [
+  [
+   9,
+   0.4,
+   0.3
+  ],
+  [
+   15,
+   0.3,
+   0.15
+  ]
+ ],
+ "som": {
+  "tom": -2,
+  "batidas": [
+   [
+    3,
+    1.0
+   ],
+   [
+    4,
+    0.9
+   ],
+   [
+    6,
+    0.8
+   ],
+   [
+    9,
+    1.1
+   ],
+   [
+    11,
+    0.9
+   ],
+   [
+    12,
+    0.8
+   ],
+   [
+    15,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2.5,
+    1.0
+   ],
+   [
+    11,
+    3.0,
+    0.9
+   ],
+   [
+    15,
+    3.5,
+    1.1
+   ]
+  ],
+  "abafar": [
+   9,
+   15
+  ],
+  "semente": 11
+ }
+}

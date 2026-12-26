@@ -5,13 +5,17 @@ on:
   workflow_dispatch:
     inputs:
       etapa:
-        description: 'voz ou render'
+        description: 'voz, render ou montar'
         default: 'voz'
       video:
         description: 'pasta em especial/videos (ex.: jupiter)'
         required: true
+      render_run:
+        description: 'só para montar: número da execução do render'
+        default: ''
 permissions:
   contents: read
+  actions: read
 jobs:
   voz:
     if: ${{ github.event.inputs.etapa == 'voz' }}
@@ -51,3 +55,28 @@ jobs:
           name: parte-${{ matrix.parte }}
           path: /tmp/render/
           retention-days: 3
+  montar: # junta as partes, põe voz, trilha, legenda e selos e entrega no cofre do site (não posta: quem dá o horário é especial/agenda.json)
+    if: ${{ github.event.inputs.etapa == 'montar' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      VIDEO: ${{ github.event.inputs.video }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.render_run }}
+          github-token: ${{ github.token }}
+          pattern: parte-*
+          merge-multiple: true
+          path: /tmp/partes
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter libcairo2
+      - run: pip install -q numpy scipy opencv-python-headless cairocffi pillow fonttools brotli
+      - run: bash especial/ferramentas/montar.sh
+        env:
+          ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final
+          path: /tmp/final/
+          retention-days: 5
