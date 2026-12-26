@@ -1,0 +1,47 @@
+# Vídeo especial em 3D (só roda à mão; não mexe no robô diário nem na fila de posts).
+# etapa "voz": grava as falas · etapa "render": calcula os quadros em várias máquinas. Resultado em artifacts por 3 dias.
+name: Especial 3D
+on:
+  workflow_dispatch:
+    inputs:
+      etapa:
+        description: 'voz ou render'
+        default: 'voz'
+permissions:
+  contents: read
+jobs:
+  voz:
+    if: ${{ github.event.inputs.etapa == 'voz' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          ROBO_TOKEN: ${{ secrets.ROBO_TOKEN }}
+        run: node especial/voz.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voz
+          path: /tmp/voz/
+          retention-days: 3
+  render:
+    if: ${{ github.event.inputs.etapa == 'render' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: bash especial/render.sh ${{ matrix.parte }} 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.parte }}
+          path: /tmp/render/
+          retention-days: 3
