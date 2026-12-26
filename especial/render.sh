@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# calcula a fatia $1 de $2 dos quadros do vídeo especial
+set -euo pipefail
+cd "$(dirname "$0")"; p=$1; n=$2
+gcc -O3 -march=native -ffast-math -fopenmp esp.c -o /tmp/esp -lm
+total=$(awk '!/^#/{t=$2}END{print int(t*30)}' planos.txt)
+a=$((total*p/n)); b=$((total*(p+1)/n)); mkdir -p /tmp/render; echo "quadros $a a $b de $total"
+/tmp/esp 1080 1920 $a $b 1 planos.txt 2>/dev/null | ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1080x1920 -r 30 -i - -vf scale=out_color_matrix=bt709:out_range=tv -c:v libx264 -preset medium -crf 15 -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 "/tmp/render/$(printf %02d $p).mp4"
+[ "$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 /tmp/render/*.mp4 | tr -d ,)" = $((b-a)) ]
