@@ -1,0 +1,334 @@
+{
+ "tema": "Cair no buraco negro M87: por que a borda não machuca",
+ "temaDia": "UNIVERSO",
+ "estrutura": "curiosidade",
+ "fonte": "https://www.pbs.org/wgbh/nova/article/supermassive-black-hole-powehi-accretion-disc-singularity",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que você sentiria ao cair no buraco negro M87?",
+  "descricao": "A borda do M87 pode ser atravessada sem dor. O susto vem depois. Uma viagem em 3D, calculada com a física da luz perto de um buraco negro.",
+  "hashtags": [
+   "buraconegro",
+   "m87",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você entraria para ver? 🕳️",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Quem cai no buraco negro M87 atravessa a borda sem sentir nada.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "buraco negro M87",
+   "pergunta": "O que você sentiria ao cair no buraco negro M87?"
+  },
+  "cenas": [
+   {
+    "narracao": "Quem cai no buraco negro M87 atravessa a borda sem sentir nada.",
+    "visual": "camera diving toward a supermassive black hole, glowing disk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sem sentir",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Foi ele que apareceu na primeira foto desse tipo, em dois mil e dezenove.",
+    "visual": "real radio image of the black hole shadow, orange ring",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeira foto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O susto vem depois dessa porta, e eu vou te levar até lá.",
+    "visual": "slow approach to the dark shadow",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "susto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Imagine uma nave que aguenta qualquer calor.",
+    "visual": "starfield seen from a spacecraft window",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela viaja cinquenta e cinco milhões de anos-luz, até o coração de uma galáxia gigante.",
+    "visual": "giant elliptical galaxy with a thin blue jet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "galáxia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No escuro, surge um anel de fogo girando em volta do vazio.",
+    "visual": "distant accretion disk around a black hole",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "anel de fogo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É gás em queda, espremido até brilhar.",
+    "visual": "turbulent glowing gas disk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "brilhar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Um lado parece mais claro, porque ali ele corre na sua direção.",
+    "visual": "bright approaching side of the accretion disk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mais claro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E esse arco por cima da sombra? É um truque.",
+    "visual": "lensed arc above the black hole shadow",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "truque",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A gravidade dobra a luz, e você enxerga a parte de trás do disco.",
+    "visual": "gravitational lensing of the far side of the disk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dobra a luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Dos polos escapa um jato, como uma mangueira apontada para fora da galáxia.",
+    "visual": "relativistic blue jet leaving the pole",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "jato",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ele se estende por milhares de anos-luz.",
+    "visual": "long blue plasma jet across space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "milhares",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Agora desvie dele e mergulhe.",
+    "visual": "camera plunges over the disk toward the shadow",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mergulhe",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O tamanho assusta: o Sistema Solar inteiro caberia ali dentro.",
+    "visual": "black hole shadow filling the frame",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Sistema Solar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ele pesa seis bilhões e meio de sóis, e é isso que te salva na chegada.",
+    "visual": "edge of the shadow with thin photon ring",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "te salva",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Num buraco negro pequeno, seus pés seriam puxados muito mais que a cabeça.",
+    "visual": "small black hole stretching light around it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "pequeno",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O corpo viraria um fio, feito macarrão.",
+    "visual": "thin stream of glowing matter stretched into a thread",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "macarrão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E no M87? O centro fica tão longe da borda que você nem percebe.",
+    "visual": "vast dark shadow, tiny ring of light",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "tão longe",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só que alguém olhando de fora veria outra cena.",
+    "visual": "distant view of the black hole",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Sua nave ficaria lenta, avermelhada, e apagaria sem nunca entrar.",
+    "visual": "small red light fading near the shadow",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "apagaria",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Já o seu relógio segue normal, e a porta ficou para trás.",
+    "visual": "sky shrinking into a circle behind the camera",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "porta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Daqui, nem a luz volta.",
+    "visual": "shrinking window of stars in total darkness",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nem a luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O centro deixa de ser um lugar e vira o seu futuro, igual ao amanhã.",
+    "visual": "darkness with a shrinking ring of starlight",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "seu futuro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Resta pouco mais de um dia, no máximo.",
+    "visual": "tiny circle of light in darkness",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um dia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só perto do fim a gravidade aperta, e aí nada resiste.",
+    "visual": "last thin ring of light stretching and vanishing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "aperta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então é isso: no M87, a entrada é calma, e o perigo mora lá no fundo.",
+    "visual": "black hole seen in full, disk and jet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "calma",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você entraria para ver? Comenta e segue o Cenaria.",
+    "visual": "black hole seen in full from far away",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "entraria",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
