@@ -55,13 +55,13 @@
     "continua": false
    },
    {
-    "narracao": "O susto vem depois dessa porta, e eu vou te levar até lá.",
+    "narracao": "Mas quem entra nunca mais sai, e eu vou te mostrar o que acontece lá dentro.",
     "visual": "slow approach to the dark shadow",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "susto",
+    "palavraChave": "nunca mais sai",
     "acao": "",
     "continua": false
    },
@@ -143,7 +143,7 @@
     "continua": false
    },
    {
-    "narracao": "Dos polos escapa um jato, como uma mangueira apontada para fora da galáxia.",
+    "narracao": "Dos polos escapa um jato de milhares de anos-luz, como uma mangueira aberta.",
     "visual": "relativistic blue jet leaving the pole",
     "busca": "",
     "movimento": "aproximar",
@@ -154,18 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "Ele se estende por milhares de anos-luz.",
-    "visual": "long blue plasma jet across space",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "milhares",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Agora desvie dele e mergulhe.",
+    "narracao": "Agora desvie do jato e mergulhe na sombra.",
     "visual": "camera plunges over the disk toward the shadow",
     "busca": "",
     "movimento": "aproximar",
@@ -231,7 +220,7 @@
     "continua": false
    },
    {
-    "narracao": "Só que alguém olhando de fora veria outra cena.",
+    "narracao": "Só que seus amigos, olhando de longe, veriam outra cena.",
     "visual": "distant view of the black hole",
     "busca": "",
     "movimento": "aproximar",
@@ -242,24 +231,24 @@
     "continua": false
    },
    {
-    "narracao": "Sua nave ficaria lenta, avermelhada, e apagaria sem nunca entrar.",
+    "narracao": "Para eles, a nave ficaria lenta, avermelhada, e sumiria antes de entrar.",
     "visual": "small red light fading near the shadow",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "apagaria",
+    "palavraChave": "avermelhada",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Já o seu relógio segue normal, e a porta ficou para trás.",
+    "narracao": "Para você, o relógio segue normal, e a borda já ficou para trás.",
     "visual": "sky shrinking into a circle behind the camera",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "porta",
+    "palavraChave": "para trás",
     "acao": "",
     "continua": false
    },
