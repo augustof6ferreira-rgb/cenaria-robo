@@ -1,0 +1,34 @@
+# Especiais em 3D do Cenaria — receita
+
+Vídeo vertical de ~2 min (91 a 179 s), todo em 3D calculado por código C próprio (sem IA de vídeo, sem app). Aprovado pelo Augusto em 26/12/2026.
+Grade: **10h normal (robô) · 14h e 18h especiais 3D**. Quem posta é o site; aqui só se faz o vídeo e se escreve a agenda.
+
+## Regras que não mudam
+- Nunca postar, programar, apagar ou editar post em rede ou ferramenta nenhuma (Buffer, Zernio, Metricool, TikTok...). Só a agenda abaixo.
+- Um tema por vídeo, da `fila.json`. Não repetir tema, abertura, sequência de cenas nem visual dos dois especiais anteriores.
+- Fato só entra se conferido em fonte boa (NASA, ESA, artigo, agência) na hora de fazer. Incerteza vira "talvez" no texto. Conta própria: refazer duas vezes.
+- Imagem real só de domínio público ou CC BY, com crédito no selo. Resto leva o selo "Simulação artística em 3D". Sem personagem, marca ou obra alheia, sem trilha de terceiros.
+- Repositório público: nenhuma chave, token ou e-mail.
+- Deu errado ou passou de 2 h de trabalho? Não pôr na agenda e avisar. O robô das 5h05 cobre o horário com um vídeo normal.
+
+## Pastas
+`videos/<slug>/`: `roteiro.json`, `voz.json` (como se fala), `video.json` (id, telas, chaves, selos, som), `cena.c` (motor), `planos.py` → `planos.txt`, `extra.py` (opcional: rótulos), `falas/*.opus`, `tempo.json`.
+Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3D, líquido, corte) e `videos/m87` (buraco negro com luz curva, galáxia; montagem antiga, usar só a `cena.c`). Copie funções dos dois; não recomece do zero.
+
+## Passo a passo
+1. **Tema:** primeiro item de `fila.json` com `feito: false` e o `dia`/`hora` pedido. Conferir os fatos na web (3 a 6 buscas).
+2. **Roteiro** (24 a 27 frases, 250 a 310 palavras, 4 a 18 palavras por frase): a 1ª frase diz o nome do assunto e já surpreende; a 3ª promete algo concreto e claro; 1 número a cada 4 frases, com comparação do dia a dia; 1 ou 2 perguntas no meio; nenhuma palavra solta ("isso", "ele") sem dono; penúltima frase = resposta, uma vez só; última = convite ("... Comenta e segue o Cenaria."). Nada depois. Formato igual ao `videos/jupiter/roteiro.json`.
+3. **Crítico:** copiar o roteiro para `pautas/reserva/especial-<slug>-v1.json`, push, e abrir `https://cenaria.cenaria-z2.workers.dev/robo/criticos?reserva=especial-<slug>-v1&ler=1` (até 280 s). Precisa de `aprovado: true` e nota 8+ no começo e no fim. Corrigiu? Novo nome (v2, v3): o GitHub guarda cache de 5 min. No fim, apagar esses arquivos de `pautas/reserva`.
+4. **Voz:** `voz.json` com voz `Iapetus` e 12 a 15 falas de 1 a 3 frases (números por extenso, siglas soletradas). Rodar o workflow `especial.yml` pela API: `gh api -X POST repos/augustof6ferreira-rgb/cenaria-robo/actions/workflows/especial.yml/dispatches -f ref=main -f 'inputs[etapa]=voz' -f 'inputs[video]=<slug>'` (`gh workflow run` não funciona). Baixar o artifact `voz` para `videos/<slug>/voz/`.
+5. **Tempos:** `video.json` (`telas` = texto na tela, números em algarismo; `chaves` = 1 palavra de impacto por fala, vazia na última; `id` = uuid novo). `pip install faster-whisper cairocffi brotli`; `ouvir.py <pasta>` (cada fala deve bater 85%+), `guardar_voz.sh <pasta>`, `montar.py <pasta> --legendas`.
+6. **Cenas:** 15 a 19 planos de 3 a 10 s, cada um mostrando o que a fala diz naquele instante; câmera sempre em movimento; o plano mais bonito nos primeiros 2 s; variar cor e escala. Pelo menos metade das cenas nova em relação aos modelos.
+   `gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm` e `montar.py <pasta> --prova prova.png 1.2,8,15,...` para ver quadros com legenda. Olhar começo, meio e fim de cada plano e corrigir antes do render.
+   Erros já vistos: branco estourado (baixar luz), bloco roxo/preto (divisão por zero, inválido espalhado pelo brilho), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Meta: até 7 s por quadro em 1080x1920 nesta máquina.
+   Mapas `.jpg` da pasta viram `.ppm` no render. `cena.c` recebe: largura altura quadro0 quadro1 passo planos.txt.
+7. **Render:** commit + push, etapa `render` (20 máquinas, 5 a 25 min).
+8. **Montar:** etapa `montar` com `inputs[render_run]=<id da execução do render>`. Ela junta, legenda, mixa, confere (`conferir.py`) e entrega no cofre do site. Baixar o artifact `final` e olhar uma folha de quadros (1 a cada 5 s) e a transcrição do áudio.
+9. **Agenda:** em `agenda.json`, acrescentar `{id, dia, hora, titulo, descricao, hashtags, comentario, nota, duracao, tema, mp4: "cofre", apartirDe: "<véspera>T18:00:00-03:00"}` e tirar as linhas de dias passados. Marcar `feito: true` na fila. Push com `git pull --rebase` antes.
+10. **Entregar:** mandar o MP4 ao Augusto com 2 ou 3 linhas: tema, notas do crítico, dia e hora, e que basta responder "não" até as 18h de hoje para tirar.
+
+## Se o Augusto disser "não"
+Antes das 18h da véspera: apagar a linha da `agenda.json` e dar push. Pronto: o robô faz um normal. Depois disso o post já está agendado: avisar e tratar na conversa.
