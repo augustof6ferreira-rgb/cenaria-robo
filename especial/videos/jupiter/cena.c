@@ -92,7 +92,7 @@ static int objeto(float X,float Y,V*out,V amb,V luz,V sl){V d=norm(v(X,Y,1));V c
 // plasma da entrada: arco na frente do escudo + rastro para trás
 static V plasma(float X,float Y,float I){V d=norm(v(X,Y,1)),c=mul(OB,1/OS),col=v(0,0,0);float bt=dot(c,d);for(int i=0;i<44;i++){float t=bt-3.4f+6.8f*(i+.5f)/44;V q=rot(sub(mul(d,t),c),OA,OBB);float r=sqrtf(q.x*q.x+q.z*q.z);float y=q.y;
   float sh=y+.62f-.42f*r*r; // superfície do choque (na frente = -y)
-  float a=expf(-powf(sh/.10f,2))*expf(-r*r*.45f)*(1-ss(.8f,2.6f,r));float back=y>-.55f?1:0;float wr=.72f+.16f*(y+.5f);float n=fbm(v(q.x*2.2f,y*1.1f-TS*9,q.z*2.2f),4);float b=back*expf(-powf((r-wr*.75f)/(.30f+.06f*(y+.6f)),2))*powf(cl(n*1.7f-.45f,0,1.3f),1.7f)*expf(-(y+.5f)*.42f);
+  float a=expf(-sh*sh*100)*expf(-r*r*.45f)*(1-ss(.8f,2.6f,r));float back=y>-.55f?1:0;float wr=.72f+.16f*(y+.5f);float n=fbm(v(q.x*2.2f,y*1.1f-TS*9,q.z*2.2f),4);float dr=(r-wr*.75f)/fmaxf(.30f+.06f*(y+.6f),.05f),b=back*expf(-dr*dr)*powf(cl(n*1.7f-.45f,0,1.3f),1.7f)*expf(-(y+.5f)*.42f);
   float w=6.8f/44;col=add(col,mul(v(5.2f,3.0f,1.7f),a*w*I*.62f));col=add(col,mul(v(4.2f,1.35f,.32f),b*w*I*.50f));}return col;}
 // ---------- fundo: gás quente que vira líquido (A = 0..1 profundidade)
 static V fundo(V d,float jit){V col=v(0,0,0);float T=1;float liq=ss(.35f,.8f,A);for(int i=0;i<26;i++){float t=.35f+(i+jit)*.30f;V q=add(P,mul(d,t));V w=v(q.x*.55f,q.y*.55f+TS*.10f,q.z*.55f);float a=fbm(w,3),b=fbm(v(w.x+4+a*2.2f,w.y+a*2.0f,w.z+7),3);V z=v(w.x*2+b*3.4f*liq+a,w.y*2+a*3.0f*liq,w.z*2+b*2.0f*liq);float n=fbm(z,3);
@@ -154,8 +154,6 @@ int main(int ac,char**av){int W=atoi(av[1]),H=atoi(av[2]),f0=atoi(av[3]),f1=atoi
    blur(lo,im,WW,HH,.75f);float*t2=malloc(WW*HH*12);memcpy(t2,lo,WW*HH*12);
    #pragma omp parallel for
    for(int y=0;y<H;y++)for(int x=0;x<W;x++){float gx=cl((x+.5f)/esc-.5f,0,WW-1.001f),gy=cl((y+.5f)/esc-.5f,0,HH-1.001f);int i=gx,j=gy;gx-=i;gy-=j;for(int c=0;c<3;c++)im[(y*W+x)*3+c]=L(L(t2[(j*WW+i)*3+c],t2[(j*WW+i+1)*3+c],gx),L(t2[((j+1)*WW+i)*3+c],t2[((j+1)*WW+i+1)*3+c],gx),gy);}free(t2);}
-  #pragma omp parallel for
-  for(int i=0;i<W*H*3;i++){union{float f;unsigned u;}b;b.f=im[i];if((b.u&0x7f800000u)==0x7f800000u||(b.u>>31))im[i]=0;} // descarta número inválido antes do brilho
   // objetos
   int ob=0;V amb=v(.3f,.3f,.35f),luz=v(2,1.8f,1.5f),sl=v(dot(SUN,R),dot(SUN,U),dot(SUN,F));float pl=0;
   if(MODE==3){ob=1;OB=v(.10f+.05f*sinf(s*9)*.3f,.35f,5.2f);OS=1;OA=-.62f+.02f*sinf(s*13);OBB=.45f;pl=ss(0,.35f,PROG)*(1-.55f*ss(.8f,1,PROG));QUENTE=.25f*pl;}
@@ -176,6 +174,8 @@ int main(int ac,char**av){int W=atoi(av[1]),H=atoi(av[2]),f0=atoi(av[3]),f1=atoi
    for(int l=0;l<4;l++)for(int f=0;f<16;f++){float LL=1.75f+l*.72f,ph=f*2*M_PI/16+l*.2f+s*.06f;float lx=0,ly=0;int ok=0;int N=90;for(int i=0;i<=N;i++){float th=.05f+(M_PI-.1f)*i/N,rr=LL*sinf(th)*sinf(th);if(rr<1.0f){ok=0;continue;}V z=add(mul(m,rr*cosf(th)),add(mul(a1,rr*sinf(th)*cosf(ph)),mul(a2,rr*sinf(th)*sinf(ph))));float X,Y;V dd=sub(z,P);float dl=len(dd);dd=mul(dd,1/dl);float t=raioesf(P,dd,v(0,0,0),.985f,0);int vis=!(t>0&&t<dl)&&proj(z,W,H,&X,&Y);
      if(vis&&ok){float u=(float)i/N,pu=u*2.2f-s*.55f+f*.13f;pu-=floorf(pu);float I=ap*(.16f+1.1f*powf(pu,7))*(1-ss(ap*1.05f,ap*1.05f+.05f,fabsf(u-.5f)*2*0+u*.9f))*(l==3?.6f:1);linha(im,W,H,lx,ly,X,Y,1.25f*K,mul(v(.50f,.85f,1.9f),I));}lx=X;ly=Y;ok=vis;}}
    for(int sg=-1;sg<=1;sg+=2)for(int i=0;i<180;i++){float ph=i*2*M_PI/180,th=.27f+.03f*sinf(ph*3+s);V z=add(mul(m,sg*cosf(th)),add(mul(a1,sinf(th)*cosf(ph)),mul(a2,sinf(th)*sinf(ph))));z.z*=.95f;V dd=sub(z,P);float dl=len(dd);dd=mul(dd,1/dl);float t=raioesf(P,dd,v(0,0,0),.93f,0),X,Y;if(!(t>0&&t<dl)&&proj(mul(z,1.012f),W,H,&X,&Y)){float I=ap*(.5f+.8f*noise(v(ph*3,s*1.4f,sg)));linha(im,W,H,X,Y,X+1,Y-7*K*I,2.6f*K,mul(v(.55f,.62f,2.2f),I*1.3f));}}}
+  // número inválido viraria um bloco branco no brilho: troca pelo vizinho (roda depois de TUDO que desenha em im)
+  for(int i=0;i<W*H*3;i++){union{float f;unsigned u;}b;b.f=im[i];if((b.u&0x7f800000u)==0x7f800000u||(b.u>>31))im[i]=i>2?im[i-3]:0;}
   #pragma omp parallel for
   for(int y=0;y<h;y++)for(int x=0;x<w;x++)for(int c=0;c<3;c++){float a=0;for(int j=0;j<4;j++)for(int i=0;i<4;i++){float z=im[((y*4+j)*W+x*4+i)*3+c];a+=z>12?12:z;}q[(y*w+x)*3+c]=a/16;}
   memcpy(q1,q,w*h*12);memcpy(q2,q,w*h*12);blur(q,tm,w,h,W/540.f);blur(q1,tm,w,h,W/120.f);blur(q2,tm,w,h,W/34.f);
