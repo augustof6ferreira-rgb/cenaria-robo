@@ -18,5 +18,25 @@
   "tema": "Cair no buraco negro M87",
   "mp4": "https://buffer-media-uploads.s3.amazonaws.com/6b131d00aa2f5f4cc6901788/6b2ffc95065091f2aa00acc8",
   "bytes": 58443464
+ },
+ {
+  "id": "0220bf47-ccd8-5cdf-98c3-a68e469429cd",
+  "dia": "2026-12-27",
+  "hora": "14:00",
+  "titulo": "O que acontece se você cair em Júpiter?",
+  "descricao": "Júpiter não tem chão. Então o que termina a queda? Um mergulho em 3D pelas nuvens do maior planeta do Sistema Solar.\n\nSimulação artística em 3D. Mapa real de Júpiter: NASA/JPL (sonda Cassini).",
+  "hashtags": [
+   "jupiter",
+   "planetas",
+   "espaco",
+   "sistemasolar",
+   "ciencia"
+  ],
+  "comentario": "Você toparia esse mergulho?",
+  "nota": 9,
+  "duracao": 120.5,
+  "tema": "Cair em Júpiter: o planeta sem chão",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-26T18:00:00-03:00"
  }
 ]
