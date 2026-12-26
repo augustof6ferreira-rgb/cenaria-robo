@@ -1,0 +1,312 @@
+{
+ "tema": "Cair em Júpiter: o planeta sem chão",
+ "temaDia": "PLANETAS",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que acontece se você cair em Júpiter?",
+  "descricao": "Júpiter não tem chão. Então o que termina a queda? Um mergulho em 3D pelas nuvens do maior planeta do Sistema Solar.",
+  "hashtags": [
+   "jupiter",
+   "planetas",
+   "espaco",
+   "sistemasolar",
+   "ciencia"
+  ],
+  "comentario": "Você toparia esse mergulho?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Quem cai em Júpiter nunca chega ao chão, porque lá não existe chão.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Júpiter",
+   "pergunta": "O que acontece se você cair em Júpiter?"
+  },
+  "cenas": [
+   {
+    "narracao": "Quem cai em Júpiter nunca chega ao chão, porque lá não existe chão.",
+    "visual": "Jupiter filling the view, banded clouds",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "não existe chão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O maior planeta do Sistema Solar é feito quase todo de gás.",
+    "visual": "full globe of Jupiter with the Great Red Spot",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gás",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas alguma coisa acaba com a sua queda, e eu vou te mostrar o quê.",
+    "visual": "camera closing in on the cloud bands",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sua queda",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Comece bem acima das nuvens, onde as faixas parecem pintadas à mão.",
+    "visual": "swirling cloud bands seen from orbit",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "pintadas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cada uma é um rio de vento, mais veloz que qualquer furacão da Terra.",
+    "visual": "turbulent jet streams between bands",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "rio de vento",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você mergulha a cento e setenta mil quilômetros por hora.",
+    "visual": "capsule plunging into the atmosphere",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mergulha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O ar na frente da nave brilha como fogo e freia tudo em poucos minutos.",
+    "visual": "fiery plasma around an entry capsule",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "fogo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O paraquedas abre, e surge um mar de nuvens cor de creme.",
+    "visual": "parachute above a vast cream cloudscape",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mar de nuvens",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "São cristais de amônia, aquele cheiro forte de produto de limpeza.",
+    "visual": "towering cream clouds in golden sunlight",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "amônia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mais abaixo, tudo fica marrom, depois cinza, e os raios começam.",
+    "visual": "dark brown storm clouds with lightning",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "raios",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Será que algo humano já passou por aqui?",
+    "visual": "descending through dark clouds",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Já. Em mil novecentos e noventa e cinco, a sonda Galileo fez essa mesma descida.",
+    "visual": "small probe hanging from a parachute in clouds",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Galileo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela aguentou cinquenta e oito minutos, menos que um jogo de futebol.",
+    "visual": "probe sinking into murky haze",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "aguentou",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O calor e a pressão calaram o rádio.",
+    "visual": "probe glowing dull red in darkness",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "calaram",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E você? Continua descendo, agora no escuro total.",
+    "visual": "near total darkness, faint red haze",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escuro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A cada quilômetro, mais gás pesa sobre a sua cabeça, como um oceano sem fundo.",
+    "visual": "dense glowing haze closing in",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "oceano",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Devagar, sem nenhuma linha no caminho, ele vira líquido.",
+    "visual": "haze slowly turning into flowing liquid",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "líquido",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não tem praia, nem onda, nem superfície: só uma sopa cada vez mais grossa.",
+    "visual": "thick swirling glowing liquid",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sopa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mais fundo ainda, o hidrogênio fica tão espremido que conduz eletricidade, como um metal.",
+    "visual": "shimmering liquid metal with electric arcs",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "metal",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É esse metal líquido que cria o campo magnético gigante do planeta.",
+    "visual": "magnetic field lines around the planet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "campo magnético",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E lá no centro? Talvez haja rocha, mas misturada e sem borda, segundo a sonda Juno.",
+    "visual": "cutaway of the planet with a fuzzy core",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "centro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nada feito por nós chegaria inteiro até ali.",
+    "visual": "glowing fuzzy core",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Muito antes disso, sua nave já teria amassado, derretido e sumido.",
+    "visual": "capsule crumpling and dissolving into glowing fluid",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "derretido",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, o que termina a queda em Júpiter não é um chão: é o aperto do próprio gás.",
+    "visual": "full Jupiter, camera pulling back",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "aperto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você toparia esse mergulho? Comenta e segue o Cenaria.",
+    "visual": "Jupiter from afar with its moons",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "toparia",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
