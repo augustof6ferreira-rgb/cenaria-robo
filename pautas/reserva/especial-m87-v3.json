@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Foi ele que apareceu na primeira foto desse tipo, em dois mil e dezenove.",
+    "narracao": "O M87 é o da primeira foto de um buraco negro, de dois mil e dezenove.",
     "visual": "real radio image of the black hole shadow, orange ring",
     "busca": "",
     "movimento": "aproximar",
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela viaja cinquenta e cinco milhões de anos-luz, até o coração de uma galáxia gigante.",
+    "narracao": "Ela viaja cinquenta e cinco milhões de anos-luz, até o coração da galáxia M87.",
     "visual": "giant elliptical galaxy with a thin blue jet",
     "busca": "",
     "movimento": "aproximar",
@@ -264,13 +264,13 @@
     "continua": false
    },
    {
-    "narracao": "O centro deixa de ser um lugar e vira o seu futuro, igual ao amanhã.",
+    "narracao": "O centro chega até você como chega o amanhã: não dá para desviar.",
     "visual": "darkness with a shrinking ring of starlight",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "seu futuro",
+    "palavraChave": "amanhã",
     "acao": "",
     "continua": false
    },
