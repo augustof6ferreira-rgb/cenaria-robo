@@ -198,13 +198,13 @@
     "continua": false
    },
    {
-    "narracao": "Mas só saberíamos que existem outras galáxias nos anos 1960, com telescópios bem mais fortes.",
+    "narracao": "As outras galáxias ficariam tão longe que só seriam descobertas nos anos 1960, com telescópios mais fortes.",
     "visual": "observatory dome opening at night",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "1960",
+    "palavraChave": "anos 1960",
     "acao": "",
     "continua": false
    },
