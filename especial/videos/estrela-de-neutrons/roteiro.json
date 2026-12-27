@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Um pedacinho dela do tamanho de um cubo de açúcar teria um bilhão de toneladas.",
+    "narracao": "Um cubinho de açúcar feito dela teria um bilhão de toneladas.",
     "visual": "sugar-size glowing cube crushing a mountain landscape",
     "busca": "",
     "movimento": "aproximar",
@@ -55,7 +55,7 @@
     "continua": false
    },
    {
-    "narracao": "Hoje você vai até uma, e descobre a que distância o corpo não aguenta mais.",
+    "narracao": "Hoje você vai até lá, e descobre a que distância o corpo não aguenta mais.",
     "visual": "camera racing toward a tiny blinding star",
     "busca": "",
     "movimento": "aproximar",
@@ -66,7 +66,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela é o que sobra quando uma estrela gigante explode.",
+    "narracao": "É o que sobra quando um sol gigante explode.",
     "visual": "giant star exploding into a colorful shell",
     "busca": "",
     "movimento": "aproximar",
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "O centro desaba sobre si mesmo, e esmaga até os átomos.",
+    "narracao": "O centro desaba, e esmaga até os átomos.",
     "visual": "core of a star collapsing inward into a tiny ball",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "É como espremer o Sol inteiro até ele caber em São Paulo.",
+    "narracao": "É como espremer o Sol inteiro até caber em São Paulo.",
     "visual": "the Sun shrinking down over a city grid",
     "busca": "",
     "movimento": "aproximar",
@@ -99,7 +99,7 @@
     "continua": false
    },
    {
-    "narracao": "O nosso destino fica a mil e cem anos-luz daqui, na constelação de Peixes.",
+    "narracao": "O destino fica a mil e cem anos-luz, na constelação de Peixes.",
     "visual": "flight through stars toward the Pisces constellation",
     "busca": "",
     "movimento": "aproximar",
@@ -110,7 +110,7 @@
     "continua": false
    },
    {
-    "narracao": "De longe, a estrela parece um farol disparado.",
+    "narracao": "De longe, parece um farol disparado.",
     "visual": "rotating beams sweeping through space",
     "busca": "",
     "movimento": "aproximar",
@@ -132,7 +132,7 @@
     "continua": false
    },
    {
-    "narracao": "Dos polos magnéticos saem feixes de energia, que varrem o espaço a cada volta.",
+    "narracao": "Dos polos magnéticos saem feixes de energia, que varrem o espaço.",
     "visual": "magnetic field lines and beams from the poles",
     "busca": "",
     "movimento": "aproximar",
@@ -165,7 +165,7 @@
     "continua": false
    },
    {
-    "narracao": "Chegando mais perto, os raios X matariam qualquer pessoa sem proteção.",
+    "narracao": "Mais perto, os raios X matariam qualquer pessoa sem proteção.",
     "visual": "small ship bathed in violet glare",
     "busca": "",
     "movimento": "aproximar",
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "Então imagine uma nave com blindagem perfeita, que ainda não existe.",
+    "narracao": "Então imagine uma blindagem perfeita, que ainda não existe.",
     "visual": "shielded ship approaching the star",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Agora repare na borda da estrela: dá para ver até um pedaço do lado de trás.",
+    "narracao": "Agora repare na borda: dá para ver até parte do lado de trás.",
     "visual": "star surface grid with the far side visible at the rim",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "Essas manchas brilhantes têm cerca de um milhão de graus.",
+    "narracao": "Na superfície surgem manchas brilhantes, com cerca de um milhão de graus.",
     "visual": "hot spots glowing on the star surface",
     "busca": "",
     "movimento": "aproximar",
@@ -220,13 +220,13 @@
     "continua": false
    },
    {
-    "narracao": "Elas foram mapeadas em dois mil e dezenove, por um telescópio preso à Estação Espacial.",
+    "narracao": "Um telescópio preso à Estação Espacial mapeou essas manchas em dois mil e dezenove.",
     "visual": "hot spots in the southern half, rotating",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "mapeadas",
+    "palavraChave": "mapeou",
     "acao": "",
     "continua": false
    },
@@ -242,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Só que você nem chega ao chão.",
+    "narracao": "Mas você nem chega lá.",
     "visual": "astronaut silhouette falling feet first toward the star",
     "busca": "",
     "movimento": "aproximar",
@@ -253,7 +253,7 @@
     "continua": false
    },
    {
-    "narracao": "Seus pés estão mais perto da estrela, então são puxados com mais força que a cabeça.",
+    "narracao": "Seus pés estão mais perto dela, então são puxados com mais força que a cabeça.",
     "visual": "astronaut with pull arrows stronger at the feet",
     "busca": "",
     "movimento": "aproximar",
@@ -297,7 +297,7 @@
     "continua": false
    },
    {
-    "narracao": "O que sobra bate na superfície a mais da metade da velocidade da luz.",
+    "narracao": "O que sobra bate no chão a mais da metade da velocidade da luz.",
     "visual": "streak of light hitting the surface with a flash",
     "busca": "",
     "movimento": "aproximar",
