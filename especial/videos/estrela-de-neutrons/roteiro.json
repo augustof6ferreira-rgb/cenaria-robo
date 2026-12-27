@@ -55,13 +55,13 @@
     "continua": false
    },
    {
-    "narracao": "Hoje você vai até lá, e descobre a que distância o corpo não aguenta mais.",
+    "narracao": "Hoje você viaja até uma, e descobre a que distância a gravidade dela rasga um corpo.",
     "visual": "camera racing toward a tiny blinding star",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "não aguenta",
+    "palavraChave": "rasga",
     "acao": "",
     "continua": false
    },
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "Então imagine uma blindagem perfeita, que ainda não existe.",
+    "narracao": "Então imagine uma blindagem perfeita, coisa de ficção.",
     "visual": "shielded ship approaching the star",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Agora repare na borda: dá para ver até parte do lado de trás.",
+    "narracao": "Repare na borda da estrela: dá para ver até parte do lado de trás.",
     "visual": "star surface grid with the far side visible at the rim",
     "busca": "",
     "movimento": "aproximar",
@@ -275,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "A mil quilômetros, quase a distância do Rio a Brasília, já são oito.",
+    "narracao": "A mil quilômetros, quase a distância do Rio a Brasília, já são oito pessoas.",
     "visual": "astronaut with eight figures hanging in a chain",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +286,7 @@
     "continua": false
    },
    {
-    "narracao": "A quinhentos, seriam mais de sessenta, e nenhum corpo aguenta.",
+    "narracao": "A quinhentos, seriam mais de sessenta, e o corpo se parte.",
     "visual": "long chain of figures stretching down to the star",
     "busca": "",
     "movimento": "aproximar",
@@ -308,7 +308,7 @@
     "continua": false
    },
    {
-    "narracao": "Ou seja: a gravidade da estrela de nêutrons vence o corpo centenas de quilômetros antes do chão.",
+    "narracao": "Ou seja: a gravidade da estrela de nêutrons vence centenas de quilômetros antes do chão.",
     "visual": "star seen from afar with a danger ring around it",
     "busca": "",
     "movimento": "aproximar",
