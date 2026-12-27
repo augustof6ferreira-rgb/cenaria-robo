@@ -1,0 +1,375 @@
+{
+  "tema": "AT 2016blu: erupções periódicas que imitam supernovas e a possível companheira compacta descoberta pelo Chandra",
+  "estrutura": "noticia",
+  "fonte": "https://chandra.harvard.edu/press/26_releases/press_110926.html",
+  "serie": null,
+  "roteiro": {
+    "titulo": "AT 2016blu: 27 clarões de uma estrela que sempre sobreviveu",
+    "descricao": "O Chandra registrou uma pista sobre os clarões de AT 2016blu. O que pode alimentar essas erupções?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "universo",
+      "ciencia",
+      "cenaria"
+    ],
+    "comentario": "O que você acha que causa os clarões: buraco negro ou estrela de nêutrons?",
+    "ganchos": [
+      {
+        "tipo": "fato",
+        "texto": "AT 2016blu imitou uma explosão fatal diversas vezes.",
+        "final": "AT 2016blu pode sobreviver porque sua companheira alimenta os clarões."
+      },
+      {
+        "tipo": "pergunta",
+        "texto": "AT 2016blu: por que sobreviveu a tantas erupções?",
+        "final": "Uma companheira compacta pode explicar por que AT 2016blu brilha repetidamente."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "Chandra encontrou uma pista escondida em AT 2016blu.",
+        "final": "AT 2016blu pode sobreviver porque seus lampejos vêm de outra companheira."
+      }
+    ],
+    "fio": {
+      "assunto": "AT 2016blu",
+      "pergunta": "O que provoca erupções semelhantes a supernovas em AT 2016blu, sem destruir a estrela?",
+      "resposta": "A explicação favorecida é a captura periódica de matéria por uma companheira compacta, provavelmente buraco negro ou estrela de nêutrons."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "AT 2016blu imitou uma explosão fatal diversas vezes.",
+        "visual": "A massive blue luminous star surrounded by turbulent flowing stellar gas in deep space, small distant companion barely visible in darkness",
+        "busca": "AT 2016blu star",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "fatal",
+        "acao": "the luminous star pulses steadily",
+        "continua": false
+      },
+      {
+        "narracao": "Desde dois mil e doze, registraram pelo menos vinte e sete surtos.",
+        "visual": "Wide view of a spiral galaxy with a small bright blue star in an outer arm and nearby dust clouds",
+        "busca": "NGC 4559 galaxy",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "surtos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "NGC 4559 Chandra",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Tudo acontece a cerca de trinta milhões de anos-luz daqui.",
+        "visual": "close-up detail of the previous spiral galaxy with isolated bright stellar point embedded in a dusty outer arm",
+        "busca": "NGC 4559 stars",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "milhões",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "As erupções pareciam supernovas, eventos em que estrelas podem explodir violentamente.",
+        "visual": "A scientific visualization of a massive luminous blue star embedded in expanding turbulent gas against a distant black field",
+        "busca": "stellar outburst gas",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "explodir",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas uma sobrevivente deixou uma pergunta: quem alimentava aquelas descargas repetidas?",
+        "visual": "close-up detail of the previous luminous blue stellar surface and bright surrounding gas arcs against dark interstellar space",
+        "busca": "blue variable surface",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "sobrevivente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Em média, o fenômeno retornava a cada cento e treze dias.",
+        "visual": "A massive blue variable star at the center of an illustrative elongated binary orbit with an unseen compact companion",
+        "busca": "binary star orbit",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "treze",
+        "acao": "the two stellar objects orbit each other steadily",
+        "continua": false
+      },
+      {
+        "narracao": "Esse intervalo tinha pequenas variações, mas sugeria um mecanismo regular.",
+        "visual": "close-up detail of the previous illustrative binary system with its luminous blue star and dim compact companion following an oval path",
+        "busca": "variable star cycle",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mecanismo",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Como um despertador que atrasa, mas toca aproximadamente na mesma hora.",
+        "visual": "A mechanical analog clock on a bedside table in partial darkness seen from a slightly elevated angle",
+        "busca": "analog clock dial",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "despertador",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Era preciso examinar AT 2016blu justamente durante um desses picos.",
+        "visual": "An intact NASA Chandra X ray Observatory with cylindrical gold and silver body and solar arrays deployed in deep space",
+        "busca": "Chandra X ray",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "picos",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Chandra X Ray Observatory",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Fotografias comuns registravam a atividade, porém faltava revelar outra faixa luminosa.",
+        "visual": "A complete optical observatory telescope pointed into the clear dark sky through an open dome at night",
+        "busca": "optical observatory night",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "luminosa",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A equipe buscou raios X, invisíveis ao olho humano.",
+        "visual": "An intact silver X ray telescope floating in sunlight with a distant stellar field visible behind its long body",
+        "busca": "X ray telescope",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "invisíveis",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Como numa radiografia, aparece informação escondida da visão comum.",
+        "visual": "A conventional medical radiography device in a modern clinic room with no person and a softly illuminated detector",
+        "busca": "medical radiography machine",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "radiografia",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em março de dois mil e vinte e seis, chegou a oportunidade.",
+        "visual": "A star field in the outskirts of spiral galaxy NGC 4559 with one unusually bright pinpoint among dim neighbors",
+        "busca": "AT 2016blu outburst",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "março",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "AT 2016blu March 2026",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "As novas medições vieram simultaneamente a um surto em luz visível.",
+        "visual": "close-up detail of the previous galactic star field centered on a bright isolated blue source amid faint neighboring stars",
+        "busca": "stellar outburst source",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "visível",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O sinal energético era pelo menos cem vezes mais intenso que antigamente.",
+        "visual": "A scientifically plausible bright compact source with hot surrounding accreting material against a dim distant stellar field",
+        "busca": "compact X ray source",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Isso abriu espaço para uma virada: o sistema teria outra companheira.",
+        "visual": "Two objects in an illustrative binary system, a huge blue star and a very small dim compact object nearby",
+        "busca": "massive star binary",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "companheira",
+        "acao": "the compact object moves along its orbit",
+        "continua": false
+      },
+      {
+        "narracao": "A hipótese envolve um buraco negro ou uma estrela de nêutrons.",
+        "visual": "close-up detail of the previous binary system's tiny dark compact object and nearby glowing material in deep space",
+        "busca": "compact binary companion",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "nêutrons",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Ambos exercem atração intensa em objetos que passam muito perto deles.",
+        "visual": "A physically plausible stream of stellar material curving toward a compact object near a massive blue star",
+        "busca": "stellar material stream",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "atração",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A cada aproximação orbital, material expelido pela gigante poderia ser capturado.",
+        "visual": "close-up detail of the previous stream of glowing plasma bending toward the compact object beside the luminous star",
+        "busca": "binary mass transfer",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "capturado",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Essa matéria gira depressa antes de cair, aquecendo violentamente pelo caminho.",
+        "visual": "A small brilliant accretion disk of hot plasma swirling around a dark compact object beside a distant blue star",
+        "busca": "hot accretion disk",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "violentamente",
+        "acao": "hot plasma flows inward around the compact object",
+        "continua": false
+      },
+      {
+        "narracao": "É parecido com a água rodopiando antes de entrar num ralo.",
+        "visual": "An ordinary sink with a clear vortex of water draining through its center under natural kitchen lighting",
+        "busca": "sink water vortex",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "rodopiando",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A radiação intensa aqueceria o gás ao redor, produzindo os lampejos observados.",
+        "visual": "An illustrative broad shell of gas surrounding a blue luminous star with glowing dense knots and darker surrounding space",
+        "busca": "stellar radiation envelope",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "lampejos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "AT 2016blu se encaixa assim entre os raros candidatos a fontes ultraluminosas.",
+        "visual": "A composite style deep space view of NGC 4559 with a bright isolated point in its outer disk",
+        "busca": "AT 2016blu Chandra",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "ultraluminosas",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "AT 2016blu X ray",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Ou seja, locais do universo onde aquela emissão é extraordinariamente forte.",
+        "visual": "close-up detail of the previous galactic field highlighting the bright isolated source against faint surrounding stellar points",
+        "busca": "ultraluminous X ray",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "extraordinariamente",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Resta descobrir a natureza exata do objeto compacto que acompanha a gigante.",
+        "visual": "An illustrative binary system with the hot blue star and the shadowed compact companion separated by enormous black space",
+        "busca": "hidden compact companion",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "natureza",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Em novembro de dois mil e vinte e seis, saiu o estudo.",
+        "visual": "close-up detail of the previous shadowed compact companion with a thin luminous stream of gas in the surrounding blackness",
+        "busca": "astronomy telescope night",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "novembro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Comenta qual candidato parece mais provável e segue o Cenaria.",
+        "visual": "A pair of scientific illustrative compact objects viewed separately in deep space, one very dark and another small luminous sphere",
+        "busca": "compact companion possibilities",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "provável",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "AT 2016blu pode sobreviver porque sua companheira alimenta os clarões.",
+        "visual": "A distant luminous blue star and tiny compact companion orbiting within a broad cloud of diffuse glowing stellar gas",
+        "busca": "AT 2016blu binary",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "sobreviver",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "tema": "Radar Sandra Bullock e Gravidade: física orbital de uma separação acidental da ISS e dispositivo de resgate SAFER testado pela NASA",
+  "estrutura": "pergunta",
+  "fonte": "https://www.nasa.gov/history/30-years-ago-sts-64-astronauts-test-a-spacewalk-rescue-aid/",
+  "serie": null,
+  "roteiro": {
+    "titulo": "Sandra Bullock em Gravidade: astronauta à deriva da ISS",
+    "descricao": "O filme Gravidade imagina astronautas à deriva; a NASA desenvolveu um equipamento de resgate para essa possibilidade. O que aconteceria fora da estação?",
+    "hashtags": [
+      "espaco",
+      "astronomia",
+      "universo",
+      "ciencia",
+      "cenaria"
+    ],
+    "comentario": "O que mais te assustaria: a distância ou o silêncio do espaço?",
+    "ganchos": [
+      {
+        "tipo": "pergunta",
+        "texto": "E se você se soltasse da ISS?",
+        "final": "Fora da ISS, a salvação exige recuperar o contato com segurança."
+      },
+      {
+        "tipo": "misterio",
+        "texto": "E se você ficasse à deriva na ISS?",
+        "final": "Fora da ISS, o astronauta precisa recuperar o contato com segurança."
+      },
+      {
+        "tipo": "fato",
+        "texto": "Na ISS, afastar-se pode se tornar um pesadelo.",
+        "final": "A saída da ISS evidencia por que cada caminhada espacial exige redundância."
+      }
+    ],
+    "fio": {
+      "assunto": "ISS",
+      "pergunta": "O que acontece de verdade com um astronauta que se solta da ISS?",
+      "resposta": "Ele continua em órbita, mas diferenças na trajetória podem afastá-lo; um sistema de propulsão de resgate e cabos de segurança existem para evitar essa situação."
+    },
+    "guia": {
+      "estilo": "",
+      "ambiente": "",
+      "personagens": []
+    },
+    "cenas": [
+      {
+        "narracao": "E se você se soltasse da ISS?",
+        "visual": "A generic astronaut in a white modern EVA suit viewed from behind drifting just beyond an intact space station truss above Earth",
+        "busca": "astronaut ISS spacewalk",
+        "movimento": "sutil",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "ISS",
+        "acao": "the astronaut slowly drifts away from the station",
+        "continua": false
+      },
+      {
+        "narracao": "A estação viaja a cerca de vinte e oito mil quilômetros por hora.",
+        "visual": "Complete International Space Station with recognizable solar arrays and truss flying above the curved blue Earth in sunlight",
+        "busca": "International Space Station",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "mil",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "International Space Station orbit",
+          "midia": "imagem"
+        }
+      },
+      {
+        "narracao": "Em Gravidade, com Sandra Bullock, ficar à deriva vira pesadelo.",
+        "visual": "A generic solitary astronaut viewed from behind in an ordinary white spacesuit against deep black space with Earth below",
+        "busca": "astronaut drifting space",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "pesadelo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Na situação real, como retornar do escuro até a estrutura?",
+        "visual": "close-up detail of the previous astronaut's boot and suit against a distant station truss and black open space",
+        "busca": "astronaut ESA suit",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "escuro",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Só que a gravidade continua agindo, mesmo naquela altura.",
+        "visual": "A realistic side view of the intact space station and a distant astronaut above the curved Earth's blue atmosphere",
+        "busca": "Earth orbital gravity",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "gravidade",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ambos avançam com velocidade praticamente igual sobre o brilhante planeta.",
+        "visual": "close-up detail of the previous orbital view showing the station and suited astronaut above the curved sunlit Earth horizon",
+        "busca": "objects Earth orbit",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "brilhante",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "É como soltar uma bola dentro de um trem em movimento.",
+        "visual": "A small ball floating briefly above an empty seat inside a modern train with blurred scenery beyond its window",
+        "busca": "ball moving train",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "trem",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Ela continua avançando junto com o veículo enquanto cai no chão.",
+        "visual": "close-up detail of the previous train seat with the small ball near its cushion and blurred landscape beyond",
+        "busca": "ball train seat",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "chão",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "A queda acompanha a curva do horizonte terrestre continuamente.",
+        "visual": "A scientifically plausible low Earth orbit view with a station following Earth's curved horizon against black space",
+        "busca": "Earth curved orbit",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "horizonte",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Por isso ninguém despenca imediatamente para o solo ao se desprender.",
+        "visual": "close-up detail of the previous curved Earth horizon and two small nearby orbiting objects under sunlight",
+        "busca": "orbital free fall",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "despenca",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "O verdadeiro perigo começa com um pequeno impulso em direção diferente.",
+        "visual": "An astronaut in a white EVA suit seen from behind separated from a nearby space station above Earth",
+        "busca": "astronaut drifting orbit",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "perigo",
+        "acao": "the astronaut drifts steadily away",
+        "continua": false
+      },
+      {
+        "narracao": "A trajetória relativa pode mudar e ampliar a distância no vazio.",
+        "visual": "A wider view of the generic astronaut floating far from the intact space station with Earth below",
+        "busca": "astronaut station separation",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "vazio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Voltar até a ISS exigiria controlar esse deslocamento no silêncio.",
+        "visual": "close-up detail of the previous astronaut's backpack and helmet against the distant station and the blackness of space",
+        "busca": "astronaut rescue backpack",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "silêncio",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Sem ar, tentar nadar pelo abismo escuro seria inútil.",
+        "visual": "A generic astronaut suspended in black space with arms slightly apart and no surrounding material, seen from behind",
+        "busca": "astronaut empty vacuum",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "abismo",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Mas a NASA já pensava no risco de desaparecer décadas antes do filme.",
+        "visual": "A complete Space Shuttle Discovery in low Earth orbit with open cargo bay and sunlit wings against planet Earth",
+        "busca": "Space Shuttle Discovery",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "desaparecer",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "STS 64 Discovery",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "Em mil novecentos e noventa e quatro, testou equipamento de resgate.",
+        "visual": "A NASA era astronaut wearing a compact rescue pack outside the Space Shuttle cargo bay above a cloudy Earth",
+        "busca": "SAFER test astronaut",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "resgate",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "STS 64 SAFER test",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "A bordo do Discovery, Mark Lee e Carl Meade fizeram o experimento.",
+        "visual": "Two generic suited astronauts positioned near the open cargo bay of Space Shuttle Discovery with Earth visible far below",
+        "busca": "Discovery spacewalk astronauts",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "Discovery",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Mark Lee Carl Meade",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "O sistema chamado SAFER é uma pequena mochila com propulsores.",
+        "visual": "A scientifically plausible compact SAFER rescue backpack fitted around the lower rear of a white EVA suit beside spacecraft",
+        "busca": "SAFER rescue unit",
+        "movimento": "afastar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "SAFER",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "SAFER astronaut backpack",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "É semelhante ao efeito de um balão quando libera ar.",
+        "visual": "A plain inflated balloon releasing a small jet of air while traveling through an ordinary room with no people",
+        "busca": "balloon releasing air",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "balão",
+        "acao": "the balloon moves forward as air escapes",
+        "continua": false
+      },
+      {
+        "narracao": "Esses jatos permitem alterar a direção e estabilizar a rotação do astronauta.",
+        "visual": "A generic astronaut with a compact rescue propulsion backpack floating beside a spacecraft in black space, full body visible",
+        "busca": "astronaut propulsion pack",
+        "movimento": "paralaxe",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "rotação",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "A demonstração ocorreu no espaço, sem amarra, sob condições planejadas de segurança.",
+        "visual": "A distant astronaut floating freely above the open Space Shuttle Discovery payload bay in sunlight with Earth below",
+        "busca": "STS 64 spacewalk",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "espaço",
+        "acao": "",
+        "continua": false,
+        "fonte": {
+          "tipo": "oficial",
+          "busca": "Mark Lee SAFER flight",
+          "midia": "imagem",
+          "arquivo": true
+        }
+      },
+      {
+        "narracao": "Os resultados permitiram adotar o recurso em caminhadas na estação.",
+        "visual": "close-up detail of the previous spacecraft scene centered on the astronaut's rescue backpack against the open shuttle bay",
+        "busca": "spacewalk rescue system",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "recurso",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Ainda assim, existem cabos presos ao traje para evitar aquele afastamento.",
+        "visual": "A generic astronaut clipped to an intact modern station truss by a visible safety tether with Earth far below",
+        "busca": "spacewalk safety tether",
+        "movimento": "panoramica",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "cabos",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "Até ferramentas pequenas ficam presas, evitando que se percam na escuridão.",
+        "visual": "close-up detail of the previous suit with tethered utility tools attached near the waist against black space",
+        "busca": "astronaut tethered tools",
+        "movimento": "aproximar",
+        "prioridade": 1,
+        "personagens": [],
+        "palavraChave": "escuridão",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Sob o frio extremo, o traje protege e fornece oxigênio e pressão.",
+        "visual": "A white EVA suit with intact life support backpack floating beside a spacecraft airlock above the blue Earth",
+        "busca": "spacesuit life support",
+        "movimento": "aproximar",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "frio",
+        "acao": "",
+        "continua": false
+      },
+      {
+        "narracao": "O resgate seguro depende de controlar a trajetória, jamais de nadar.",
+        "visual": "A generic astronaut slowly approaching the handrails on an intact space station module, back toward the camera",
+        "busca": "astronaut orbital return",
+        "movimento": "sutil",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "resgate",
+        "acao": "the astronaut approaches the station handrails",
+        "continua": false
+      },
+      {
+        "narracao": "Comenta qual assustaria mais, distância ou isolamento, e segue o Cenaria.",
+        "visual": "close-up detail of the previous astronaut viewed from behind reaching toward the station handrail against dark space and Earth below",
+        "busca": "astronaut vast space",
+        "movimento": "aproximar",
+        "prioridade": 2,
+        "personagens": [],
+        "palavraChave": "isolamento",
+        "acao": "",
+        "continua": true
+      },
+      {
+        "narracao": "Fora da ISS, a salvação exige recuperar o contato com segurança.",
+        "visual": "A suited astronaut safely beside the station's intact handrails above Earth with a visible tether and dark sky beyond",
+        "busca": "astronaut safe spacewalk",
+        "movimento": "paralaxe",
+        "prioridade": 3,
+        "personagens": [],
+        "palavraChave": "salvação",
+        "acao": "",
+        "continua": false
+      }
+    ]
+  }
+}
