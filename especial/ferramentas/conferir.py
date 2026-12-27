@@ -17,7 +17,10 @@ if not -17<vol<-11: erro.append(f'volume {vol}')
 # bloco defeituoso: área grande que fica branca ou preta em poucos quadros e volta ao que era
 r=subprocess.Popen(['ffmpeg','-v','error','-i',v,'-vf','crop=1080:1060:0:220,scale=108:106','-pix_fmt','gray','-f','rawvideo','-'],stdout=subprocess.PIPE);F=np.frombuffer(r.stdout.read(),np.uint8).reshape(-1,106,108).astype(np.int16);ruim=[]
 for k in (1,2,4):
-    a,m,b=F[:-2*k],F[k:-k],F[2*k:];sal=(np.abs(m-a)>90)&(np.abs(m-b)>90)&(np.abs(a-b)<45);ar=sal.mean((1,2));ruim+=[(i+k)/30 for i in np.where(ar>.04)[0]]
+    a,m,b=F[:-2*k],F[k:-k],F[2*k:];sal=(np.abs(m-a)>90)&(np.abs(m-b)>90)&(np.abs(a-b)<45);ar=sal.mean((1,2))
+    for i in np.where(ar>.04)[0]: # só bloco cheio (160x160 px): bolinhas e textura passando depressa mudam muito, mas espalhado
+        c=np.pad(sal[i].astype(np.int32).cumsum(0).cumsum(1),((1,0),(1,0)));w=c[16:,16:]-c[:-16,16:]-c[16:,:-16]+c[:-16,:-16]
+        if w.max()>.75*256: ruim.append((i+k)/30)
 P=json.load(open(f'{d}/tempo.json'))['planos'];ruim=[t for t in ruim if min(abs(t-p) for p in P)>.3] # troca de cena não conta
 if ruim: erro.append(f'clarão ou bloco com defeito em {len(ruim)} pontos, de {min(ruim):.1f} a {max(ruim):.1f} s')
 print('conferência:',f"{vi['nb_frames']} quadros, {mb:.1f} MB, {vol} LUFS",'|','; '.join(erro) or 'ok');sys.exit(1 if erro else 0)

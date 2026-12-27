@@ -1,0 +1,323 @@
+{
+ "tema": "Viajar até o centro do Sol: a luz que demora milhares de anos para sair",
+ "temaDia": "SOL",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/sun/facts",
+ "serie": null,
+ "roteiro": {
+  "titulo": "Por que a luz demora 170 mil anos para sair do Sol?",
+  "descricao": "A luz que bate em você hoje partiu do centro do Sol há cerca de 170 mil anos. O que prende essa luz lá dentro? Uma viagem em 3D até o núcleo.",
+  "hashtags": [
+   "sol",
+   "luz",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você sabia que essa luz era tão antiga?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "A luz do Sol que bate em você hoje partiu há cerca de cento e setenta mil anos.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "luz do Sol",
+   "pergunta": "O que prende a luz dentro do Sol por milhares de anos?"
+  },
+  "cenas": [
+   {
+    "narracao": "A luz do Sol que bate em você hoje partiu há cerca de cento e setenta mil anos.",
+    "visual": "sweeping over the boiling edge of the Sun with giant fire loops",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "setenta mil",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Naquela época, a Terra tinha mamutes, e nenhuma cidade.",
+    "visual": "mammoths walking on snow under a low sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mamutes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Hoje você vai ao centro do Sol descobrir o que segura a luz por tanto tempo.",
+    "visual": "cutaway Sun with a point of light zigzagging inside",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "segura",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No céu, o Sol parece pequeno, mas nele caberiam mais de um milhão de Terras.",
+    "visual": "glass Sun filled with tiny Earths",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um milhão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A primeira parada é a coroa, um véu branco a dois milhões de graus.",
+    "visual": "white corona streaming around the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "coroa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A sonda Parker já cruzou a coroa a cento e noventa quilômetros por segundo.",
+    "visual": "probe with a heat shield flying through the corona",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Parker",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Assim, você iria de São Paulo ao Rio em dois segundos.",
+    "visual": "streak of light between two cities at night from space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dois segundos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mais abaixo, a superfície do Sol ferve como água na panela.",
+    "visual": "boiling cells of glowing gas seen from low altitude",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ferve",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cada bolha vai de São Paulo a Salvador, e some em minutos.",
+    "visual": "one granule from above with a measuring line",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bolha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Dá para pisar ali? Não: é tudo gás, e você afunda.",
+    "visual": "camera falling through the glowing surface",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "afunda",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Lá dentro, correntes quentes sobem, e as mais frias descem.",
+    "visual": "glowing columns rising and dark ones sinking",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "correntes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mais fundo, o gás fica tão apertado que para de subir.",
+    "visual": "dense still glowing gas",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "apertado",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Agora a luz atravessa sozinha, e cai numa armadilha.",
+    "visual": "point of light entering a field of particles",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "armadilha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela anda cerca de um milímetro, bate numa partícula e muda de direção.",
+    "visual": "light bouncing between particles",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um milímetro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Bate de novo, e de novo, como alguém perdido numa multidão.",
+    "visual": "crowd from above with one glowing person zigzagging",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "multidão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então a luz é lenta?",
+    "visual": "cutaway Sun, light waiting at the center",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "lenta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não: em linha reta, ela sairia do Sol em pouco mais de dois segundos.",
+    "visual": "straight beam leaving the center of the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "linha reta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em zigue-zague, pelos cálculos, a saída demora umas duas mil vidas humanas.",
+    "visual": "zigzag path slowly filling the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "zigue-zague",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E no centro, onde tudo começa? São quinze milhões de graus.",
+    "visual": "blazing core of the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quinze milhões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A matéria ali é treze vezes mais densa que o chumbo.",
+    "visual": "small glowing cube beside a tower of thirteen lead cubes",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "chumbo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Núcleos de hidrogênio batem, viram hélio, e a sobra vira luz.",
+    "visual": "hydrogen nuclei merging with a flash",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "hélio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mesmo assim, um pedaço do centro do tamanho do seu corpo gera menos calor que você.",
+    "visual": "human figure glowing warmer than a same size piece of the core",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "menos calor",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cada pedaço aquece pouco: o Sol brilha tanto porque é gigante.",
+    "visual": "whole Sun, camera pulling back",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gigante",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quando a luz enfim escapa, chega à Terra em oito minutos.",
+    "visual": "light crossing space to the Earth",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "oito minutos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O que prende a luz dentro do Sol é uma multidão de partículas, batida após batida.",
+    "visual": "zigzag light finally leaving the cutaway Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "batida",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você imaginava uma luz tão antiga? Comenta e segue o Cenaria.",
+    "visual": "sunrise over the sea",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "antiga",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}

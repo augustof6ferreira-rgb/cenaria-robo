@@ -1,0 +1,183 @@
+{
+ "id": "b727fbc2-fb86-4131-9763-fa8ceba63903",
+ "telas": [
+  "A luz do Sol que bate em você hoje partiu há cerca de 170 mil anos. Naquela época, a Terra tinha mamutes, e nenhuma cidade.",
+  "Hoje você vai ao centro do Sol descobrir o que segura a luz por tanto tempo.",
+  "No céu, o Sol parece pequeno, mas nele caberiam mais de 1 milhão de Terras.",
+  "A primeira parada é a coroa, um véu branco a 2 milhões de graus.",
+  "A sonda Parker já cruzou a coroa a 190 km por segundo. Assim, você iria de São Paulo ao Rio em 2 segundos.",
+  "Mais abaixo, a superfície do Sol ferve como água na panela. Cada bolha vai de São Paulo a Salvador, e some em minutos.",
+  "Dá para pisar ali? Não: é tudo gás, e você afunda.",
+  "Lá dentro, correntes quentes sobem, e as mais frias descem. Mais fundo, o gás fica tão apertado que para de subir.",
+  "Agora a luz atravessa sozinha, e cai numa armadilha. Ela anda cerca de 1 milímetro, bate numa partícula e muda de direção. Bate de novo, e de novo, como alguém perdido numa multidão.",
+  "Então a luz é lenta? Não: em linha reta, ela sairia do Sol em pouco mais de 2 segundos. Em zigue-zague, pelos cálculos, a saída demora umas 2 mil vidas humanas.",
+  "E no centro, onde tudo começa? São 15 milhões de graus. A matéria ali é 13 vezes mais densa que o chumbo.",
+  "Núcleos de hidrogênio batem, viram hélio, e a sobra vira luz.",
+  "Mesmo assim, um pedaço do centro do tamanho do seu corpo gera menos calor que você. Cada pedaço aquece pouco: o Sol brilha tanto porque é gigante.",
+  "Quando a luz enfim escapa, chega à Terra em 8 minutos.",
+  "O que prende a luz dentro do Sol é uma multidão de partículas, batida após batida.",
+  "Você imaginava uma luz tão antiga? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "170 mil anos",
+  "segura",
+  "1 milhão",
+  "coroa",
+  "190",
+  "ferve",
+  "afunda",
+  "correntes",
+  "armadilha",
+  "zigue-zague",
+  "15 milhões",
+  "hélio",
+  "menos calor",
+  "8 minutos",
+  "multidão",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação artística em 3D"
+  ],
+  [
+   3,
+   "Terras em escala, simulação em 3D"
+  ],
+  [
+   4,
+   "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Recriação: sonda Parker, 2024"
+  ],
+  [
+   6,
+   "Mapas reais: NASA"
+  ],
+  [
+   7,
+   "Simulação artística em 3D"
+  ],
+  [
+   8,
+   "Tamanhos em escala. Mapa: NASA"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   21,
+   "Mapa real da Terra: NASA"
+  ],
+  [
+   22,
+   "Simulação artística em 3D"
+  ]
+ ],
+ "som": {
+  "tom": 2,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    3,
+    0.9
+   ],
+   [
+    5,
+    0.8
+   ],
+   [
+    7,
+    0.9
+   ],
+   [
+    9,
+    0.8
+   ],
+   [
+    12,
+    1.0
+   ],
+   [
+    14,
+    0.8
+   ],
+   [
+    16,
+    1.1
+   ],
+   [
+    18,
+    0.7
+   ],
+   [
+    20,
+    0.9
+   ],
+   [
+    22,
+    0.9
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2,
+    0.7
+   ],
+   [
+    7,
+    2.5,
+    0.9
+   ],
+   [
+    12,
+    2.5,
+    0.9
+   ],
+   [
+    16,
+    3,
+    1.1
+   ],
+   [
+    22,
+    2.5,
+    0.9
+   ]
+  ],
+  "abafar": [
+   10,
+   12
+  ],
+  "semente": 77
+ },
+ "escurecer": [
+  [
+   1,
+   0.15,
+   0.2
+  ],
+  [
+   13,
+   0.12,
+   0.12
+  ],
+  [
+   23,
+   0.2,
+   0.25
+  ]
+ ]
+}
