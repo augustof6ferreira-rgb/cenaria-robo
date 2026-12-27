@@ -38,7 +38,140 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   6,
+   "Peixes: posições reais das estrelas"
+  ],
+  [
+   7,
+   "Câmera lenta, simulação em 3D"
+  ],
+  [
+   10,
+   "Mapa real da Terra: NASA"
+  ],
+  [
+   11,
+   "Simulação artística em 3D"
+  ],
+  [
+   16,
+   "Manchas inspiradas no mapa do NICER, 2019"
+  ],
+  [
+   17,
+   "Recriação em 3D. Terra: NASA"
+  ],
+  [
+   18,
+   "Simulação artística em 3D"
+  ],
+  [
+   25,
+   "Distâncias em escala"
+  ],
+  [
+   26,
+   "Simulação artística em 3D"
   ]
  ],
- "som": {}
+ "som": {
+  "tom": -1,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    4,
+    1.1
+   ],
+   [
+    5,
+    0.7
+   ],
+   [
+    8,
+    0.9
+   ],
+   [
+    12,
+    0.7
+   ],
+   [
+    15,
+    0.8
+   ],
+   [
+    19,
+    0.8
+   ],
+   [
+    22,
+    0.7
+   ],
+   [
+    23,
+    0.9
+   ],
+   [
+    25,
+    0.8
+   ]
+  ],
+  "subidas": [
+   [
+    2,
+    2,
+    0.7
+   ],
+   [
+    4,
+    2.5,
+    1.0
+   ],
+   [
+    8,
+    2.5,
+    0.9
+   ],
+   [
+    24,
+    3.5,
+    1.1
+   ]
+  ],
+  "abafar": [
+   19,
+   24
+  ],
+  "semente": 41
+ },
+ "escurecer": [
+  [
+   2,
+   0.12,
+   0.15
+  ],
+  [
+   6,
+   0.25,
+   0.3
+  ],
+  [
+   18,
+   0.12,
+   0.15
+  ],
+  [
+   25,
+   0.12,
+   0.12
+  ]
+ ]
 }
