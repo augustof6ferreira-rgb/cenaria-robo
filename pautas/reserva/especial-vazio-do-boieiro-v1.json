@@ -1,0 +1,312 @@
+{
+ "tema": "O Vazio do Boieiro: a região do universo onde quase não há galáxias",
+ "temaDia": "UNIVERSO",
+ "estrutura": "curiosidade",
+ "fonte": "https://en.wikipedia.org/wiki/Bo%C3%B6tes_Void",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O lugar mais vazio do universo? O Vazio do Boieiro",
+  "descricao": "Uma região gigante do espaço quase sem galáxias. O que esvaziou esse lugar? Uma viagem em 3D até o Vazio do Boieiro.",
+  "hashtags": [
+   "vazio",
+   "galaxias",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você moraria num lugar assim?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "No Vazio do Boieiro, você viajaria milhões de anos na velocidade da luz sem encontrar nenhuma galáxia.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Vazio do Boieiro",
+   "pergunta": "O que esvaziou o Vazio do Boieiro?"
+  },
+  "cenas": [
+   {
+    "narracao": "No Vazio do Boieiro, você viajaria milhões de anos na velocidade da luz sem encontrar nenhuma galáxia.",
+    "visual": "flying out of a dense web of galaxies into a huge dark void",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nenhuma galáxia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É um dos lugares mais vazios já encontrados no universo.",
+    "visual": "the void seen from outside, a dark bubble inside the cosmic web",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mais vazios",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Fica comigo, que eu vou te mostrar o que esvaziou essa região inteira.",
+    "visual": "camera moving along the glowing wall of the void",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "esvaziou",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O Boieiro é uma constelação, e dá para ver do Brasil.",
+    "visual": "constellation lines over dark hills at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "constelação",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só que as estrelas dele são nossas vizinhas, dentro da Via Láctea.",
+    "visual": "flying past the stars until the whole Milky Way shows",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vizinhas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O vazio está muito atrás delas, a setecentos milhões de anos-luz daqui.",
+    "visual": "leaving the Milky Way and crossing the web of galaxies",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "setecentos milhões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em 1981, astrônomos mediam a distância de galáxias para montar um mapa em três dimensões.",
+    "visual": "points of light filling a 3D wedge map one by one",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mapa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nessa direção, o mapa ficou quase em branco.",
+    "visual": "a round gap in the middle of the 3D map",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "em branco",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cabiam ali umas duas mil galáxias, mas só foram achadas cerca de sessenta.",
+    "visual": "two thousand galaxies going out until sixty are left",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sessenta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É como um prédio de trinta e três apartamentos com um único morador.",
+    "visual": "night building, windows going dark until one is lit",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "único morador",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E qual é o tamanho desse buraco?",
+    "visual": "the void with a measuring line across it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "tamanho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você precisaria enfileirar três mil e trezentas Vias Lácteas para ir de ponta a ponta.",
+    "visual": "endless row of spiral galaxies crossing the void",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "enfileirar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A luz que entrou ali antes dos dinossauros só agora está saindo do outro lado.",
+    "visual": "pulse of light crossing the void, long-necked dinosaurs at dusk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dinossauros",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Agora imagine a nossa galáxia sozinha bem no meio do vazio.",
+    "visual": "the Milky Way alone in the dark void",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sozinha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "À noite, você ainda veria estrelas, porque todas elas são daqui de dentro.",
+    "visual": "night sky with the Milky Way over hills",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "estrelas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas só saberíamos que existem outras galáxias nos anos 1960, com telescópios bem mais fortes.",
+    "visual": "observatory dome opening at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "1960",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, o que levou tudo embora?",
+    "visual": "inside the void, dark, faint glowing walls far away",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "embora",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não foi um monstro, nem um buraco negro.",
+    "visual": "black hole bending the light of the web, then fading away",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "buraco negro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Logo depois do Big Bang, a matéria estava espalhada quase por igual.",
+    "visual": "smooth glowing fog filling space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "por igual",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Onde havia um pouquinho a mais, a gravidade puxava com mais força.",
+    "visual": "matter gathering into knots and threads",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gravidade",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em bilhões de anos, a matéria virou uma teia de fios, com bolhas vazias no meio.",
+    "visual": "cosmic web forming with empty bubbles",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "teia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O Vazio do Boieiro talvez seja a soma de várias bolhas que se juntaram.",
+    "visual": "translucent bubbles merging into one",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bolhas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E ele não é uma exceção: vazios assim ocupam cerca de oitenta por cento do universo.",
+    "visual": "pulling back to show many voids",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "oitenta por cento",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nada devorou as galáxias do Boieiro: a gravidade dos vizinhos puxou quase toda a matéria para fora.",
+    "visual": "matter flowing out of the void toward its bright walls",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vizinhos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você moraria nesse silêncio? Comenta e segue o Cenaria.",
+    "visual": "a lone spiral galaxy in the dark",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "silêncio",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
