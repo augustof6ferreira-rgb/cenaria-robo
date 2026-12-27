@@ -40,7 +40,144 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   3,
+   "Terras em escala, simulação em 3D"
+  ],
+  [
+   4,
+   "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Recriação: sonda Parker, 2024"
+  ],
+  [
+   6,
+   "Mapas reais: NASA"
+  ],
+  [
+   7,
+   "Simulação artística em 3D"
+  ],
+  [
+   8,
+   "Tamanhos em escala. Mapa: NASA"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   21,
+   "Mapa real da Terra: NASA"
+  ],
+  [
+   22,
+   "Simulação artística em 3D"
   ]
  ],
- "som": {}
+ "som": {
+  "tom": 2,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    3,
+    0.9
+   ],
+   [
+    5,
+    0.8
+   ],
+   [
+    7,
+    0.9
+   ],
+   [
+    9,
+    0.8
+   ],
+   [
+    12,
+    1.0
+   ],
+   [
+    14,
+    0.8
+   ],
+   [
+    16,
+    1.1
+   ],
+   [
+    18,
+    0.7
+   ],
+   [
+    20,
+    0.9
+   ],
+   [
+    22,
+    0.9
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2,
+    0.7
+   ],
+   [
+    7,
+    2.5,
+    0.9
+   ],
+   [
+    12,
+    2.5,
+    0.9
+   ],
+   [
+    16,
+    3,
+    1.1
+   ],
+   [
+    22,
+    2.5,
+    0.9
+   ]
+  ],
+  "abafar": [
+   10,
+   12
+  ],
+  "semente": 77
+ },
+ "escurecer": [
+  [
+   1,
+   0.15,
+   0.2
+  ],
+  [
+   13,
+   0.12,
+   0.12
+  ],
+  [
+   23,
+   0.2,
+   0.25
+  ]
+ ]
 }
