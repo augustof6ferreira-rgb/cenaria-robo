@@ -1,11 +1,11 @@
 # Especiais em 3D do Cenaria — receita
 
 Vídeo vertical de ~2 min (91 a 179 s), todo em 3D calculado por código C próprio (sem IA de vídeo, sem app). Aprovado pelo Augusto em 26/12/2026.
-Grade (pedido do Augusto em 27/12): **10h normal 100% animado (robô + clipes do Grok e do Canva) · 14h e 18h especiais 3D**. Quem posta é o site; aqui só se faz o vídeo e se escreve a agenda.
+Grade de 28/12 a 03/01: **10h, 14h e 18h, os três em 3D** (pedido do Augusto em 26/12). Sem item na `fila.json` para um horário das 10h, ele volta a ser normal (robô). Quem posta é o site; aqui só se faz o vídeo e se escreve a agenda.
 
 ## Regras que não mudam
 - Nunca postar, programar, apagar ou editar post em rede ou ferramenta nenhuma (Buffer, Zernio, Metricool, TikTok...). Só a agenda abaixo.
-- Um tema por vídeo, da `fila.json`. Não repetir tema, abertura, sequência de cenas nem visual dos três especiais anteriores. Duas tarefas trabalham na mesma manhã (14h e 18h): cada uma só mexe na pasta do seu tema.
+- Um tema por vídeo, da `fila.json`. Não repetir tema, abertura, sequência de cenas nem visual dos três especiais anteriores. Três tarefas trabalham em manhãs seguidas (10h, 14h, 18h): cada uma só mexe na pasta do seu tema.
 - Fato só entra se conferido em fonte boa (NASA, ESA, artigo, agência) na hora de fazer. Incerteza vira "talvez" no texto. Conta própria: refazer duas vezes.
 - Imagem real só de domínio público ou CC BY, com crédito no selo. Resto leva o selo "Simulação artística em 3D". Sem personagem, marca ou obra alheia, sem trilha de terceiros.
 - Repositório público: nenhuma chave, token ou e-mail.
