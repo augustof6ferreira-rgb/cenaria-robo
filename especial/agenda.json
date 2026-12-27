@@ -58,5 +58,25 @@
   "tema": "O Vazio do Boieiro",
   "mp4": "cofre",
   "apartirDe": "2026-12-27T18:00:00-03:00"
+ },
+ {
+  "id": "8e9c9368-7710-451b-b2ad-a2e9f11ecfd7",
+  "dia": "2026-12-28",
+  "hora": "14:00",
+  "titulo": "Até onde dá para chegar perto de uma estrela de nêutrons?",
+  "descricao": "Do tamanho de uma cidade e mais pesada que o Sol. A que distância de uma estrela de nêutrons o corpo não aguenta mais? Uma viagem em 3D.\n\nSimulação artística em 3D, com a curva da luz calculada pela física. Mapa da Terra e dados da estrela: NASA (NICER).",
+  "hashtags": [
+   "estreladeneutrons",
+   "pulsar",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Até onde você iria?",
+  "nota": 9,
+  "duracao": 131.5,
+  "tema": "Chegar perto de uma estrela de nêutrons",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-27T18:00:00-03:00"
  }
 ]
