@@ -40,7 +40,115 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   3,
+   "Boieiro: posições reais das estrelas"
+  ],
+  [
+   4,
+   "Simulação artística em 3D"
+  ],
+  [
+   6,
+   "Recriação artística do mapa de 1981"
+  ],
+  [
+   8,
+   "Simulação artística em 3D"
+  ],
+  [
+   21,
+   "Hipótese: bolhas menores que se juntaram"
+  ],
+  [
+   22,
+   "Simulação artística em 3D"
   ]
  ],
- "som": {}
+ "escurecer": [
+  [
+   17,
+   0.25,
+   0.3
+  ],
+  [
+   18,
+   0.12,
+   0.12
+  ]
+ ],
+ "som": {
+  "tom": 1,
+  "batidas": [
+   [
+    1,
+    0.9
+   ],
+   [
+    4,
+    0.7
+   ],
+   [
+    7,
+    1.0
+   ],
+   [
+    9,
+    0.8
+   ],
+   [
+    11,
+    0.7
+   ],
+   [
+    13,
+    0.8
+   ],
+   [
+    17,
+    1.1
+   ],
+   [
+    20,
+    0.9
+   ],
+   [
+    23,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    1,
+    3,
+    0.9
+   ],
+   [
+    7,
+    2.5,
+    0.9
+   ],
+   [
+    17,
+    2.5,
+    1.0
+   ],
+   [
+    20,
+    4,
+    1.1
+   ],
+   [
+    23,
+    3,
+    1.0
+   ]
+  ],
+  "abafar": [
+   14,
+   17
+  ],
+  "semente": 28
+ }
 }
