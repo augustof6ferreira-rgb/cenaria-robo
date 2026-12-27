@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "Em dois mil e vinte e quatro, a sonda Parker cruzou a coroa a cento e noventa quilômetros por segundo.",
+    "narracao": "A sonda Parker já cruzou a coroa a cento e noventa quilômetros por segundo.",
     "visual": "probe with a heat shield flying through the corona",
     "busca": "",
     "movimento": "aproximar",
@@ -220,7 +220,7 @@
     "continua": false
    },
    {
-    "narracao": "Em zigue-zague, a saída demora cerca de cento e setenta mil anos, pelos cálculos.",
+    "narracao": "Em zigue-zague, pelos cálculos, a saída demora umas duas mil vidas humanas.",
     "visual": "zigzag path slowly filling the Sun",
     "busca": "",
     "movimento": "aproximar",
@@ -275,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "O Sol só brilha tanto porque é gigante.",
+    "narracao": "Cada pedaço aquece pouco: o Sol brilha tanto porque é gigante.",
     "visual": "whole Sun, camera pulling back",
     "busca": "",
     "movimento": "aproximar",
