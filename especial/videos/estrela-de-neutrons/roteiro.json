@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Repare na borda da estrela: dá para ver até parte do lado de trás.",
+    "narracao": "Repare na borda da estrela: dá para ver parte do lado de trás.",
     "visual": "star surface grid with the far side visible at the rim",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "A dois mil quilômetros dela, é como ter uma pessoa pendurada nos seus pés.",
+    "narracao": "A dois mil quilômetros, é como ter uma pessoa pendurada nos seus pés.",
     "visual": "astronaut with one figure hanging from the feet",
     "busca": "",
     "movimento": "aproximar",
