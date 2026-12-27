@@ -131,7 +131,7 @@ static V galvol(V p,V d,V c,V e1,V e2,V n,float r,float jit,int fila,float*T){V 
  return add(col,mul(bj,.35f));}
 // ---------- teia: espalha 16 milhões de pontos em níveis de resolução
 #define NL 6
-static float*LB[16][NL];static float FOG0=.55f,FOG1=1.05f,CUT=0,EXPO=1,GB=1;static float LX,LY,TE=0; // lente
+static float*LB[16][NL];static float FOG0=.55f,FOG1=1.05f,CUT=0,EXPO=1,GB=1,PT=.05f;static float LX,LY,TE=0; // lente
 typedef struct{unsigned id;float br;int tipo;}Gal;static Gal*GA;static int NGA;
 static void galaxias(){GA=malloc(sizeof(Gal)*90000);Q4*S=SN+(size_t)(NSN-1)*NG3;for(int i=0;i<NG3&&NGA<90000;i++){float d=S[i].d*5e-4f,k=.040f*ss(1.4f,4.2f,d)+.0009f*ss(.3f,1.4f,d);if(h01(i,5,55)<k){float m=h01(i,6,56);GA[NGA++]=(Gal){i,.35f+1.8f*m*m*m*m+.5f*m,h01(i,7,57)<.15f+.5f*ss(3.5f,6,d)};}}}
 static inline V corden(float d){ // log2 da densidade -> cor
@@ -147,7 +147,7 @@ static void teia(float a,int gals,float gsz){momento(a);int n,I[200][3];replicas
    int i1=(i+1)&(NG-1),j1=(j+1)&(NG-1),k1=(k+1)&(NG-1);float*C[8]={c0,CP+((k*NG+j)*NG+i1)*4,CP+((k*NG+j1)*NG+i)*4,CP+((k*NG+j1)*NG+i1)*4,CP+((k1*NG+j)*NG+i)*4,CP+((k1*NG+j)*NG+i1)*4,CP+((k1*NG+j1)*NG+i)*4,CP+((k1*NG+j1)*NG+i1)*4};
    int sp=z>.75f?1:z<.16f?3:2;float is=1.f/sp;
    for(int s=0;s<sp*sp*sp;s++){float u=((s%sp)+.5f)*is,w=((s/sp%sp)+.5f)*is,h=((s/sp/sp)+.5f)*is;{unsigned hh=hs(o,s,77);u+=((hh&1023)/1023.f-.5f)*is;w+=((hh>>10&1023)/1023.f-.5f)*is;h+=((hh>>20&1023)/1023.f-.5f)*is;}float g[4]={0,0,0,0};for(int e=0;e<8;e++){float t=(e&1?u:1-u)*(e&2?w:1-w)*(e&4?h:1-h);for(int c=0;c<4;c++)g[c]+=C[e][c]*t;}
-    V r=v((i+u)/NG+g[0]+sh.x,(j+w)/NG+g[1]+sh.y,(k+h)/NG+g[2]+sh.z);float zz=dot(r,F);if(zz<.006f||zz>FOG1)continue;float X=dot(r,R)/zz,Y=dot(r,U)/zz,wt=m0/(zz*zz)*is*is*is*(1-ss(FOG0,FOG1,zz))*ss(.006f,.05f,zz);
+    V r=v((i+u)/NG+g[0]+sh.x,(j+w)/NG+g[1]+sh.y,(k+h)/NG+g[2]+sh.z);float zz=dot(r,F);if(zz<.006f||zz>FOG1)continue;float X=dot(r,R)/zz,Y=dot(r,U)/zz,wt=m0/(zz*zz)*is*is*is*(1-ss(FOG0,FOG1,zz))*ss(PT*.2f,PT,zz);
     if(CUT>0)wt*=corte(v(r.x+P.x,r.y+P.y,r.z+P.z));if(wt<=0)continue;
     int im2=1;float X2=0,Y2=0,w2=0;if(TE>0&&zz>.12f){float bx=X-LX,by=Y-LY,b=sqrtf(bx*bx+by*by)+1e-6f,s4=sqrtf(b*b+4*TE*TE),t1=(b+s4)*.5f,t2=(s4-b)*.5f,u4=powf(t1/TE,4),mu=u4/(u4-1+1e-3f),mu2=mu-1;X=LX+bx/b*t1;Y=LY+by/b*t1;if(t2>TE*.42f){X2=LX-bx/b*t2;Y2=LY-by/b*t2;w2=wt*fminf(mu2,5);im2=2;}wt*=fminf(mu,5);}
     float d=g[3];float esp=powf(2,-d/3.f);V cr=corden(d);float sz=1.25f*esp*(1+.9f*ss(1.1f,.3f,d))*is/NG/(zz*px);
@@ -160,9 +160,9 @@ static void teia(float a,int gals,float gsz){momento(a);int n,I[200][3];replicas
  // brilho comprimido: fios visíveis sem estourar os nós
  #pragma omp parallel for
  for(int i=0;i<W*H;i++){float*s=LB[0][0]+i*3,y=.3f*s[0]+.6f*s[1]+.1f*s[2],k=y>1e-9f?powf(y,.72f)/y/(1+.10f*powf(y,.72f)):0;for(int c=0;c<3;c++)im[i*3+c]+=s[c]*k;}
- if(gals)for(int rp=0;rp<n;rp++)for(int g=0;g<NGA;g++){Gal*G=GA+g;int o=G->id;float*c=CP+o*4;V q=v((o%NG+.5f)/NG+c[0]+I[rp][0]-.5f,(o/NG%NG+.5f)/NG+c[1]+I[rp][1]-.5f,(o/NG/NG+.5f)/NG+c[2]+I[rp][2]-.5f);V r=sub(q,P);float z=dot(r,F);if(z<.012f||z>FOG1)continue;float X=dot(r,R)/z,Y=dot(r,U)/z;if(fabsf(X)>tx*1.2f+.02f||fabsf(Y)>ty*1.2f+.02f)continue;float br=G->br,I0=(1-ss(FOG0,FOG1,z))*corte(q)*ss(.012f,.05f,z);if(I0<=0)continue;
+ if(gals)for(int rp=0;rp<n;rp++)for(int g=0;g<NGA;g++){Gal*G=GA+g;int o=G->id;float*c=CP+o*4;V q=v((o%NG+.5f)/NG+c[0]+I[rp][0]-.5f,(o/NG%NG+.5f)/NG+c[1]+I[rp][1]-.5f,(o/NG/NG+.5f)/NG+c[2]+I[rp][2]-.5f);V r=sub(q,P);float z=dot(r,F);if(z<.012f||z>FOG1)continue;float X=dot(r,R)/z,Y=dot(r,U)/z;if(fabsf(X)>tx*1.2f+.02f||fabsf(Y)>ty*1.2f+.02f)continue;float br=G->br,I0=(1-ss(FOG0,FOG1,z))*corte(q)*ss(PT*.24f,PT,z);if(I0<=0)continue;
    if(TE>0&&z>.12f){float bx=X-LX,by=Y-LY,b=sqrtf(bx*bx+by*by)+1e-6f,t=(b+sqrtf(b*b+4*TE*TE))*.5f;X=LX+bx/b*t;Y=LY+by/b*t;}
-   float jv=ss(.30f,.62f,a);if(jv<.02f){float zz=cl(.0008f/(z*px),.55f,2.2f);ponto(W*.5f+X/px,H*.5f-Y/px,zz*fmaxf(W/1080.f,.6f),mul(v(1.1f,.80f,.60f),I0*(.16f+.30f*ss(.05f,.3f,a))*cl(.25f/z,.3f,1.6f)));continue;}float rp2=(.25f+.75f*jv)*gsz*.0030f*(.5f+.6f*br)/(z*px);V nn=norm(v(h01(o,1,9)-.5f,h01(o,2,9)-.5f,h01(o,3,9)-.5f)),nc=v(dot(nn,R),dot(nn,U),dot(nn,F));V cr=G->tipo?v(1.25f,1.0f,.80f):h01(o,8,9)<.5f?v(.85f,.95f,1.25f):v(1.05f,1,1);float far=cl(.22f/z,.18f,1.5f);
+   float jv=ss(.30f,.62f,a),wd=1-ss(.26f,.48f,a);if(wd>.01f){float zz=cl(.0008f/(z*px),.55f,2.2f);ponto(W*.5f+X/px,H*.5f-Y/px,zz*fmaxf(W/1080.f,.6f),mul(v(1.1f,.80f,.60f),wd*I0*(.16f+.30f*ss(.05f,.3f,a))*cl(.25f/z,.3f,1.6f)));}if(wd>.99f)continue;I0*=1-wd;float rp2=(.25f+.75f*jv)*gsz*.0030f*(.5f+.6f*br)/(z*px);V nn=norm(v(h01(o,1,9)-.5f,h01(o,2,9)-.5f,h01(o,3,9)-.5f)),nc=v(dot(nn,R),dot(nn,U),dot(nn,F));V cr=G->tipo?v(1.25f,1.0f,.80f):h01(o,8,9)<.5f?v(.85f,.95f,1.25f):v(1.05f,1,1);float far=cl(.22f/z,.18f,1.5f);
    spr(W*.5f+X/px,H*.5f-Y/px,rp2,nc,G->tipo,h01(o,4,9)*6.28f,mul(cr,GB*I0*br*(rp2<1.3f?.85f*far+.09f:.90f)));}}
 // ---------- mapa 3D em fatia (levantamento de 1981): Terra na ponta, vazio no meio
 static void mapa(){momento(1);
@@ -273,8 +273,8 @@ int main(int ac,char**av){W=atoi(av[1]);H=atoi(av[2]);int f0=atoi(av[3]),f1=atoi
  im=malloc(W*H*12);unsigned char*o=malloc(W*H*3);int w=W/4,h=H/4;float*q=malloc(w*h*12),*q1=malloc(w*h*12),*q2=malloc(w*h*12),*tm=malloc(w*h*12);
  for(int fr=f0;fr<f1;fr+=stp){float s=fr/30.f;int k=0;while(k<ns-1&&s>=S[k+1].t0-1e-4f)k++;Shot*Q=&S[k];MODE=(int)Q->mode;float D=Q->t1-Q->t0;TS=s-Q->t0;PROG=cl(TS/D,0,1);float e=EE=PROG*PROG*(3-2*PROG)*.45f+PROG*.55f;
   #define I_(a) mx(Q->a##0,Q->a##1,e)
-  A=I_(a);B_=I_(b);C_=I_(c)*M_PI/180;D_=I_(d);E_=I_(e)*M_PI/180;F_=I_(f);px=2*tanf(Q->fov*.5f*M_PI/180)/H;TE=0;CUT=0;FOG0=.34f;FOG1=.72f;EXPO=1;GB=1;memset(im,0,W*H*12);float rg=M_PI/180,ex=1;
-  if(MODE==0&&Q->f1>1.5f){EXPO=.62f;GB=.70f;}if(MODE==13){FOG0=mx(.34f,.17f,e);FOG1=mx(.74f,.42f,e);}int tei=MODE==0||MODE==1||MODE==8||MODE>=9,gal=MODE==2||MODE==12;
+  A=I_(a);B_=I_(b);C_=I_(c)*M_PI/180;D_=I_(d);E_=I_(e)*M_PI/180;F_=I_(f);px=2*tanf(Q->fov*.5f*M_PI/180)/H;TE=0;CUT=0;FOG0=.34f;FOG1=.72f;EXPO=1;GB=1;PT=.05f;memset(im,0,W*H*12);float rg=M_PI/180,ex=1;
+  if(MODE==0&&Q->f1>1.5f){EXPO=.62f;GB=.70f;PT=.17f;}if(MODE==13){FOG0=mx(.34f,.17f,e);FOG1=mx(.74f,.42f,e);}int tei=MODE==0||MODE==1||MODE==8||MODE>=9,gal=MODE==2||MODE==12;
   if(MODE==5){P=v(B_,C_*180/M_PI,A);V al=v(0,D_,0);F=norm(sub(al,P));R=norm(cross(v(0,1,0),F));U=cross(F,R);olhar(0,E_);}
   else if(MODE==6){VAR=(int)(Q->d0+.5f);SOL=norm(v(.30f,.085f,1));P=v(A,B_,0);F=v(sinf(C_),0,cosf(C_));R=norm(cross(v(0,1,0),F));U=cross(F,R);olhar(0,E_);}
   else if(MODE==7){P=v(A,B_,D_);F=v(sinf(C_),cosf(C_),0);U=v(0,0,1);R=norm(cross(F,U));olhar(0,E_);}
