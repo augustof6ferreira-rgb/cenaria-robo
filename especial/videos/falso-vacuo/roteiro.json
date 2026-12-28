@@ -1,0 +1,323 @@
+{
+ "tema": "Falso vácuo: a bolha que poderia apagar o universo",
+ "temaDia": "UNIVERSO",
+ "estrutura": "curiosidade",
+ "fonte": "https://arxiv.org/abs/1707.08124",
+ "serie": null,
+ "roteiro": {
+  "titulo": "A bolha que poderia apagar o universo",
+  "descricao": "O vazio do espaço talvez não seja estável. O que criaria uma bolha capaz de apagar tudo, e quanto tempo ainda temos? Uma viagem em 3D pela hipótese do falso vácuo.",
+  "hashtags": [
+   "falsovacuo",
+   "fisica",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você perderia o sono com essa bolha?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "O falso vácuo pode esconder uma bolha capaz de apagar o universo quase na velocidade da luz.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "falso vácuo",
+   "pergunta": "O que criaria a bolha do falso vácuo e quanto tempo ainda temos?"
+  },
+  "cenas": [
+   {
+    "narracao": "O falso vácuo pode esconder uma bolha capaz de apagar o universo quase na velocidade da luz.",
+    "visual": "huge glowing bubble wall sweeping across galaxies",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "apagar o universo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você não veria nada chegando: nem clarão, nem barulho, nem aviso.",
+    "visual": "quiet Earth in space, stars behind it vanishing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nem aviso",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Fica comigo, que eu vou te mostrar o que criaria essa bolha e quanto tempo ainda temos.",
+    "visual": "camera flying along the shimmering wall of the bubble",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quanto tempo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Antes, um aviso: ela é uma hipótese, e ninguém nunca viu uma no céu.",
+    "visual": "calm starry sky over a dark sea",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "hipótese",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Tudo começa no espaço vazio, que não é tão vazio assim.",
+    "visual": "empty space revealing a glowing rippling grid",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vazio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ele é preenchido pelo campo de Higgs, que dá massa às partículas do seu corpo.",
+    "visual": "glowing particles moving through a rippling 3D field",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "campo de Higgs",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Imagine esse campo como uma bola parada no fundo de um vale.",
+    "visual": "glass ball resting in a neon valley landscape",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bola",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Parece seguro, mas talvez exista um vale mais fundo do outro lado da montanha.",
+    "visual": "camera rising over the ridge to reveal a much deeper valley",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mais fundo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nesse caso, o nosso vácuo seria falso: só uma parada no meio da descida.",
+    "visual": "ball in the upper valley, deep valley below it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "falso",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E como a bola passaria, se não tem força para subir a montanha?",
+    "visual": "ball rolling up the slope and falling back",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "subir",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Pelo efeito túnel: na física quântica, uma partícula às vezes atravessa a barreira.",
+    "visual": "glowing wave leaking through the mountain, ball appearing on the other side",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "efeito túnel",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É o mesmo efeito que ajuda o Sol a brilhar.",
+    "visual": "boiling surface of the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Sol",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Bastaria um único ponto do universo atravessar, bem menor que um átomo.",
+    "visual": "camera diving past an atom to a tiny spark",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "único ponto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ali nasceria a bolha, e a parede dela correria quase tão rápido quanto a luz.",
+    "visual": "bubble bursting out of a point and growing among galaxies",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bolha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Por isso não haveria aviso: a luz do desastre chegaria praticamente junto com a parede.",
+    "visual": "light ray and bubble wall racing side by side",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "desastre",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A parede cruzaria a Terra inteira em quatro centésimos de segundo, menos que um piscar de olhos.",
+    "visual": "bubble wall crossing planet Earth in slow motion",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quatro centésimos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Do lado de dentro, as partículas teriam outra massa, e os átomos que conhecemos não existiriam.",
+    "visual": "atoms falling apart into sparks",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "átomos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em 1980, os físicos Coleman e De Luccia escreveram que ali nem a química seria possível.",
+    "visual": "crystal of molecules dissolving as the wall passes",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "química",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E quando uma bolha dessas apareceria?",
+    "visual": "hourglass of stars in space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quando",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em 2018, físicos de Harvard fizeram a conta: talvez só daqui a um número de anos com cento e quarenta algarismos.",
+    "visual": "endless row of glowing digits stretching to the horizon",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cento e quarenta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Para comparar, a idade do universo tem só onze.",
+    "visual": "short row of eleven glowing digits beside the endless one",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "onze",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas e os aceleradores de partículas, não podem criar uma?",
+    "visual": "ride inside a particle accelerator tunnel",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "aceleradores",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Tudo indica que não: raios cósmicos muito mais fortes batem em planetas e estrelas há bilhões de anos.",
+    "visual": "cosmic rays showering into the atmosphere",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "raios cósmicos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em 2024, cientistas mostraram na Itália bolhas parecidas, minúsculas e inofensivas, dentro de átomos gelados.",
+    "visual": "tiny bubbles forming inside a glowing cloud of cold atoms",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "inofensivas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, a bolha que apagaria o universo nasceria de um salto quântico, e temos tempo de sobra.",
+    "visual": "spiral galaxy shining calmly, camera pulling back",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "tempo de sobra",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você perderia o sono com essa bolha? Comenta e segue o Cenaria.",
+    "visual": "person looking at the starry sky from a hill",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sono",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
