@@ -36,13 +36,127 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   3,
+   "Hipótese: nunca vista no céu"
+  ],
+  [
+   5,
+   "Simulação artística em 3D"
+  ],
+  [
+   13,
+   "Hipótese · simulação em 3D"
+  ],
+  [
+   17,
+   "Simulação artística em 3D"
+  ],
+  [
+   19,
+   "Recriação: experimento de Trento, 2024"
+  ],
+  [
+   20,
+   "Simulação artística em 3D"
+  ],
+  [
+   21,
+   "Cálculo: Andreassen, Frost e Schwartz, 2018"
+  ],
+  [
+   24,
+   "Simulação artística em 3D"
   ]
  ],
- "escurecer": [],
+ "escurecer": [
+  [
+   3,
+   0.25,
+   0.25
+  ],
+  [
+   17,
+   0.2,
+   0.2
+  ],
+  [
+   24,
+   0.3,
+   0.3
+  ]
+ ],
  "som": {
   "tom": -1,
-  "batidas": [],
-  "subidas": [],
+  "batidas": [
+   [
+    1,
+    0.7
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    5,
+    0.7
+   ],
+   [
+    8,
+    0.9
+   ],
+   [
+    10,
+    0.7
+   ],
+   [
+    13,
+    1.1
+   ],
+   [
+    15,
+    1.0
+   ],
+   [
+    18,
+    0.8
+   ],
+   [
+    20,
+    0.8
+   ],
+   [
+    22,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    2,
+    2.5,
+    0.9
+   ],
+   [
+    13,
+    3.5,
+    1.1
+   ],
+   [
+    15,
+    2.5,
+    1.0
+   ],
+   [
+    22,
+    2.5,
+    0.9
+   ]
+  ],
+  "abafar": [
+   3,
+   5
+  ],
   "semente": 29
  }
 }
