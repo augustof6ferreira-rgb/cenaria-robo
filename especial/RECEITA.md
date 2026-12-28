@@ -12,8 +12,8 @@ Grade de 28/12 a 03/01: **10h, 14h e 18h, os três em 3D** (pedido do Augusto em
 - Deu errado ou passou de 2 h de trabalho? Não pôr na agenda e avisar. O robô das 5h05 cobre o horário com um vídeo normal.
 
 ## Pastas
-`videos/<slug>/`: `roteiro.json`, `voz.json` (como se fala), `video.json` (id, telas, chaves, selos, som), `cena.c` (motor), `planos.py` → `planos.txt`, `extra.py` (opcional: rótulos), `falas/*.opus`, `tempo.json`.
-Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3D, líquido, corte) e `videos/m87` (buraco negro com luz curva, galáxia; montagem antiga, usar só a `cena.c`). Copie funções dos dois; não recomece do zero.
+`videos/<slug>/`: `roteiro.json`, `voz.json` (como se fala), `video.json` (id, telas, chaves, selos, som), `cena.c` (motor; materiais prontos em `ferramentas/materiais.h`), `planos.py` → `planos.txt`, `extra.py` (opcional: rótulos), `falas/*.opus`, `tempo.json`.
+Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3D, líquido, corte) `videos/m87` (buraco negro com luz curva, galáxia; montagem antiga, usar só a `cena.c`) e `videos/modelo-materiais` (materiais, água, vapor e foco; é só exemplo, não é vídeo publicado). Copie funções dos dois; não recomece do zero.
 
 ## Passo a passo
 1. **Tema:** primeiro item de `fila.json` com `feito: false` e o `dia`/`hora` pedido. Conferir os fatos na web (3 a 6 buscas).
@@ -23,12 +23,36 @@ Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3
 5. **Tempos:** `video.json` (`telas` = texto na tela, números em algarismo; `chaves` = 1 palavra de impacto por fala, vazia na última; `id` = uuid novo). `pip install faster-whisper cairocffi brotli`; `ouvir.py <pasta>` (cada fala deve bater 85%+), `guardar_voz.sh <pasta>`, `montar.py <pasta> --legendas`.
 6. **Cenas:** 15 a 19 planos de 3 a 10 s, cada um mostrando o que a fala diz naquele instante; câmera sempre em movimento; o plano mais bonito nos primeiros 2 s; variar cor e escala. Pelo menos metade das cenas nova em relação aos modelos.
    `gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm` e `montar.py <pasta> --prova prova.png 1.2,8,15,...` para ver quadros com legenda. Olhar começo, meio e fim de cada plano e corrigir antes do render.
-   Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Meta: até 7 s por quadro em 1080x1920 nesta máquina.
+   Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Meta: até 15 s por quadro em 1080x1920 nesta máquina.
    Mapas `.jpg` da pasta viram `.ppm` no render. `cena.c` recebe: largura altura quadro0 quadro1 passo planos.txt.
+   **Materiais e luz (obrigatório desde 28/12, pedido do Augusto: mais detalhe, textura, material e cor):** ver a seção "Acabamento de cinema" abaixo.
 7. **Render:** commit + push, etapa `render` (20 máquinas, 5 a 25 min).
 8. **Montar:** etapa `montar` com `inputs[render_run]=<id da execução do render>`. Ela junta, legenda, mixa, confere (`conferir.py`) e entrega no cofre do site. Se a conferência barrar, corrigir e renderizar de novo. Ela não vê tudo: baixar o artifact `final` e olhar SEMPRE uma folha de quadros (1 a cada 5 s) e a transcrição do áudio.
 9. **Agenda:** em `agenda.json`, acrescentar `{id, dia, hora, titulo, descricao, hashtags, comentario, nota, duracao, tema, mp4: "cofre", apartirDe: "<véspera>T18:00:00-03:00"}` e tirar as linhas de dias passados. Marcar `feito: true` na fila. Push com `git pull --rebase` antes.
 10. **Entregar:** mandar o MP4 ao Augusto com 2 ou 3 linhas: tema, notas do crítico, dia e hora, e que basta responder "não" até as 18h de hoje para tirar.
+
+## Acabamento de cinema (`ferramentas/materiais.h`)
+Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
+
+| Técnica | Função | Quando usar |
+|---|---|---|
+| Ruído procedural | `noise`, `fbm`, `mt_celula`, `mt_crista` | toda superfície; nada de cor lisa |
+| Luz de estúdio (softbox) | `mt_painel` + `mt_ilumina` | todo objeto sólido: 1 painel grande de lado e 1 menor atrás, de outra cor |
+| Relevo fino (bump) | `mt_relevo` | rocha, metal, gelo, folha de ouro, lava |
+| Brilho que varia (roughness) | `mt_material` | sempre; brilho igual por todo lado parece plástico |
+| Objetos espalhados | `mt_pedras` | chão, gelo, destroços, anéis: cada um com tamanho, giro e cor próprios |
+| Água, vidro, gelo | `mt_refrata`, `mt_fresnel_agua`, `mt_ondas`, `mt_causticas`, `mt_absorve` | lago, oceano, janela, capacete |
+| Lâmpadas de cena | `Lamp` + lente acesa | farol, painel, janela, lava: a luz aparece e ilumina em volta |
+| Vapor com volume | `mt_vapor` | poeira, névoa, gêiser, fumaça; em meia resolução |
+| Foco de cinema | `mt_foco` | planos com objeto ou chão; o foco pode andar da frente para o assunto |
+| Brilho + cor | `mt_final` com `MT_COR_QUENTE`, `_FRIA` ou `_NEUTRA` | última etapa, no lugar do brilho e do ACES antigos (já tira número inválido) |
+
+- Use 4 ou mais técnicas em cada plano com objeto ou chão. Planeta visto de longe, galáxia e espaço aberto não pedem foco nem painel: ali valem relevo, nuvem, sombra e cor. Não ponha água ou vapor onde não existe.
+- O tema manda no visual: a ciência não muda para ficar bonito, e cada vídeo precisa de paleta própria. Não repita a cena do modelo inteira.
+- Fundo mais escuro que o assunto: é o que faz o brilho aparecer. Luz quente de um lado e fria do outro separa o objeto do fundo.
+- Relevo: `e` perto de metade do pixel na distância do ponto (`max(.001, dist*.0007)`) e força menor ao longe, senão a imagem chuvisca quando a câmera anda. Confira 3 quadros seguidos em 100%.
+- Peso: até 15 s por quadro em 1080x1920 nesta máquina (o modelo leva de 15 a 28 s e só serve para planos curtos). Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
+- Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, painel e cor.
 
 ## Se o Augusto disser "não"
 Antes das 18h da véspera: apagar a linha da `agenda.json` e dar push. Pronto: o robô faz um normal. Depois disso o post já está agendado: avisar e tratar na conversa.
