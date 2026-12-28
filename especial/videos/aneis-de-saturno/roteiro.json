@@ -198,7 +198,7 @@
     "continua": false
    },
    {
-    "narracao": "O gelo se toca de leve, mais devagar que uma tartaruga.",
+    "narracao": "Os blocos se tocam de leve, mais devagar que uma tartaruga.",
     "visual": "two ice blocks gently bumping",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Só não demore: Saturno engole os anéis aos poucos, como uma chuva gelada.",
+    "narracao": "Só não demore: Saturno engole tudo aos poucos, como uma chuva gelada.",
     "visual": "ice raining from the rings onto Saturn",
     "busca": "",
     "movimento": "aproximar",
