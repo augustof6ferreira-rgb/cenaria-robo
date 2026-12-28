@@ -38,14 +38,116 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   10,
+   "Mapa da Terra: NASA (Blue Marble)"
+  ],
+  [
+   11,
+   "Simulação artística em 3D"
+  ],
+  [
+   13,
+   "Recriação: sonda Cassini, 2017"
+  ],
+  [
+   15,
+   "Simulação artística em 3D"
+  ],
+  [
+   22,
+   "Recriação: borda do anel B (Cassini, 2009)"
+  ],
+  [
+   23,
+   "Simulação artística em 3D"
   ]
  ],
  "escurecer": [],
  "som": {
-  "tom": 0,
-  "batidas": [],
-  "subidas": [],
-  "abafar": [],
+  "tom": 1,
+  "batidas": [
+   [
+    2,
+    0.8
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    8,
+    0.8
+   ],
+   [
+    11,
+    0.8
+   ],
+   [
+    12,
+    1.1
+   ],
+   [
+    13,
+    0.9
+   ],
+   [
+    15,
+    1.0
+   ],
+   [
+    19,
+    0.8
+   ],
+   [
+    20,
+    1.0
+   ],
+   [
+    22,
+    1.1
+   ],
+   [
+    25,
+    0.8
+   ],
+   [
+    26,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    5,
+    2.2,
+    0.8
+   ],
+   [
+    12,
+    3.0,
+    1.0
+   ],
+   [
+    20,
+    3.0,
+    0.9
+   ],
+   [
+    22,
+    2.0,
+    0.8
+   ],
+   [
+    26,
+    3.0,
+    0.9
+   ]
+  ],
+  "abafar": [
+   17,
+   19
+  ],
   "semente": 29
  }
 }
