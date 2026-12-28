@@ -1,0 +1,312 @@
+{
+ "tema": "Atravessar os anéis de Saturno: finos como um prédio, largos como planetas",
+ "temaDia": "PLANETAS",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/saturn/facts/",
+ "serie": null,
+ "roteiro": {
+  "titulo": "Dá para atravessar os anéis de Saturno?",
+  "descricao": "Largos como vinte Terras e finos como um prédio de três andares. O que decide se alguém sairia inteiro dos anéis de Saturno? Uma travessia em 3D.",
+  "hashtags": [
+   "saturno",
+   "planetas",
+   "espaco",
+   "sistemasolar",
+   "ciencia"
+  ],
+  "comentario": "Você faria essa travessia?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Os anéis de Saturno são largos como vinte Terras e finos como um prédio de três andares.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "os anéis de Saturno",
+   "pergunta": "Dá para atravessar os anéis de Saturno?"
+  },
+  "cenas": [
+   {
+    "narracao": "Os anéis de Saturno são largos como vinte Terras e finos como um prédio de três andares.",
+    "visual": "Saturn with bright rings filling the frame, camera sweeping over them",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "finos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Se você cair neles, bate no gelo ou passa direto?",
+    "visual": "camera diving toward the ring plane",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gelo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Atravesse comigo, e descubra o que decide se alguém sai inteiro do outro lado.",
+    "visual": "small spaceship approaching the vast rings",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "inteiro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "De longe, eles parecem lisos, como um vinil gigante.",
+    "visual": "grooved ring disc seen from above, planet shadow across it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vinil",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "De perto, viram bilhões de pedaços de gelo.",
+    "visual": "rings dissolving into countless ice blocks as the camera closes in",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bilhões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Há grãos finos como areia, blocos do tamanho de uma casa e uns poucos como montanhas.",
+    "visual": "ice grains, house sized block, mountain sized block next to an astronaut",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "casa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cada pedaço gira sozinho, como uma lua minúscula de Saturno.",
+    "visual": "ice blocks orbiting along curved tracks around the planet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "lua minúscula",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Na velocidade desse pedaço, você daria a volta na Terra em trinta e cinco minutos.",
+    "visual": "an ice block racing around the Earth",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "volta na Terra",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E se a sua nave furasse os anéis em linha reta?",
+    "visual": "ship rushing straight at the ring plane",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "linha reta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cada grão bateria nela vinte vezes mais rápido que uma bala de fuzil.",
+    "visual": "ice grains striking the hull with bright flashes",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "bala",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em dois mil e dezessete, a sonda Cassini arriscou: mergulhou entre os anéis e o planeta.",
+    "visual": "Cassini diving through the gap between rings and planet, dish forward",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Cassini",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Virou a antena para a frente, como escudo, e escapou: ali só havia poeira.",
+    "visual": "Cassini passing through thin dust, dish as a shield",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escudo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nas partes mais cheias, escudo nenhum bastaria.",
+    "visual": "dense field of ice blocks",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escudo nenhum",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Tente outro caminho: entre na órbita e acompanhe os blocos.",
+    "visual": "ship matching speed until the blocks around it stand still",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "acompanhe",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aí acontece uma coisa estranha: tudo parece parar, em silêncio.",
+    "visual": "ice blocks floating almost still around an astronaut",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "silêncio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Os blocos se tocam de leve, mais devagar que uma tartaruga.",
+    "visual": "two ice blocks gently bumping",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "tartaruga",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Agora desça com calma: em dez segundos, você entra por cima e sai por baixo.",
+    "visual": "astronaut sinking through the thin layer of ice",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dez segundos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Lá embaixo, surge um teto imenso, com a luz do Sol vazando pelas frestas.",
+    "visual": "glowing ceiling of ice from below, sunbeams leaking",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "teto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas será que é tudo plano assim?",
+    "visual": "flying low over the ring plane",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "plano",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Numa das bordas, a Cassini viu picos três vezes mais altos que o maior prédio do mundo.",
+    "visual": "towering ice peaks at a ring edge casting long shadows",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "picos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E pequenas luas abrem ondas nos anéis, como um barco em água parada.",
+    "visual": "small moon in a gap raising waves along the ring edges",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ondas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só não demore: Saturno engole tudo aos poucos, como uma chuva gelada.",
+    "visual": "ice raining from the rings onto Saturn",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "chuva",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em cem milhões de anos, talvez reste um planeta sozinho no escuro.",
+    "visual": "rings fading away around the planet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sozinho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então dá para atravessar os anéis e sair inteiro, se você voar na velocidade do gelo.",
+    "visual": "ship leaving the rings, Saturn behind",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "velocidade do gelo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você faria essa travessia? Comenta e segue o Cenaria.",
+    "visual": "Saturn from afar with the Sun behind it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "travessia",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}

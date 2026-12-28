@@ -176,13 +176,13 @@
     "continua": false
    },
    {
-    "narracao": "O segredo é voar junto: na mesma órbita e velocidade dos blocos.",
+    "narracao": "Tente outro caminho: entre na órbita e acompanhe os blocos.",
     "visual": "ship matching speed until the blocks around it stand still",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "voar junto",
+    "palavraChave": "acompanhe",
     "acao": "",
     "continua": false
    },
