@@ -1,0 +1,48 @@
+{
+ "id": "b0c72939-8731-4b44-a288-cb8ec94ef76e",
+ "telas": [
+  "A bolha do falso vácuo apagaria planetas e estrelas a quase 300 mil km por segundo. Você não veria nada chegando: nem clarão, nem barulho, nem aviso.",
+  "Fica comigo, que eu vou te mostrar como ela nasceria e quanto tempo ainda temos.",
+  "Calma: é uma hipótese, e ninguém nunca encontrou uma no céu. Tudo começa no espaço vazio, que não é tão vazio assim.",
+  "Em todo canto existe o campo de Higgs, que dá massa às partículas do seu corpo.",
+  "Imagine o campo como uma bolinha parada no fundo de um vale. Parece seguro, mas talvez haja outro vale, bem mais fundo, atrás da montanha.",
+  "Se houver, o nosso vácuo é falso: só uma parada na descida. E como passar para o outro lado sem força para subir?",
+  "Na física quântica, uma partícula às vezes atravessa a barreira: é o efeito túnel.",
+  "Bastaria um pontinho do universo dar esse salto, menor que um átomo. Dali sairia a bolha, crescendo quase tão rápido quanto a luz.",
+  "Por isso, o clarão do desastre chegaria quase junto com a parede da bolha. A Terra inteira sumiria em 4 centésimos de segundo, antes de você piscar.",
+  "Lá dentro, tudo teria outra massa, e os átomos se desmanchariam. Em 1980, Coleman e De Luccia escreveram que nem a química seria possível ali.",
+  "E os aceleradores de partículas, poderiam criar uma bolha? Tudo indica que não: raios cósmicos muito mais fortes batem na Terra há bilhões de anos.",
+  "Em 2024, cientistas na Itália mostraram uma versão minúscula e inofensiva, feita com átomos gelados.",
+  "Mas e a bolha de verdade, quando viria? Físicos de Harvard calcularam: talvez só daqui a um número de anos com 140 algarismos. A idade do universo, quase 14 bilhões de anos, tem só 11.",
+  "E você, dormiria tranquilo com essa ideia? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "300 mil km",
+  "quanto tempo",
+  "hipótese",
+  "campo de Higgs",
+  "mais fundo",
+  "falso",
+  "efeito túnel",
+  "átomo",
+  "4 centésimos",
+  "química",
+  "raios cósmicos",
+  "inofensiva",
+  "140 algarismos",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação artística em 3D"
+  ]
+ ],
+ "escurecer": [],
+ "som": {
+  "tom": -1,
+  "batidas": [],
+  "subidas": [],
+  "semente": 29
+ }
+}
