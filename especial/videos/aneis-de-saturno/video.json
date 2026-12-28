@@ -1,0 +1,51 @@
+{
+ "id": "793cea1c-4196-4721-a191-1dc9a2e5e629",
+ "telas": [
+  "Os anéis de Saturno são largos como 20 Terras e finos como um prédio de 3 andares. Se você cair neles, bate no gelo ou passa direto?",
+  "Atravesse comigo, e descubra o que decide se alguém sai inteiro do outro lado.",
+  "De longe, eles parecem lisos, como um vinil gigante. De perto, viram bilhões de pedaços de gelo.",
+  "Há grãos finos como areia, blocos do tamanho de uma casa e uns poucos como montanhas.",
+  "Cada pedaço gira sozinho, como uma lua minúscula de Saturno. Na velocidade desse pedaço, você daria a volta na Terra em 35 minutos.",
+  "E se a sua nave furasse os anéis em linha reta? Cada grão bateria nela 20 vezes mais rápido que uma bala de fuzil.",
+  "Em 2017, a sonda Cassini arriscou: mergulhou entre os anéis e o planeta. Virou a antena para a frente, como escudo, e escapou: ali só havia poeira.",
+  "Nas partes mais cheias, escudo nenhum bastaria. Tente outro caminho: entre na órbita e acompanhe os blocos.",
+  "Aí acontece uma coisa estranha: tudo parece parar, em silêncio. Os blocos se tocam de leve, mais devagar que uma tartaruga.",
+  "Agora desça com calma: em 10 segundos, você entra por cima e sai por baixo. Lá embaixo, surge um teto imenso, com a luz do Sol vazando pelas frestas.",
+  "Mas será que é tudo plano assim? Numa das bordas, a Cassini viu picos 3 vezes mais altos que o maior prédio do mundo.",
+  "E pequenas luas abrem ondas nos anéis, como um barco em água parada.",
+  "Só não demore: Saturno engole tudo aos poucos, como uma chuva gelada. Em 100 milhões de anos, talvez reste um planeta sozinho no escuro.",
+  "Então dá para atravessar os anéis e sair inteiro, se você voar na velocidade do gelo.",
+  "Você faria essa travessia? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "finos",
+  "descubra",
+  "bilhões",
+  "casa",
+  "lua minúscula",
+  "bala",
+  "escudo",
+  "acompanhe",
+  "silêncio",
+  "10 segundos",
+  "picos",
+  "ondas",
+  "engole",
+  "inteiro",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação artística em 3D"
+  ]
+ ],
+ "escurecer": [],
+ "som": {
+  "tom": 0,
+  "batidas": [],
+  "subidas": [],
+  "abafar": [],
+  "semente": 29
+ }
+}
