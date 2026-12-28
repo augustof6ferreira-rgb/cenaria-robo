@@ -1,45 +1,5 @@
 [
  {
-  "id": "405f8ebf-b90b-5439-945f-76c6c9058e7e",
-  "dia": "2026-12-27",
-  "hora": "18:00",
-  "titulo": "O que você sentiria ao cair no buraco negro M87?",
-  "descricao": "A borda do buraco negro M87 pode ser atravessada sem sentir nada. O perigo mora lá no fundo.\n\nUma viagem em 3D, com a curva da luz calculada pela física. Simulação artística. Foto real: EHT Collaboration (CC BY 4.0).",
-  "hashtags": [
-   "buraconegro",
-   "m87",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você entraria para ver?",
-  "nota": 9,
-  "duracao": 120.8,
-  "tema": "Cair no buraco negro M87",
-  "mp4": "https://buffer-media-uploads.s3.amazonaws.com/6b131d00aa2f5f4cc6901788/6b2ffc95065091f2aa00acc8",
-  "bytes": 58443464
- },
- {
-  "id": "0220bf47-ccd8-5cdf-98c3-a68e469429cd",
-  "dia": "2026-12-27",
-  "hora": "14:00",
-  "titulo": "O que acontece se você cair em Júpiter?",
-  "descricao": "Júpiter não tem chão. Então o que termina a queda? Um mergulho em 3D pelas nuvens do maior planeta do Sistema Solar.\n\nSimulação artística em 3D. Mapa real de Júpiter: NASA/JPL (sonda Cassini).",
-  "hashtags": [
-   "jupiter",
-   "planetas",
-   "espaco",
-   "sistemasolar",
-   "ciencia"
-  ],
-  "comentario": "Você toparia esse mergulho?",
-  "nota": 9,
-  "duracao": 120.5,
-  "tema": "Cair em Júpiter: o planeta sem chão",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-26T18:00:00-03:00"
- },
- {
   "id": "535bf296-698b-4374-a441-e970796d256c",
   "dia": "2026-12-28",
   "hora": "10:00",
@@ -98,5 +58,25 @@
   "tema": "Viajar até o centro do Sol",
   "mp4": "cofre",
   "apartirDe": "2026-12-27T18:00:00-03:00"
+ },
+ {
+  "id": "b0c72939-8731-4b44-a288-cb8ec94ef76e",
+  "dia": "2026-12-29",
+  "hora": "10:00",
+  "titulo": "A bolha do falso vácuo pode apagar o universo?",
+  "descricao": "O vazio do espaço talvez não seja estável. O que criaria uma bolha capaz de apagar tudo, e quanto tempo ainda temos? Uma viagem em 3D pela hipótese do falso vácuo.\n\nSimulação artística em 3D. O falso vácuo é uma hipótese, e o prazo é uma estimativa (Andreassen, Frost e Schwartz, 2018). Mapas da Terra: NASA.",
+  "hashtags": [
+   "falsovacuo",
+   "fisica",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você dormiria tranquilo com essa ideia?",
+  "nota": 9,
+  "duracao": 137.7,
+  "tema": "A bolha do falso vácuo",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-28T18:00:00-03:00"
  }
 ]
