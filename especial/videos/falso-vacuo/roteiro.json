@@ -220,39 +220,6 @@
     "continua": false
    },
    {
-    "narracao": "Então, quando viria esse fim?",
-    "visual": "countdown ring of lights in space",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "quando",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Físicos de Harvard calcularam: talvez só daqui a um número de anos com cento e quarenta algarismos.",
-    "visual": "endless row of glowing digits stretching to the horizon",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "cento e quarenta",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "A idade do universo, quase catorze bilhões de anos, tem só onze.",
-    "visual": "short row of eleven glowing digits beside the endless one",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "onze",
-    "acao": "",
-    "continua": false
-   },
-   {
     "narracao": "E os aceleradores de partículas, poderiam criar uma bolha?",
     "visual": "ride inside a particle accelerator tunnel",
     "busca": "",
@@ -286,13 +253,35 @@
     "continua": false
    },
    {
-    "narracao": "Então, a bolha nasceria de um salto quântico, num prazo longo demais para tirar o seu sono.",
-    "visual": "spiral galaxy shining calmly, camera pulling back",
+    "narracao": "Mas e a bolha de verdade, quando viria?",
+    "visual": "countdown ring of lights in space",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "salto quântico",
+    "palavraChave": "quando",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Físicos de Harvard calcularam: talvez só daqui a um número de anos com cento e quarenta algarismos.",
+    "visual": "endless row of glowing digits stretching to the horizon",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cento e quarenta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A idade do universo, quase catorze bilhões de anos, tem só onze.",
+    "visual": "short row of eleven glowing digits beside the endless one",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "onze",
     "acao": "",
     "continua": false
    },
