@@ -110,7 +110,7 @@
     "continua": false
    },
    {
-    "narracao": "Tão rápido que daria a volta na Terra em trinta e cinco minutos.",
+    "narracao": "Na velocidade desse pedaço, você daria a volta na Terra em trinta e cinco minutos.",
     "visual": "an ice block racing around the Earth",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "E se a sua nave furasse esse gelo em linha reta?",
+    "narracao": "E se a sua nave furasse os anéis em linha reta?",
     "visual": "ship rushing straight at the ring plane",
     "busca": "",
     "movimento": "aproximar",
@@ -154,7 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "Usou a antena como escudo e escapou, porque ali só havia poeira, fina como fumaça.",
+    "narracao": "Virou a antena para a frente, como escudo, e escapou: ali só havia poeira.",
     "visual": "Cassini passing through thin dust, dish as a shield",
     "busca": "",
     "movimento": "aproximar",
@@ -165,13 +165,13 @@
     "continua": false
    },
    {
-    "narracao": "No meio do gelo grosso, escudo nenhum bastaria.",
+    "narracao": "Nas partes mais cheias, escudo nenhum bastaria.",
     "visual": "dense field of ice blocks",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "gelo grosso",
+    "palavraChave": "escudo nenhum",
     "acao": "",
     "continua": false
    },
