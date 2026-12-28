@@ -23,7 +23,7 @@ Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3
 5. **Tempos:** `video.json` (`telas` = texto na tela, números em algarismo; `chaves` = 1 palavra de impacto por fala, vazia na última; `id` = uuid novo). `pip install faster-whisper cairocffi brotli`; `ouvir.py <pasta>` (cada fala deve bater 85%+), `guardar_voz.sh <pasta>`, `montar.py <pasta> --legendas`.
 6. **Cenas:** 15 a 19 planos de 3 a 10 s, cada um mostrando o que a fala diz naquele instante; câmera sempre em movimento; o plano mais bonito nos primeiros 2 s; variar cor e escala. Pelo menos metade das cenas nova em relação aos modelos.
    `gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm` e `montar.py <pasta> --prova prova.png 1.2,8,15,...` para ver quadros com legenda. Olhar começo, meio e fim de cada plano e corrigir antes do render.
-   Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Meta: até 15 s por quadro em 1080x1920 nesta máquina.
+   Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Peso: ver "Acabamento de cinema".
    Mapas `.jpg` da pasta viram `.ppm` no render. `cena.c` recebe: largura altura quadro0 quadro1 passo planos.txt.
    **Materiais e luz (obrigatório desde 28/12, pedido do Augusto: mais detalhe, textura, material e cor):** ver a seção "Acabamento de cinema" abaixo.
 7. **Render:** commit + push, etapa `render` (20 máquinas, 5 a 25 min).
@@ -51,7 +51,7 @@ Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. 
 - O tema manda no visual: a ciência não muda para ficar bonito, e cada vídeo precisa de paleta própria. Não repita a cena do modelo inteira.
 - Fundo mais escuro que o assunto: é o que faz o brilho aparecer. Luz quente de um lado e fria do outro separa o objeto do fundo.
 - Relevo: `e` perto de metade do pixel na distância do ponto (`max(.001, dist*.0007)`) e força menor ao longe, senão a imagem chuvisca quando a câmera anda. Confira 3 quadros seguidos em 100%.
-- Peso: até 15 s por quadro em 1080x1920 nesta máquina (o modelo leva de 15 a 28 s e só serve para planos curtos). Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
+- Peso: média de até 8 s por quadro em 1080x1920 nesta máquina; planos pesados (água, vapor, muitas pedras) até 20 s por quadro, somando no máximo 25 s de vídeo. Assim o render fica perto de 30 min (teste de 28/12: 14 s de vídeo em 7 min). Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
 - Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, painel e cor.
 
 ## Se o Augusto disser "não"
