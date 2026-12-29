@@ -119,5 +119,25 @@ Quatro peças novas, ao lado de `materiais.h` (que não mudou). Inclua depois de
 - Lava e textura que corre: mesma velocidade em toda a largura. Se o meio correr mais que a borda, o desenho vira listra depois de alguns segundos.
 - Peso: a cena de lava leva uns 30 s por quadro em 1080x1920 nesta máquina, por causa de 5 luzes com sombra, folhas, reflexo e vapor juntos. Vale o limite de peso da seção anterior: no vídeo do canal, corte luzes com sombra (2 bastam) e reflexos.
 
+## Som, ritmo, escala e tecido (29/12, pedido do Augusto; somam às seções acima)
+Exemplo completo: `videos/modelo-cinema` (gota vira Terra, astronauta na Lua, impacto lento, tecido, visor vira a gota do começo). Copie de lá o que servir.
+
+**Som da cena (use em todo vídeo novo).** `ferramentas/som_cena.py` cria os barulhos por código e soma à trilha. Em `video.json`, dentro de `som`: `"cena": [{"som":"lava","plano":3,"desloc":0.5,"dur":4,"g":0.5}, ...]`. Sem essa lista, a trilha sai igual a antes.
+- Sons: `vento folhas insetos gota agua lava fogo gelo pedras` · `impacto tremor sopro cresce freio solta` · `respiro respiro_rapido coracao radio pedrinhas tecido motor`. O arquivo explica as opções (`pan`, `capacete`, `sala`, `some`).
+- 5 a 10 sons por vídeo, cada um colado no que a imagem mostra naquele instante. Volume `g`: fundo .2 a .4, presente .6, destaque 1. A voz continua na frente: conferir a transcrição do áudio final.
+- **No vácuo não há som no ar.** Só o que chega pelo traje ou pelo chão: `respiro`, `radio`, `coracao`, `tremor`, `pedrinhas`, ou outro som com `"capacete": true`.
+
+**Pessoa para dar escala** (`astronauta.h`, depois de `formas.h` e `tecido.h`): `as_pose`, `as_mapa`, `as_material`; visor espelhado, sem rosto, marca ou bandeira. Pequeno no quadro (7% a 25% da altura) ao lado de algo enorme. 1 ou 2 planos por vídeo. Não ponha pessoa onde ninguém sobreviveria nem de traje (dentro do Sol, em Júpiter fundo).
+
+**Ritmo** (`ritmo.h`, depois de `camera.h`)
+- Câmera lenta: `rt_tempo(t, começo, duração, lentidão, rampa, &vel)` devolve o tempo da cena. Uma vez por vídeo, no momento mais forte, 2 a 4 s, lentidão .05 a .20. Use `vel` no rastro das faíscas e os sons `freio` e `solta` nas pontas.
+- Corte por forma: `rt_encaixa` põe a bola das duas cenas (planeta, gota, olho, visor, lua, lente) no mesmo lugar e tamanho; `rt_passa` troca primeiro dentro dela, em 8 a 12 quadros. 1 ou 2 por vídeo.
+- Final que emenda: a última passagem volta para a cena do começo, no tempo `t - duração` (negativo). Vale quando a frase final deixar; a legenda e o convite terminam antes da passagem.
+
+**Tecido** (`tecido.h`): `tc_veste` com `TC_LONA` (traje), `TC_JEANS`, `TC_MALHA`, `TC_SEDA`, `TC_LA`; `tc_dobras` na forma, `tc_costura` nas emendas, `tc_penugem` na borda. A trama some sozinha ao longe, sem chuvisco. **Folhagem:** `fm_folhas` para o conjunto; folha de perto, com nervura e gotas, em `videos/modelo-cinema/cena.c` (`cor_folha`, `d_contas`).
+
+- Peso: Lua com astronauta leva 45 a 60 s por quadro em 1080x1920 nesta máquina; é exemplo. No vídeo do canal vale o limite de peso de sempre: astronauta de perto por no máximo 3 s, e longe dele chame `as_mapa` só perto do corpo.
+- Terra com mapa: conferir se não saiu espelhada (o Brasil fica à direita dos Andes).
+
 ## Se o Augusto disser "não"
 Antes das 18h da véspera: apagar a linha da `agenda.json` e dar push. Pronto: o robô faz um normal. Depois disso o post já está agendado: avisar e tratar na conversa.
