@@ -1,0 +1,6 @@
+# cena.c tem o próprio roteiro de tempo; aqui só os trechos (som, rótulos e total de quadros)
+# t0 t1
+0 4.0
+4.0 8.2
+8.2 14.8
+14.8 19.601
