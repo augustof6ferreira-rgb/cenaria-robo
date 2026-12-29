@@ -44,18 +44,18 @@
     "continua": false
    },
    {
-    "narracao": "Essa água nunca viu o Sol: ela está presa embaixo do gelo.",
+    "narracao": "Esse mar nunca viu o Sol: ele está preso embaixo de uma casca de gelo.",
     "visual": "cutaway of Europa, ice shell over dark ocean",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "presa",
+    "palavraChave": "preso",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Hoje a gente fura esse gelo, mergulha no escuro e descobre se algo poderia viver lá.",
+    "narracao": "Hoje a gente fura essa casca, mergulha no escuro e descobre se algo poderia viver lá.",
     "visual": "probe standing on the ice, drill pointing down",
     "busca": "",
     "movimento": "aproximar",
@@ -99,7 +99,7 @@
     "continua": false
    },
    {
-    "narracao": "Para chegar na água, são uns vinte e nove quilômetros de gelo.",
+    "narracao": "Até o oceano, são uns vinte e nove quilômetros de gelo.",
     "visual": "probe melting down a blue ice tunnel",
     "busca": "",
     "movimento": "aproximar",
@@ -154,7 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "De repente o gelo acaba, e embaixo só tem um oceano negro e silencioso.",
+    "narracao": "De repente a casca acaba, e embaixo só tem um oceano negro e silencioso.",
     "visual": "probe leaving the ice ceiling into black water",
     "busca": "",
     "movimento": "aproximar",
@@ -165,7 +165,7 @@
     "continua": false
    },
    {
-    "narracao": "Aqui pode até nevar ao contrário: os flocos nascem na água e sobem.",
+    "narracao": "Aqui pode até nevar ao contrário: os flocos nascem no mar e sobem.",
     "visual": "ice flakes rising to the ice ceiling",
     "busca": "",
     "movimento": "aproximar",
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "São uns cem quilômetros de água, nove vezes o ponto mais profundo da Terra.",
+    "narracao": "A descida pode ter cem quilômetros, nove vezes o ponto mais profundo dos nossos oceanos.",
     "visual": "depth columns, Mariana trench against Europa",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Um submarino nosso passaria quase dois dias só descendo.",
+    "narracao": "Um submarino nosso passaria quase dois dias caindo no breu.",
     "visual": "probe lamp falling through dark water",
     "busca": "",
     "movimento": "aproximar",
@@ -242,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Ainda sobra uma chance: água morna, passando devagar pela rocha, pode alimentar micróbios.",
+    "narracao": "Ainda sobra uma chance: água morna pode estar passando, bem devagar, por dentro da rocha.",
     "visual": "warm water seeping through cracks in rock",
     "busca": "",
     "movimento": "aproximar",
