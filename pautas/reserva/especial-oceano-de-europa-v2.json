@@ -44,35 +44,35 @@
     "continua": false
    },
    {
-    "narracao": "Essa água nunca viu o Sol: ela fica presa embaixo de uma casca de gelo.",
-    "visual": "cutaway of Europa, ice shell over glowing ocean",
+    "narracao": "Essa água nunca viu o Sol: ela está presa embaixo do gelo.",
+    "visual": "cutaway of Europa, ice shell over dark ocean",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "casca de gelo",
+    "palavraChave": "presa",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Hoje a gente fura esse gelo, desce até o fundo e descobre se algo poderia viver lá.",
-    "visual": "drill probe pointing down at the icy ground",
+    "narracao": "Hoje a gente fura esse gelo, mergulha no escuro e descobre se algo poderia viver lá.",
+    "visual": "probe standing on the ice, drill pointing down",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "até o fundo",
+    "palavraChave": "mergulha",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Na superfície, faz mais de cento e trinta graus abaixo de zero.",
+    "narracao": "Na superfície, o frio passa de cento e trinta graus abaixo de zero.",
     "visual": "ridged ice plain with reddish cracks",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "abaixo de zero",
+    "palavraChave": "o frio",
     "acao": "",
     "continua": false
    },
@@ -88,29 +88,29 @@
     "continua": false
    },
    {
-    "narracao": "E ele joga tanta radiação que o gelo pode até brilhar no escuro.",
+    "narracao": "A radiação dele é tão forte que o gelo talvez brilhe no escuro.",
     "visual": "night side ice glowing pale green",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "brilhar no escuro",
+    "palavraChave": "brilhe no escuro",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Para chegar na água, a gente precisa furar uns vinte e nove quilômetros de gelo.",
+    "narracao": "Para chegar na água, são uns vinte e nove quilômetros de gelo.",
     "visual": "probe melting down a blue ice tunnel",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "furar",
+    "palavraChave": "de gelo",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "São mais de três montes Everest, um em cima do outro.",
+    "narracao": "É como furar mais de três montes Everest empilhados.",
     "visual": "three mountains stacked beside an ice wall",
     "busca": "",
     "movimento": "aproximar",
@@ -132,7 +132,7 @@
     "continua": false
    },
    {
-    "narracao": "Quem esquenta Europa é Júpiter, que estica e aperta essa lua a cada três dias e meio.",
+    "narracao": "Quem esquenta Europa é Júpiter: ele estica e aperta essa lua sem parar.",
     "visual": "Europa squeezed while circling Jupiter",
     "busca": "",
     "movimento": "aproximar",
@@ -154,13 +154,13 @@
     "continua": false
    },
    {
-    "narracao": "Aí o gelo acaba, e começa um oceano inteiro no escuro.",
+    "narracao": "De repente o gelo acaba, e embaixo só tem um oceano negro e silencioso.",
     "visual": "probe leaving the ice ceiling into black water",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "oceano",
+    "palavraChave": "oceano negro",
     "acao": "",
     "continua": false
    },
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "O fundo pode estar a cem quilômetros, nove vezes a parte mais funda dos nossos mares.",
+    "narracao": "São uns cem quilômetros de água, nove vezes o ponto mais profundo da Terra.",
     "visual": "depth columns, Mariana trench against Europa",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Um submarino nosso levaria quase dois dias só descendo.",
+    "narracao": "Um submarino nosso passaria quase dois dias só descendo.",
     "visual": "probe lamp falling through dark water",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "Na Terra, o fundo escuro do mar tem fontes quentes cheias de vida, sem nenhum Sol.",
+    "narracao": "Na Terra, onde o Sol não chega, fontes quentes no chão do mar estão cheias de vida.",
     "visual": "black smoker chimneys with tube worms",
     "busca": "",
     "movimento": "aproximar",
@@ -220,40 +220,29 @@
     "continua": false
    },
    {
-    "narracao": "Os micróbios de lá tiram energia da química entre a rocha e a água.",
+    "narracao": "Os micróbios de lá comem a química que sai da rocha.",
     "visual": "microbes glowing on mineral crust",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "química",
+    "palavraChave": "micróbios",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Muita gente esperava achar o mesmo em Europa.",
-    "visual": "seafloor of Europa with chimneys as ghost outlines",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "o mesmo",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Só que um estudo deste ano fez as contas, e o fundo de lá parece parado e frio.",
+    "narracao": "Só que um estudo deste ano trouxe um susto: em Europa, esse chão parece parado e frio.",
     "visual": "still, cold rocky seafloor",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "parado e frio",
+    "palavraChave": "susto",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Ainda sobra uma chance: água morna passando devagar pela rocha pode alimentar micróbios.",
+    "narracao": "Ainda sobra uma chance: água morna, passando devagar pela rocha, pode alimentar micróbios.",
     "visual": "warm water seeping through cracks in rock",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +253,7 @@
     "continua": false
    },
    {
-    "narracao": "A nave Europa Clipper, da NASA, já está a caminho e chega em dois mil e trinta.",
+    "narracao": "Uma nave da NASA já está a caminho, e chega em dois mil e trinta.",
     "visual": "spacecraft with long solar panels flying to Jupiter",
     "busca": "",
     "movimento": "aproximar",
@@ -275,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela vai passar umas cinquenta vezes perto dessa lua, com um radar que enxerga dentro do gelo.",
+    "narracao": "Ela vai passar umas cinquenta vezes por essa lua, com um radar que enxerga dentro do gelo.",
     "visual": "radar waves crossing the ice",
     "busca": "",
     "movimento": "aproximar",
@@ -286,13 +275,13 @@
     "continua": false
    },
    {
-    "narracao": "Então, o fundo de Europa pode ter comida para micróbios, mas ninguém achou vida lá até hoje.",
+    "narracao": "Então, no fundo do oceano de Europa pode ter comida para micróbios, mas ninguém achou vida ainda.",
     "visual": "probe light over the seafloor, seen from far",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "micróbios",
+    "palavraChave": "comida",
     "acao": "",
     "continua": false
    },
