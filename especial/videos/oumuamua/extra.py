@@ -17,7 +17,7 @@ def extra(im,t,L):
     elif m==7:
         nome(3,.2,1,-14,54);nome(4,.4,-1,14,-58);u=min(max((s-q[11])/4,0),1)
         grande(f'{4*u:.1f} s'.replace('.',','),330,112,ap(q[11],.2))
-    elif m==11: L['rotulo'](im,150,905,'brilho do ponto de luz',ap(.4),1)
+    elif m==11: L['rotulo'](im,150,1290,'brilho do ponto de luz',ap(.4),1)
     elif m==12: grande(NOME[5],285,62,ap(.2));grande(NOME[6],735,62,ap(1.5))
     elif m==14: nome(7,.9,1,60,0);nome(8,1.6,1,60,0)
     elif m==17: # linha do rádio: só chiado
