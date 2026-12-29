@@ -1,0 +1,312 @@
+{
+ "tema": "Mergulhar no oceano de Europa",
+ "temaDia": "ESPAÇO",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que existe no fundo do oceano de Europa?",
+  "descricao": "Uma lua de Júpiter guarda um mar escuro embaixo de quilômetros de gelo. Algo poderia viver no fundo dele? Um mergulho em 3D no oceano de Europa.",
+  "hashtags": [
+   "europa",
+   "jupiter",
+   "oceano",
+   "espaco",
+   "ciencia"
+  ],
+  "comentario": "Você desceria nesse mar escuro?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Europa, uma lua de Júpiter, pode esconder o dobro da água de todos os nossos mares.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Europa, a lua de Júpiter",
+   "pergunta": "O que existe no fundo do oceano de Europa?"
+  },
+  "cenas": [
+   {
+    "narracao": "Europa, uma lua de Júpiter, pode esconder o dobro da água de todos os nossos mares.",
+    "visual": "Europa with reddish cracks, Jupiter behind",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dobro da água",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Essa água nunca viu o Sol: ela fica presa embaixo de uma casca de gelo.",
+    "visual": "cutaway of Europa, ice shell over glowing ocean",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "casca de gelo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Hoje a gente fura esse gelo, desce até o fundo e descobre se algo poderia viver lá.",
+    "visual": "drill probe pointing down at the icy ground",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "até o fundo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Na superfície, faz mais de cento e trinta graus abaixo de zero.",
+    "visual": "ridged ice plain with reddish cracks",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "abaixo de zero",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Júpiter ocupa o céu, vinte vezes mais largo que a nossa Lua.",
+    "visual": "giant Jupiter over the ice horizon, our Moon beside for scale",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vinte vezes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E ele joga tanta radiação que o gelo pode até brilhar no escuro.",
+    "visual": "night side ice glowing pale green",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "brilhar no escuro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Para chegar na água, a gente precisa furar uns vinte e nove quilômetros de gelo.",
+    "visual": "probe melting down a blue ice tunnel",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "furar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "São mais de três montes Everest, um em cima do outro.",
+    "visual": "three mountains stacked beside an ice wall",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Everest",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas como sobra água líquida num lugar tão gelado?",
+    "visual": "water drops inside dark ice",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quem esquenta Europa é Júpiter, que estica e aperta essa lua a cada três dias e meio.",
+    "visual": "Europa squeezed while circling Jupiter",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "estica e aperta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É como dobrar um arame muitas vezes: ele fica quente na sua mão.",
+    "visual": "a wire bending and glowing warm",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quente",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aí o gelo acaba, e começa um oceano inteiro no escuro.",
+    "visual": "probe leaving the ice ceiling into black water",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "oceano",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aqui pode até nevar ao contrário: os flocos nascem na água e sobem.",
+    "visual": "ice flakes rising to the ice ceiling",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ao contrário",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O fundo pode estar a cem quilômetros, nove vezes a parte mais funda dos nossos mares.",
+    "visual": "depth columns, Mariana trench against Europa",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem quilômetros",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Um submarino nosso levaria quase dois dias só descendo.",
+    "visual": "probe lamp falling through dark water",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dois dias",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E o que espera a gente lá embaixo?",
+    "visual": "seafloor appearing in the lamp light",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Na Terra, o fundo escuro do mar tem fontes quentes cheias de vida, sem nenhum Sol.",
+    "visual": "black smoker chimneys with tube worms",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "fontes quentes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Os micróbios de lá tiram energia da química entre a rocha e a água.",
+    "visual": "microbes glowing on mineral crust",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "química",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Muita gente esperava achar o mesmo em Europa.",
+    "visual": "seafloor of Europa with chimneys as ghost outlines",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "o mesmo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só que um estudo deste ano fez as contas, e o fundo de lá parece parado e frio.",
+    "visual": "still, cold rocky seafloor",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "parado e frio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ainda sobra uma chance: água morna passando devagar pela rocha pode alimentar micróbios.",
+    "visual": "warm water seeping through cracks in rock",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "uma chance",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A nave Europa Clipper, da NASA, já está a caminho e chega em dois mil e trinta.",
+    "visual": "spacecraft with long solar panels flying to Jupiter",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "a caminho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela vai passar umas cinquenta vezes perto dessa lua, com um radar que enxerga dentro do gelo.",
+    "visual": "radar waves crossing the ice",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "radar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, o fundo de Europa pode ter comida para micróbios, mas ninguém achou vida lá até hoje.",
+    "visual": "probe light over the seafloor, seen from far",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "micróbios",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você desceria nesse mar escuro? Comenta e segue o Cenaria.",
+    "visual": "Europa and Jupiter from afar",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mar escuro",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
