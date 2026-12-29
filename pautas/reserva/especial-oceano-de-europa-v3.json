@@ -66,13 +66,13 @@
     "continua": false
    },
    {
-    "narracao": "Na superfície, o frio passa de cento e trinta graus abaixo de zero.",
+    "narracao": "Na superfície faz cento e trinta graus abaixo de zero.",
     "visual": "ridged ice plain with reddish cracks",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "o frio",
+    "palavraChave": "abaixo de zero",
     "acao": "",
     "continua": false
    },
@@ -143,13 +143,13 @@
     "continua": false
    },
    {
-    "narracao": "É como dobrar um arame muitas vezes: ele fica quente na sua mão.",
+    "narracao": "É como dobrar um arame: de tanto mexer, ele esquenta na sua mão.",
     "visual": "a wire bending and glowing warm",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "quente",
+    "palavraChave": "esquenta",
     "acao": "",
     "continua": false
    },
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela vai passar umas cinquenta vezes por essa lua, com um radar que enxerga dentro do gelo.",
+    "narracao": "Ela vai passar pertinho dessa lua, com um radar que enxerga dentro do gelo.",
     "visual": "radar waves crossing the ice",
     "busca": "",
     "movimento": "aproximar",
