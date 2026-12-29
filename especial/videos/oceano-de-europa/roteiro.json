@@ -55,7 +55,7 @@
     "continua": false
    },
    {
-    "narracao": "Hoje a gente fura essa casca, mergulha no escuro e descobre se algo poderia viver lá.",
+    "narracao": "Hoje a gente fura tudo isso, mergulha no escuro e descobre se algo poderia viver lá.",
     "visual": "probe standing on the ice, drill pointing down",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "Mas como sobra água líquida num lugar tão gelado?",
+    "narracao": "O estranho é: como sobra água líquida num frio desses?",
     "visual": "water drops inside dark ice",
     "busca": "",
     "movimento": "aproximar",
@@ -198,7 +198,7 @@
     "continua": false
    },
    {
-    "narracao": "E o que espera a gente lá embaixo?",
+    "narracao": "E o que espera a gente nessa escuridão?",
     "visual": "seafloor appearing in the lamp light",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela vai passar pertinho dessa lua, com um radar que enxerga através da casca.",
+    "narracao": "Ela vai passar pertinho dessa lua, com um radar que enxerga o que está escondido.",
     "visual": "radar waves crossing the ice",
     "busca": "",
     "movimento": "aproximar",
