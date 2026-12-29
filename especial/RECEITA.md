@@ -54,5 +54,70 @@ Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. 
 - Peso: média de até 8 s por quadro em 1080x1920 nesta máquina; planos pesados (água, vapor, muitas pedras) até 20 s por quadro, somando no máximo 25 s de vídeo. Assim o render fica perto de 30 min (teste de 28/12: 14 s de vídeo em 7 min). Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
 - Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, painel e cor.
 
+## Mais recursos de cinema (29/12, somam ao acabamento acima)
+Quatro peças novas, ao lado de `materiais.h` (que não mudou). Inclua depois dela, só o que for usar:
+`#include "../../ferramentas/formas.h"` · `luz.h` · `camera.h` · `fogo.h`. Exemplo com tudo junto: `videos/modelo-fogo/cena.c` (lava à noite, folhagem, faíscas e cinco movimentos de câmera).
+
+**Câmera (`camera.h`)**: escolha pelo que a fala pede, e varie. Cada função devolve posição, alvo, lente, foco e inclinação.
+
+| Movimento | Função | Serve para |
+|---|---|---|
+| 01 Aproxima (push-in) | `cm_aproxima` | tensão, pergunta, detalhe |
+| 02 Revela (pull-out) | `cm_revela` | mostrar o tamanho do lugar no fim |
+| 03 Lateral (truck) | `cm_lateral` | profundidade, com algo na frente |
+| 04 Grua (crane up) | `cm_grua` | escala |
+| 05 Órbita (orbit) | `cm_orbita` | apresentar um objeto; 25 a 60 graus |
+| 06 Vertigem (dolly zoom) | `cm_vertigem` | medo, abismo; 1 por vídeo |
+| 07 Troca de foco (rack focus) | `cm_troca_foco` + `mt_foco` | passar a atenção da frente para o fundo |
+| 08 Chicote (whip pan) | `cm_chicote` + `cm_borrao` | virada de assunto; 1 por vídeo |
+| 09 Inclina (tilt up) | `cm_inclina` | grandeza, do chão ao céu |
+| 10 Voo (FPV) | `cm_voo` + `cm_borrao` | entrar no lugar; ótimo nos 2 primeiros segundos |
+
+`cm_mao` dá um respiro leve de câmera na mão (.003 a .006). Use pelo menos 4 movimentos diferentes por vídeo e não repita o mesmo em planos seguidos. A legenda precisa continuar legível: nada de chicote ou vertigem em fala longa.
+
+**Forma e superfície (`formas.h`)**
+
+| Recurso | Função |
+|---|---|
+| Formas reais, com quina arredondada | `fm_caixa`, `fm_cilindro`, `fm_barra`, `fm_anel`, `fm_une`, `fm_corta`, `fm_roda` |
+| Deslocamento (muda a silhueta e a sombra) | `fm_rocha`, `fm_cordas`; some com `mt_relevo` para o detalhe fino |
+| Texturas procedurais | `fm_camadas`, `fm_ferrugem`, `fm_risco` |
+| Folhagem recortada (alpha-cut) | `fm_folhas` com `Folha`; só na Terra |
+| Superfície que se mexe (animated normals) | `mt_ondas` com o tempo |
+
+**Luz e clima (`luz.h`)**
+
+| Recurso | Função |
+|---|---|
+| Luz do céu (sky light) | `lz_ceu` como fundo e ambiente |
+| Temperatura de cor | `lz_kelvin` (2700 lâmpada, 5600 sol, 9500 luar) |
+| Queda com a distância (falloff) | `lz_queda` |
+| Sombra macia e de contato | `lz_sombra`, `lz_contato`, `lz_oclusao` |
+| Rebote de cor (bounce) | `lz_rebote` |
+| Luz de contorno (rim) | `lz_contorno` |
+| Luz que atravessa (translucency) | `lz_translucida`: folha, tecido, plástico |
+| Luz por dentro (subsurface) | `lz_por_dentro`: gelo, cera, cristal leitoso |
+| Chão molhado e espelho plano | `lz_poca`, `lz_molha`, `lz_espelho` + `mt_fresnel_agua` |
+| Névoa baixa e névoa com volume | `lz_nevoa` (rápida, todo pixel) e `mt_vapor` (com fachos de luz) |
+
+**Fogo e calor (`fogo.h`)**
+
+| Recurso | Função |
+|---|---|
+| Cor do calor (corpo negro) e metal aceso | `fg_corpo_negro`, `fg_luz` (o objeto quente ilumina em volta) |
+| Turbulência e fumaça | `fg_giro`, `fg_fumaca` + `mt_vapor` |
+| Tremular (perto de 8 Hz) | `fg_tremula`; nunca varie mais de 15%, senão a conferência barra como clarão e cansa a vista |
+| Ar tremendo | `fg_ar_quente` |
+| Brasa que respira | `fg_brasa` |
+| Faísca com rastro, que quica | `Jato` + `fg_faiscas` |
+| Borda fina esfria antes | `fg_esfria` |
+| Vapor de têmpera (800 a 40 graus C) | `fg_tempera` |
+| Pouca luz | `FG_COR_NOITE` no `mt_final` |
+
+- **A ciência continua mandando.** No vácuo não há fogo, fumaça, som, vento, ar tremendo nem facho de luz visível; faísca não quica sem chão. Fogo e brasa servem para lava, reentrada na atmosfera, impacto, motor e estrela de perto. Folhagem e água líquida, só onde existem. Meteorito pequeno chega frio ao chão.
+- Escolha 2 ou 3 recursos novos que ajudem a história em cada plano; não é para usar todos de uma vez.
+- Lava e textura que corre: mesma velocidade em toda a largura. Se o meio correr mais que a borda, o desenho vira listra depois de alguns segundos.
+- Peso: a cena de lava leva uns 30 s por quadro em 1080x1920 nesta máquina, por causa de 5 luzes com sombra, folhas, reflexo e vapor juntos. Vale o limite de peso da seção anterior: no vídeo do canal, corte luzes com sombra (2 bastam) e reflexos.
+
 ## Se o Augusto disser "não"
 Antes das 18h da véspera: apagar a linha da `agenda.json` e dar push. Pronto: o robô faz um normal. Depois disso o post já está agendado: avisar e tratar na conversa.
