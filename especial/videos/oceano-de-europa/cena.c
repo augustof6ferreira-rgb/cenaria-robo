@@ -98,8 +98,8 @@ static V CHM[5];static float CHR[5],CHH[5];static int NCH;static float IDN;stati
 #pragma omp threadprivate(IDN)
 static float chamine(V p,int*M_){float r=9;for(int i=0;i<NCH;i++){V q=sub(p,CHM[i]);float y=q.y/CHH[i];if(y>1.35f)continue;float bx=sqrtf(q.x*q.x+q.z*q.z)-CHR[i]*1.7f;if(bx>.6f){r=fminf(r,bx-.2f);continue;}float w=.18f*CHR[i];q.x+=w*sinf(q.y*2.3f+i);q.z+=w*cosf(q.y*1.9f+i*2);float rho=sqrtf(q.x*q.x+q.z*q.z),yy=cl(y,0,1);
    float R_=CHR[i]*(1-.62f*powf(yy,.7f))+CHR[i]*.42f*(noise(v(q.x*3.1f/CHR[i]*.4f+i*5,q.y*2.6f,q.z*3.1f/CHR[i]*.4f))-.45f)+.05f*mt_crista(mul(add(q,v(i*3,0,0)),5.5f),2);float d=fmaxf(rho-R_,q.y-CHH[i]);d*=.62f;if(d<r){r=d;*M_=M_CHAM;IDN=i*.17f;}}return r;}
-static float vermes(V p,float h,int*M_){float e=.17f,r=9;if(p.y-h>.95f)return p.y-h-.8f;int I=(int)floorf(p.x/e),J=(int)floorf(p.z/e);for(int b=-1;b<=1;b++)for(int a=-1;a<=1;a++){int i=I+a,j=J+b;float cx=(i+.5f+.7f*(h01(i,j,51)-.5f))*e,cz=(j+.5f+.7f*(h01(i,j,52)-.5f))*e;float pe=1e9f;for(int k=0;k<NCH;k++)pe=fminf(pe,hypotf(cx-CHM[k].x,cz-CHM[k].z)-CHR[k]*1.2f);float den=ss(1.25f,.25f,pe)*ss(-.05f,.12f,pe)*ss(.38f,.56f,noise(v(cx*1.3f,2,cz*1.3f))+.10f);if(h01(i,j,53)>den)continue;
-   float y0=alt(cx,cz,0)-.03f,H_=(.26f+.42f*h01(i,j,54));float t=cl((p.y-y0)/H_,0,1),sw=.10f*H_*t*t;float ox=cx+sw*sinf(TS*1.4f+i*1.3f+j)*1.4f+.12f*(h01(i,j,55)-.5f)*t*2,oz=cz+sw*cosf(TS*1.1f+j*1.7f)+.12f*(h01(i,j,56)-.5f)*t*2;V q=v(p.x-ox,p.y-y0-t*H_,p.z-oz);float d=len(q)-.020f*(1+.10f*sinf(p.y*160));if(d<r){r=d;*M_=M_VERME;IDN=h01(i,j,57);}
+static float vermes(V p,float h,int*M_){float e=.17f,r=9;if(p.y-h>.95f)return p.y-h-.8f;{float pp=9;for(int k=0;k<NCH;k++)pp=fminf(pp,hypotf(p.x-CHM[k].x,p.z-CHM[k].z)-CHR[k]*1.2f);if(pp>1.75f)return pp-1.55f;}int I=(int)floorf(p.x/e),J=(int)floorf(p.z/e);for(int b=-1;b<=1;b++)for(int a=-1;a<=1;a++){int i=I+a,j=J+b;float cx=(i+.5f+.55f*(h01(i,j,51)-.5f))*e,cz=(j+.5f+.55f*(h01(i,j,52)-.5f))*e;float pe=1e9f;for(int k=0;k<NCH;k++)pe=fminf(pe,hypotf(cx-CHM[k].x,cz-CHM[k].z)-CHR[k]*1.2f);float den=ss(1.25f,.25f,pe)*ss(-.05f,.12f,pe)*ss(.38f,.56f,noise(v(cx*1.3f,2,cz*1.3f))+.10f);if(h01(i,j,53)>den)continue;
+   float y0=alt(cx,cz,0)-.03f,H_=(.26f+.42f*h01(i,j,54));float t=cl((p.y-y0)/H_,0,1),sw=.07f*H_*t*t;float ox=cx+sw*sinf(TS*1.4f+i*1.3f+j)*1.1f+.05f*(h01(i,j,55)-.5f)*t*2,oz=cz+sw*cosf(TS*1.1f+j*1.7f)+.05f*(h01(i,j,56)-.5f)*t*2;V q=v(p.x-ox,p.y-y0-t*H_,p.z-oz);float d=len(q)-.020f*(1+.10f*sinf(p.y*160));if(d<r){r=d;*M_=M_VERME;IDN=h01(i,j,57);}
    V k=v(p.x-ox,(p.y-y0-H_-.045f)*.42f,p.z-oz);d=(len(k)-.036f*(1+.25f*sinf(atan2f(k.z,k.x)*7)))*.8f;if(d<r){r=d;*M_=M_PLUMA;IDN=h01(i,j,58);}}return r*.8f;}
 static float micros(V p,int*M_){float r=9;for(int c=0;c<2;c++){float e=c?.30f:.52f;float X=p.x/e-.5f+c*.37f,Z=p.z/e-.5f+c*.21f;int i=(int)floorf(X),j=(int)floorf(Z);for(int b=0;b<2;b++)for(int a=0;a<2;a++){int I=i+a,J=j+b;if(h01(I,J,61+c)>.80f)continue;float cx=(I+.5f+.30f*(h01(I,J,62)-.5f)-c*.37f)*e,cz=(J+.5f+.30f*(h01(I,J,63)-.5f)-c*.21f)*e,g=6.283f*h01(I,J,64)+.35f*sinf(TS*(.8f+h01(I,J,65))+I),inc=.35f*(h01(I,J,66)-.4f)+.10f*sinf(TS*1.3f+J*2);
    float y=alt(cx,cz,0)+.07f*e/.5f+.02f;V dr=v(cosf(g)*cosf(inc),sinf(inc),sinf(g)*cosf(inc));V q=sub(p,v(cx,y+.05f*sinf(TS*.9f+I*2),cz));float hl=e*(.15f+.12f*h01(I,J,67)),t=cl(dot(q,dr),-hl,hl);q=mad(q,dr,-t);q.y+=.012f*sinf(t*26/e*.5f+TS*4);float rr=e*.085f*(1-.10f*p2(cosf(t/hl*4.7f)));float d=len(q)-rr;if(d<r){r=d;*M_=M_MICRO;IDN=h01(I,J,68);}}}return r*.85f;}
@@ -112,10 +112,10 @@ static float montes(V p,int*M_){float r=9;for(int k=0;k<3;k++){float ap=ss(.15f+
 static float arame(V p,int*M_){float r=9;float a=smin(seg(p,z0,DOBRA_A,.045f),seg(p,z0,DOBRA_B,.045f),.05f);if(a<r){r=a;*M_=M_ARAME;}
  for(int i=0;i<2;i++){V c=i?DOBRA_B:DOBRA_A,x=norm(c),y=norm(cross(zz,x)),w=cross(x,y);V q=sub(p,mul(x,.72f));q=v(dot(q,x),dot(q,w),dot(q,y));float s=fabsf(q.y);float d=caixa(v(q.x,s-.135f,q.z),v(.26f,.085f,.12f),.02f)-.004f*ss(.3f,.5f,fabsf(q.x*18-floorf(q.x*18)-.5f))*(s<.07f);if(d<r){r=d;*M_=M_ALU;}d=caixa(v(q.x-1.0f,s-.17f,q.z),v(.80f,.075f,.10f),.05f);if(d<r){r=d;*M_=M_COBRE;}}return r*.9f;}
 static float TR_;static float tunel(V p,int*M_){float rho=sqrtf(p.x*p.x+p.z*p.z)+1e-6f,y=p.y-TR_;V q=v(p.x/rho*1.3f,y,p.z/rho*1.3f);float w=.80f+.34f*(fbm(v(q.x*1.1f,y*.7f,q.z*1.1f),3)-.5f)+.07f*mt_crista(v(q.x*3,y*2.3f,q.z*3),2);*M_=M_PAREDE;return (w-rho)*.72f;}
-static float mapa(V p,int*m){float r=1e9f;*m=0;int k=0;
- if(fT){float h=alt(p.x,p.z,0),y=p.y-h;r=y*.68f;*m=M_CHAO;if(fPed&&y<.9f){float id=0;float a=mt_pedras(v(p.x,y+.02f,p.z),1.15f,.42f,11,&id)*.8f;if(a<r){r=a;*m=M_PEDRA;IDN=id;}if(y<.3f){a=mt_pedras(v(p.x+.3f,y+.01f,p.z+.17f),.33f,.55f,41,&id)*.8f;if(a<r){r=a;*m=M_PEDRA;IDN=id+.31f;}}}
+static float PAS=.68f;static float mapa(V p,int*m){float r=1e9f;*m=0;int k=0;
+ if(fT){float h=alt(p.x,p.z,0),y=p.y-h;r=y*PAS;*m=M_CHAO;if(fPed&&y<.70f){float id=0;float a=mt_pedras(v(p.x,y+.02f,p.z),1.15f,.42f,11,&id)*.8f;if(a<r){r=a;*m=M_PEDRA;IDN=id;}if(y<.3f){a=mt_pedras(v(p.x+.3f,y+.01f,p.z+.17f),.33f,.55f,41,&id)*.8f;if(a<r){r=a;*m=M_PEDRA;IDN=id+.31f;}}}
   if(fX==1||fX==2){float d=chamine(p,&k);if(d<r){r=fX==1?smin(r,d,.10f):d;*m=k;}if(fX==1){d=vermes(p,h,&k);if(d<r){r=d;*m=k;}}}
-  if(fX==3){float d=micros(p,&k);if(d<r){r=d;*m=k;}}}
+  if(fX==3){float d=y>.46f?y-.38f:micros(p,&k);if(d<r){r=d;*m=k;}}}
  if(fC){float h=alt(p.x,p.z,0),d=(HT-h-p.y)*.72f;if(FURO>0){float rh=sqrtf(p2(p.x-OP.x)+p2(p.z-OP.z));d=fmaxf(d,(FURO*(1+.35f*(noise(v(p.x*4,p.y*2,p.z*4))-.5f))-rh)*.8f);}if(d<r){r=d;*m=M_GELO;}}
  if(fX==4){float d=gotas(p,&k);if(d<r){r=d;*m=k;}} if(fX==5){float d=montes(p,&k);if(d<r){r=d;*m=k;}} if(fX==6){float d=arame(p,&k);if(d<r){r=d;*m=k;}} if(fX==7){float d=tunel(p,&k);if(d<r){r=d;*m=k;}} if(fX==8){float d=nave(p,&k);if(d<r){r=d;*m=k;}}
  if(fS){float d=sonda(p,&k);if(d<r){r=d;*m=k;}}
@@ -230,7 +230,7 @@ static V sombreia(V p,V d,float t,int m){float e=fmaxf(.0010f,t*.0007f);V n;floa
  return c;}
 static V cena(V p,V d,float*zt){int m;float t;V c;
  if(MODE==1||MODE==10||MODE==24)return mundos(p,d,zt); if(MODE==2)return corte(p,d,zt); if(MODE==14)return colunas(p,d,zt);
- float tm=fT&&!AGUA?70:AGUA?22:MODE==21?34:14;t=marcha(p,d,.03f,tm,fX==5?300:fT&&!AGUA?170:130,&m);
+ float tm=fT&&!AGUA?70:AGUA?22:MODE==21?34:14;t=marcha(p,d,.03f,tm,fX==5?300:fT&&!AGUA?460:fT?220:130,&m);
  if(MODE==22){V b=fatia(p,d,zt);if(t>0&&t<*zt){*zt=t;return sombreia(mad(p,d,t),d,t,m);}return b;}
  if(t>0){*zt=t;c=sombreia(mad(p,d,t),d,t,m);}
  else if(AGUA){*zt=tm;c=z0;t=tm;}
@@ -247,7 +247,7 @@ static void flocos(float*im,const float*z,int W,int H,int N,float B9,V vel,float
    else ponto(im,W,H,x,y,cl(r*.6f,.85f*K,5*K),mul(c,cl(r/(1.2f*K),.15f,1)*.8f));}}
 typedef struct{int id;V p;}Rot;static Rot RT[8];static int NRT;static void rotu(int id,V p){RT[NRT++]=(Rot){id,p};}
 static Lamp lampada(V p,V alvo,float cone,V cor){Lamp l={p,norm(sub(alvo,p)),cone,cor};return l;}
-static void ajusta(float e){float rd=M_PI/180;fT=fC=fS=fX=fPed=AGUA=PATAS=NPN=NLP=SOMB=NBO=NCH=NRT=0;DV=0;FOC=ABE=0;GE=0;NEBU=.50f;GLOW=0;CALOR=0;CABO=0;FURO=0;TX=TZ=0;SP=1;DENS=1;OP=z0;NS=1;NO=z0;NX=v(1,0,0);NY=zz;NZ=v(0,0,1);FOGK=0;VCO=z0;VT0=.2f;VT1=8;VN_=26;SUNC=v(2.1f,2.0f,1.88f);SUN=norm(v(.6f,.4f,.7f));CIMA=v(.02f,.024f,.03f);BAIXO=v(.01f,.012f,.015f);CG=MT_COR_FRIA;CG.expo=1.12f;TR_=0;jrot=2.2f;
+static void ajusta(float e){float rd=M_PI/180;fT=fC=fS=fX=fPed=AGUA=PATAS=NPN=NLP=SOMB=NBO=NCH=NRT=0;DV=0;FOC=ABE=0;GE=0;NEBU=.50f;GLOW=0;CALOR=0;CABO=0;FURO=0;TX=TZ=0;SP=1;DENS=1;PAS=MODE==3?.52f:MODE<7?.27f:.68f;OP=z0;NS=1;NO=z0;NX=v(1,0,0);NY=zz;NZ=v(0,0,1);FOGK=0;VCO=z0;VT0=.2f;VT1=8;VN_=26;SUNC=v(2.1f,2.0f,1.88f);SUN=norm(v(.6f,.4f,.7f));CIMA=v(.02f,.024f,.03f);BAIXO=v(.01f,.012f,.015f);CG=MT_COR_FRIA;CG.expo=1.12f;TR_=0;jrot=2.2f;
  float ca=C_*rd,cb=B_*rd;P=v(A*cosf(cb)*sinf(ca),A*sinf(cb),A*cosf(cb)*cosf(ca));V lado=v(cosf(ca),0,-sinf(ca));(void)lado;
  #define FUNDAO(t9) {AGUA=1;fT=1;relevo(t9);FOGC=v(.0045f,.020f,.032f);ABS=v(.16f,.055f,.042f);FOGK=.13f;CIMA=v(.012f,.036f,.050f);BAIXO=v(.004f,.010f,.014f);DV=dmar;VCO=v(.007f,.026f,.038f);VT1=13;}
  switch(MODE){
