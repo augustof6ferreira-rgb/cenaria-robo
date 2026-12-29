@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Esse mar nunca viu o Sol: ele está preso embaixo de uma casca de gelo.",
+    "narracao": "Esse mar nunca viu o Sol: está preso embaixo de uma casca de gelo.",
     "visual": "cutaway of Europa, ice shell over dark ocean",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "A radiação dele é tão forte que o gelo talvez brilhe no escuro.",
+    "narracao": "A radiação dele é tão forte que o chão talvez brilhe no escuro.",
     "visual": "night side ice glowing pale green",
     "busca": "",
     "movimento": "aproximar",
@@ -242,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Ainda sobra uma chance: água morna pode estar passando, bem devagar, por dentro da rocha.",
+    "narracao": "Ainda sobra uma chance: água morna pode estar passando por dentro da rocha.",
     "visual": "warm water seeping through cracks in rock",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela vai passar pertinho dessa lua, com um radar que enxerga dentro do gelo.",
+    "narracao": "Ela vai passar pertinho dessa lua, com um radar que enxerga através da casca.",
     "visual": "radar waves crossing the ice",
     "busca": "",
     "movimento": "aproximar",
