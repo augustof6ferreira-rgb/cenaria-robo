@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Quatro militares contaram ter visto o objeto em pleno dia, no mar perto da Califórnia.",
+    "narracao": "Quatro militares contaram ter visto esse voador branco em pleno dia, perto da Califórnia.",
     "visual": "two jets circling above a white capsule",
     "busca": "",
     "movimento": "aproximar",
@@ -55,7 +55,7 @@
     "continua": false
    },
    {
-    "narracao": "Fique até o fim, e separe o que está documentado do que ninguém provou.",
+    "narracao": "Fique até o fim, e separe o que está documentado sobre ele do que ninguém provou.",
     "visual": "camera flying through clouds toward the ocean",
     "busca": "",
     "movimento": "aproximar",
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "Havia duas semanas, o radar de um navio do grupo via pontos estranhos no céu.",
+    "narracao": "Havia duas semanas, o radar de um navio vizinho via pontos estranhos no céu.",
     "visual": "radar sweep with unknown dots",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "Eles desciam de vinte e quatro quilômetros, o dobro da altura de um avião de passageiros.",
+    "narracao": "Eles desciam do dobro da altura de um avião de passageiros.",
     "visual": "dots falling from the edge of space beside an airliner",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "Em cima da espuma, algo branco, do tamanho de um caça, se mexia de um lado para o outro.",
+    "narracao": "Em cima da espuma, algo branco, do tamanho de um caça, se mexia sem parar.",
     "visual": "white capsule darting over the foam",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Menos de um minuto depois, o radar do navio achou um alvo a uns cem quilômetros dali.",
+    "narracao": "Em menos de um minuto, o radar do navio achou um alvo a uns cem quilômetros dali.",
     "visual": "radar display with a new dot far away",
     "busca": "",
     "movimento": "aproximar",
@@ -198,18 +198,18 @@
     "continua": false
    },
    {
-    "narracao": "É como ir de São Paulo a Campinas antes de o sinal abrir.",
+    "narracao": "É a distância entre São Paulo e Campinas.",
     "visual": "light streak over a map at night",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "sinal",
+    "palavraChave": "distância",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Mas era mesmo o Tic Tac? O registro desse radar não é público: só temos o relato.",
+    "narracao": "Mas era mesmo o Tic Tac? O registro do radar não é público: só temos o relato.",
     "visual": "radar trace fading",
     "busca": "",
     "movimento": "aproximar",

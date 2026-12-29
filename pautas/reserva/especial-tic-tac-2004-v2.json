@@ -1,0 +1,301 @@
+{
+ "tema": "Caso Nimitz, 2004: o objeto branco que os pilotos chamaram de Tic Tac",
+ "temaDia": "MISTÉRIO",
+ "estrutura": "curiosidade",
+ "fonte": "https://oversight.house.gov/wp-content/uploads/2023/07/David-Fravor-Statement-for-House-Oversight-Committee.pdf",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que era o Tic Tac visto pelos pilotos em 2004?",
+  "descricao": "Quatro militares, um objeto branco sem asas e um vídeo de calor. O que está documentado no caso Nimitz e o que ninguém provou? Uma recriação em 3D.",
+  "hashtags": [
+   "nimitz",
+   "tictac",
+   "ovni",
+   "misterio",
+   "ciencia"
+  ],
+  "comentario": "Para você, o que era?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "O Tic Tac do caso Nimitz não tinha asas, e deixou um caça da Marinha americana para trás.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "o Tic Tac do caso Nimitz",
+   "pergunta": "O que era o Tic Tac visto pelos pilotos em 2004?"
+  },
+  "cenas": [
+   {
+    "narracao": "O Tic Tac do caso Nimitz não tinha asas, e deixou um caça da Marinha americana para trás.",
+    "visual": "smooth white capsule racing past a fighter jet over the sea",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "para trás",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quatro militares contaram ter visto esse voador branco em pleno dia, perto da Califórnia.",
+    "visual": "two jets circling above a white capsule",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Quatro militares",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Fique até o fim, e separe o que está documentado sobre ele do que ninguém provou.",
+    "visual": "camera flying through clouds toward the ocean",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "documentado",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Era novembro de dois mil e quatro, num treino do porta-aviões Nimitz.",
+    "visual": "aircraft carrier at sea from above",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "porta-aviões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Havia duas semanas, o radar de um navio vizinho via pontos estranhos no céu.",
+    "visual": "radar sweep with unknown dots",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "radar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eles desciam do dobro da altura de um avião de passageiros.",
+    "visual": "dots falling from the edge of space beside an airliner",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dobro da altura",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Num desses dias, dois caças foram olhar de perto.",
+    "visual": "two jets flying in formation among clouds",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dois caças",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O mar estava liso, menos em um ponto, onde a água espumava.",
+    "visual": "calm sea with a single white patch",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "espumava",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em cima da espuma, algo branco, do tamanho de um caça, se mexia sem parar.",
+    "visual": "white capsule darting over the foam",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "algo branco",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Comprido, sem asas nem hélices: parecia uma bala Tic Tac gigante.",
+    "visual": "close view of the smooth white capsule",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gigante",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O que você faria no lugar do piloto?",
+    "visual": "pilot view through the canopy",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "você",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O comandante David Fravor desceu para encontrar o objeto.",
+    "visual": "jet diving in a spiral",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "desceu",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O Tic Tac virou na direção dele e começou a subir.",
+    "visual": "capsule turning and climbing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "subir",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quando faltavam uns oitocentos metros, o objeto acelerou e sumiu.",
+    "visual": "capsule streaking away in front of the jet",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sumiu",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em menos de um minuto, o radar do navio achou um alvo a uns cem quilômetros dali.",
+    "visual": "radar display with a new dot far away",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem quilômetros",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É a distância entre São Paulo e Campinas.",
+    "visual": "light streak over a map at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "distância",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas era mesmo o Tic Tac? O registro do radar não é público: só temos o relato.",
+    "visual": "radar trace fading",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "relato",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Outro caça decolou e filmou um ponto por pouco mais de um minuto, com câmera de calor.",
+    "visual": "invented infrared screen tracking a small blob",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "câmera de calor",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Fravor diz que o vídeo não mostra o rastro quente de um motor.",
+    "visual": "infrared comparison of a jet plume and the blob",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "rastro quente",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Há quem veja só um avião distante, o que também não foi provado.",
+    "visual": "blurry distant airplane in infrared",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "avião distante",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em dois mil e vinte, o Pentágono liberou o vídeo e manteve a palavra: não identificado.",
+    "visual": "a file folder with a stamp",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "não identificado",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não identificado não quer dizer extraterrestre: quer dizer que faltam dados.",
+    "visual": "puzzle of light points with missing pieces",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "faltam dados",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, o caso Nimitz tem um relato forte, um vídeo curto e nenhuma explicação oficial.",
+    "visual": "capsule hovering above the calm sea at dusk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nenhuma explicação",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E para você, o que era o Tic Tac? Comenta e segue o Cenaria.",
+    "visual": "capsule vanishing into the sky",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
