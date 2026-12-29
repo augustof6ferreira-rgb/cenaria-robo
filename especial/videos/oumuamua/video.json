@@ -38,8 +38,149 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   1,
+   "Trajetória calculada com dados da NASA/JPL"
+  ],
+  [
+   3,
+   "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Trajetória calculada com dados da NASA/JPL"
+  ],
+  [
+   6,
+   "Simulação artística em 3D"
+  ],
+  [
+   8,
+   "Mapas da Terra: NASA (Black Marble)"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   11,
+   "Recriação: imagem de telescópio"
+  ],
+  [
+   13,
+   "Simulação artística em 3D"
+  ],
+  [
+   24,
+   "Posição calculada para dezembro de 2026"
+  ],
+  [
+   25,
+   "Simulação artística em 3D"
   ]
  ],
  "escurecer": [],
- "som": {}
+ "som": {
+  "tom": -3,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    3,
+    1.0
+   ],
+   [
+    4,
+    0.8
+   ],
+   [
+    7,
+    1.1
+   ],
+   [
+    9,
+    0.9
+   ],
+   [
+    10,
+    0.8
+   ],
+   [
+    12,
+    1.0
+   ],
+   [
+    15,
+    1.0
+   ],
+   [
+    16,
+    1.1
+   ],
+   [
+    18,
+    0.8
+   ],
+   [
+    19,
+    0.9
+   ],
+   [
+    21,
+    1.0
+   ],
+   [
+    23,
+    1.1
+   ],
+   [
+    24,
+    0.8
+   ],
+   [
+    25,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2.2,
+    0.8
+   ],
+   [
+    7,
+    2.5,
+    1.0
+   ],
+   [
+    12,
+    2.0,
+    0.8
+   ],
+   [
+    16,
+    2.6,
+    1.0
+   ],
+   [
+    21,
+    3.0,
+    0.9
+   ],
+   [
+    25,
+    3.0,
+    1.0
+   ]
+  ],
+  "abafar": [
+   18,
+   20
+  ],
+  "semente": 47
+ }
 }
