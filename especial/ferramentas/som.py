@@ -27,6 +27,8 @@ for p,g in S.get('batidas',[]): hit(P[p],g)
 for p,du,g in S.get('subidas',[]): riser(P[p],du,g)
 if S.get('abafar'):
     a,b=(P[k] for k in S['abafar']);lp=sosfiltfilt(butter(2,170,'low',fs=sr,output='sos'),mus,axis=0);k=np.clip((t-a)/1.2,0,1)*np.clip((b-t)/.02,0,1);mus=mus*(1-k)[:,None]+1.5*lp*k[:,None]
-mus/=np.percentile(np.abs(mus),99.8);mix=mus*.23*duck[:,None]+voz[:,None];mix*=(np.minimum(t/.02,1)*np.minimum((fim-t)/.4,1))[:,None];mix=np.tanh(mix*1.25)/1.25
+mus/=np.percentile(np.abs(mus),99.8)
+if S.get('cena'): import som_cena;mus=.75*mus+1.5*som_cena.aplica(S['cena'],P,N,sr) # barulhos da cena (opcional); a voz continua na frente
+mix=mus*.23*duck[:,None]+voz[:,None];mix*=(np.minimum(t/.02,1)*np.minimum((fim-t)/.4,1))[:,None];mix=np.tanh(mix*1.25)/1.25
 w=wave.open(f'{d}/mix0.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(mix,-1,1)*32000).astype('<i2').tobytes());w.close()
 subprocess.run(['ffmpeg','-v','error','-y','-i',f'{d}/mix0.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000',f'{d}/mix.wav'],check=True);print('som ok')
