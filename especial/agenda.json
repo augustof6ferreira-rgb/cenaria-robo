@@ -1,65 +1,5 @@
 [
  {
-  "id": "535bf296-698b-4374-a441-e970796d256c",
-  "dia": "2026-12-28",
-  "hora": "10:00",
-  "titulo": "O lugar mais vazio do universo? O Vazio do Boieiro",
-  "descricao": "Uma região gigante do espaço quase sem galáxias. O que esvaziou esse lugar? Uma viagem em 3D até o Vazio do Boieiro.\n\nSimulação artística em 3D, com teia de galáxias calculada pela gravidade. A união de vazios menores é hipótese.",
-  "hashtags": [
-   "vazio",
-   "galaxias",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você moraria num lugar assim?",
-  "nota": 9,
-  "duracao": 137.9,
-  "tema": "O Vazio do Boieiro",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-27T18:00:00-03:00"
- },
- {
-  "id": "8e9c9368-7710-451b-b2ad-a2e9f11ecfd7",
-  "dia": "2026-12-28",
-  "hora": "14:00",
-  "titulo": "Até onde dá para chegar perto de uma estrela de nêutrons?",
-  "descricao": "Do tamanho de uma cidade e mais pesada que o Sol. A que distância de uma estrela de nêutrons o corpo não aguenta mais? Uma viagem em 3D.\n\nSimulação artística em 3D, com a curva da luz calculada pela física. Mapa da Terra e dados da estrela: NASA (NICER).",
-  "hashtags": [
-   "estreladeneutrons",
-   "pulsar",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Até onde você iria?",
-  "nota": 9,
-  "duracao": 131.5,
-  "tema": "Chegar perto de uma estrela de nêutrons",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-27T18:00:00-03:00"
- },
- {
-  "id": "b727fbc2-fb86-4131-9763-fa8ceba63903",
-  "dia": "2026-12-28",
-  "hora": "18:00",
-  "titulo": "Por que a luz demora 170 mil anos para sair do Sol?",
-  "descricao": "A luz que bate em você hoje partiu do centro do Sol há cerca de 170 mil anos. O que prende essa luz lá dentro? Uma viagem em 3D até o núcleo.\n\nSimulação artística em 3D. Mapas da Terra: NASA. O tempo de saída da luz é uma estimativa.",
-  "hashtags": [
-   "sol",
-   "luz",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você sabia que essa luz era tão antiga?",
-  "nota": 8,
-  "duracao": 135.9,
-  "tema": "Viajar até o centro do Sol",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-27T18:00:00-03:00"
- },
- {
   "id": "b0c72939-8731-4b44-a288-cb8ec94ef76e",
   "dia": "2026-12-29",
   "hora": "10:00",
@@ -118,5 +58,25 @@
   "tema": "Atravessar os anéis de Saturno",
   "mp4": "cofre",
   "apartirDe": "2026-12-28T18:00:00-03:00"
+ },
+ {
+  "id": "d4fd3fc8-d2e0-4856-b9d6-5a15460e168e",
+  "dia": "2026-12-30",
+  "hora": "10:00",
+  "titulo": "O que era o Tic Tac visto pelos pilotos em 2004?",
+  "descricao": "Quatro militares, um objeto branco sem asas e um vídeo de calor. O que está documentado no caso Nimitz e o que ninguém provou? Uma recriação em 3D.\n\nSimulação artística em 3D: telas de radar e de calor recriadas, não são imagens reais. Fontes: depoimento de David Fravor ao Congresso dos EUA (2023) e nota do Pentágono (2020). A origem do objeto não foi identificada.",
+  "hashtags": [
+   "nimitz",
+   "ovni",
+   "misterio",
+   "aviacao",
+   "ciencia"
+  ],
+  "comentario": "Para você, o que era?",
+  "nota": 9,
+  "duracao": 128.7,
+  "tema": "O Tic Tac do caso Nimitz, 2004",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-29T18:00:00-03:00"
  }
 ]
