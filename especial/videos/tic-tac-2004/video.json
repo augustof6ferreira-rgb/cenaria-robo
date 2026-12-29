@@ -30,7 +30,7 @@
   "relato",
   "câmera de calor",
   "avião distante",
-  "não identificado",
+  "faltam dados",
   "nenhuma explicação",
   ""
  ],
@@ -38,7 +38,149 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Tela de radar recriada"
+  ],
+  [
+   6,
+   "Simulação: fora de escala"
+  ],
+  [
+   7,
+   "Simulação artística em 3D"
+  ],
+  [
+   16,
+   "Tela de radar recriada"
+  ],
+  [
+   17,
+   "Mapa de luzes simulado"
+  ],
+  [
+   18,
+   "Simulação artística em 3D"
+  ],
+  [
+   20,
+   "Imagem de calor recriada: não é o vídeo real"
+  ],
+  [
+   24,
+   "Simulação artística em 3D"
   ]
  ],
- "som": {}
+ "som": {
+  "tom": 1,
+  "batidas": [
+   [
+    1,
+    1.0
+   ],
+   [
+    3,
+    0.7
+   ],
+   [
+    4,
+    0.8
+   ],
+   [
+    6,
+    0.9
+   ],
+   [
+    7,
+    0.7
+   ],
+   [
+    9,
+    0.9
+   ],
+   [
+    11,
+    0.8
+   ],
+   [
+    13,
+    0.9
+   ],
+   [
+    15,
+    0.8
+   ],
+   [
+    16,
+    1.0
+   ],
+   [
+    18,
+    0.8
+   ],
+   [
+    19,
+    0.9
+   ],
+   [
+    21,
+    0.7
+   ],
+   [
+    24,
+    1.0
+   ],
+   [
+    25,
+    0.8
+   ],
+   [
+    26,
+    0.9
+   ]
+  ],
+  "subidas": [
+   [
+    1,
+    2.0,
+    0.7
+   ],
+   [
+    6,
+    2.0,
+    0.7
+   ],
+   [
+    9,
+    2.0,
+    0.8
+   ],
+   [
+    16,
+    2.5,
+    0.9
+   ],
+   [
+    19,
+    1.6,
+    0.7
+   ],
+   [
+    24,
+    2.0,
+    0.8
+   ],
+   [
+    26,
+    2.0,
+    0.8
+   ]
+  ],
+  "abafar": [
+   18,
+   19
+  ],
+  "semente": 311
+ }
 }
