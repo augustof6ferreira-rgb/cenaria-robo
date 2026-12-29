@@ -1,0 +1,323 @@
+{
+ "tema": "Oumuamua: o visitante de outra estrela",
+ "temaDia": "ESPAÇO",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que empurrou o Oumuamua?",
+  "descricao": "Ele veio de outra estrela, contornou o Sol e foi embora mais rápido do que deveria. O que deu esse empurrão? Uma viagem em 3D com o primeiro visitante interestelar.",
+  "hashtags": [
+   "oumuamua",
+   "espaco",
+   "universo",
+   "astronomia",
+   "ciencia"
+  ],
+  "comentario": "Você queria ver o próximo de perto?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Oumuamua veio de outra estrela, contornou o Sol e foi embora mais rápido do que deveria.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Oumuamua",
+   "pergunta": "O que empurrou o Oumuamua?"
+  },
+  "cenas": [
+   {
+    "narracao": "Oumuamua veio de outra estrela, contornou o Sol e foi embora mais rápido do que deveria.",
+    "visual": "long reddish rock tumbling in sunlight",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "outra estrela",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Foi o primeiro visitante de fora do Sistema Solar que a humanidade viu passar.",
+    "visual": "solar system from above, a path crossing it",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeiro visitante",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Alguma coisa deu um empurrão nele, e eu vou te mostrar a melhor pista.",
+    "visual": "the rock seen from behind, Sun ahead",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "empurrão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em outubro de dois mil e dezessete, um telescópio no Havaí achou um pontinho correndo no céu.",
+    "visual": "observatory dome above a sea of clouds at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "pontinho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O objeto já tinha passado pelo Sol quarenta dias antes, e estava de saída.",
+    "visual": "path around the Sun, Earth nearby",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "de saída",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O nome Oumuamua é havaiano: um mensageiro que vem de longe e chega primeiro.",
+    "visual": "small dark rock drifting before a glowing nebula",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mensageiro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Perto do Sol, ele voou a oitenta e sete quilômetros por segundo.",
+    "visual": "the rock racing past the boiling Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "por segundo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É como ir de São Paulo ao Rio em quatro segundos.",
+    "visual": "night lights of Brazil from space, a spark running between two cities",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quatro segundos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nessa velocidade, nem a gravidade do Sol consegue prender alguém.",
+    "visual": "gravity well with planets circling and the rock escaping",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "prender",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Por isso os cientistas tiveram certeza: ele nasceu em volta de outra estrela.",
+    "visual": "young star with a dusty disk throwing a fragment out",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nasceu",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E como ele era de perto?",
+    "visual": "a blurry point of light made of square pixels",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ninguém sabe: nenhum telescópio viu mais que um ponto de luz.",
+    "visual": "3D bars of a telescope image, one bright peak",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ponto de luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só que o brilho desse ponto subia e descia dez vezes, a cada sete horas.",
+    "visual": "rock spinning above a glowing light curve",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dez vezes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então ele girava, e era muito comprido ou muito achatado.",
+    "visual": "cigar shape and pancake shape spinning",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "girava",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O mais aceito hoje é uma panqueca de uns cem metros, quase um campo de futebol.",
+    "visual": "flat rock hovering over a floodlit football field",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "panqueca",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aí veio o susto: na saída, o Oumuamua ganhou uma velocidade que a gravidade não explicava.",
+    "visual": "the rock pulling ahead of its predicted ghost",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "susto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cometas fazem o mesmo: o Sol esquenta o gelo, e o gás empurra, como um balão se esvaziando.",
+    "visual": "comet with jets and a long tail",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "balão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas ninguém viu cauda, nem gás, nem poeira saindo do Oumuamua.",
+    "visual": "bare rock, nothing around",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ninguém viu",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Seria uma nave? Radiotelescópios escutaram com atenção, e não ouviram nenhum sinal.",
+    "visual": "giant radio dish at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nave",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em dois mil e vinte e três, dois cientistas propuseram uma saída mais simples.",
+    "visual": "the rock crossing deep space under cosmic rays",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mais simples",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No escuro entre as estrelas, raios cósmicos teriam criado hidrogênio dentro do gelo dele.",
+    "visual": "cutaway of the rock, bubbles glowing in ice",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "hidrogênio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Com o calor do Sol, esse hidrogênio escaparia limpo, sem poeira para a gente ver.",
+    "visual": "faint blue gas leaving the sunlit side",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escaparia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Outra ideia é um pedaço de gelo de nitrogênio, arrancado de um mundo parecido com Plutão.",
+    "visual": "impact on a pale icy world",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nitrogênio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não dá mais para conferir: hoje o Oumuamua está mais longe que Plutão, e não volta.",
+    "visual": "the Sun as a small star behind the rock",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "não volta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, a melhor pista para o empurrão é essa: gás invisível, escapando do próprio gelo.",
+    "visual": "the rock in golden light with faint gas",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gás invisível",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você queria ver o próximo visitante de perto? Comenta e segue o Cenaria.",
+    "visual": "astronaut watching a rock pass by",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "visitante",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
