@@ -1,0 +1,371 @@
+{
+ "id": "68a77a22-b42a-4a70-aaae-dbca11dc94c8",
+ "telas": [
+  "7 planetas quase do tamanho da Terra giram em volta da mesma estrela: a TRAPPIST-1.",
+  "Estão tão juntos que, de um, você veria os outros brilhando como luas no céu. A gente vai pousar em um deles e descobrir se alguém poderia morar lá.",
+  "TRAPPIST-1 é bem pequena: só um pouco maior que Júpiter. E brilha fraca, vermelha, como uma brasa no escuro.",
+  "Os 7 giram colados nela: todos caberiam dentro da órbita de Mercúrio.",
+  "No mais próximo, um ano inteiro dura 1 dia e meio. No quarto planeta, você faria aniversário a cada 6 dias.",
+  "Do chão dele aparece um sol gigante, 4 vezes mais largo que o nosso. Mesmo ao meio-dia, a luz é de fim de tarde.",
+  "De repente, um mundo vizinho atravessa o céu, do tamanho da Lua cheia. Poucos dias depois, ele encolhe e quase some.",
+  "Mas falta uma coisa nesse lugar. Sabe qual? O pôr do sol. Ali, a estrela deve ficar parada no mesmo ponto.",
+  "É que o planeta deve mostrar sempre o mesmo lado, como a Lua faz com a gente. De um lado, o dia não acaba. Do outro, a noite é eterna.",
+  "O telescópio Webb mediu o primeiro dos 7, o mais quente: a metade clara passa de 200 graus. Já a metade escura é gelada: quase não deve haver ar para espalhar o calor.",
+  "Então onde alguém poderia morar? Entre o claro e o escuro existe uma faixa de crepúsculo, com a luz vermelha sempre no horizonte. Com algum ar, ali poderia existir até um mar.",
+  "O pior perigo vem de cima: a estrela solta explosões que podem arrancar esse ar. O Webb já espiou esse quarto mundo atrás de ar, e vai olhar de novo.",
+  "E ir até lá? Uma sonda como a Voyager levaria 700 mil anos.",
+  "Por isso, morar em TRAPPIST-1 é um talvez: só no quarto planeta, e só se ele tiver ar.",
+  "Você moraria embaixo desse céu? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "7 planetas",
+  "como luas",
+  "brasa",
+  "colados",
+  "1 dia e meio",
+  "4 vezes",
+  "Lua cheia",
+  "parada",
+  "eterna",
+  "200 graus",
+  "crepúsculo",
+  "explosões",
+  "700 mil anos",
+  "um talvez",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação artística em 3D"
+  ],
+  [
+   1,
+   "Tamanho no céu: calculado"
+  ],
+  [
+   2,
+   "Simulação artística em 3D"
+  ],
+  [
+   3,
+   "Mapa de Júpiter: NASA/JPL"
+  ],
+  [
+   4,
+   "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Órbitas em escala, tamanhos não"
+  ],
+  [
+   8,
+   "Tamanho no céu: calculado"
+  ],
+  [
+   9,
+   "Céu imaginado, com um ar fino"
+  ],
+  [
+   10,
+   "Tamanho no céu: calculado"
+  ],
+  [
+   12,
+   "Céu imaginado, com um ar fino"
+  ],
+  [
+   14,
+   "Rotação presa: muito provável, sem prova"
+  ],
+  [
+   16,
+   "Simulação artística em 3D"
+  ],
+  [
+   17,
+   "Medida: telescópio Webb (2026)"
+  ],
+  [
+   19,
+   "Simulação artística em 3D"
+  ],
+  [
+   20,
+   "Céu imaginado, com um ar fino"
+  ],
+  [
+   21,
+   "Hipótese: ainda sem prova de ar"
+  ],
+  [
+   22,
+   "Simulação artística em 3D"
+  ],
+  [
+   23,
+   "Estudo: Glidden e equipe, 2025"
+  ],
+  [
+   24,
+   "Conta: 40 anos-luz a 17 km por segundo"
+  ],
+  [
+   25,
+   "Céu imaginado, com um ar fino"
+  ],
+  [
+   26,
+   "Simulação artística em 3D"
+  ]
+ ],
+ "escurecer": [],
+ "som": {
+  "tom": -2,
+  "semente": 77,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    2,
+    0.9
+   ],
+   [
+    3,
+    0.8
+   ],
+   [
+    5,
+    0.9
+   ],
+   [
+    6,
+    0.8
+   ],
+   [
+    8,
+    1.1
+   ],
+   [
+    10,
+    1.0
+   ],
+   [
+    12,
+    0.7
+   ],
+   [
+    13,
+    0.9
+   ],
+   [
+    14,
+    0.7
+   ],
+   [
+    15,
+    0.9
+   ],
+   [
+    17,
+    1.0
+   ],
+   [
+    18,
+    0.9
+   ],
+   [
+    19,
+    0.7
+   ],
+   [
+    20,
+    1.0
+   ],
+   [
+    22,
+    1.1
+   ],
+   [
+    23,
+    0.8
+   ],
+   [
+    24,
+    0.8
+   ],
+   [
+    25,
+    1.1
+   ],
+   [
+    26,
+    0.9
+   ]
+  ],
+  "subidas": [
+   [
+    2,
+    2.0,
+    0.7
+   ],
+   [
+    8,
+    2.4,
+    0.9
+   ],
+   [
+    13,
+    2.0,
+    0.7
+   ],
+   [
+    15,
+    2.0,
+    0.7
+   ],
+   [
+    20,
+    2.2,
+    0.8
+   ],
+   [
+    22,
+    2.4,
+    0.9
+   ],
+   [
+    25,
+    2.8,
+    1.0
+   ]
+  ],
+  "abafar": [
+   23,
+   25
+  ],
+  "cena": [
+   {
+    "som": "motor",
+    "plano": 2,
+    "desloc": 0.1,
+    "dur": 3.9,
+    "g": 0.55
+   },
+   {
+    "som": "pedrinhas",
+    "plano": 2,
+    "desloc": 2.4,
+    "dur": 2.2,
+    "g": 0.35
+   },
+   {
+    "som": "lava",
+    "plano": 4,
+    "desloc": 0.2,
+    "dur": 4.0,
+    "g": 0.28,
+    "capacete": true
+   },
+   {
+    "som": "sopro",
+    "plano": 6,
+    "desloc": 0.6,
+    "dur": 3.2,
+    "g": 0.35,
+    "capacete": true
+   },
+   {
+    "som": "vento",
+    "plano": 8,
+    "desloc": 0.1,
+    "dur": 5.6,
+    "g": 0.3
+   },
+   {
+    "som": "respiro",
+    "plano": 9,
+    "desloc": 0.1,
+    "dur": 3.2,
+    "g": 0.3
+   },
+   {
+    "som": "vento",
+    "plano": 10,
+    "desloc": 0.1,
+    "dur": 9.2,
+    "g": 0.28
+   },
+   {
+    "som": "respiro",
+    "plano": 12,
+    "desloc": 0,
+    "dur": 3.4,
+    "g": 0.4
+   },
+   {
+    "som": "coracao",
+    "plano": 12,
+    "desloc": 0.3,
+    "dur": 3.0,
+    "g": 0.3,
+    "capacete": true
+   },
+   {
+    "som": "sopro",
+    "plano": 13,
+    "desloc": 0.3,
+    "dur": 4.2,
+    "g": 0.45
+   },
+   {
+    "som": "vento",
+    "plano": 20,
+    "desloc": 0,
+    "dur": 2.9,
+    "g": 0.35
+   },
+   {
+    "som": "agua",
+    "plano": 21,
+    "desloc": 0,
+    "dur": 3.7,
+    "g": 0.45
+   },
+   {
+    "som": "cresce",
+    "plano": 22,
+    "desloc": 0.2,
+    "dur": 2.0,
+    "g": 0.45,
+    "capacete": true
+   },
+   {
+    "som": "impacto",
+    "plano": 22,
+    "desloc": 2.1,
+    "dur": 3.5,
+    "g": 0.45,
+    "capacete": true
+   },
+   {
+    "som": "radio",
+    "plano": 24,
+    "desloc": 0.3,
+    "dur": 5.4,
+    "g": 0.3,
+    "capacete": true
+   },
+   {
+    "som": "vento",
+    "plano": 25,
+    "desloc": 0.1,
+    "dur": 7.2,
+    "g": 0.34
+   }
+  ]
+ }
+}
