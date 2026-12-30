@@ -18,7 +18,7 @@
   "ganchos": [
    {
     "tipo": "fato",
-    "texto": "A galáxia de Andrômeda está vindo na nossa direção, e pode tomar o céu inteiro.",
+    "texto": "Andrômeda, a galáxia vizinha, vem na nossa direção e pode tomar o céu inteiro.",
     "final": ""
    }
   ],
@@ -33,7 +33,7 @@
   },
   "cenas": [
    {
-    "narracao": "A galáxia de Andrômeda está vindo na nossa direção, e pode tomar o céu inteiro.",
+    "narracao": "Andrômeda, a galáxia vizinha, vem na nossa direção e pode tomar o céu inteiro.",
     "visual": "huge spiral galaxy over a lake at night",
     "busca": "",
     "movimento": "aproximar",
@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela corre tanto que iria da Terra até a Lua em uma hora.",
+    "narracao": "Ela corre tanto que iria daqui até a Lua em uma hora.",
     "visual": "Earth and Moon, a light crossing between them",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "São cerca de um trilhão de estrelas, longe demais para brilhar forte.",
+    "narracao": "É o brilho de um trilhão de estrelas, tão distantes que viram névoa.",
     "visual": "flying close to a spiral galaxy",
     "busca": "",
     "movimento": "aproximar",
@@ -99,7 +99,7 @@
     "continua": false
    },
    {
-    "narracao": "Agora acelera o tempo: em dois bilhões de anos, a manchinha vira um disco enorme.",
+    "narracao": "Agora acelera o tempo: em dois bilhões de anos, a manchinha vira um disco gigante.",
     "visual": "time lapse sky, galaxy growing",
     "busca": "",
     "movimento": "aproximar",
@@ -110,7 +110,7 @@
     "continua": false
    },
    {
-    "narracao": "Perto de quatro bilhões, Andrômeda cobre o céu de ponta a ponta.",
+    "narracao": "Perto de quatro bilhões, ela cobre a noite de ponta a ponta.",
     "visual": "galaxy covering the whole sky",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "Aí as duas galáxias se atravessam.",
+    "narracao": "Aí as duas galáxias se atravessam, em silêncio.",
     "visual": "two galaxies crossing",
     "busca": "",
     "movimento": "aproximar",
@@ -143,18 +143,18 @@
     "continua": false
    },
    {
-    "narracao": "Quase nenhuma, porque sobra muito espaço entre elas.",
+    "narracao": "Quase nenhuma, porque o espaço entre elas é vazio demais.",
     "visual": "flying between stars",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "espaço",
+    "palavraChave": "vazio",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Se o Sol fosse uma laranja em São Paulo, a estrela mais próxima seria outra fruta lá em Fortaleza.",
+    "narracao": "Se o Sol fosse uma laranja em São Paulo, a estrela mais próxima estaria em Fortaleza.",
     "visual": "orange on a map of Brazil",
     "busca": "",
     "movimento": "aproximar",
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "A noite fica cheia de nuvens cor-de-rosa e pontos azuis.",
+    "narracao": "A escuridão some, e surgem nuvens cor-de-rosa com pontos azuis.",
     "visual": "pink nebulae in the night sky",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "Depois, a gravidade estica as duas galáxias em caudas gigantes.",
+    "narracao": "Depois, a gravidade estica as duas em caudas gigantes.",
     "visual": "tidal tails",
     "busca": "",
     "movimento": "aproximar",
@@ -220,7 +220,7 @@
     "continua": false
    },
    {
-    "narracao": "Mas tem um problema: ninguém estaria na Terra para ver.",
+    "narracao": "Mas tem um problema: não teria ninguém aqui embaixo para ver.",
     "visual": "dry cracked lake bed under the galaxy",
     "busca": "",
     "movimento": "aproximar",
@@ -253,7 +253,7 @@
     "continua": false
    },
    {
-    "narracao": "Em dois mil e vinte e cinco, astrônomos refizeram a conta, e deu cara ou coroa: cerca de cinquenta por cento.",
+    "narracao": "Em dois mil e vinte e cinco, astrônomos refizeram a conta: a chance é de cara ou coroa.",
     "visual": "golden coin with galaxies",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Quem pode livrar a gente é uma galáxia pequena, a Grande Nuvem de Magalhães.",
+    "narracao": "Quem pode evitar tudo é uma galáxia pequena, a Grande Nuvem de Magalhães.",
     "visual": "small irregular galaxy near the Milky Way",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +286,7 @@
     "continua": false
    },
    {
-    "narracao": "Então a Terra deve escapar da batida: o que muda é o céu, e o perigo maior é o nosso próprio Sol.",
+    "narracao": "Então a Terra deve escapar da batida: quem muda é o céu, e o perigo maior é o próprio Sol.",
     "visual": "Earth, galaxies and the Sun rising",
     "busca": "",
     "movimento": "aproximar",
@@ -297,13 +297,13 @@
     "continua": false
    },
    {
-    "narracao": "Você queria ver esse céu? Comenta e segue o Cenaria.",
+    "narracao": "Você queria ver essa noite? Comenta e segue o Cenaria.",
     "visual": "galaxy over the lake",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "esse céu",
+    "palavraChave": "essa noite",
     "acao": "",
     "continua": false
    }
