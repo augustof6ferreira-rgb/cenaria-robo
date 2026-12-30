@@ -98,5 +98,25 @@
   "tema": "O céu da Terra se Andrômeda bater na Via Láctea",
   "mp4": "cofre",
   "apartirDe": "2026-12-30T18:00:00-03:00"
+ },
+ {
+  "id": "639df5de-9a01-4218-9786-1f413147340a",
+  "dia": "2026-12-31",
+  "hora": "18:00",
+  "titulo": "O que uma sonda encontrou no chão de Vênus?",
+  "descricao": "Um chão que derrete chumbo, um ar que esmaga e uma sonda feita para durar meia hora. O que ela viu antes de parar? Uma descida em 3D até a superfície de Vênus.\n\nSimulação artística em 3D: as cenas são recriadas, não são fotos reais. Dados da Venera 13 (1982): 457 graus, 89 vezes a pressão da Terra e 127 minutos de trabalho. Nuvens, vento e antigo oceano: NASA. O mar antigo é hipótese.",
+  "hashtags": [
+   "venus",
+   "venera13",
+   "espaco",
+   "planetas",
+   "ciencia"
+  ],
+  "comentario": "Você desceria até lá?",
+  "nota": 9,
+  "duracao": 126.4,
+  "tema": "Descer em Vênus com a sonda Venera 13",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-30T18:00:00-03:00"
  }
 ]
