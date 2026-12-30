@@ -18,7 +18,7 @@
   "ganchos": [
    {
     "tipo": "fato",
-    "texto": "Sete planetas quase do tamanho da Terra giram em volta de uma estrela só, a TRAPPIST-1.",
+    "texto": "Sete planetas quase do tamanho da Terra giram em volta da mesma estrela: a TRAPPIST-1.",
     "final": ""
    }
   ],
@@ -28,12 +28,12 @@
    "personagens": []
   },
   "fio": {
-   "assunto": "TRAPPIST-1",
+   "assunto": "A estrela TRAPPIST-1",
    "pergunta": "Como é o céu de TRAPPIST-1?"
   },
   "cenas": [
    {
-    "narracao": "Sete planetas quase do tamanho da Terra giram em volta de uma estrela só, a TRAPPIST-1.",
+    "narracao": "Sete planetas quase do tamanho da Terra giram em volta da mesma estrela: a TRAPPIST-1.",
     "visual": "small red star with seven rocky planets in line",
     "busca": "",
     "movimento": "aproximar",
@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Eles vivem tão juntos que, de um, você enxerga os outros como luas no céu.",
+    "narracao": "Estão tão juntos que, de um, você veria os outros brilhando como luas no céu.",
     "visual": "rocky horizon, planets hanging in the sky like moons",
     "busca": "",
     "movimento": "aproximar",
@@ -55,18 +55,18 @@
     "continua": false
    },
    {
-    "narracao": "Hoje a gente pousa em um deles, olha para cima e descobre se alguém poderia morar lá.",
+    "narracao": "A gente vai pousar em um deles e descobrir se alguém poderia morar lá.",
     "visual": "camera diving to the fourth planet",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "morar lá",
+    "palavraChave": "pousar",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Essa estrela é pequena: só um pouco maior que Júpiter.",
+    "narracao": "Essa estrela é um sol em miniatura: só um pouco maior que Júpiter.",
     "visual": "red star beside Jupiter for scale",
     "busca": "",
     "movimento": "aproximar",
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "Ela brilha fraca e vermelha, como uma brasa no escuro.",
+    "narracao": "E brilha fraca, vermelha, como uma brasa no escuro.",
     "visual": "boiling dim red star surface",
     "busca": "",
     "movimento": "aproximar",
@@ -88,13 +88,13 @@
     "continua": false
    },
    {
-    "narracao": "Por isso os planetas ficam coladinhos nela: os sete caberiam dentro da órbita de Mercúrio.",
+    "narracao": "Os sete giram colados nela: todos caberiam dentro da órbita de Mercúrio.",
     "visual": "seven tight orbits inside the ring of Mercury",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "coladinhos",
+    "palavraChave": "colados",
     "acao": "",
     "continua": false
    },
@@ -110,8 +110,8 @@
     "continua": false
    },
    {
-    "narracao": "No quarto planeta, você faria aniversário a cada seis dias.",
-    "visual": "fourth planet completing laps, candles lighting",
+    "narracao": "No quarto, você faria aniversário a cada seis dias, e é nele que a gente desce.",
+    "visual": "lander descending to the fourth planet",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -121,30 +121,19 @@
     "continua": false
    },
    {
-    "narracao": "É nele que a gente vai pousar agora.",
-    "visual": "lander descending through orange haze",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "pousar",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Olhe para cima: a estrela aparece quatro vezes mais larga que o nosso Sol.",
+    "narracao": "No alto aparece um sol gigante, quatro vezes mais largo que o nosso.",
     "visual": "huge red star over the plain, our Sun beside for scale",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "quatro vezes",
+    "palavraChave": "sol gigante",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Mesmo ao meio-dia, a luz lembra um fim de tarde.",
-    "visual": "orange light over rocks and a lake",
+    "narracao": "Mesmo ao meio-dia, a luz é de fim de tarde.",
+    "visual": "orange light over rocks",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -154,7 +143,7 @@
     "continua": false
    },
    {
-    "narracao": "Então um planeta vizinho atravessa o céu, do tamanho da nossa Lua cheia.",
+    "narracao": "De repente, um mundo vizinho atravessa o céu, do tamanho da Lua cheia.",
     "visual": "neighbor planet crossing the sky",
     "busca": "",
     "movimento": "aproximar",
@@ -165,18 +154,18 @@
     "continua": false
    },
    {
-    "narracao": "Dá para ver as manchas dele a olho nu, e em poucos dias ele encolhe até quase sumir.",
-    "visual": "neighbor planet close, then shrinking",
+    "narracao": "Poucos dias depois, ele encolhe e quase some.",
+    "visual": "neighbor planet shrinking away",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "a olho nu",
+    "palavraChave": "encolhe",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Mas falta uma coisa nesse céu. Sabe qual?",
+    "narracao": "Mas falta uma coisa nesse lugar. Sabe qual?",
     "visual": "empty orange horizon, star not moving",
     "busca": "",
     "movimento": "aproximar",
@@ -187,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "O pôr do sol: ali, a estrela deve ficar parada no mesmo lugar.",
+    "narracao": "O pôr do sol. Ali, a estrela deve ficar parada no mesmo ponto.",
     "visual": "star fixed while shadows never move",
     "busca": "",
     "movimento": "aproximar",
@@ -198,7 +187,7 @@
     "continua": false
    },
    {
-    "narracao": "É que esses planetas provavelmente mostram sempre o mesmo lado para ela, como a Lua faz com a Terra.",
+    "narracao": "É que o planeta deve mostrar sempre o mesmo lado, como a Lua faz com a gente.",
     "visual": "planet locked facing its star",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +198,7 @@
     "continua": false
    },
    {
-    "narracao": "Em metade do planeta, o dia não acaba; na outra metade, a noite é eterna.",
+    "narracao": "De um lado, o dia não acaba. Do outro, a noite é eterna.",
     "visual": "split planet, day side and night side",
     "busca": "",
     "movimento": "aproximar",
@@ -220,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "O telescópio Webb mediu o planeta mais próximo: mais de duzentos graus no lado do dia.",
+    "narracao": "O telescópio Webb mediu o mais próximo: o lado do dia passa de duzentos graus.",
     "visual": "telescope with golden mirrors, scorched planet",
     "busca": "",
     "movimento": "aproximar",
@@ -231,13 +220,13 @@
     "continua": false
    },
    {
-    "narracao": "No lado escuro, o frio é extremo, sinal de que quase não existe ar para espalhar o calor.",
+    "narracao": "Já o lado escuro é gelado: quase não deve haver ar para espalhar o calor.",
     "visual": "frozen dark side under stars",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "frio",
+    "palavraChave": "gelado",
     "acao": "",
     "continua": false
    },
@@ -253,29 +242,29 @@
     "continua": false
    },
    {
-    "narracao": "Talvez no quarto planeta, na faixa entre o dia e a noite, com a estrela sempre no horizonte.",
+    "narracao": "Talvez no quarto planeta, na faixa do crepúsculo, com o sol vermelho sempre no horizonte.",
     "visual": "twilight coast, star on the horizon",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "na faixa",
+    "palavraChave": "faixa do crepúsculo",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Ali a água poderia ficar líquida, se existir ar.",
+    "narracao": "Se existir ar, ali pode haver água líquida.",
     "visual": "calm sea in red light",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "água",
+    "palavraChave": "água líquida",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "O perigo é a própria estrela: ela solta explosões que podem arrancar esse ar.",
+    "narracao": "O pior perigo vem de cima: a estrela solta explosões que podem arrancar esse ar.",
     "visual": "stellar flare hitting a planet atmosphere",
     "busca": "",
     "movimento": "aproximar",
@@ -286,18 +275,18 @@
     "continua": false
    },
    {
-    "narracao": "O Webb já procurou ar no quarto planeta, e a resposta ainda é: não sabemos.",
-    "visual": "planet passing in front of the star, light through its edge",
+    "narracao": "O Webb já procurou ar nesse quarto mundo, e ainda não deu para saber.",
+    "visual": "planet passing in front of the star",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "não sabemos",
+    "palavraChave": "procurou",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Ir até lá também não dá: uma sonda como a Voyager levaria setecentos mil anos.",
+    "narracao": "E ir até lá? Uma sonda como a Voyager levaria setecentos mil anos.",
     "visual": "small probe drifting toward a distant red star",
     "busca": "",
     "movimento": "aproximar",
@@ -308,13 +297,13 @@
     "continua": false
    },
    {
-    "narracao": "Então o céu de TRAPPIST-1 teria planetas no lugar da Lua e uma estrela que nunca se põe, mas ninguém sabe se dá para respirar lá.",
+    "narracao": "O céu de TRAPPIST-1 teria mundos como luas e um sol parado, mas falta saber se existe ar.",
     "visual": "lander under planets and red star, wide view",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "nunca se põe",
+    "palavraChave": "sol parado",
     "acao": "",
     "continua": false
    },
