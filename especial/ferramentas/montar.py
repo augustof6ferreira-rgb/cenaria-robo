@@ -75,7 +75,7 @@ def quadro(im,n):
         elif P[p]<=t<P[p]+b: k=min(k,(t-P[p])/b)
     if t<.12:k=min(k,.35+.65*t/.12)
     if k<1: im=(im*max(k,0)).astype(np.uint8)
-    bl(im,[z for a,z in SELO if q>=a][-1],46,150);bl(im,MA,W-346,157)
+    bl(im,[z for a,z in SELO if q>=a][-1],*CFG.get('selo_pos',(46,150)),CFG.get('selo_al',1.));bl(im,MA,W-346,157)
     for (tx,a,b,imp),sp in zip(LEG,TX):
         if a<=t<b:
             u=min((t-a+.034)/.13,1);u=1-(1-u)**3;z=(1.18-.18*u) if imp else (.88+.12*u)

@@ -3,6 +3,7 @@
 set -euo pipefail
 [[ "$VIDEO" =~ ^[a-z0-9-]+$ ]]; cd "$(dirname "$0")/../videos/$VIDEO"; p=$1; n=$2
 shopt -s nullglob; for f in *.jpg; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done # mapas para a cena.c
+if grep -q 'ferramentas/texturas\.h' cena.c; then for f in ../../texturas/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done; fi # só nas cenas que usam texturas.h
 gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm
 total=$(awk '!/^#/{t=$2}END{print int(t*30)}' planos.txt)
 a=$((total*p/n)); b=$((total*(p+1)/n)); mkdir -p /tmp/render; echo "quadros $a a $b de $total"

@@ -31,6 +31,16 @@ Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3
 9. **Agenda:** em `agenda.json`, acrescentar `{id, dia, hora, titulo, descricao, hashtags, comentario, nota, duracao, tema, mp4: "cofre", apartirDe: "<véspera>T18:00:00-03:00"}` e tirar as linhas de dias passados. Marcar `feito: true` na fila. Push com `git pull --rebase` antes.
 10. **Entregar:** mandar o MP4 ao Augusto com 2 ou 3 linhas: tema, notas do crítico, dia e hora, e que basta responder "não" até as 18h de hoje para tirar.
 
+## Texturas fotografadas (`ferramentas/texturas.h`): por enquanto SÓ no `vales-de-marte`
+Teste de retenção aprovado pelo Augusto em 29/12: chão, pedra, paredão e céu fotografados (Poly Haven, CC0) dentro do 3D de sempre. **Obrigatório no `vales-de-marte` (01/01, 18h). Proibido nos outros vídeos até ele liberar.**
+- Na `cena.c`, depois de `materiais.h`: `#include "../../ferramentas/texturas.h"`. Exemplo aprovado: `videos/modelo-texturas/cena.c` (Marte e Lua). Copie de lá o chão, as pedras, a sombra e as duas grades de terreno; não mexa no visual do módulo.
+- Materiais em `especial/texturas/` (não copiar para a pasta do vídeo): `marte_solo`, `marte_rocha`, `paredao`, `lua_solo`, `lua_rocha`, `basalto` e o céu `ceu_fino`. Solo e céu em 2K, resto em 1K: não trocar.
+- Antes da prova local: `for f in ../../texturas/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done`. No render isso é automático.
+- Só em plano com chão de planeta, lua ou asteroide rochoso. Céu fotografado só onde existe atmosfera; no vácuo o céu é preto. Planeta visto de longe segue como sempre.
+- Peso: até 30% acima do limite de sempre (média de até 10,4 s por quadro). Passou disso, corte primeiro luz com sombra e reflexo, não a textura.
+- Selo: a imagem parece foto real, então o aviso fica o vídeo inteiro, pequeno, meio transparente e fora dos botões. Em `video.json`: `"selos": [[0, "Simulação 3D"]], "selo_pos": [72, 300], "selo_al": 0.7`. Plano com mapa ou foto real leva o crédito no lugar, na mesma posição.
+- Conferir 3 quadros seguidos em 100%: o chão entre 5 e 10 m da câmera não pode cintilar.
+
 ## Acabamento de cinema (`ferramentas/materiais.h`)
 Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
 

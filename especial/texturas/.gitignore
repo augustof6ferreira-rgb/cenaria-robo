@@ -1,0 +1,2 @@
+# o render converte os .jpg em .ppm na hora; os .ppm são pesados e não entram no repositório
+*.ppm
