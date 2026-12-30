@@ -66,7 +66,7 @@
     "continua": false
    },
    {
-    "narracao": "Essa estrela é um sol em miniatura: só um pouco maior que Júpiter.",
+    "narracao": "TRAPPIST-1 é bem pequena: só um pouco maior que Júpiter.",
     "visual": "red star beside Jupiter for scale",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "O telescópio Webb mediu o mais próximo: o lado do dia passa de duzentos graus.",
+    "narracao": "O telescópio Webb mediu o mais próximo: a metade clara passa de duzentos graus.",
     "visual": "telescope with golden mirrors, scorched planet",
     "busca": "",
     "movimento": "aproximar",
@@ -220,13 +220,13 @@
     "continua": false
    },
    {
-    "narracao": "Já o lado escuro é gelado: quase não deve haver ar para espalhar o calor.",
+    "narracao": "Já a metade escura é gelada: quase não deve haver ar para espalhar o calor.",
     "visual": "frozen dark side under stars",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "gelado",
+    "palavraChave": "gelada",
     "acao": "",
     "continua": false
    },
@@ -242,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Talvez no quarto planeta, na faixa do crepúsculo, com o sol vermelho sempre no horizonte.",
+    "narracao": "Talvez no quarto planeta, na faixa do crepúsculo, com a luz vermelha sempre no horizonte.",
     "visual": "twilight coast, star on the horizon",
     "busca": "",
     "movimento": "aproximar",
@@ -275,13 +275,13 @@
     "continua": false
    },
    {
-    "narracao": "O Webb já procurou ar nesse quarto mundo, e ainda não deu para saber.",
+    "narracao": "O Webb já espiou esse quarto mundo atrás de ar, e vai olhar de novo.",
     "visual": "planet passing in front of the star",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "procurou",
+    "palavraChave": "espiou",
     "acao": "",
     "continua": false
    },
