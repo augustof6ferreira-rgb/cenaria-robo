@@ -110,7 +110,7 @@
     "continua": false
    },
    {
-    "narracao": "No quarto, você faria aniversário a cada seis dias, e é nele que a gente desce.",
+    "narracao": "No quarto planeta, você faria aniversário a cada seis dias.",
     "visual": "lander descending to the fourth planet",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "No alto aparece um sol gigante, quatro vezes mais largo que o nosso.",
+    "narracao": "Do chão dele aparece um sol gigante, quatro vezes mais largo que o nosso.",
     "visual": "huge red star over the plain, our Sun beside for scale",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "O telescópio Webb mediu o mais próximo: a metade clara passa de duzentos graus.",
+    "narracao": "O telescópio Webb mediu o primeiro dos sete, o mais quente: a metade clara passa de duzentos graus.",
     "visual": "telescope with golden mirrors, scorched planet",
     "busca": "",
     "movimento": "aproximar",
@@ -242,24 +242,24 @@
     "continua": false
    },
    {
-    "narracao": "Talvez no quarto planeta, na faixa do crepúsculo, com a luz vermelha sempre no horizonte.",
+    "narracao": "Entre o dia e a noite existe uma faixa de crepúsculo, com a luz vermelha sempre no horizonte.",
     "visual": "twilight coast, star on the horizon",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "faixa do crepúsculo",
+    "palavraChave": "crepúsculo",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Se existir ar, ali pode haver água líquida.",
+    "narracao": "Com algum ar, ali poderia existir até um mar.",
     "visual": "calm sea in red light",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "água líquida",
+    "palavraChave": "até um mar",
     "acao": "",
     "continua": false
    },
@@ -297,13 +297,13 @@
     "continua": false
    },
    {
-    "narracao": "O céu de TRAPPIST-1 teria mundos como luas e um sol parado, mas falta saber se existe ar.",
+    "narracao": "Por isso, morar em TRAPPIST-1 é um talvez: só no quarto planeta, e só se ele tiver ar.",
     "visual": "lander under planets and red star, wide view",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "sol parado",
+    "palavraChave": "um talvez",
     "acao": "",
     "continua": false
    },
