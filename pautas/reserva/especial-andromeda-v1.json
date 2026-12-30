@@ -1,0 +1,312 @@
+{
+ "tema": "O céu da Terra se a Via Láctea e Andrômeda colidirem",
+ "temaDia": "ESPAÇO",
+ "estrutura": "curiosidade",
+ "fonte": "https://arxiv.org/abs/2408.00064",
+ "serie": null,
+ "roteiro": {
+  "titulo": "E se Andrômeda bater na nossa galáxia?",
+  "descricao": "Ela vem na nossa direção e pode tomar o céu inteiro. A Terra escaparia dessa batida? Uma viagem em 3D pelos próximos sete bilhões de anos.",
+  "hashtags": [
+   "andromeda",
+   "vialactea",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você queria ver esse céu?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "A galáxia de Andrômeda está vindo na nossa direção, e pode tomar o céu inteiro.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Andrômeda",
+   "pergunta": "A Terra escapa se Andrômeda bater na nossa galáxia?"
+  },
+  "cenas": [
+   {
+    "narracao": "A galáxia de Andrômeda está vindo na nossa direção, e pode tomar o céu inteiro.",
+    "visual": "huge spiral galaxy over a lake at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "céu inteiro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela corre tanto que iria da Terra até a Lua em uma hora.",
+    "visual": "Earth and Moon, a light crossing between them",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "uma hora",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eu vou te mostrar como fica esse céu, e se a Terra escapa da batida.",
+    "visual": "Earth limb with a galaxy rising behind",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escapa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Hoje, numa noite bem escura, você já consegue ver Andrômeda sem telescópio.",
+    "visual": "dark night sky over a lake with a faint smudge",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sem telescópio",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Parece uma manchinha, mas no céu ela é bem mais larga que a Lua cheia.",
+    "visual": "Andromeda next to the full Moon",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "manchinha",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "São cerca de um trilhão de estrelas, longe demais para brilhar forte.",
+    "visual": "flying close to a spiral galaxy",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um trilhão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Agora acelera o tempo: em dois bilhões de anos, a manchinha vira um disco enorme.",
+    "visual": "time lapse sky, galaxy growing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "acelera",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Perto de quatro bilhões, Andrômeda cobre o céu de ponta a ponta.",
+    "visual": "galaxy covering the whole sky",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ponta a ponta",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aí as duas galáxias se atravessam.",
+    "visual": "two galaxies crossing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "se atravessam",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E as estrelas, batem umas nas outras?",
+    "visual": "stars passing by each other",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quase nenhuma, porque sobra muito espaço entre elas.",
+    "visual": "flying between stars",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "espaço",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Se o Sol fosse uma laranja em São Paulo, a estrela mais próxima seria outra fruta lá em Fortaleza.",
+    "visual": "orange on a map of Brazil",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "laranja",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O que bate de verdade é o gás: ele se espreme e acende estrelas novas aos montes.",
+    "visual": "two gas clouds colliding and lighting up",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "gás",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A noite fica cheia de nuvens cor-de-rosa e pontos azuis.",
+    "visual": "pink nebulae in the night sky",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cor-de-rosa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Depois, a gravidade estica as duas galáxias em caudas gigantes.",
+    "visual": "tidal tails",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "caudas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O Sol pode ser jogado para longe do centro, e leva os planetas junto.",
+    "visual": "the Sun and planets drifting away",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "jogado",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em sete bilhões de anos, sobra uma galáxia só, redonda e dourada.",
+    "visual": "golden elliptical galaxy",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dourada",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas tem um problema: ninguém estaria na Terra para ver.",
+    "visual": "dry cracked lake bed under the galaxy",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "problema",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O Sol fica mais forte aos poucos, e em um bilhão de anos os mares devem secar.",
+    "visual": "ocean drying under a strong Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "devem secar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E será que a batida acontece mesmo?",
+    "visual": "a coin spinning",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em dois mil e vinte e cinco, astrônomos refizeram a conta, e deu cara ou coroa: cerca de cinquenta por cento.",
+    "visual": "golden coin with galaxies",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cara ou coroa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quem pode livrar a gente é uma galáxia pequena, a Grande Nuvem de Magalhães.",
+    "visual": "small irregular galaxy near the Milky Way",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "galáxia pequena",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela puxa a Via Láctea para o lado, e Andrômeda pode passar direto.",
+    "visual": "two galaxies missing each other",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "passar direto",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então a Terra deve escapar da batida: o que muda é o céu, e o perigo maior é o nosso próprio Sol.",
+    "visual": "Earth, galaxies and the Sun rising",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "escapar",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você queria ver esse céu? Comenta e segue o Cenaria.",
+    "visual": "galaxy over the lake",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "esse céu",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
