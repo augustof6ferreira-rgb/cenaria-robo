@@ -178,7 +178,7 @@ static Mat mater(int m,V h,V*n,V d,float t){Mat r=mt_material(MT_ROCHA,h);V o=su
 // ---------- nuvens com volume
 static float RR,AL2;static V CT;
 static float dens(V q){switch(NT){
- case 1:{V w=v(q.x*.115f,q.y*.14f,q.z*.115f);float f=fbm(w,5),b=noise(v(q.x*.040f,2,q.z*.040f));float thr=.455f+.024f*(q.y+3)-.34f*(b-.5f);return cl((f-thr)*9,0,1)*.80f;}
+ case 1:{V w=v(q.x*.115f,q.y*.14f,q.z*.115f);float f=fbm(w,5),b=noise(v(q.x*.040f,2,q.z*.040f));float thr=.455f+.024f*(q.y+3)-.34f*(b-.5f);float li=ss(3.0f,8.5f,hypotf(q.x-P.x,(q.y-P.y)*1.15f));return cl((f-thr)*9,0,1)*.80f*li;}
  case 2:{float g=0;if(q.y<-3){float f=fbm(v(q.x*.10f+TS*.05f,q.y*.13f,q.z*.10f),5);g=cl((f-.34f+.055f*(-5.5f-q.y))*5,0,1)*.6f;}else if(q.y>10){float f=fbm(v(q.x*.07f,q.y*.12f,q.z*.07f+TS*.04f),5);g=cl((f-.42f+.045f*(q.y-15))*5,0,1)*.45f;}return g;}
  case 3:{V o=sub(q,CT);float rho=sqrtf(o.x*o.x+o.z*o.z),a=(rho-RR)/(.22f+.34f*RR*.6f),y=(o.y-.10f-.10f*AL2)/(.16f+.30f*AL2);float e=1-a*a-y*y;if(e<0)return 0;float f=fbm(add(mul(o,2.1f),v(0,-TS*.7f,0)),5);return cl((f-.40f+.22f*e)*4,0,1)*NK*e;}
  case 4:{V o=sub(q,CT);o.x*=.62f;float e=1-dot(o,o)/(RR*RR);if(e<0)return 0;float f=fbm(v(q.x*2.2f-TS*.9f,q.y*2.6f,q.z*2.2f),5);return cl((f-.36f+.25f*e)*4,0,1)*NK*e;}
