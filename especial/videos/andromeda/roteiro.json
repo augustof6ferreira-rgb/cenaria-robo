@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "Parece uma manchinha, mas no céu ela é bem mais larga que a Lua cheia.",
+    "narracao": "Parece uma manchinha, mas é bem mais larga que a Lua cheia.",
     "visual": "Andromeda next to the full Moon",
     "busca": "",
     "movimento": "aproximar",
@@ -143,7 +143,7 @@
     "continua": false
    },
    {
-    "narracao": "Quase nenhuma, porque o espaço entre elas é vazio demais.",
+    "narracao": "Quase nenhuma: o espaço entre elas é vazio demais.",
     "visual": "flying between stars",
     "busca": "",
     "movimento": "aproximar",
@@ -198,7 +198,7 @@
     "continua": false
    },
    {
-    "narracao": "O Sol pode ser jogado para longe do centro, e leva os planetas junto.",
+    "narracao": "E a gente? O Sistema Solar inteiro pode ser jogado para longe do centro.",
     "visual": "the Sun and planets drifting away",
     "busca": "",
     "movimento": "aproximar",
@@ -220,18 +220,18 @@
     "continua": false
    },
    {
-    "narracao": "Mas tem um problema: não teria ninguém aqui embaixo para ver.",
+    "narracao": "Só que não teria ninguém aqui embaixo para ver.",
     "visual": "dry cracked lake bed under the galaxy",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "problema",
+    "palavraChave": "ninguém",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "O Sol fica mais forte aos poucos, e em um bilhão de anos os mares devem secar.",
+    "narracao": "O Sol esquenta aos poucos, e em um bilhão de anos os mares devem secar.",
     "visual": "ocean drying under a strong Sun",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +286,7 @@
     "continua": false
    },
    {
-    "narracao": "Então a Terra deve escapar da batida: quem muda é o céu, e o perigo maior é o próprio Sol.",
+    "narracao": "Então a Terra deve escapar, mesmo se Andrômeda bater: o perigo maior é o próprio Sol.",
     "visual": "Earth, galaxies and the Sun rising",
     "busca": "",
     "movimento": "aproximar",
