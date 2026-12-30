@@ -38,8 +38,284 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   5,
+   "Altura e calor: NASA"
+  ],
+  [
+   6,
+   "Simulação artística em 3D"
+  ],
+  [
+   7,
+   "No mesmo espaço: comparação aproximada"
+  ],
+  [
+   8,
+   "Comparação: queda na água"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   12,
+   "Medida da Venera 13, em 1982"
+  ],
+  [
+   13,
+   "Pressão: 89 vezes a da Terra"
+  ],
+  [
+   14,
+   "Simulação artística em 3D"
+  ],
+  [
+   17,
+   "Recriação em 3D, não é a foto real"
+  ],
+  [
+   18,
+   "Simulação artística em 3D"
+  ],
+  [
+   20,
+   "Vento: medido em Vênus em 1982"
+  ],
+  [
+   21,
+   "Simulação artística em 3D"
+  ],
+  [
+   22,
+   "Venera 14, março de 1982"
+  ],
+  [
+   24,
+   "Simulação artística em 3D"
+  ],
+  [
+   25,
+   "Hipótese, ainda em estudo"
+  ],
+  [
+   26,
+   "Simulação artística em 3D"
   ]
  ],
  "escurecer": [],
- "som": {}
+ "som": {
+  "tom": -3,
+  "batidas": [
+   [
+    1,
+    0.9
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    3,
+    1.0
+   ],
+   [
+    4,
+    1.0
+   ],
+   [
+    5,
+    0.7
+   ],
+   [
+    6,
+    0.9
+   ],
+   [
+    7,
+    0.9
+   ],
+   [
+    8,
+    0.8
+   ],
+   [
+    9,
+    0.9
+   ],
+   [
+    10,
+    0.8
+   ],
+   [
+    11,
+    0.9
+   ],
+   [
+    12,
+    1.0
+   ],
+   [
+    13,
+    0.8
+   ],
+   [
+    14,
+    1.0
+   ],
+   [
+    15,
+    0.8
+   ],
+   [
+    17,
+    0.9
+   ],
+   [
+    18,
+    0.9
+   ],
+   [
+    19,
+    0.7
+   ],
+   [
+    21,
+    0.8
+   ],
+   [
+    22,
+    1.0
+   ],
+   [
+    23,
+    0.8
+   ],
+   [
+    24,
+    1.1
+   ],
+   [
+    25,
+    1.0
+   ],
+   [
+    26,
+    1.1
+   ],
+   [
+    27,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2.2,
+    0.8
+   ],
+   [
+    6,
+    2.0,
+    0.7
+   ],
+   [
+    11,
+    2.6,
+    1.0
+   ],
+   [
+    15,
+    2.0,
+    0.8
+   ],
+   [
+    18,
+    2.2,
+    0.8
+   ],
+   [
+    24,
+    2.4,
+    0.9
+   ],
+   [
+    26,
+    2.6,
+    1.0
+   ]
+  ],
+  "abafar": null,
+  "semente": 77,
+  "cena": [
+   {
+    "som": "vento",
+    "plano": 4,
+    "dur": 5.7,
+    "g": 0.6
+   },
+   {
+    "som": "sopro",
+    "plano": 6,
+    "desloc": 2.3,
+    "dur": 1.6,
+    "g": 0.7
+   },
+   {
+    "som": "agua",
+    "plano": 8,
+    "dur": 5.0,
+    "g": 0.5
+   },
+   {
+    "som": "impacto",
+    "plano": 11,
+    "desloc": 1.23,
+    "dur": 2.4,
+    "g": 0.8
+   },
+   {
+    "som": "impacto",
+    "plano": 13,
+    "desloc": 1.48,
+    "dur": 1.6,
+    "g": 0.55,
+    "semente": 5
+   },
+   {
+    "som": "radio",
+    "plano": 17,
+    "dur": 3.7,
+    "g": 0.35
+   },
+   {
+    "som": "vento",
+    "plano": 19,
+    "dur": 6.4,
+    "g": 0.6,
+    "semente": 31
+   },
+   {
+    "som": "motor",
+    "plano": 21,
+    "dur": 3.6,
+    "g": 0.3
+   },
+   {
+    "som": "agua",
+    "plano": 25,
+    "dur": 4.9,
+    "g": 0.45,
+    "semente": 8
+   },
+   {
+    "som": "vento",
+    "plano": 26,
+    "dur": 7.5,
+    "g": 0.35,
+    "semente": 44
+   }
+  ]
+ }
 }
