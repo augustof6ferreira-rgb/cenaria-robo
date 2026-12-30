@@ -1,0 +1,16 @@
+{
+  "seed": 4,
+  "output_mode": "still_with_depth",
+  "samples": 32,
+  "resolution": [720, 1280],
+  "sun_elevation": 48,
+  "sun_azimuth": 274,
+  "camera_preset": "low_hero",
+  "ground_pbr": "red_laterite_soil_stones",
+  "terrain_relief": 0.6,
+  "crater_count": 0,
+  "rock_density": 0.7,
+  "liquid_level": 0.0,
+  "atmosphere_color": "#CEAD93",
+  "horizon_body": "none"
+}

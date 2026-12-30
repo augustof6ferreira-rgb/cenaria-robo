@@ -1,0 +1,16 @@
+{
+  "seed": 21,
+  "output_mode": "still_with_depth",
+  "samples": 32,
+  "resolution": [720, 1280],
+  "sun_elevation": 20,
+  "sun_azimuth": 102,
+  "camera_preset": "wide_horizon",
+  "ground_pbr": "moon_01",
+  "terrain_relief": 0.5,
+  "crater_count": 45,
+  "rock_density": 0.45,
+  "liquid_level": null,
+  "atmosphere_color": "#000000",
+  "horizon_body": "none"
+}

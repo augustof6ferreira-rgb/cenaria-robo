@@ -1,0 +1,5 @@
+# baixados ou gerados pelo template: nunca vão para o Git
+assets/
+saida/
+__pycache__/
+*.mp4
