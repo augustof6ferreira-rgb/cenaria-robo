@@ -38,11 +38,311 @@
   [
    0,
    "Simulação artística em 3D"
+  ],
+  [
+   1,
+   "Fora de escala"
+  ],
+  [
+   2,
+   "Simulação artística em 3D"
+  ],
+  [
+   4,
+   "Tamanhos no céu em escala real"
+  ],
+  [
+   5,
+   "Simulação artística em 3D"
+  ],
+  [
+   8,
+   "Simulação de gravidade com 3 milhões de pontos"
+  ],
+  [
+   9,
+   "Simulação artística em 3D"
+  ],
+  [
+   10,
+   "Conta: Sol com 8 cm, estrela a 2.300 km"
+  ],
+  [
+   11,
+   "Simulação artística em 3D"
+  ],
+  [
+   13,
+   "Simulação de gravidade com 3 milhões de pontos"
+  ],
+  [
+   14,
+   "Fora de escala"
+  ],
+  [
+   15,
+   "Simulação de gravidade com 3 milhões de pontos"
+  ],
+  [
+   16,
+   "Simulação artística em 3D"
+  ],
+  [
+   17,
+   "Mapa da Terra: NASA"
+  ],
+  [
+   18,
+   "Simulação artística em 3D"
+  ],
+  [
+   19,
+   "Estudo: Sawala e equipe, 2025"
+  ],
+  [
+   20,
+   "Simulação artística em 3D"
+  ],
+  [
+   21,
+   "Trajetórias simplificadas"
+  ],
+  [
+   22,
+   "Mapas da Terra: NASA"
+  ],
+  [
+   23,
+   "Simulação artística em 3D"
   ]
  ],
  "escurecer": [],
  "som": {
   "tom": 1,
-  "semente": 31
+  "semente": 31,
+  "batidas": [
+   [
+    1,
+    0.8
+   ],
+   [
+    2,
+    0.9
+   ],
+   [
+    3,
+    0.7
+   ],
+   [
+    5,
+    0.8
+   ],
+   [
+    6,
+    0.9
+   ],
+   [
+    7,
+    1.1
+   ],
+   [
+    8,
+    1.1
+   ],
+   [
+    10,
+    0.8
+   ],
+   [
+    11,
+    1.0
+   ],
+   [
+    12,
+    0.8
+   ],
+   [
+    13,
+    1.0
+   ],
+   [
+    14,
+    0.8
+   ],
+   [
+    15,
+    1.0
+   ],
+   [
+    16,
+    0.8
+   ],
+   [
+    17,
+    1.0
+   ],
+   [
+    18,
+    0.9
+   ],
+   [
+    19,
+    1.0
+   ],
+   [
+    20,
+    0.8
+   ],
+   [
+    21,
+    0.9
+   ],
+   [
+    22,
+    1.1
+   ],
+   [
+    23,
+    0.8
+   ]
+  ],
+  "subidas": [
+   [
+    2,
+    2.0,
+    0.7
+   ],
+   [
+    7,
+    3.0,
+    1.0
+   ],
+   [
+    8,
+    2.2,
+    0.9
+   ],
+   [
+    11,
+    2.2,
+    0.8
+   ],
+   [
+    15,
+    2.4,
+    0.9
+   ],
+   [
+    17,
+    2.2,
+    0.8
+   ],
+   [
+    22,
+    2.6,
+    1.0
+   ]
+  ],
+  "abafar": [
+   16,
+   17
+  ],
+  "cena": [
+   {
+    "som": "agua",
+    "plano": 0,
+    "desloc": 0,
+    "dur": 6.6,
+    "g": 0.34
+   },
+   {
+    "som": "vento",
+    "plano": 0,
+    "desloc": 0.2,
+    "dur": 6.2,
+    "g": 0.18
+   },
+   {
+    "som": "sopro",
+    "plano": 1,
+    "desloc": 0.4,
+    "dur": 3.4,
+    "g": 0.4,
+    "capacete": true
+   },
+   {
+    "som": "agua",
+    "plano": 3,
+    "desloc": 0.1,
+    "dur": 6,
+    "g": 0.3
+   },
+   {
+    "som": "insetos",
+    "plano": 3,
+    "desloc": 0.3,
+    "dur": 5.6,
+    "g": 0.22
+   },
+   {
+    "som": "cresce",
+    "plano": 6,
+    "desloc": 1.0,
+    "dur": 5.6,
+    "g": 0.32
+   },
+   {
+    "som": "agua",
+    "plano": 6,
+    "desloc": 0,
+    "dur": 6.7,
+    "g": 0.24
+   },
+   {
+    "som": "tremor",
+    "plano": 8,
+    "desloc": 1.4,
+    "dur": 2.8,
+    "g": 0.4,
+    "capacete": true
+   },
+   {
+    "som": "fogo",
+    "plano": 11,
+    "desloc": 2.6,
+    "dur": 4.5,
+    "g": 0.26,
+    "capacete": true
+   },
+   {
+    "som": "agua",
+    "plano": 12,
+    "desloc": 0,
+    "dur": 4.9,
+    "g": 0.28
+   },
+   {
+    "som": "vento",
+    "plano": 16,
+    "desloc": 0,
+    "dur": 6.4,
+    "g": 0.55
+   },
+   {
+    "som": "lava",
+    "plano": 17,
+    "desloc": 1.0,
+    "dur": 4.6,
+    "g": 0.22,
+    "capacete": true
+   },
+   {
+    "som": "agua",
+    "plano": 23,
+    "desloc": 0,
+    "dur": 4.4,
+    "g": 0.32
+   }
+  ]
  }
 }
