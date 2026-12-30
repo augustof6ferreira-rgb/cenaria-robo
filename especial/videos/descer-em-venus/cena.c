@@ -194,7 +194,7 @@ static V venus(V p,V d,float*tt){float t=esfera(p,d,PLC,PLR,0);if(t<0){*tt=1e4f;
  float mu=dot(n,SUN),nv=cl(-dot(n,d),0,1);float l=ss(-.10f,.35f,mu)*powf(cl(mu*.9f+.1f,0,1),.75f);V o=mul(had(c,SUNC),.60f*l);o=add(o,mul(v(1.0f,.82f,.55f),.22f*powf(1-nv,3)*ss(-.2f,.4f,mu)));return add(o,mul(v(.010f,.009f,.012f),nv));}
 // ---------- caixas com 1 e 50 bolinhas: quanto ar cabe no mesmo espaço
 static const float CXY[2]={.66f,-.56f};static V BP[51];static int NB;
-static void poe_bolas(void){NB=0;BP[NB++]=v(0,CXY[0]-.40f+.72f*(1-ss(.0f,.55f,TS-.10f)),0);for(int k=0;k<50;k++){int i=k%5,j=(k/10),l=(k/5)%2;float T0=.55f+j*.26f+.20f*h01(k,1,3),u=TS-T0;if(u<0)continue;float y0=CXY[1]+.55f,y1=CXY[1]-.40f+j*.196f,f=y0-4.2f*u*u*.6f;if(f<y1){float w=u-sqrtf((y0-y1)/(4.2f*.6f));f=y1+.05f*fabsf(sinf(w*11))*expf(-w*6);}BP[NB++]=v((i-2)*.196f+.012f*(h01(k,2,3)-.5f),f,(l-.5f)*.34f+.03f*(h01(k,3,3)-.5f));}}
+static void poe_bolas(void){NB=0;BP[NB++]=v(0,CXY[0]-.40f+.72f*(1-ss(.0f,.55f,TS-.10f)),0);for(int k=0;k<50;k++){int i=k%5,j=(k/10),l=(k/5)%2;float T0=.95f+j*.27f+.20f*h01(k,1,3),u=TS-T0;if(u<0)continue;float y0=CXY[1]+.55f,y1=CXY[1]-.40f+j*.196f,f=y0-4.2f*u*u*.6f;if(f<y1){float w=u-sqrtf((y0-y1)/(4.2f*.6f));f=y1+.05f*fabsf(sinf(w*11))*expf(-w*6);}BP[NB++]=v((i-2)*.196f+.012f*(h01(k,2,3)-.5f),f,(l-.5f)*.34f+.03f*(h01(k,3,3)-.5f));}}
 static V bolas(V p,V d,float*tt,int nivel){float bt=1e9f;int bi=-1;for(int i=0;i<NB;i++){float t=esfera(p,d,BP[i],.090f,0);if(t>.001f&&t<bt){bt=t;bi=i;}}
  // chão de vidro escuro de cada caixa
  int pl=-1;for(int k=0;k<2;k++){float y=CXY[k]-.495f,t=(y-p.y)/d.y;if(d.y<0&&t>.001f&&t<bt){V h=mad(p,d,t);if(fabsf(h.x)<.5f&&fabsf(h.z)<.5f){bt=t;pl=k;}}}

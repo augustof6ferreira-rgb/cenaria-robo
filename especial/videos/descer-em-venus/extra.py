@@ -15,7 +15,7 @@ def extra(im,t,L):
     u=min(max(s/max(D-.3,.1),0),1)
     if m==6: grande(f'{62-12*ss(0,.55,u):.0f} km de altura',300,76,ap(.1,.2))
     elif m==8:
-        grande('Terra: 1',268,64,ap(.15,.2));grande('Vênus: 50',962,64,ap(.75,.2))
+        grande('Terra: 1',268,64,ap(.15,.2));grande('Vênus: 50',962,64,ap(1.5,.25))
     elif m==10: grande(f'{50*(1-u)**1.1:.0f} km de altura',300,76,ap(.1,.2))
     elif m==13:
         grande(f'{457*ss(0,.45,u):.0f} °C',330,120,ap(.05,.2));grande('forno de casa: uns 250 °C',430,44,ap(1.5,.3))
