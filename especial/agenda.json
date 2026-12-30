@@ -1,65 +1,5 @@
 [
  {
-  "id": "b0c72939-8731-4b44-a288-cb8ec94ef76e",
-  "dia": "2026-12-29",
-  "hora": "10:00",
-  "titulo": "A bolha do falso vácuo pode apagar o universo?",
-  "descricao": "O vazio do espaço talvez não seja estável. O que criaria uma bolha capaz de apagar tudo, e quanto tempo ainda temos? Uma viagem em 3D pela hipótese do falso vácuo.\n\nSimulação artística em 3D. O falso vácuo é uma hipótese, e o prazo é uma estimativa (Andreassen, Frost e Schwartz, 2018). Mapas da Terra: NASA.",
-  "hashtags": [
-   "falsovacuo",
-   "fisica",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você dormiria tranquilo com essa ideia?",
-  "nota": 9,
-  "duracao": 137.7,
-  "tema": "A bolha do falso vácuo",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-28T18:00:00-03:00"
- },
- {
-  "id": "481a3103-5c46-4b96-892a-ea4d17f1cc54",
-  "dia": "2026-12-29",
-  "hora": "14:00",
-  "titulo": "E se o Sol sumisse agora?",
-  "descricao": "Por oito minutos, ninguém perceberia nada. Depois, o céu apaga. Quem continuaria vivo no escuro? Uma viagem em 3D pelo dia em que o Sol some.\n\nSimulação artística em 3D, fora de escala. O Sol não pode sumir assim: é um exercício com contas reais, e as temperaturas são estimativas. Mapas da Terra e de Júpiter: NASA.",
-  "hashtags": [
-   "sol",
-   "terra",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "O que você faria nesses oito minutos?",
-  "nota": 9,
-  "duracao": 132.1,
-  "tema": "E se o Sol sumisse agora?",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-28T18:00:00-03:00"
- },
- {
-  "id": "793cea1c-4196-4721-a191-1dc9a2e5e629",
-  "dia": "2026-12-29",
-  "hora": "18:00",
-  "titulo": "Dá para atravessar os anéis de Saturno?",
-  "descricao": "Largos como vinte Terras e finos como um prédio de três andares. O que decide se alguém sairia inteiro dos anéis de Saturno? Uma travessia em 3D.\n\nSimulação artística em 3D, com recriações da sonda Cassini. Dados dos anéis e mapa da Terra: NASA. O prazo de 100 milhões de anos é uma estimativa.",
-  "hashtags": [
-   "saturno",
-   "planetas",
-   "espaco",
-   "sistemasolar",
-   "ciencia"
-  ],
-  "comentario": "Você faria essa travessia?",
-  "nota": 9,
-  "duracao": 132.7,
-  "tema": "Atravessar os anéis de Saturno",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-28T18:00:00-03:00"
- },
- {
   "id": "d4fd3fc8-d2e0-4856-b9d6-5a15460e168e",
   "dia": "2026-12-30",
   "hora": "10:00",
@@ -118,5 +58,25 @@
   "tema": "Mergulhar no oceano de Europa",
   "mp4": "cofre",
   "apartirDe": "2026-12-29T18:00:00-03:00"
+ },
+ {
+  "id": "68a77a22-b42a-4a70-aaae-dbca11dc94c8",
+  "dia": "2026-12-31",
+  "hora": "10:00",
+  "titulo": "Como é o céu de TRAPPIST-1?",
+  "descricao": "Sete planetas quase do tamanho da Terra em volta da mesma estrela. Como seria pousar em um deles e olhar para cima? Uma viagem em 3D ao céu de TRAPPIST-1.\n\nSimulação artística em 3D: ninguém tem foto desses planetas. Tamanhos no céu calculados com dados de Agol e equipe (2021). Calor do primeiro planeta: telescópio Webb (2026). Ar e mar no quarto planeta são hipóteses, ainda sem prova. Mapa de Júpiter: NASA/JPL.",
+  "hashtags": [
+   "trappist1",
+   "planetas",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você moraria embaixo desse céu?",
+  "nota": 8,
+  "duracao": 136.1,
+  "tema": "O céu de TRAPPIST-1",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-30T18:00:00-03:00"
  }
 ]
