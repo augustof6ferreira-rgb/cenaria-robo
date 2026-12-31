@@ -98,5 +98,25 @@
   "tema": "A primeira luz do universo",
   "mp4": "cofre",
   "apartirDe": "2026-12-31T18:00:00-03:00"
+ },
+ {
+  "id": "61f74a71-799c-44e1-af07-935576eb6f77",
+  "dia": "2027-01-01",
+  "hora": "18:00",
+  "titulo": "O que rasgou Marte desse jeito?",
+  "descricao": "Um cânion quase tão comprido quanto o Brasil, e nenhum rio cavou esse buraco. Então o que foi? Um voo em 3D pelo Valles Marineris, em Marte.\n\nSimulação artística em 3D, com cenas recriadas. Relevo de Marte: NASA/USGS/ESA/DLR/FU Berlin e NASA/JPL/Univ. do Arizona. Mapa de Marte: NASA. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Monte Olimpo com altura aumentada 2,5 vezes. Fontes: NASA, ESA e University College London. O gelo no solo ainda falta confirmar.",
+  "hashtags": [
+   "marte",
+   "vallesmarineris",
+   "espaco",
+   "planetas",
+   "ciencia"
+  ],
+  "comentario": "Você chegaria na beirada?",
+  "nota": 8,
+  "duracao": 133.8,
+  "tema": "Voar pelo maior cânion do Sistema Solar, em Marte",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-31T18:00:00-03:00"
  }
 ]
