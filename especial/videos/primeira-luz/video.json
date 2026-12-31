@@ -9,15 +9,236 @@
  "selos": [
   [
    0,
+   "Mapa da Terra: NASA. Simulação 3D"
+  ],
+  [
+   1,
+   "Simulação 3D"
+  ],
+  [
+   24,
+   "Mapa real: NASA/WMAP. Cores falsas"
+  ],
+  [
+   27,
    "Simulação 3D"
   ]
  ],
  "som": {
   "tom": -2,
   "semente": 83,
-  "batidas": [],
-  "subidas": [],
-  "abafar": []
+  "batidas": [
+   [
+    1,
+    0.7
+   ],
+   [
+    3,
+    0.6
+   ],
+   [
+    5,
+    1.0
+   ],
+   [
+    7,
+    0.6
+   ],
+   [
+    8,
+    0.8
+   ],
+   [
+    10,
+    0.8
+   ],
+   [
+    12,
+    0.9
+   ],
+   [
+    14,
+    1.2
+   ],
+   [
+    16,
+    1.0
+   ],
+   [
+    19,
+    1.0
+   ],
+   [
+    22,
+    0.8
+   ],
+   [
+    24,
+    0.7
+   ],
+   [
+    25,
+    1.0
+   ],
+   [
+    28,
+    0.9
+   ],
+   [
+    31,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    5,
+    3.0,
+    1.0
+   ],
+   [
+    14,
+    2.2,
+    0.9
+   ],
+   [
+    25,
+    1.6,
+    0.6
+   ],
+   [
+    31,
+    1.4,
+    0.7
+   ]
+  ],
+  "abafar": [
+   16,
+   18
+  ],
+  "cena": [
+   {
+    "som": "sopro",
+    "plano": 0,
+    "desloc": 0,
+    "dur": 4.6,
+    "g": 0.28,
+    "capacete": true
+   },
+   {
+    "som": "pedrinhas",
+    "plano": 1,
+    "desloc": 0,
+    "dur": 2.8,
+    "g": 0.3
+   },
+   {
+    "som": "pedrinhas",
+    "plano": 3,
+    "desloc": 0,
+    "dur": 3.0,
+    "g": 0.18
+   },
+   {
+    "som": "cresce",
+    "plano": 4,
+    "desloc": 3.2,
+    "dur": 2.8,
+    "g": 0.35
+   },
+   {
+    "som": "fogo",
+    "plano": 5,
+    "desloc": 0,
+    "dur": 4.4,
+    "g": 0.22,
+    "capacete": true
+   },
+   {
+    "som": "agua",
+    "plano": 8,
+    "desloc": 0,
+    "dur": 3.5,
+    "g": 0.42
+   },
+   {
+    "som": "vento",
+    "plano": 8,
+    "desloc": 0,
+    "dur": 7.0,
+    "g": 0.3
+   },
+   {
+    "som": "sopro",
+    "plano": 14,
+    "desloc": 0,
+    "dur": 3.4,
+    "g": 0.45
+   },
+   {
+    "som": "impacto",
+    "plano": 18,
+    "desloc": 3.25,
+    "dur": 2.4,
+    "g": 0.55
+   },
+   {
+    "som": "motor",
+    "plano": 19,
+    "desloc": 0,
+    "dur": 3.7,
+    "g": 0.22,
+    "capacete": true
+   },
+   {
+    "som": "vento",
+    "plano": 22,
+    "desloc": 0,
+    "dur": 8.8,
+    "g": 0.26
+   },
+   {
+    "som": "folhas",
+    "plano": 22,
+    "desloc": 0,
+    "dur": 5.8,
+    "g": 0.18
+   },
+   {
+    "som": "radio",
+    "plano": 22,
+    "desloc": 3.4,
+    "dur": 2.4,
+    "g": 0.38
+   },
+   {
+    "som": "radio",
+    "plano": 24,
+    "desloc": 1.0,
+    "dur": 2.6,
+    "g": 0.34
+   },
+   {
+    "som": "insetos",
+    "plano": 24,
+    "desloc": 0,
+    "dur": 3.2,
+    "g": 0.22
+   },
+   {
+    "som": "agua",
+    "plano": 31,
+    "desloc": 0,
+    "dur": 5.4,
+    "g": 0.4
+   },
+   {
+    "som": "vento",
+    "plano": 31,
+    "desloc": 0,
+    "dur": 5.4,
+    "g": 0.22
+   }
+  ]
  },
  "telas": [
   "A radiação cósmica de fundo tem quase 14 bilhões de anos, e está batendo na sua pele agora.",
