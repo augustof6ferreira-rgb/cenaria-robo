@@ -33,5 +33,416 @@
   "azul",
   "próprio chão",
   ""
- ]
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ],
+  [
+   1,
+   "Mapa de Marte: NASA. Simulação 3D"
+  ],
+  [
+   3,
+   "Simulação 3D. Relevo: NASA/USGS/ESA/DLR"
+  ],
+  [
+   10,
+   "Simulação 3D"
+  ],
+  [
+   11,
+   "Mapa de Marte: NASA. Simulação 3D"
+  ],
+  [
+   12,
+   "Simulação 3D. Altura aumentada 2,5 vezes"
+  ],
+  [
+   13,
+   "Simulação 3D"
+  ],
+  [
+   22,
+   "Simulação 3D. Relevo: NASA/USGS/ESA/DLR"
+  ],
+  [
+   23,
+   "Simulação 3D"
+  ],
+  [
+   25,
+   "Simulação 3D. Relevo: NASA/USGS/ESA/DLR"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {
+  "tom": -2,
+  "semente": 91,
+  "batidas": [
+   [
+    1,
+    1.0
+   ],
+   [
+    2,
+    0.7
+   ],
+   [
+    5,
+    0.9
+   ],
+   [
+    6,
+    0.8
+   ],
+   [
+    7,
+    0.6
+   ],
+   [
+    9,
+    1.0
+   ],
+   [
+    10,
+    0.7
+   ],
+   [
+    11,
+    1.0
+   ],
+   [
+    12,
+    0.8
+   ],
+   [
+    13,
+    0.9
+   ],
+   [
+    14,
+    1.1
+   ],
+   [
+    16,
+    1.0
+   ],
+   [
+    17,
+    1.1
+   ],
+   [
+    19,
+    0.7
+   ],
+   [
+    21,
+    0.8
+   ],
+   [
+    22,
+    0.9
+   ],
+   [
+    23,
+    0.6
+   ],
+   [
+    25,
+    0.9
+   ],
+   [
+    26,
+    0.7
+   ],
+   [
+    27,
+    1.1
+   ],
+   [
+    28,
+    0.8
+   ]
+  ],
+  "subidas": [
+   [
+    1,
+    1.6,
+    0.8
+   ],
+   [
+    3,
+    1.6,
+    0.7
+   ],
+   [
+    9,
+    1.8,
+    0.7
+   ],
+   [
+    11,
+    1.6,
+    0.8
+   ],
+   [
+    14,
+    2.6,
+    0.9
+   ],
+   [
+    17,
+    2.2,
+    0.9
+   ],
+   [
+    22,
+    1.4,
+    0.7
+   ],
+   [
+    27,
+    2.0,
+    0.9
+   ]
+  ],
+  "abafar": null,
+  "cena": [
+   {
+    "som": "vento",
+    "plano": 0,
+    "desloc": 0,
+    "dur": 3.1,
+    "g": 0.42
+   },
+   {
+    "som": "sopro",
+    "plano": 2,
+    "desloc": 1.4,
+    "dur": 2.0,
+    "g": 0.4
+   },
+   {
+    "som": "vento",
+    "plano": 3,
+    "desloc": 0,
+    "dur": 2.6,
+    "g": 0.36
+   },
+   {
+    "som": "vento",
+    "plano": 4,
+    "desloc": 0,
+    "dur": 6.1,
+    "g": 0.26
+   },
+   {
+    "som": "respiro",
+    "plano": 5,
+    "desloc": 0.3,
+    "dur": 6.6,
+    "g": 0.4
+   },
+   {
+    "som": "vento",
+    "plano": 5,
+    "desloc": 0,
+    "dur": 7.2,
+    "g": 0.22,
+    "capacete": true
+   },
+   {
+    "som": "pedrinhas",
+    "plano": 6,
+    "desloc": 0,
+    "dur": 1.6,
+    "g": 0.28
+   },
+   {
+    "som": "vento",
+    "plano": 6,
+    "desloc": 0.2,
+    "dur": 4.7,
+    "g": 0.44
+   },
+   {
+    "som": "vento",
+    "plano": 7,
+    "desloc": 0,
+    "dur": 6.8,
+    "g": 0.24
+   },
+   {
+    "som": "respiro",
+    "plano": 8,
+    "desloc": 0.4,
+    "dur": 5.8,
+    "g": 0.36
+   },
+   {
+    "som": "vento",
+    "plano": 8,
+    "desloc": 0,
+    "dur": 6.4,
+    "g": 0.24,
+    "capacete": true
+   },
+   {
+    "som": "agua",
+    "plano": 10,
+    "desloc": 0,
+    "dur": 3.2,
+    "g": 0.46
+   },
+   {
+    "som": "tremor",
+    "plano": 13,
+    "desloc": 0.3,
+    "dur": 6.0,
+    "g": 0.4
+   },
+   {
+    "som": "lava",
+    "plano": 13,
+    "desloc": 0.3,
+    "dur": 6.1,
+    "g": 0.4
+   },
+   {
+    "som": "tremor",
+    "plano": 14,
+    "desloc": 0,
+    "dur": 2.9,
+    "g": 0.5
+   },
+   {
+    "som": "pedras",
+    "plano": 14,
+    "desloc": 0.2,
+    "dur": 2.6,
+    "g": 0.42
+   },
+   {
+    "som": "fogo",
+    "plano": 15,
+    "desloc": 0,
+    "dur": 1.9,
+    "g": 0.36
+   },
+   {
+    "som": "tremor",
+    "plano": 16,
+    "desloc": 0,
+    "dur": 6.2,
+    "g": 0.52
+   },
+   {
+    "som": "pedras",
+    "plano": 16,
+    "desloc": 0.4,
+    "dur": 5.6,
+    "g": 0.45
+   },
+   {
+    "som": "tremor",
+    "plano": 17,
+    "desloc": 0,
+    "dur": 6.1,
+    "g": 0.42
+   },
+   {
+    "som": "vento",
+    "plano": 17,
+    "desloc": 0,
+    "dur": 6.1,
+    "g": 0.48
+   },
+   {
+    "som": "pedras",
+    "plano": 17,
+    "desloc": 0.2,
+    "dur": 5.6,
+    "g": 0.32
+   },
+   {
+    "som": "pedras",
+    "plano": 18,
+    "desloc": 0,
+    "dur": 2.6,
+    "g": 0.2
+   },
+   {
+    "som": "vento",
+    "plano": 19,
+    "desloc": 0,
+    "dur": 3.2,
+    "g": 0.22
+   },
+   {
+    "som": "radio",
+    "plano": 20,
+    "desloc": 0.1,
+    "dur": 1.6,
+    "g": 0.24
+   },
+   {
+    "som": "gelo",
+    "plano": 21,
+    "desloc": 0.8,
+    "dur": 2.8,
+    "g": 0.42
+   },
+   {
+    "som": "vento",
+    "plano": 23,
+    "desloc": 0,
+    "dur": 6.3,
+    "g": 0.52
+   },
+   {
+    "som": "vento",
+    "plano": 24,
+    "desloc": 0,
+    "dur": 3.0,
+    "g": 0.24
+   },
+   {
+    "som": "respiro",
+    "plano": 25,
+    "desloc": 0.3,
+    "dur": 4.3,
+    "g": 0.34
+   },
+   {
+    "som": "vento",
+    "plano": 25,
+    "desloc": 0,
+    "dur": 4.8,
+    "g": 0.2,
+    "capacete": true
+   },
+   {
+    "som": "respiro_rapido",
+    "plano": 28,
+    "desloc": 0.2,
+    "dur": 3.2,
+    "g": 0.3
+   },
+   {
+    "som": "vento",
+    "plano": 28,
+    "desloc": 0,
+    "dur": 5.6,
+    "g": 0.3,
+    "capacete": true
+   }
+  ]
+ }
 }
