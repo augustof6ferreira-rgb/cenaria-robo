@@ -88,7 +88,7 @@ static float lavah(V n,float*fen){V w=mul(n,3.1f);w=add(w,mul(v(fbm(mul(n,4),3),
 static V cor_lava(V p,V d,float t){V q=mad(p,d,t),n0=norm(q),nr=ry(n0,S_*.03f);float fe,h=lavah(nr,&fe),e=.0022f,f2;V g=v(lavah(v(nr.x+e,nr.y,nr.z),&f2)-h,lavah(v(nr.x,nr.y+e,nr.z),&f2)-h,lavah(v(nr.x,nr.y,nr.z+e),&f2)-h);g=ry(mul(g,.034f/e),-S_*.03f);g=mad(g,n0,-dot(g,n0));V n=norm(sub(n0,g));
  float mar=ss(.52f,.60f,fbm(mul(nr,2.3f),4)),cr=fbm(add(mul(nr,30),v(0,S_*.12f,0)),3);float T=mx(640,1390,ss(.17f,.0f,fe+.06f*(cr-.5f)));float Tm=930+470*ss(.40f,.72f,mt_crista(add(mul(nr,9),v(S_*.05f,0,S_*.03f)),4));T=mx(T,Tm,mar);float nl=cl(dot(n,SOL),0,1);
  V c=mul(had(mixv(v(.085f,.070f,.066f),v(.15f,.105f,.085f),h),LUZ),nl*(1-mar*.7f));c=add(c,mul(fg_corpo_negro(T),.30f*(.85f+.15f*cr)));c=add(c,mul(v(.10f,.028f,.010f),.5f*ss(.45f,.05f,fe)));
- for(int i=0;i<7;i++){float k=BQ[i];if(k<=0||k>=1)continue;float a=len(sub(n0,BAT[i])),w=.035f+.22f*k,an=expf(-p2((a-w)/.022f))*(1-k),mi=expf(-p2(a/(.05f+.05f*k)))*(1-k*.7f);c=add(c,add(mul(v(3.2f,1.5f,.45f),mi*1.7f),mul(v(1.6f,.55f,.18f),an*(.5f+cr))));}
+ for(int i=0;i<7;i++){float k=BQ[i];if(k<=0||k>=1)continue;float a=len(sub(n0,BAT[i])),w=.035f+.22f*k,an=expf(-p2((a-w)/.022f))*(1-k)*ss(0,.09f,k),mi=expf(-p2(a/(.05f+.05f*k)))*ss(0,.09f,k)*ss(1,.25f,k);c=add(c,add(mul(v(3.2f,1.5f,.45f),mi*1.7f),mul(v(1.6f,.55f,.18f),an*(.5f+cr))));}
  float li=powf(1-cl(-dot(n0,d),0,1),3);return add(c,mul(v(1.05f,.40f,.16f),li*(.22f+.55f*cl(dot(n0,SOL)+.25f,0,1))));}
 // ================================================================ MAR RASO (estromatólitos)
 static Tx TA,TB,TC;
