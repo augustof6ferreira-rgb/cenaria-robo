@@ -1,65 +1,5 @@
 [
  {
-  "id": "d4fd3fc8-d2e0-4856-b9d6-5a15460e168e",
-  "dia": "2026-12-30",
-  "hora": "10:00",
-  "titulo": "O que era o Tic Tac visto pelos pilotos em 2004?",
-  "descricao": "Quatro militares, um objeto branco sem asas e um vídeo de calor. O que está documentado no caso Nimitz e o que ninguém provou? Uma recriação em 3D.\n\nSimulação artística em 3D: telas de radar e de calor recriadas, não são imagens reais. Fontes: depoimento de David Fravor ao Congresso dos EUA (2023) e nota do Pentágono (2020). A origem do objeto não foi identificada.",
-  "hashtags": [
-   "nimitz",
-   "ovni",
-   "misterio",
-   "aviacao",
-   "ciencia"
-  ],
-  "comentario": "Para você, o que era?",
-  "nota": 9,
-  "duracao": 128.7,
-  "tema": "O Tic Tac do caso Nimitz, 2004",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-29T18:00:00-03:00"
- },
- {
-  "id": "4594c10b-9687-4646-a40f-98d17daeb92f",
-  "dia": "2026-12-30",
-  "hora": "14:00",
-  "titulo": "O que empurrou o Oumuamua?",
-  "descricao": "Ele veio de outra estrela, contornou o Sol e foi embora mais rápido do que deveria. O que deu esse empurrão? Uma viagem em 3D com o primeiro visitante interestelar.\n\nSimulação artística em 3D: ninguém tem foto de perto do Oumuamua. Trajetória e mapas da Terra: NASA. A forma e o gás hidrogênio (Bergner e Seligman, 2023) são hipóteses, ainda sem prova.",
-  "hashtags": [
-   "oumuamua",
-   "espaco",
-   "universo",
-   "astronomia",
-   "ciencia"
-  ],
-  "comentario": "Você queria ver o próximo de perto?",
-  "nota": 9,
-  "duracao": 142.8,
-  "tema": "Oumuamua, o visitante de outra estrela",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-29T18:00:00-03:00"
- },
- {
-  "id": "09e8b888-5763-47a1-9bbd-c4af88e7efd4",
-  "dia": "2026-12-30",
-  "hora": "18:00",
-  "titulo": "O que existe no fundo do oceano de Europa?",
-  "descricao": "Uma lua de Júpiter guarda um mar escuro embaixo de quilômetros de gelo. Algo poderia viver no fundo dele? Um mergulho em 3D no oceano de Europa.\n\nSimulação artística em 3D. Mapas de Europa e Júpiter: NASA/JPL/USGS. Espessura do gelo: sonda Juno (2026). Fundo do mar: estudo de Byrne e equipe (2026). O brilho no escuro, a neve ao contrário e a água morna são hipóteses.",
-  "hashtags": [
-   "europa",
-   "jupiter",
-   "oceano",
-   "espaco",
-   "ciencia"
-  ],
-  "comentario": "Você desceria nesse mar escuro?",
-  "nota": 9,
-  "duracao": 131.5,
-  "tema": "Mergulhar no oceano de Europa",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-29T18:00:00-03:00"
- },
- {
   "id": "68a77a22-b42a-4a70-aaae-dbca11dc94c8",
   "dia": "2026-12-31",
   "hora": "10:00",
@@ -118,5 +58,25 @@
   "tema": "Descer em Vênus com a sonda Venera 13",
   "mp4": "cofre",
   "apartirDe": "2026-12-30T18:00:00-03:00"
+ },
+ {
+  "id": "f91f04f9-48e6-4898-a0f1-d971cd30d02d",
+  "dia": "2027-01-01",
+  "hora": "10:00",
+  "titulo": "E se o universo coubesse em um ano?",
+  "descricao": "Os dinossauros chegam no Natal. E a gente, a que horas aparece? Uma viagem em 3D pelo calendário do universo.\n\nSimulação artística em 3D, com cenas recriadas. Conta: 13,8 bilhões de anos divididos em 365 dias; as datas são aproximadas. Idades: NASA, Museu de História Natural de Londres, USGS e Instituto Max Planck. Nebulosa: NASA/ESA/Hubble. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Mapas da Terra: NASA.",
+  "hashtags": [
+   "calendariocosmico",
+   "universo",
+   "espaco",
+   "anonovo",
+   "ciencia"
+  ],
+  "comentario": "Em que dia você queria estar?",
+  "nota": 9,
+  "duracao": 123.4,
+  "tema": "O universo inteiro em um ano",
+  "mp4": "cofre",
+  "apartirDe": "2026-12-31T18:00:00-03:00"
  }
 ]
