@@ -1,0 +1,290 @@
+{
+ "tema": "Primeiro de janeiro: se o universo coubesse em um ano, em que segundo a humanidade apareceria?",
+ "temaDia": "ESPAÇO",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang",
+ "serie": null,
+ "roteiro": {
+  "titulo": "E se o universo coubesse em um ano?",
+  "descricao": "Os dinossauros chegam no Natal. E a gente, a que horas aparece? Uma viagem em 3D pelo calendário do universo.",
+  "hashtags": [
+   "calendariocosmico",
+   "universo",
+   "espaco",
+   "anonovo",
+   "ciencia"
+  ],
+  "comentario": "Em que dia você queria estar?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Se o universo inteiro coubesse em um ano, a humanidade só chegaria na última noite.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "o calendário do universo",
+   "pergunta": "Se o universo coubesse em um ano, a que horas a humanidade apareceria?"
+  },
+  "cenas": [
+   {
+    "narracao": "Se o universo inteiro coubesse em um ano, a humanidade só chegaria na última noite.",
+    "visual": "giant glowing twelve month ring in space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "última noite",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Nesse calendário, cada segundo vale mais de quatrocentos anos.",
+    "visual": "golden clock hand ticking",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quatrocentos anos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eu vou te mostrar a que horas a gente aparece, e quanto tempo dura a sua vida.",
+    "visual": "flying to the end of December on the ring",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "a que horas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Primeiro de janeiro, meia-noite: o universo começa, muito quente e muito apertado.",
+    "visual": "hot dense glow expanding",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "meia-noite",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Daquele começo até hoje, passaram quase catorze bilhões de anos.",
+    "visual": "light running around the whole ring",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "catorze bilhões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No dia oito de janeiro, já brilha uma das primeiras galáxias que o telescópio Webb encontrou.",
+    "visual": "small young blue galaxy",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "oito de janeiro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Depois vêm meses inteiros de estrelas nascendo e explodindo.",
+    "visual": "nebula with newborn stars and a supernova",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "explodindo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Passa fevereiro, passa maio, passa agosto, e nada de Terra.",
+    "visual": "empty months passing by on the ring",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nada de Terra",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E o Sol, quando nasce?",
+    "visual": "dark dust disk with a faint glow",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só no começo de setembro, com mais da metade do ano já gasta.",
+    "visual": "young Sun lighting inside a dust disk",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "setembro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A Terra se forma logo em seguida, coberta de lava.",
+    "visual": "molten Earth with glowing cracks",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "lava",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No fim de setembro, o mar raso já guarda vida: micróbios menores que um grão de poeira.",
+    "visual": "stromatolites in shallow sea and microbes",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "micróbios",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E assim fica por mais de dois meses, sem um único bicho.",
+    "visual": "empty ancient sea shore",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sem um único bicho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Os animais só enchem o mar por volta de dezessete de dezembro.",
+    "visual": "trilobites and jellyfish on the sea floor",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dezessete de dezembro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E os dinossauros?",
+    "visual": "giant footprint in wet mud",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eles chegam no Natal.",
+    "visual": "long neck dinosaur in the mist",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "Natal",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Cinco dias depois, às seis da manhã, um asteroide acaba com quase todos.",
+    "visual": "asteroid falling over the ocean seen from space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "asteroide",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Chega a noite de trinta e um de dezembro, e a Terra ainda não tem ninguém como nós.",
+    "visual": "empty savanna under the Milky Way",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ninguém",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só nos minutos finais alguém deixa a marca da mão numa caverna.",
+    "visual": "hand prints on cave wall in torch light",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "marca da mão",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Faltando dez segundos, os egípcios levantam a Grande Pirâmide.",
+    "visual": "great pyramid at sunset",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "dez segundos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Faltando pouco mais de um segundo, Cabral chega ao Brasil.",
+    "visual": "sailing ships on the ocean at dawn",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um segundo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A humanidade aparece às onze e quarenta e oito da noite, e a sua vida é um piscar de olhos.",
+    "visual": "Earth at night with city lights and a brief spark",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "piscar de olhos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Feliz ano novo! Em que dia desse calendário você queria estar? Comenta e segue o Cenaria.",
+    "visual": "fireworks and the ring lighting up again",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ano novo",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
