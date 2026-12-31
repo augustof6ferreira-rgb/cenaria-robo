@@ -25,19 +25,31 @@ Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3
    `gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm` e `montar.py <pasta> --prova prova.png 1.2,8,15,...` para ver quadros com legenda. Olhar começo, meio e fim de cada plano e corrigir antes do render.
    Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Peso: ver "Acabamento de cinema".
    Mapas `.jpg` da pasta viram `.ppm` no render. `cena.c` recebe: largura altura quadro0 quadro1 passo planos.txt.
-   **Materiais e luz (obrigatório desde 28/12, pedido do Augusto: mais detalhe, textura, material e cor):** ver a seção "Acabamento de cinema" abaixo.
-7. **Render:** commit + push, etapa `render` (20 máquinas, 5 a 25 min).
+   **Materiais e luz (obrigatório desde 28/12, reforçado em 30/12 a pedido do Augusto: o máximo de detalhe, textura, material e realismo):** ver "Acabamento de foto" e "Acabamento de cinema" abaixo.
+7. **Render:** commit + push, etapa `render` (20 máquinas, 5 a 40 min).
 8. **Montar:** etapa `montar` com `inputs[render_run]=<id da execução do render>`. Ela junta, legenda, mixa, confere (`conferir.py`) e entrega no cofre do site. Se a conferência barrar, corrigir e renderizar de novo. Ela não vê tudo: baixar o artifact `final` e olhar SEMPRE uma folha de quadros (1 a cada 5 s) e a transcrição do áudio.
 9. **Agenda:** em `agenda.json`, acrescentar `{id, dia, hora, titulo, descricao, hashtags, comentario, nota, duracao, tema, mp4: "cofre", apartirDe: "<véspera>T18:00:00-03:00"}` e tirar as linhas de dias passados. Marcar `feito: true` na fila. Push com `git pull --rebase` antes.
 10. **Entregar:** mandar o MP4 ao Augusto com 2 ou 3 linhas: tema, notas do crítico, dia e hora, e que basta responder "não" até as 18h de hoje para tirar.
 
-## Texturas fotografadas (`ferramentas/texturas.h`): por enquanto SÓ no `vales-de-marte`
-Teste de retenção aprovado pelo Augusto em 29/12: chão, pedra, paredão e céu fotografados (Poly Haven, CC0) dentro do 3D de sempre. **Obrigatório no `vales-de-marte` (01/01, 18h). Proibido nos outros vídeos até ele liberar.**
+## Acabamento de foto (obrigatório desde 30/12 em todo objeto ou chão que aparece de perto)
+A prioridade do canal é detalhe e realismo. Economia é não refazer cena; nunca é simplificar material.
+1. **Referência:** antes de criar o material, veja 1 ou 2 fotos reais dele (NASA, museu, geologia) e anote o que o torna real: cor, sujeira, desgaste, tamanho do grão.
+2. **Cor em 3 escalas:** mancha grande, variação média e grão fino. Uma escala só parece plástico ou borrão.
+3. **Brilho acompanha a cor:** onde está sujo ou gasto, o brilho muda junto (`mt_material`, `mt_ggx`).
+4. **Desgaste onde ele acontece:** quina raspada, pó em cima, escorrido embaixo de parafuso e emenda, fuligem perto de calor (`fm_risco`, `fm_ferrugem`, `fm_camadas`). Metal limpo por igual denuncia o 3D.
+5. **Encostar de verdade:** sombra de contato e sujeira onde o objeto toca o chão (`lz_contato`, `lz_oclusao`), e a cor do chão rebatendo na parte de baixo (`lz_rebote`).
+6. **Relevo na medida:** planeta visto de longe é quase liso. Crateras de tamanhos bem diferentes, muitas pequenas e poucas grandes, algumas gastas e sobrepostas.
+7. **Chão nunca vazio:** cascalho fino, pedras médias e poucas grandes, meio enterradas. Chão rochoso usa textura fotografada (seção abaixo).
+8. **Planta, fogo, tecido e água entram com tudo quando a história pede:** nervura e gota na folha, brasa e faísca que iluminam em volta, trama e dobra no pano. As funções estão nas seções abaixo.
+Na prova, compare com a foto de referência e corrija a maior diferença antes do render.
+
+## Texturas fotografadas (`ferramentas/texturas.h`): em todo chão rochoso
+Visual aprovado pelo Augusto em 29/12 e liberado por ele em 30/12 para todos os vídeos novos: chão, pedra, paredão e céu fotografados (Poly Haven, CC0) dentro do 3D de sempre. **Obrigatório em plano perto do chão de planeta, lua ou asteroide rochoso.** Outro mundo (Vênus, Titã, exoplaneta): use o material mais parecido e troque a cor com `tx_tinge`, que mantém o desenho da foto. Gelo, nuvem, água e metal seguem com as funções de `materiais.h`.
 - Na `cena.c`, depois de `materiais.h`: `#include "../../ferramentas/texturas.h"`. Exemplo aprovado: `videos/modelo-texturas/cena.c` (Marte e Lua). Copie de lá o chão, as pedras, a sombra e as duas grades de terreno; não mexa no visual do módulo.
 - Materiais em `especial/texturas/` (não copiar para a pasta do vídeo): `marte_solo`, `marte_rocha`, `paredao`, `lua_solo`, `lua_rocha`, `basalto` e o céu `ceu_fino`. Solo e céu em 2K, resto em 1K: não trocar.
 - Antes da prova local: `for f in ../../texturas/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done`. No render isso é automático.
 - Só em plano com chão de planeta, lua ou asteroide rochoso. Céu fotografado só onde existe atmosfera; no vácuo o céu é preto. Planeta visto de longe segue como sempre.
-- Peso: até 30% acima do limite de sempre (média de até 10,4 s por quadro). Passou disso, corte primeiro luz com sombra e reflexo, não a textura.
+- Peso: vale o limite geral, em "Acabamento de cinema". Se passar, corte primeiro vapor, luz com sombra e reflexo, não a textura.
 - Selo: a imagem parece foto real, então o aviso fica o vídeo inteiro, pequeno, meio transparente e fora dos botões. Em `video.json`: `"selos": [[0, "Simulação 3D"]], "selo_pos": [72, 300], "selo_al": 0.7`. Plano com mapa ou foto real leva o crédito no lugar, na mesma posição.
 - Conferir 3 quadros seguidos em 100%: o chão entre 5 e 10 m da câmera não pode cintilar.
 
@@ -61,8 +73,8 @@ Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. 
 - O tema manda no visual: a ciência não muda para ficar bonito, e cada vídeo precisa de paleta própria. Não repita a cena do modelo inteira.
 - Fundo mais escuro que o assunto: é o que faz o brilho aparecer. Luz quente de um lado e fria do outro separa o objeto do fundo.
 - Relevo: `e` perto de metade do pixel na distância do ponto (`max(.001, dist*.0007)`) e força menor ao longe, senão a imagem chuvisca quando a câmera anda. Confira 3 quadros seguidos em 100%.
-- Peso: média de até 8 s por quadro em 1080x1920 nesta máquina; planos pesados (água, vapor, muitas pedras) até 20 s por quadro, somando no máximo 25 s de vídeo. Assim o render fica perto de 30 min (teste de 28/12: 14 s de vídeo em 7 min). Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
-- Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, painel e cor.
+- Peso (desde 30/12): média de até 16 s por quadro em 1080x1920 na máquina onde você trabalha; plano pesado, acima disso, até 30 s por quadro, somando no máximo 25 s de vídeo. É teto, não meta, mas cena muito abaixo dele tem folga para mais detalhe: use. As máquinas do render são mais rápidas (30/12: Vênus dava uns 6 s aqui e uns 2 s lá). **Realismo nunca custa o horário:** se faltar tempo para render de novo dentro das 2 h, alivie o vapor e as luzes e volte para perto de 8 s. Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
+- Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, textura, desgaste, sombra de contato, painel e cor.
 
 ## Mais recursos de cinema (29/12, somam ao acabamento acima)
 Quatro peças novas, ao lado de `materiais.h` (que não mudou). Inclua depois dela, só o que for usar:
