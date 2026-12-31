@@ -1,0 +1,323 @@
+{
+ "tema": "A primeira luz do universo: o que existia antes das estrelas",
+ "temaDia": "ESPAÇO",
+ "estrutura": "curiosidade",
+ "fonte": "https://science.nasa.gov/universe/overview/",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que existia antes das estrelas?",
+  "descricao": "A luz mais antiga do universo ainda chega até você. De onde ela saiu? Uma viagem em 3D até a névoa que existia antes das estrelas.",
+  "hashtags": [
+   "universo",
+   "bigbang",
+   "espaco",
+   "astronomia",
+   "ciencia"
+  ],
+  "comentario": "Você queria ver essa luz no céu?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "A radiação cósmica de fundo tem quase catorze bilhões de anos, e está batendo na sua pele agora.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "a primeira luz do universo",
+   "pergunta": "De onde saiu a primeira luz do universo, e o que existia antes das estrelas?"
+  },
+  "cenas": [
+   {
+    "narracao": "A radiação cósmica de fundo tem quase catorze bilhões de anos, e está batendo na sua pele agora.",
+    "visual": "Earth inside a glowing sphere of ancient light, then skin macro with grains of light",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quase catorze bilhões",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É a primeira luz do universo, e num cubinho de ar cabem mais de quatrocentos grãos dela.",
+    "visual": "sugar cube with hundreds of tiny light grains",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "quatrocentos grãos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eu vou te mostrar de onde ela saiu, e o que existia antes das estrelas.",
+    "visual": "flying back in time through galaxies toward an amber wall",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "antes das estrelas",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No começo, tudo é uma névoa quente e brilhante.",
+    "visual": "inside glowing hot fog",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "névoa quente",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não há planeta, nem estrela, nem átomo completo: só pedaços soltos.",
+    "visual": "loose electrons and nuclei floating in haze",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "pedaços soltos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A luz existe, mas não vai longe: bate num deles e muda de rumo.",
+    "visual": "light ray zigzagging between electrons",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "muda de rumo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "É como acender um farol no meio da neblina.",
+    "visual": "lighthouse beam in thick fog",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "farol",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E por quanto tempo a luz ficou presa?",
+    "visual": "fog around the lighthouse closing in",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Trezentos e oitenta mil anos, mais do que a idade da nossa espécie.",
+    "visual": "two glass tubes comparing 380 and 300 thousand years",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "trezentos e oitenta mil",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Enquanto isso, o universo cresce e esfria, até ter metade do calor da superfície do Sol.",
+    "visual": "glowing fog cooling to orange beside the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "metade do calor",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Aí eles se juntam, nascem os primeiros átomos, e a névoa se abre.",
+    "visual": "electrons captured by protons, haze clearing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeiros átomos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "A luz corre livre, para todos os lados.",
+    "visual": "threads of light rushing out in every direction",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "livre",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "O céu inteiro brilha laranja, sem uma única estrela, e vai se apagando.",
+    "visual": "orange sky everywhere, fading to dark red",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "laranja",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Começa uma noite de mais de cem milhões de anos.",
+    "visual": "dark blue gas",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem milhões de anos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E o que havia nesse escuro?",
+    "visual": "dark gas filaments",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só gás, caindo devagar nos lugares onde já existia um pouco mais de matéria.",
+    "visual": "gas streams falling into a knot",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "só gás",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Uma dessas bolas se aperta tanto que acende: é a primeira estrela.",
+    "visual": "gas cloud collapses and ignites",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeira estrela",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela pode ter sido cem vezes mais pesada que o Sol.",
+    "visual": "giant blue star next to the Sun",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem vezes",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E aquele brilho laranja, para onde foi?",
+    "visual": "orange light wave crossing space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Continuou viajando, e o espaço cresceu tanto que esticou a luz, até ela ficar invisível.",
+    "visual": "light wave stretched with the growing space",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "esticou a luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em mil novecentos e sessenta e quatro, dois cientistas ouvem um chiado numa antena, e desconfiam até da sujeira dos pombos.",
+    "visual": "horn antenna on a hill with pigeons",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sujeira dos pombos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Eles limpam tudo, e o barulho continua: é a primeira luz, chegando do céu inteiro.",
+    "visual": "antenna tilting to a sky full of ancient light",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "céu inteiro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Este é o mapa real dela, e cada mancha mostra uma diferença minúscula de calor.",
+    "visual": "real WMAP map as a sphere",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "mapa real",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Dali nasceram as galáxias, e uma delas virou a nossa casa.",
+    "visual": "a spot turning into galaxies",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nossa casa",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Antes das estrelas, então, já existia luz: ela nasceu primeiro, quando ainda não havia nenhum sol.",
+    "visual": "fog of light, pulling out",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "já existia luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você queria enxergar essa luz no céu? Comenta e segue o Cenaria.",
+    "visual": "night coast with the whole sky glowing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
