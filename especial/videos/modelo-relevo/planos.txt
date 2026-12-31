@@ -1,0 +1,13 @@
+# t0 t1 lugar solgiro solalt ar x0 z0 alt0 x1 z1 alt1 olhax olhaz olhaalt fov
+# lugar 0 (Coprates, com recorte de 3 m): crista e dunas, paredão de 9 km ao fundo
+0 4 0 300 24 .3 -1500 -6500 900 -1150 -5700 820 400 1500 0 50
+# lugar 0: descendo a borda norte do cânion
+4 8 0 215 28 .3 -149000 131000 1500 -147000 129500 1380 40000 45000 0 52
+# lugar 0: dentro do recorte, entre as encostas
+8 12 0 300 32 .3 -1500 2500 500 -1200 1900 460 -400 -2500 200 55
+# lugar 1 (Candor): pôr do sol azul
+12 16 1 180 4 .5 -20000 120000 2500 -20000 118800 2450 -20000 20000 0 46
+# lugar 0: pertinho do chão
+16 20 0 300 34 .3 -300 -2000 3 -297 -1986 2.6 300 0 60 50
+# lugar 2 (cratera Tycho, Lua): pico central
+20 24 2 275 12 0 -20000 -70000 6000 -19000 -67500 5800 0 0 0 44

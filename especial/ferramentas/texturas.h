@@ -54,6 +54,8 @@ static inline float tx_pedras(V p,float esc,float cheio,int seed,float*id){float
  return m;}
 // ---- CÉU FOTOGRAFADO (metade de cima, só onde existe atmosfera). giro em voltas (0..1). Devolve a luz real, sem tingir
 static inline V tx_ceu(const TxImg*t,V d,float giro){float u=atan2f(d.x,d.z)/(2*MT_PI)+giro,w=1-asinf(cl(d.y,.002f,1))/(MT_PI*.5f);V c=tx_n(t,u,cl(w,.5f/t->h,1-1.f/t->h),0,1);return v(1.5f*c.x/(1.004f-fminf(c.x,1)),1.5f*c.y/(1.004f-fminf(c.y,1)),1.5f*c.z/(1.004f-fminf(c.z,1)));}
+/** foto em 360 graus (mata_volta, ceu_nuvens_volta, ceu_tarde_volta, ceu_tempestade_volta): fundo e reflexo. giro em voltas; borra = 0 nítida .. 6 só a luz geral (use 5 ou 6 para a luz do ambiente) */
+static inline V tx_volta(const TxImg*t,V d,float giro,float borra){float u=atan2f(d.x,d.z)/(2*MT_PI)+giro,w=.5f-asinf(cl(d.y,-1,1))/MT_PI;V c=tx_le(t,u,cl(w,.004f,.996f),borra,1);return v(1.5f*c.x/(1.06f-fminf(c.x,1)),1.5f*c.y/(1.06f-fminf(c.y,1)),1.5f*c.z/(1.06f-fminf(c.z,1)));}
 /** tinge a foto: mantém o desenho das nuvens e troca a cor (Marte, Titã, planeta inventado) */
 static inline V tx_tinge(V c,V cor,float quanto){float y=.30f*c.x+.59f*c.y+.11f*c.z;return mixv(c,mul(cor,y),quanto);}
 #endif

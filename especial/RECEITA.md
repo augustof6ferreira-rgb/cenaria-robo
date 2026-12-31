@@ -47,7 +47,7 @@ Na prova, compare com a foto de referência e corrija a maior diferença antes d
 Visual aprovado pelo Augusto em 29/12 e liberado por ele em 30/12 para todos os vídeos novos: chão, pedra, paredão e céu fotografados (Poly Haven, CC0) dentro do 3D de sempre. **Obrigatório em plano perto do chão de planeta, lua ou asteroide rochoso.** Outro mundo (Vênus, Titã, exoplaneta): use o material mais parecido e troque a cor com `tx_tinge`, que mantém o desenho da foto. Gelo, nuvem, água e metal seguem com as funções de `materiais.h`.
 - Na `cena.c`, depois de `materiais.h`: `#include "../../ferramentas/texturas.h"`. Exemplo aprovado: `videos/modelo-texturas/cena.c` (Marte e Lua). Copie de lá o chão, as pedras, a sombra e as duas grades de terreno; não mexa no visual do módulo.
 - Materiais em `especial/texturas/` (não copiar para a pasta do vídeo): `marte_solo`, `marte_rocha`, `paredao`, `lua_solo`, `lua_rocha`, `basalto` e o céu `ceu_fino`. Solo e céu em 2K, resto em 1K: não trocar.
-- Antes da prova local: `for f in ../../texturas/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done`. No render isso é automático.
+- Antes da prova local: `bash ../../ferramentas/abre.sh`. No render isso é automático.
 - Só em plano com chão de planeta, lua ou asteroide rochoso. Céu fotografado só onde existe atmosfera; no vácuo o céu é preto. Planeta visto de longe segue como sempre.
 - Peso: vale o limite geral, em "Acabamento de cinema". Se passar, corte primeiro vapor, luz com sombra e reflexo, não a textura.
 - Selo: a imagem parece foto real, então o aviso fica o vídeo inteiro, pequeno, meio transparente e fora dos botões. Em `video.json`: `"selos": [[0, "Simulação 3D"]], "selo_pos": [72, 300], "selo_al": 0.7`. Plano com mapa ou foto real leva o crédito no lugar, na mesma posição.
@@ -58,7 +58,7 @@ Liberado pelo Augusto em 30/12. Modelos do acervo grátis da NASA, em metros rea
 - Na `cena.c`, depois de `texturas.h`: `#include "../../ferramentas/malha.h"`. Exemplo pronto: `videos/modelo-nasa/cena.c` (sondas no chão de Marte, com sombra, poeira e reflexo). Copie de lá `sonda`, `cena` e o trecho da sombra no chão.
 - Uso: `ml_abre` uma vez no começo · `ml_pos(lugar, giro, normal do chão, 1)` · `ml_raio` acha o modelo · `ml_material(..., poeira 0 a 1, cor da poeira, ...)` · `ml_sombra` e `ml_oclusao` no modelo **e no chão em volta** · `ml_ilumina`.
 - Poeira: .5 a .8 em Marte e na Lua; 0 no espaço. No vácuo, sombra com `larg` .005, céu preto e luz mais baixa: peça branca estoura fácil. Folha dourada lisa (módulo lunar): some `mt_relevo` com `MT_OURO`.
-- Antes da prova local: `for f in ../../modelos/*/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done; gunzip -kf ../../modelos/*/modelo.malha.gz`. No render é automático.
+- Antes da prova local: `bash ../../ferramentas/abre.sh`. No render é automático.
 - Peso: perto de 20 s por quadro com a sonda enchendo a tela (conta como plano pesado). Longe, quase nada.
 - Os logotipos já saíram das texturas: não ponha marca de volta. Crédito no selo ou na descrição: "Modelo 3D: NASA". Nunca dê a entender que a NASA apoia o canal.
 - Outro modelo: baixe de `github.com/nasa/NASA-3D-Resources` e converta com `ferramentas/malha.py`. Veja 1 quadro antes: alguns são simples demais para aparecer de perto (a Huygens, por exemplo) e só servem de longe.
@@ -74,6 +74,43 @@ Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` →
 - **Bordas lisas (`nt_borda`, `nt_sx`, `nt_sy`):** substitui o reforço de 3 raios antigo; pede 3 ou 7 raios só onde precisa. Copie o trecho do exemplo.
 - Peso, medido no Curiosity em 1080x1920: borrão e luz quase nada; as bordas levaram o quadro de 15 para 22 s. Se o plano passar do limite, troque 7 por 3 em `nt_borda` (`q>3?3:q`) antes de cortar qualquer outra coisa.
 - Na prova, veja 1 quadro do plano mais rápido: o borrão tem de seguir a câmera e o assunto continuar legível. Risco comprido no primeiro ou no último quadro do plano quer dizer câmera do plano vizinho.
+
+## Acervo real: relevo, céu, planetas, nebulosas e plantas (liberado em 30/12: "o máximo potencial")
+**Regra de ouro: se existe medido, fotografado ou escaneado aqui, use. Só invente o que ninguém mediu.** Antes da prova local, de dentro da pasta do vídeo: `bash ../../ferramentas/abre.sh` (abre só o que a `cena.c` usa; no render é automático). Copie do exemplo e troque lugar, câmera e luz.
+
+**Terreno medido por satélite (`relevo.h`, exemplo `videos/modelo-relevo`): em todo voo ou plano aberto em Marte ou na Lua.** Escala 1:1, sombra, poeira no ar, curvatura do planeta e pôr do sol azul já resolvidos.
+
+| Mapa | O que é | Recorte de 3 m |
+|---|---|---|
+| `coprates` | trecho mais fundo do Valles Marineris, 580 x 440 km | `dunas`: crista, dunas e 3,7 km de desnível |
+| `candor` | centro do cânion: Candor, Ophir e Melas, 555 x 520 km | `candor1m`: camadas de rocha dobradas |
+| `olimpo` | Monte Olimpo inteiro, 21 km de altura | não |
+| `gale` | cratera Gale, a do Curiosity | não |
+| `tycho`, `copernico`, `hadley` | crateras da Lua e o monte Hadley (Apollo 15) | não |
+
+- `rl_abre("coprates","dunas",1,1)` → `rl_origem(RL_F.dx,RL_F.dz)` (ou `rl_lugar(lon,lat)`) → `rl_prepara(0)` (1 = Lua) → `rl_dia(sol, ar, lua)` → `rl_cena(...)` por pixel. Mapa da Lua não tem cor: terceiro número 0.
+- Unidade é o metro: x leste, z norte, altura sempre acima do chão com `rl_alt`. Os pontos de vista testados estão em `videos/modelo-relevo/planos.txt`; comece por eles.
+- Sol de 14 a 35 graus mostra o relevo; de 3 a 6 graus, com a câmera virada para ele, dá o pôr do sol azul. `ar`: .3 limpo, .5 comum, 1.5 tempestade.
+- Exagero fica em 1. Se passar disso, o texto na tela avisa. Velocidade real: 100 a 500 m por segundo perto do chão, até 2 km/s bem alto. Mais que isso o borrão come a imagem.
+- Sonda ou pedra em cima do relevo: `ml_pos` na altura `rl_alt`. Chão a menos de 5 m da câmera: use `modelo-texturas`, que tem pedras.
+- Peso: 15 a 20 s por quadro.
+
+**Céu real (`ceu.h`, exemplo `videos/modelo-ceu`): em todo plano com estrelas.** Nada de estrela sorteada: são 66 mil do catálogo Hipparcos, com posição, brilho e cor reais, e a Via Láctea da NASA.
+- `ce_abre` → `ce_vira(ra,dec,direção,giro)` aponta o céu para onde a fala manda (Órion 83.8,-1; centro da galáxia 266.4,-29; Cruzeiro do Sul 187,-60) → `ce_via` no fundo → `ce_estrelas` antes de `nt_movimento`. `ce_dir(ra,dec)` dá a direção de uma estrela (Betelgeuse 88.79,7.41).
+- Ao lado de planeta iluminado: `ce_via` em .2 e estrelas em .1, porque a câmera real quase não as vê. Céu profundo: 1. Visto de outra galáxia ou de muito longe do Sol, este céu não vale.
+- **Nebulosas (`ce_nebulosa`, `ce_neb`):** fotos do Hubble e do Webb com profundidade: `cabeca-de-cavalo`, `montanha-mistica`, `caranguejo`, `carina`, `lagoa`, `orion`. Profundidade de .04 a .08 da largura e câmera andando devagar de lado. `carina` e `lagoa` são deitadas: chegue perto. `orion` é pequena: só ao fundo.
+
+**Planetas (`planeta.h`, mesmo exemplo):** `pl_abre(PL_TERRA | PL_LUA | PL_MARTE | PL_JUPITER | PL_EUROPA)`, `pl_poe`, `pl_cena`. Terra com nuvens e sombra delas, reflexo no mar, cidades à noite e atmosfera calculada; Lua e Marte com relevo medido. Lua ou Marte enchendo a tela de muito perto: passe para `relevo.h`. Peso: quase nada.
+
+**Plantas, pedras e rochas escaneadas (`malha.h`, exemplo `videos/modelo-natureza`):** `samambaia`, `samambaia-2`, `trevo`, `urtiga`, `grama`, `grama-2`, `dente-de-leao`, `calateia`, `arbusto`, `arvore` (do deserto africano), `toco`, `pedra-musgo`, `rochedo`, `rochedo-2`, `pedra`, `rocha-lunar-1` a `-3`.
+- `ml_campo` espalha milhares, cada uma com giro e tamanho próprios. Em folha, some `ml_passa` (o sol atravessa). Planta só na Terra.
+- Rochas servem em Marte e na Lua: ponha `poeira` de .4 a .7 na cor do lugar em `ml_material`.
+- Peso: a mata leva 35 s por quadro. No canal, no máximo 4 s de vídeo assim, ou baixe `cheio`.
+
+**Texturas novas (`tx_abre`; entre parênteses, metros e relevo):** `neve` (2, .05), `neve_longe` (80, 1.5), `metal` (.5, .002), `ferrugem` (1, .004), `ferrugem_grossa` (2.2, .01), `floresta` (3.15, .06), `folhas` (3, .05), `casca` (1, .04), `musgo` (3, .05), `lama_seca` (1.5, .04), `grama` (2, .05), `areia` (1.5, .02), `areia_molhada` (2, .02), `seixos` (2.15, .05), `serra` (50, 3), `planalto` (90, 3.2), `penhasco` (1.83, .15).
+**Céus da Terra em 360 graus (`tx_volta`):** `mata_volta`, `ceu_nuvens_volta`, `ceu_tarde_volta`, `ceu_tempestade_volta`; servem de fundo, de reflexo e de luz do ambiente.
+
+**Crédito obrigatório** no selo do plano ou na descrição: relevo de Marte "NASA/USGS/ESA/DLR/FU Berlin" (recorte de 3 m: "NASA/JPL/Univ. do Arizona"); Lua "NASA/LRO"; Via Láctea "NASA/GSFC, ESA/Gaia"; estrelas "ESA/Hipparcos"; `cabeca-de-cavalo`, `montanha-mistica`, `lagoa` e `orion` "NASA/ESA/Hubble"; `caranguejo` "NASA/ESA/ASU"; `carina` "NASA/ESA/CSA/STScI". Poly Haven é CC0 e não precisa. O aviso "Simulação 3D" continua o vídeo inteiro.
 
 ## Acabamento de cinema (`ferramentas/materiais.h`)
 Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
