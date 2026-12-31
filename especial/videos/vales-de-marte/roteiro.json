@@ -18,7 +18,7 @@
   "ganchos": [
    {
     "tipo": "fato",
-    "texto": "Marte tem um rasgo no chão quase tão comprido quanto o Brasil.",
+    "texto": "Marte tem um abismo quase tão comprido quanto o Brasil.",
     "final": ""
    }
   ],
@@ -33,13 +33,13 @@
   },
   "cenas": [
    {
-    "narracao": "Marte tem um rasgo no chão quase tão comprido quanto o Brasil.",
+    "narracao": "Marte tem um abismo quase tão comprido quanto o Brasil.",
     "visual": "flying fast over the rim of a giant Martian canyon",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "rasgo no chão",
+    "palavraChave": "abismo",
     "acao": "",
     "continua": false
    },
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "Se você soltasse uma pedra dali, ela cairia por mais de um minuto.",
+    "narracao": "Uma pedra solta dali cairia em silêncio por mais de um minuto.",
     "visual": "rock falling along the canyon wall",
     "busca": "",
     "movimento": "aproximar",
@@ -110,7 +110,7 @@
     "continua": false
    },
    {
-    "narracao": "Lá no fundo, você olha para cima e não vê a outra borda, só montanhas e poeira.",
+    "narracao": "Lá no fundo você fica sozinho, e a outra borda some, distante, atrás da poeira.",
     "visual": "view from canyon floor, distant walls fading in dust",
     "busca": "",
     "movimento": "aproximar",
@@ -165,13 +165,13 @@
     "continua": false
    },
    {
-    "narracao": "Há uns três bilhões e meio de anos, o magma empurrou essa região para cima.",
+    "narracao": "Há uns três bilhões e meio de anos, rocha derretida empurrou essa região para cima.",
     "visual": "cutaway of crust with magma swelling upward",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "magma",
+    "palavraChave": "rocha derretida",
     "acao": "",
     "continua": false
    },
@@ -187,13 +187,13 @@
     "continua": false
    },
    {
-    "narracao": "Depois, os paredões começaram a despencar, e a rachadura virou cânion.",
+    "narracao": "Depois, os paredões despencaram, e a rachadura engoliu as próprias bordas.",
     "visual": "canyon wall collapsing",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "despencar",
+    "palavraChave": "engoliu",
     "acao": "",
     "continua": false
    },
