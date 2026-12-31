@@ -23,6 +23,7 @@ static inline float fbm(V p,int o){float a=.5f,s=0;for(int i=0;i<o;i++){s+=a*noi
 #include "../../ferramentas/materiais.h"
 #include "../../ferramentas/texturas.h"
 #include "../../ferramentas/malha.h"
+#include "../../ferramentas/natural.h"
 typedef struct{float t0,t1,mode,giro,po,b0,b1,c0,c1,d0,d1,ax,ay,f0,f1,fov;}Shot;
 static Malha SONDA[3];static const Malha*MO;static MlPos MP;static float POEIRA;
 #define MZ 6.2f // a sonda fica aqui, na frente da câmera
@@ -49,7 +50,7 @@ static inline float grade(const float*g,float a,float b){a=cl(a,0,GN-1.01f);b=cl
 static inline float base(float x,float z){float a=x/.028f+GN/2,b=(z+3)/.028f;if(a>1&&b>1&&a<GN-2&&b<GM-2)return grade(GP[LUA],a,b);return grade(GL[LUA],x/.45f+GN/2,(z+3)/.45f);}
 static inline V normal_base(float x,float z,float e){return norm(v(base(x-e,z)-base(x+e,z),2*e,base(x,z-e)-base(x,z+e)));}
 static inline float lodp(float x,float z,const Tx*t){float a=x-CAM.x,b=z-CAM.z;return tx_lod(t,sqrtf(a*a+b*b+1)*PIX*1.6f);}
-static float LIM=.20f;static int NAA;
+static int NAA;
 static float ID,NIVEL;
 #pragma omp threadprivate(ID,NIVEL)
 typedef float(*Pf)(V,float,float,int,float*);
@@ -101,20 +102,22 @@ int main(int ac,char**av){int W=atoi(av[1]),H=atoi(av[2]),f0=atoi(av[3]),f1=atoi
   SOL=LUA?norm(v(-.86f,.27f,.16f)):norm(v(.74f,.50f,-.42f));LUZ=LUA?v(3.1f,3.05f,2.95f):v(2.45f,2.08f,1.74f);
   #define I_(a) mx(Q->a##0,Q->a##1,e0)
   {V n=normal_base(0,MZ,.8f);MP=ml_pos(v(0,base(0,MZ)-.045f,MZ),Q->giro,n,1);}
-  V P=v(I_(b),0,I_(d));P.y=base(P.x,P.z)+I_(c);CAM=P;V al=v(Q->ax,base(0,MZ)+Q->ay,MZ),F=norm(sub(al,P)),R=norm(cross(v(0,1,0),F)),U=cross(F,R);float px=2*tanf(Q->fov*.5f*M_PI/180)/H;PIX=px;
+  // a câmera do quadro e a de 1/60 s antes e depois, sempre dentro deste plano: o borrão de movimento sai da diferença
+  NtCam K3[3];for(int q=0;q<3;q++){float e=(s+(q==1?-1:q==2?1:0)/60.f-Q->t0)/(Q->t1-Q->t0);V P=v(mx(Q->b0,Q->b1,e),0,mx(Q->d0,Q->d1,e));P.y=base(P.x,P.z)+mx(Q->c0,Q->c1,e);V al=v(Q->ax,base(0,MZ)+Q->ay,MZ),F=norm(sub(al,P)),R=norm(cross(v(0,1,0),F));K3[q]=nt_cam(P,F,R,cross(F,R),2*tanf(Q->fov*.5f*M_PI/180)/H);}
+  V P=K3[0].P,F=K3[0].F,R=K3[0].R,U=K3[0].U;float px=K3[0].px;CAM=P;PIX=px;
   #define RAIO(X,Y) norm(add(F,add(mul(R,((X)-W*.5f)*px),mul(U,(H*.5f-(Y))*px))))
   #pragma omp parallel for schedule(dynamic,4)
   for(int y=0;y<H;y++)for(int x=0;x<W;x++){NOVO=1;V d=RAIO(x+.5f,y+.5f);float t;V c=cena(P,d,&t);int i=y*W+x;im[i*3]=c.x;im[i*3+1]=c.y;im[i*3+2]=c.z;z[i]=t*dot(d,F);}
   memcpy(im2,im,N*12);memcpy(z2,z,N*4);
   #pragma omp parallel for schedule(dynamic,4)
-  for(int y=1;y<H-1;y++)for(int x=1;x<W-1;x++){NOVO=1;int i=y*W+x;float a=0;int vz[4]={i-1,i+1,i-W,i+W};
-   #define TM(j) (im2[(j)*3+1]/(.35f+im2[(j)*3+1]))
-   for(int q=0;q<4;q++){a=fmaxf(a,fabsf(TM(i)-TM(vz[q])));if(fabsf(z2[i]-z2[vz[q]])>.05f*z2[i])a=1;}
-   if(getenv("CONTA")&&a>LIM){
+  for(int y=1;y<H-1;y++)for(int x=1;x<W-1;x++){NOVO=1;int i=y*W+x,q=nt_borda(im2,z2,W,H,x,y);if(!q)continue;
+   if(getenv("CONTA")){
     #pragma omp atomic
-    NAA++;}
-   if(a>LIM){float sx[3]={.25f,.85f,.6f},sy[3]={.8f,.55f,.15f};V m=v(im2[i*3],im2[i*3+1],im2[i*3+2]);for(int q=0;q<3;q++){float t;m=add(m,cena(P,RAIO(x+sx[q],y+sy[q]),&t));}im[i*3]=m.x*.25f;im[i*3+1]=m.y*.25f;im[i*3+2]=m.z*.25f;}}
-  mt_foco(im,z,W,H,I_(f),2.0f*W/1080.f,12*W/1080.f);
+    NAA+=q;}
+   #define TT(c) mul(c,1/(1+fmaxf((c).x,fmaxf((c).y,(c).z)))) // média comprimida: um ponto muito claro não serrilha a borda
+   V m=v(im2[i*3],im2[i*3+1],im2[i*3+2]);m=TT(m);for(int k=0;k<q;k++){float t;V c=cena(P,RAIO(x+nt_sx(k),y+nt_sy(k)),&t);m=add(m,TT(c));}m=mul(m,1.f/(q+1));m=mul(m,1/(1-fminf(fmaxf(m.x,fmaxf(m.y,m.z)),.98f)));im[i*3]=m.x;im[i*3+1]=m.y;im[i*3+2]=m.z;}
+  if(!getenv("SEMLUZ"))nt_luz(im,z,W,H,px,1.1f,45,1,.35f);
+  mt_foco(im,z,W,H,I_(f),2.0f*W/1080.f,12*W/1080.f);if(!getenv("SEMMOV"))nt_movimento(im,z,W,H,K3[0],K3[1],K3[2],.5f,0);
   Cor cg=LUA?MT_COR_NEUTRA:MT_COR_NEUTRA;cg.expo=LUA?.92f:.98f;cg.brilho*=.5f;mt_final(im,o,W,H,cg,fr);
-  if(getenv("CONTA")){fprintf(stderr,"bordas %.0f%%\n",100.f*NAA/N);NAA=0;}fwrite(o,1,N*3,stdout);fflush(stdout);}
+  if(getenv("CONTA")){fprintf(stderr,"raios extras %.0f%%\n",100.f*NAA/N);NAA=0;}fwrite(o,1,N*3,stdout);fflush(stdout);}
  return 0;}

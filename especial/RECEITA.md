@@ -63,6 +63,18 @@ Liberado pelo Augusto em 30/12. Modelos do acervo grátis da NASA, em metros rea
 - Os logotipos já saíram das texturas: não ponha marca de volta. Crédito no selo ou na descrição: "Modelo 3D: NASA". Nunca dê a entender que a NASA apoia o canal.
 - Outro modelo: baixe de `github.com/nasa/NASA-3D-Resources` e converta com `ferramentas/malha.py`. Veja 1 quadro antes: alguns são simples demais para aparecer de perto (a Huygens, por exemplo) e só servem de longe.
 
+## Imagem de câmera real (`ferramentas/natural.h`): em todo vídeo novo
+Liberado pelo Augusto em 30/12. Inclua depois de `materiais.h`: `#include "../../ferramentas/natural.h"`. Exemplo pronto: `videos/modelo-nasa/cena.c`. Trabalha no quadro já calculado (`im` = cor, `z[i]=t*dot(d,F)`), então serve em qualquer `cena.c`.
+Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` → `mt_final`.
+- **Borrão de movimento (`nt_movimento`): em todos os planos.** Calcule a câmera em três instantes do **mesmo plano**: 1/60 s antes, 1/60 s depois e agora. Se a câmera fica em variáveis globais, faça o "agora" por último: `NtCam K3[3];for(int q=2;q>=0;q--){tempo=s+(q==1?-1:q==2?1:0)/60.f; ...monta a cena e a câmera...; K3[q]=nt_cam(P,F,R,U,px);}` e no fim `nt_movimento(im,z,W,H,K3[0],K3[1],K3[2],.5f,0);`. Nunca use a câmera do plano vizinho: o corte viraria um risco. Obturador sempre .5.
+  - Ele só enxerga o movimento da câmera. Objeto que cai, gira ou passa rápido: preencha `prop` (quanto cada pixel dele andou no quadro).
+  - Estrelas, faíscas e poeira entram antes dele; linha de órbita, seta e marcação entram depois.
+  - Chicote (`cm_chicote`) segue só com `cm_borrao`. Nunca os dois borrões no mesmo plano.
+- **Luz que rebate (`nt_luz`): em plano com chão ou objeto de perto.** `nt_luz(im,z,W,H,px,1.1f,45,1,.35f)`: alcance de .6 a 1.5 m; 45 = distância em que some; último número .35 se a cena já tem oclusão, .7 se não tem. Não use em planeta de longe, galáxia, espaço aberto nem dentro de nuvem ou água turva.
+- **Bordas lisas (`nt_borda`, `nt_sx`, `nt_sy`):** substitui o reforço de 3 raios antigo; pede 3 ou 7 raios só onde precisa. Copie o trecho do exemplo.
+- Peso, medido no Curiosity em 1080x1920: borrão e luz quase nada; as bordas levaram o quadro de 15 para 22 s. Se o plano passar do limite, troque 7 por 3 em `nt_borda` (`q>3?3:q`) antes de cortar qualquer outra coisa.
+- Na prova, veja 1 quadro do plano mais rápido: o borrão tem de seguir a câmera e o assunto continuar legível. Risco comprido no primeiro ou no último quadro do plano quer dizer câmera do plano vizinho.
+
 ## Acabamento de cinema (`ferramentas/materiais.h`)
 Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
 
