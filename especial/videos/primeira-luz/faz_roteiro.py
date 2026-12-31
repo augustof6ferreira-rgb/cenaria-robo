@@ -1,0 +1,33 @@
+import json
+C=[
+("A radiação cósmica de fundo tem quase catorze bilhões de anos, e está batendo na sua pele agora.","Earth inside a glowing sphere of ancient light, then skin macro with grains of light","quase catorze bilhões"),
+("É a primeira luz do universo, e num cubinho de ar cabem mais de quatrocentos grãos dela.","sugar cube with hundreds of tiny light grains","quatrocentos grãos"),
+("Eu vou te mostrar de onde ela saiu, e o que existia antes das estrelas.","flying back in time through galaxies toward an amber wall","antes das estrelas"),
+("No começo, tudo é uma névoa quente e brilhante.","inside glowing hot fog","névoa quente"),
+("Não há planeta, nem estrela, nem átomo completo: só pedaços soltos.","loose electrons and nuclei floating in haze","pedaços soltos"),
+("A luz existe, mas não vai longe: bate num deles e muda de rumo.","light ray zigzagging between electrons","muda de rumo"),
+("É como acender um farol no meio da neblina.","lighthouse beam in thick fog","farol"),
+("E por quanto tempo a luz ficou presa?","fog around the lighthouse closing in",""),
+("Trezentos e oitenta mil anos, mais do que a idade da nossa espécie.","two glass tubes comparing 380 and 300 thousand years","trezentos e oitenta mil"),
+("Enquanto isso, o universo cresce e esfria, até ter metade do calor da superfície do Sol.","glowing fog cooling to orange beside the Sun","metade do calor"),
+("Aí eles se juntam, nascem os primeiros átomos, e a névoa se abre.","electrons captured by protons, haze clearing","primeiros átomos"),
+("A luz corre livre, para todos os lados.","threads of light rushing out in every direction","livre"),
+("O céu inteiro brilha laranja, sem uma única estrela, e vai se apagando.","orange sky everywhere, fading to dark red","laranja"),
+("Começa uma noite de mais de cem milhões de anos.","dark blue gas","cem milhões de anos"),
+("E o que havia nesse escuro?","dark gas filaments",""),
+("Só gás, caindo devagar nos lugares onde já existia um pouco mais de matéria.","gas streams falling into a knot","só gás"),
+("Uma dessas bolas se aperta tanto que acende: é a primeira estrela.","gas cloud collapses and ignites","primeira estrela"),
+("Ela pode ter sido cem vezes mais pesada que o Sol.","giant blue star next to the Sun","cem vezes"),
+("E aquele brilho laranja, para onde foi?","orange light wave crossing space",""),
+("Continuou viajando, e o espaço cresceu tanto que esticou a luz, até ela ficar invisível.","light wave stretched with the growing space","esticou a luz"),
+("Em mil novecentos e sessenta e quatro, dois cientistas ouvem um chiado numa antena, e desconfiam até da sujeira dos pombos.","horn antenna on a hill with pigeons","sujeira dos pombos"),
+("Eles limpam tudo, e o barulho continua: é a primeira luz, chegando do céu inteiro.","antenna tilting to a sky full of ancient light","céu inteiro"),
+("Este é o mapa real dela, e cada mancha mostra uma diferença minúscula de calor.","real WMAP map as a sphere","mapa real"),
+("Dali nasceram as galáxias, e uma delas virou a nossa casa.","a spot turning into galaxies","nossa casa"),
+("Antes das estrelas, então, já existia luz: ela nasceu primeiro, quando ainda não havia nenhum sol.","fog of light, pulling out","já existia luz"),
+("Você queria enxergar essa luz no céu? Comenta e segue o Cenaria.","night coast with the whole sky glowing",""),
+]
+r={"tema":"A primeira luz do universo: o que existia antes das estrelas","temaDia":"ESPAÇO","estrutura":"curiosidade","fonte":"https://science.nasa.gov/universe/overview/","serie":None,"roteiro":{"titulo":"O que existia antes das estrelas?","descricao":"A luz mais antiga do universo ainda chega até você. De onde ela saiu? Uma viagem em 3D até a névoa que existia antes das estrelas.","hashtags":["universo","bigbang","espaco","astronomia","ciencia"],"comentario":"Você queria ver essa luz no céu?",
+"ganchos":[{"tipo":"fato","texto":C[0][0],"final":""}],"guia":{"estilo":"","ambiente":"","personagens":[]},"fio":{"assunto":"a primeira luz do universo","pergunta":"De onde saiu a primeira luz do universo, e o que existia antes das estrelas?"},
+"cenas":[{"narracao":a,"visual":b,"busca":"","movimento":"aproximar","prioridade":2,"personagens":[],"palavraChave":c,"acao":"","continua":False} for a,b,c in C]}}
+json.dump(r,open('roteiro.json','w'),ensure_ascii=False,indent=1);t=' '.join(c[0] for c in C);print(len(C),len(t.split()),max(len(c[0].split()) for c in C))

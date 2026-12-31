@@ -1,0 +1,56 @@
+{
+ "id": "2ef73b1d-3ee3-493c-afbf-1e7c646e7bd6",
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ]
+ ],
+ "som": {
+  "tom": -2,
+  "semente": 83,
+  "batidas": [],
+  "subidas": [],
+  "abafar": []
+ },
+ "telas": [
+  "A radiação cósmica de fundo tem quase 14 bilhões de anos, e está batendo na sua pele agora.",
+  "É a primeira luz do universo, e num cubinho de ar cabem mais de 400 grãos dela.",
+  "Eu vou te mostrar de onde ela saiu, e o que existia antes das estrelas.",
+  "No começo, tudo é uma névoa quente e brilhante. Não há planeta, nem estrela, nem átomo completo: só pedaços soltos.",
+  "A luz existe, mas não vai longe: bate num deles e muda de rumo. É como acender um farol no meio da neblina.",
+  "E por quanto tempo a luz ficou presa? 380 mil anos, mais do que a idade da nossa espécie.",
+  "Enquanto isso, o universo cresce e esfria, até ter metade do calor da superfície do Sol. Aí eles se juntam, nascem os primeiros átomos, e a névoa se abre.",
+  "A luz corre livre, para todos os lados. O céu inteiro brilha laranja, sem uma única estrela, e vai se apagando.",
+  "Começa uma noite de mais de 100 milhões de anos. E o que havia nesse escuro? Só gás, caindo devagar nos lugares onde já existia um pouco mais de matéria.",
+  "Uma dessas bolas se aperta tanto que acende: é a primeira estrela. Ela pode ter sido 100 vezes mais pesada que o Sol.",
+  "E aquele brilho laranja, para onde foi? Continuou viajando, e o espaço cresceu tanto que esticou a luz, até ela ficar invisível.",
+  "Em 1964, dois cientistas ouvem um chiado numa antena, e desconfiam até da sujeira dos pombos. Eles limpam tudo, e o barulho continua: é a primeira luz, chegando do céu inteiro.",
+  "Este é o mapa real dela, e cada mancha mostra uma diferença minúscula de calor. Dali nasceram as galáxias, e uma delas virou a nossa casa.",
+  "Antes das estrelas, então, já existia luz: ela nasceu primeiro, quando ainda não havia nenhum sol.",
+  "Você queria enxergar essa luz no céu? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "14 bilhões",
+  "400 grãos",
+  "antes das estrelas",
+  "névoa quente",
+  "farol",
+  "380 mil anos",
+  "primeiros átomos",
+  "laranja",
+  "só gás",
+  "primeira estrela",
+  "esticou",
+  "pombos",
+  "mapa real",
+  "já existia luz",
+  ""
+ ]
+}
