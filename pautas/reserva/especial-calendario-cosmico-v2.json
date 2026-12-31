@@ -18,7 +18,7 @@
   "ganchos": [
    {
     "tipo": "fato",
-    "texto": "Se o universo inteiro coubesse em um ano, a humanidade só chegaria na última noite.",
+    "texto": "Se os quase catorze bilhões de anos do universo coubessem em um ano, a humanidade só chegaria na última noite.",
     "final": ""
    }
   ],
@@ -33,7 +33,7 @@
   },
   "cenas": [
    {
-    "narracao": "Se o universo inteiro coubesse em um ano, a humanidade só chegaria na última noite.",
+    "narracao": "Se os quase catorze bilhões de anos do universo coubessem em um ano, a humanidade só chegaria na última noite.",
     "visual": "giant glowing twelve month ring in space",
     "busca": "",
     "movimento": "aproximar",
@@ -66,7 +66,7 @@
     "continua": false
    },
    {
-    "narracao": "Primeiro de janeiro, meia-noite: o universo começa, muito quente e muito apertado.",
+    "narracao": "Primeiro de janeiro, meia-noite: um clarão quente e apertado, e o universo começa a crescer.",
     "visual": "hot dense glow expanding",
     "busca": "",
     "movimento": "aproximar",
@@ -77,13 +77,13 @@
     "continua": false
    },
    {
-    "narracao": "Daquele começo até hoje, passaram quase catorze bilhões de anos.",
-    "visual": "light running around the whole ring",
+    "narracao": "Depois da luz, vem uma escuridão de dias, sem uma única estrela.",
+    "visual": "dark filaments of gas, the first star about to light",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "catorze bilhões",
+    "palavraChave": "escuridão",
     "acao": "",
     "continua": false
    },
@@ -99,7 +99,7 @@
     "continua": false
    },
    {
-    "narracao": "Depois vêm meses inteiros de estrelas nascendo e explodindo.",
+    "narracao": "Vêm meses inteiros de estrelas gigantes nascendo e explodindo.",
     "visual": "nebula with newborn stars and a supernova",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "E o Sol, quando nasce?",
+    "narracao": "E o Sol, quando acende?",
     "visual": "dark dust disk with a faint glow",
     "busca": "",
     "movimento": "aproximar",
@@ -143,7 +143,7 @@
     "continua": false
    },
    {
-    "narracao": "A Terra se forma logo em seguida, coberta de lava.",
+    "narracao": "A Terra se forma logo em seguida, coberta de lava que ferve.",
     "visual": "molten Earth with glowing cracks",
     "busca": "",
     "movimento": "aproximar",
@@ -154,7 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "No fim de setembro, o mar raso já guarda vida: micróbios menores que um grão de poeira.",
+    "narracao": "No fim de setembro, o mar raso já esconde vida: micróbios menores que um grão de poeira.",
     "visual": "stromatolites in shallow sea and microbes",
     "busca": "",
     "movimento": "aproximar",
@@ -165,7 +165,7 @@
     "continua": false
    },
    {
-    "narracao": "E assim fica por mais de dois meses, sem um único bicho.",
+    "narracao": "E assim fica por mais de dois meses, num silêncio sem um único bicho.",
     "visual": "empty ancient sea shore",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "Cinco dias depois, às seis da manhã, um asteroide acaba com quase todos.",
+    "narracao": "Cinco dias depois, às seis da manhã, cai um asteroide, e quase todos somem.",
     "visual": "asteroid falling over the ocean seen from space",
     "busca": "",
     "movimento": "aproximar",
@@ -220,7 +220,7 @@
     "continua": false
    },
    {
-    "narracao": "Chega a noite de trinta e um de dezembro, e a Terra ainda não tem ninguém como nós.",
+    "narracao": "Chega a noite de trinta e um de dezembro, e a Terra escura ainda não tem ninguém como nós.",
     "visual": "empty savanna under the Milky Way",
     "busca": "",
     "movimento": "aproximar",
@@ -231,7 +231,7 @@
     "continua": false
    },
    {
-    "narracao": "Só nos minutos finais alguém deixa a marca da mão numa caverna.",
+    "narracao": "Só nos minutos finais do universo, alguém deixa a marca da mão numa caverna.",
     "visual": "hand prints on cave wall in torch light",
     "busca": "",
     "movimento": "aproximar",
