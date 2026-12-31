@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "Nesse calendário, cada segundo vale mais de quatrocentos anos.",
+    "narracao": "Nesse ano, cada segundo vale mais de quatrocentos anos.",
     "visual": "golden clock hand ticking",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "Cinco dias depois, às seis da manhã, cai um asteroide, e quase todos somem.",
+    "narracao": "No dia trinta, às seis da manhã, cai um asteroide, e quase todos somem.",
     "visual": "asteroid falling over the ocean seen from space",
     "busca": "",
     "movimento": "aproximar",
@@ -220,18 +220,18 @@
     "continua": false
    },
    {
-    "narracao": "Chega a noite de trinta e um de dezembro, e a Terra escura ainda não tem ninguém como nós.",
+    "narracao": "Escurece no dia trinta e um de dezembro, e até agora a Terra não teve gente.",
     "visual": "empty savanna under the Milky Way",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "ninguém",
+    "palavraChave": "não teve gente",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Só nos minutos finais do universo, alguém deixa a marca da mão numa caverna.",
+    "narracao": "Só nos minutos finais do calendário chega alguém, e deixa a marca da mão numa caverna.",
     "visual": "hand prints on cave wall in torch light",
     "busca": "",
     "movimento": "aproximar",
