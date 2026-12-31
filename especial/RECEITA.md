@@ -53,6 +53,16 @@ Visual aprovado pelo Augusto em 29/12 e liberado por ele em 30/12 para todos os 
 - Selo: a imagem parece foto real, então o aviso fica o vídeo inteiro, pequeno, meio transparente e fora dos botões. Em `video.json`: `"selos": [[0, "Simulação 3D"]], "selo_pos": [72, 300], "selo_al": 0.7`. Plano com mapa ou foto real leva o crédito no lugar, na mesma posição.
 - Conferir 3 quadros seguidos em 100%: o chão entre 5 e 10 m da câmera não pode cintilar.
 
+## Sondas e naves reais da NASA (`ferramentas/malha.h`): use sempre que a história tiver uma delas
+Liberado pelo Augusto em 30/12. Modelos do acervo grátis da NASA, em metros reais, prontos em `especial/modelos/`: `curiosity`, `perseverance`, `ingenuity`, `cassini`, `voyager`, `webb`, `modulo-lunar` (Apollo) e `parker`. **Não desenhe do zero uma sonda que já está aqui.**
+- Na `cena.c`, depois de `texturas.h`: `#include "../../ferramentas/malha.h"`. Exemplo pronto: `videos/modelo-nasa/cena.c` (sondas no chão de Marte, com sombra, poeira e reflexo). Copie de lá `sonda`, `cena` e o trecho da sombra no chão.
+- Uso: `ml_abre` uma vez no começo · `ml_pos(lugar, giro, normal do chão, 1)` · `ml_raio` acha o modelo · `ml_material(..., poeira 0 a 1, cor da poeira, ...)` · `ml_sombra` e `ml_oclusao` no modelo **e no chão em volta** · `ml_ilumina`.
+- Poeira: .5 a .8 em Marte e na Lua; 0 no espaço. No vácuo, sombra com `larg` .005, céu preto e luz mais baixa: peça branca estoura fácil. Folha dourada lisa (módulo lunar): some `mt_relevo` com `MT_OURO`.
+- Antes da prova local: `for f in ../../modelos/*/*.jpg; do ffmpeg -v error -y -i "$f" "${f%.jpg}.ppm"; done; gunzip -kf ../../modelos/*/modelo.malha.gz`. No render é automático.
+- Peso: perto de 20 s por quadro com a sonda enchendo a tela (conta como plano pesado). Longe, quase nada.
+- Os logotipos já saíram das texturas: não ponha marca de volta. Crédito no selo ou na descrição: "Modelo 3D: NASA". Nunca dê a entender que a NASA apoia o canal.
+- Outro modelo: baixe de `github.com/nasa/NASA-3D-Resources` e converta com `ferramentas/malha.py`. Veja 1 quadro antes: alguns são simples demais para aparecer de perto (a Huygens, por exemplo) e só servem de longe.
+
 ## Acabamento de cinema (`ferramentas/materiais.h`)
 Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
 
