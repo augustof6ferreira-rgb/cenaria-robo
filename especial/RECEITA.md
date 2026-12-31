@@ -105,7 +105,7 @@ Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` →
 **Plantas, pedras e rochas escaneadas (`malha.h`, exemplo `videos/modelo-natureza`):** `samambaia`, `samambaia-2`, `trevo`, `urtiga`, `grama`, `grama-2`, `dente-de-leao`, `calateia`, `arbusto`, `arvore` (do deserto africano), `toco`, `pedra-musgo`, `rochedo`, `rochedo-2`, `pedra`, `rocha-lunar-1` a `-3`.
 - `ml_campo` espalha milhares, cada uma com giro e tamanho próprios. Em folha, some `ml_passa` (o sol atravessa). Planta só na Terra.
 - Rochas servem em Marte e na Lua: ponha `poeira` de .4 a .7 na cor do lugar em `ml_material`.
-- Peso: a mata leva 35 s por quadro. No canal, no máximo 4 s de vídeo assim, ou baixe `cheio`.
+- Peso: a mata leva perto de 40 s por quadro. No canal, no máximo 4 s de vídeo assim, ou baixe `cheio`.
 
 **Texturas novas (`tx_abre`; entre parênteses, metros e relevo):** `neve` (2, .05), `neve_longe` (80, 1.5), `metal` (.5, .002), `ferrugem` (1, .004), `ferrugem_grossa` (2.2, .01), `floresta` (3.15, .06), `folhas` (3, .05), `casca` (1, .04), `musgo` (3, .05), `lama_seca` (1.5, .04), `grama` (2, .05), `areia` (1.5, .02), `areia_molhada` (2, .02), `seixos` (2.15, .05), `serra` (50, 3), `planalto` (90, 3.2), `penhasco` (1.83, .15).
 **Céus da Terra em 360 graus (`tx_volta`):** `mata_volta`, `ceu_nuvens_volta`, `ceu_tarde_volta`, `ceu_tempestade_volta`; servem de fundo, de reflexo e de luz do ambiente.
