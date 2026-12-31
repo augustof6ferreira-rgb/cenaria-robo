@@ -1,0 +1,335 @@
+{
+ "id": "f91f04f9-48e6-4898-a0f1-d971cd30d02d",
+ "telas": [
+  "Se os quase 14 bilhões de anos do universo coubessem em um ano, a humanidade só chegaria na última noite. Nesse ano, cada segundo vale mais de 400 anos.",
+  "Eu vou te mostrar a que horas a gente aparece, e quanto tempo dura a sua vida.",
+  "1º de janeiro, meia-noite: um clarão quente e apertado, e o universo começa a crescer. Depois da luz, vem uma escuridão de dias, sem uma única estrela.",
+  "No dia 8 de janeiro, já brilha uma das primeiras galáxias que o telescópio Webb encontrou.",
+  "Vêm meses inteiros de estrelas gigantes nascendo e explodindo. Passa fevereiro, passa maio, passa agosto, e nada de Terra.",
+  "E o Sol, quando acende? Só no começo de setembro, com mais da metade do ano já gasta.",
+  "A Terra se forma logo em seguida, coberta de lava que ferve.",
+  "No fim de setembro, o mar raso já esconde vida: micróbios menores que um grão de poeira. E assim fica por mais de dois meses, num silêncio sem um único bicho.",
+  "Os animais só enchem o mar por volta de 17 de dezembro.",
+  "E os dinossauros? Eles chegam no Natal.",
+  "No dia 30, às 6 da manhã, cai um asteroide, e quase todos somem.",
+  "Escurece no dia 31 de dezembro, e até agora a Terra não teve gente. Só nos minutos finais do calendário chega alguém, e deixa a marca da mão numa caverna.",
+  "Faltando 10 segundos, os egípcios levantam a Grande Pirâmide. Faltando pouco mais de 1 segundo, Cabral chega ao Brasil.",
+  "A humanidade aparece às 11h48 da noite, e a sua vida é um piscar de olhos.",
+  "Feliz ano novo! Em que dia desse calendário você queria estar? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "última noite",
+  "a que horas",
+  "escuridão",
+  "primeiras galáxias",
+  "nada de Terra",
+  "setembro",
+  "lava",
+  "micróbios",
+  "17 de dezembro",
+  "Natal",
+  "asteroide",
+  "marca da mão",
+  "10 segundos",
+  "piscar de olhos",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ],
+  [
+   6,
+   "Imagem do Hubble com profundidade: NASA/ESA"
+  ],
+  [
+   7,
+   "Simulação 3D"
+  ],
+  [
+   17,
+   "Mapa de hoje da Terra: NASA. Fora de escala"
+  ],
+  [
+   18,
+   "Simulação 3D"
+  ],
+  [
+   23,
+   "Mapa da Terra: NASA. Simulação 3D"
+  ],
+  [
+   24,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {
+  "tom": 3,
+  "semente": 47,
+  "batidas": [
+   [
+    1,
+    0.7
+   ],
+   [
+    2,
+    0.8
+   ],
+   [
+    3,
+    1.2
+   ],
+   [
+    5,
+    0.7
+   ],
+   [
+    6,
+    0.8
+   ],
+   [
+    9,
+    1.1
+   ],
+   [
+    10,
+    1.0
+   ],
+   [
+    12,
+    0.6
+   ],
+   [
+    14,
+    0.7
+   ],
+   [
+    16,
+    1.0
+   ],
+   [
+    17,
+    0.8
+   ],
+   [
+    18,
+    0.9
+   ],
+   [
+    20,
+    0.8
+   ],
+   [
+    21,
+    0.8
+   ],
+   [
+    22,
+    1.1
+   ],
+   [
+    23,
+    0.7
+   ],
+   [
+    24,
+    1.1
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    2.4,
+    1.0
+   ],
+   [
+    9,
+    0.4,
+    0.6
+   ],
+   [
+    14,
+    2.0,
+    0.7
+   ],
+   [
+    17,
+    1.4,
+    0.7
+   ],
+   [
+    22,
+    2.4,
+    0.9
+   ],
+   [
+    24,
+    1.6,
+    0.9
+   ]
+  ],
+  "abafar": [
+   4,
+   5
+  ],
+  "cena": [
+   {
+    "som": "pedrinhas",
+    "plano": 1,
+    "desloc": 0,
+    "dur": 4.3,
+    "g": 0.3
+   },
+   {
+    "som": "cresce",
+    "plano": 3,
+    "desloc": 0,
+    "dur": 3.6,
+    "g": 0.35
+   },
+   {
+    "som": "fogo",
+    "plano": 3,
+    "desloc": 1,
+    "dur": 6,
+    "g": 0.25,
+    "capacete": true
+   },
+   {
+    "som": "lava",
+    "plano": 10,
+    "desloc": 0,
+    "dur": 5.2,
+    "g": 0.42
+   },
+   {
+    "som": "agua",
+    "plano": 11,
+    "desloc": 0,
+    "dur": 3.8,
+    "g": 0.4
+   },
+   {
+    "som": "agua",
+    "plano": 13,
+    "desloc": 0,
+    "dur": 5.0,
+    "g": 0.34
+   },
+   {
+    "som": "vento",
+    "plano": 13,
+    "desloc": 0,
+    "dur": 5.0,
+    "g": 0.22
+   },
+   {
+    "som": "agua",
+    "plano": 14,
+    "desloc": 0,
+    "dur": 5.0,
+    "g": 0.35,
+    "capacete": true
+   },
+   {
+    "som": "folhas",
+    "plano": 15,
+    "desloc": 0,
+    "dur": 3.4,
+    "g": 0.38
+   },
+   {
+    "som": "insetos",
+    "plano": 15,
+    "desloc": 0,
+    "dur": 3.4,
+    "g": 0.18
+   },
+   {
+    "som": "sopro",
+    "plano": 17,
+    "desloc": 0.6,
+    "dur": 3.2,
+    "g": 0.42
+   },
+   {
+    "som": "impacto",
+    "plano": 17,
+    "desloc": 3.77,
+    "dur": 2.2,
+    "g": 0.55
+   },
+   {
+    "som": "insetos",
+    "plano": 18,
+    "desloc": 0,
+    "dur": 6.3,
+    "g": 0.26
+   },
+   {
+    "som": "vento",
+    "plano": 18,
+    "desloc": 0,
+    "dur": 6.3,
+    "g": 0.24
+   },
+   {
+    "som": "fogo",
+    "plano": 19,
+    "desloc": 0,
+    "dur": 7.6,
+    "g": 0.32,
+    "sala": 0.2
+   },
+   {
+    "som": "vento",
+    "plano": 20,
+    "desloc": 0,
+    "dur": 4.7,
+    "g": 0.36
+   },
+   {
+    "som": "agua",
+    "plano": 21,
+    "desloc": 0,
+    "dur": 3.8,
+    "g": 0.42
+   },
+   {
+    "som": "vento",
+    "plano": 21,
+    "desloc": 0,
+    "dur": 3.8,
+    "g": 0.2
+   },
+   {
+    "som": "impacto",
+    "plano": 24,
+    "desloc": 0.0,
+    "dur": 1.6,
+    "g": 0.16
+   },
+   {
+    "som": "impacto",
+    "plano": 24,
+    "desloc": 0.75,
+    "dur": 1.6,
+    "g": 0.14
+   },
+   {
+    "som": "impacto",
+    "plano": 24,
+    "desloc": 1.5,
+    "dur": 1.4,
+    "g": 0.13
+   }
+  ]
+ }
+}
