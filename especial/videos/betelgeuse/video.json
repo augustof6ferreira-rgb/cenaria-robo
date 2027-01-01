@@ -1,0 +1,50 @@
+{
+ "id": "50cb3bc5-d1f0-41c5-b4ad-ef652b079e2a",
+ "telas": [
+  "Betelgeuse vai explodir, e a explosão vai aparecer no céu até de dia. Ela é o ponto vermelho no ombro de Órion, a constelação das Três Marias.",
+  "Hoje você vai ver como ela seria daqui da Terra, do primeiro alerta até o último brilho.",
+  "Comece pelo tamanho: no lugar do Sol, Betelgeuse engoliria a Terra e Marte. Uma estrela desse tamanho gasta o combustível depressa e morre cedo.",
+  "Quando ele acabar, o centro dela vai desabar em menos de um segundo. Essa queda bate e volta, como uma onda de choque.",
+  "Mas, por fora, nada muda: a onda leva cerca de um dia para chegar à superfície.",
+  "Então, qual seria o primeiro sinal aqui na Terra? Os neutrinos: partículas quase fantasmas, que escapam na frente e chegam horas antes da luz.",
+  "Trilhões deles passariam por dentro de você, sem você sentir nada. Só tanques gigantes de água, no fundo de minas, dariam o alarme.",
+  "Horas depois, Betelgeuse acende de vez. Em poucas semanas, aquele pontinho fica quase tão forte quanto meia Lua.",
+  "De noite, ele faz sombra no chão. De dia, continua aceso no céu azul, por cerca de um ano.",
+  "E a gente correria perigo? Não: o risco começa a dezenas de anos-luz, e ela está a uns 600.",
+  "A luz demora tanto que Betelgeuse pode até já ter explodido, e a notícia ainda estaria a caminho.",
+  "Mas o mais provável é esperar: os cálculos falam em cerca de 100 mil anos.",
+  "Depois do espetáculo, ela enfraquece até sumir, e Órion perde um ombro. No lugar fica uma nuvem de gás, como a do Caranguejo, de uma explosão vista há quase 1.000 anos.",
+  "Então, quando Betelgeuse explodir, a gente vai ganhar quase uma segunda lua, por uns 3 meses.",
+  "Você queria estar vivo para ver? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "até de dia",
+  "último brilho",
+  "engoliria a terra",
+  "menos de um segundo",
+  "nada muda",
+  "horas antes da luz",
+  "por dentro de você",
+  "meia lua",
+  "sombra",
+  "600",
+  "já ter explodido",
+  "100 mil anos",
+  "perde um ombro",
+  "segunda lua",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {}
+}
