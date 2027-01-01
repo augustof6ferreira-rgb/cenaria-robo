@@ -1,65 +1,5 @@
 [
  {
-  "id": "68a77a22-b42a-4a70-aaae-dbca11dc94c8",
-  "dia": "2026-12-31",
-  "hora": "10:00",
-  "titulo": "Como é o céu de TRAPPIST-1?",
-  "descricao": "Sete planetas quase do tamanho da Terra em volta da mesma estrela. Como seria pousar em um deles e olhar para cima? Uma viagem em 3D ao céu de TRAPPIST-1.\n\nSimulação artística em 3D: ninguém tem foto desses planetas. Tamanhos no céu calculados com dados de Agol e equipe (2021). Calor do primeiro planeta: telescópio Webb (2026). Ar e mar no quarto planeta são hipóteses, ainda sem prova. Mapa de Júpiter: NASA/JPL.",
-  "hashtags": [
-   "trappist1",
-   "planetas",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você moraria embaixo desse céu?",
-  "nota": 8,
-  "duracao": 136.1,
-  "tema": "O céu de TRAPPIST-1",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-30T18:00:00-03:00"
- },
- {
-  "id": "15c2bb86-2324-40d3-b109-0cce5a3cc0dd",
-  "dia": "2026-12-31",
-  "hora": "14:00",
-  "titulo": "E se Andrômeda bater na nossa galáxia?",
-  "descricao": "Ela vem na nossa direção e pode tomar o céu inteiro. A Terra escaparia dessa batida? Uma viagem em 3D pelos próximos sete bilhões de anos.\n\nSimulação artística em 3D. A chance de cerca de 50% vale para os próximos 10 bilhões de anos (Sawala e equipe, Nature Astronomy, 2025). Etapas do céu: NASA/Hubble. Mapas da Terra: NASA.",
-  "hashtags": [
-   "andromeda",
-   "vialactea",
-   "espaco",
-   "universo",
-   "ciencia"
-  ],
-  "comentario": "Você queria ver esse céu?",
-  "nota": 9,
-  "duracao": 131.9,
-  "tema": "O céu da Terra se Andrômeda bater na Via Láctea",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-30T18:00:00-03:00"
- },
- {
-  "id": "639df5de-9a01-4218-9786-1f413147340a",
-  "dia": "2026-12-31",
-  "hora": "18:00",
-  "titulo": "O que uma sonda encontrou no chão de Vênus?",
-  "descricao": "Um chão que derrete chumbo, um ar que esmaga e uma sonda feita para durar meia hora. O que ela viu antes de parar? Uma descida em 3D até a superfície de Vênus.\n\nSimulação artística em 3D: as cenas são recriadas, não são fotos reais. Dados da Venera 13 (1982): 457 graus, 89 vezes a pressão da Terra e 127 minutos de trabalho. Nuvens, vento e antigo oceano: NASA. O mar antigo é hipótese.",
-  "hashtags": [
-   "venus",
-   "venera13",
-   "espaco",
-   "planetas",
-   "ciencia"
-  ],
-  "comentario": "Você desceria até lá?",
-  "nota": 9,
-  "duracao": 126.4,
-  "tema": "Descer em Vênus com a sonda Venera 13",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-30T18:00:00-03:00"
- },
- {
   "id": "f91f04f9-48e6-4898-a0f1-d971cd30d02d",
   "dia": "2027-01-01",
   "hora": "10:00",
@@ -118,5 +58,25 @@
   "tema": "Voar pelo maior cânion do Sistema Solar, em Marte",
   "mp4": "cofre",
   "apartirDe": "2026-12-31T18:00:00-03:00"
+ },
+ {
+  "id": "92fd3916-38d4-4113-9e3d-4a7c82cf6d8e",
+  "dia": "2027-01-02",
+  "hora": "10:00",
+  "titulo": "Dá para atravessar um buraco de minhoca?",
+  "descricao": "Ele não parece um buraco, e sim uma bola com outro céu dentro. O que falta para a viagem ser possível? Uma travessia em 3D por um buraco de minhoca.\n\nSimulação artística em 3D. É hipótese: ninguém nunca encontrou um. O outro lado é imaginado; a curva da luz foi calculada com a métrica de Ellis. Fontes: Einstein e Rosen (1935), Fuller e Wheeler (1962), Kip Thorne e equipe (2015) e estimativa de Matt Visser. Via Láctea: NASA/GSFC, ESA/Gaia. Estrelas: ESA/Hipparcos. Mapas da Terra e de Júpiter: NASA.",
+  "hashtags": [
+   "buracodeminhoca",
+   "fisica",
+   "espaco",
+   "universo",
+   "ciencia"
+  ],
+  "comentario": "Você entraria num buraco de minhoca?",
+  "nota": 9,
+  "duracao": 130.1,
+  "tema": "Atravessar um buraco de minhoca",
+  "mp4": "cofre",
+  "apartirDe": "2027-01-01T18:00:00-03:00"
  }
 ]
