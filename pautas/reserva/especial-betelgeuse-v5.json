@@ -231,18 +231,7 @@
     "continua": false
    },
    {
-    "narracao": "Por isso, o brilho que você vê hoje saiu de lá há uns seis séculos.",
-    "visual": "wave of light crossing space toward Earth",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "seis séculos",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Betelgeuse pode até já ter explodido, e a notícia ainda estaria a caminho.",
+    "narracao": "A luz demora tanto que Betelgeuse pode até já ter explodido, e a notícia ainda estaria a caminho.",
     "visual": "glowing shell of light travelling between stars",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "Então, por uns três meses, seria como ter uma segunda lua no céu, e depois um vazio em Órion.",
+    "narracao": "Então, seria como ganhar uma segunda lua no céu, e depois um vazio em Órion.",
     "visual": "lake, day turning into night, bright point over the water",
     "busca": "",
     "movimento": "aproximar",
