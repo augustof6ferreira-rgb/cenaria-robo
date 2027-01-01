@@ -33,7 +33,7 @@ enum{LAGO,REX,GENTE,LUA,ORBITA};static int MODO=-1;
 static Tx CHAO,FOLHAS,SOLO;static TxImg CEU;static Mata F;static V SOL,LUZ,CIMA,BAIXO,CAM0,CAM1;static float PIX,TEMPO;
 // ---------- seres em cena: couro = tamanho da escama (0 = gente ou traje), barro = sujeira nas patas, po = poeira da Lua
 typedef struct{Vivo*a;MlPos T;float couro,barro,po;}Ser;static Ser S_[12];static int NS;
-static Vivo SAU,SAU2,TRI,EST,REXX,PTE,PTE2,HOM,MUL,SEN,ASA,ASF;
+static Vivo SAU,SAU2,TRI,EST,REXX,HOM,MUL,SEN,ASA,ASF;
 // ---------- terreno: y = 0 é a água
 static float beira(float x,float z){float n=1.5f*(noise(v(x*.22f,3,z*.22f))-.5f)+.5f*(noise(v(x*.9f,8,z*.9f))-.5f);float e=x+2.6f+.9f*sinf(z*.16f+.6f),d=(6.8f+.20f*z)-x+1.1f*sinf(z*.21f),p=z-4.3f+.10f*x,l=46-z+.12f*x;return fminf(fminf(e,d),fminf(p,l))+n;} // > 0 dentro do lago
 static float alt(float x,float z){if(MODO==LUA)return .10f*(noise(v(x*.5f,2,z*.5f))-.5f)+.55f*(noise(v(x*.06f,4,z*.06f))-.5f)+(z>40?(z-40)*.06f:0);
@@ -57,7 +57,7 @@ static V cena(V p,V d,float*zz,int nivel){float g=h01((int)(d.x*91731),(int)(d.y
   *zz=ta;return ar(add(mul(re,Fr),mul(in,1-Fr)),d,ta);}
  if(!tp){*zz=tm;return fundo(d);}
  *zz=t;V q=mad(p,d,t),n,c;float pix=t*PIX;
- if(tp==2){Ser*s=&S_[q_];Mat a=ml_material(&s->a->m,&s->T,&h,q,d,pix,s->po,v(.16f,.155f,.15f),&n);if(s->couro>0)vv_couro(s->a,&s->T,&h,s->couro,pix,s->barro,v(.085f,.060f,.036f),&a,&n);V o=mad(q,n,.004f);float som=sombra(o,g,1,0),oc=ml_oclusao(&s->a->m,&s->T,o,n,s->couro>0?1.2f:.30f,4,g);if(MODO!=ORBITA)oc*=mx(.45f,1,ss(0,s->couro>0?1.3f:.35f,q.y-alt(q.x,q.z)));V r=norm(mad(d,n,-2*dot(d,n))),rf=fundo(r);
+ if(tp==2){Ser*s=&S_[q_];Mat a=ml_material(&s->a->m,&s->T,&h,q,d,pix,s->po,v(.16f,.155f,.15f),&n);if(s->couro>0)vv_couro(s->a,&s->T,&h,s->couro,pix,s->barro,v(.085f,.060f,.036f),&a,&n);if(MODO>=LUA)vv_traje(s->a,&s->T,&h,pix,MODO==LUA?1:.15f,v(.15f,.145f,.14f),&a,&n);V o=mad(q,n,.004f);float som=sombra(o,g,1,0),oc=ml_oclusao(&s->a->m,&s->T,o,n,s->couro>0?1.2f:.30f,4,g);if(MODO!=ORBITA)oc*=mx(.45f,1,ss(0,s->couro>0?1.3f:.35f,q.y-alt(q.x,q.z)));V r=norm(mad(d,n,-2*dot(d,n))),rf=fundo(r);
   if(MODO==LUA)rf=r.y<0?mul(v(.20f,.195f,.19f),1.2f):v(.004f,.004f,.005f);if(MODO==ORBITA)rf=r.y<-.1f?mul(v(.16f,.26f,.46f),1.1f):v(.004f,.004f,.006f);if(a.metal>.5f){float s2=powf(cl(dot(r,SOL),0,1),1800);rf=add(rf,mul(LUZ,s2*9));}
   c=ml_ilumina(a,n,d,SOL,LUZ,som,CIMA,BAIXO,rf,oc);if(!s->po&&MODO!=ORBITA)c=add(c,vv_pele(a.cor,n,SOL,LUZ,som));}
  else if(tp==3){Mat a=ml_material(M,&T,&hp,q,d,pix,0,v(0,0,0),&n);int fo=ml_folha(M,&hp);if(fo)a.rug=.62f;{float k=h01((int)(T.o.x*7),(int)(T.o.z*7),3);a.cor=had(a.cor,mixv(v(.95f,1.12f,.72f),v(1.40f,1.30f,.80f),k));}V o=mad(q,n,fo?(dot(n,SOL)<0?-.004f:.004f):fminf(.05f,.012f*(M->mx.y-M->mn.y)*T.e));if(!fo&&(M->mx.y-M->mn.y)*T.e>3)o=mad(o,SOL,.7f);float som=sombra(o,g,1,nivel),base=alt(T.o.x,T.o.z),oc=cl(.30f+.55f*(q.y-base)/fmaxf((M->mx.y-M->mn.y)*T.e*.6f,.12f),.28f,1);c=ml_ilumina(a,n,d,SOL,LUZ,som,CIMA,BAIXO,CIMA,oc);if(fo)c=add(c,ml_passa(a,n,d,SOL,mul(LUZ,.9f),som));}
@@ -72,10 +72,10 @@ static void ser(Vivo*a,float x,float z,float giro,float afunda,float couro,float
 static void monta(int modo){MODO=modo;NS=0;
  if(modo==LAGO){SOL=norm(v(.72f,.62f,-.34f));LUZ=v(4.1f,3.7f,3.0f);CIMA=v(.44f,.53f,.50f);BAIXO=v(.09f,.095f,.06f);
   vv_pose(&SAU,TEMPO/3.2f);vv_pose(&SAU2,TEMPO/3.4f+.4f);vv_respira(&TRI,TEMPO,1);vv_respira(&EST,TEMPO+2,1);ser(&SAU,10.5f-TEMPO*1.1f*.4f,33,-78,.10f,.045f,.7f,0);ser(&SAU2,17,44,-62,.10f,.045f,.7f,0);ser(&TRI,7.4f,14.5f,-118,.04f,.030f,.8f,0);ser(&EST,-5.6f,25,128,.05f,.03f,.7f,0);}
- if(modo==REX){SOL=norm(v(-.50f,.70f,.42f));LUZ=v(3.9f,3.5f,2.75f);CIMA=v(.34f,.44f,.33f);BAIXO=v(.06f,.065f,.035f);vv_respira(&REXX,TEMPO,1.4f);ser(&REXX,1.3f,10.5f,-152,.08f,.036f,.9f,0);}
+ if(modo==REX){SOL=norm(v(-.50f,.70f,.42f));LUZ=v(3.9f,3.5f,2.75f);CIMA=v(.34f,.44f,.33f);BAIXO=v(.06f,.065f,.035f);{float m=TEMPO*.85f,a=-156*.0174533f;vv_anda(&REXX,m);ser(&REXX,1.9f+sinf(a)*m,13.0f+cosf(a)*m,-156,.06f,.036f,.9f,0);}}
  if(modo==GENTE){SOL=norm(v(-.80f,.40f,-.18f));LUZ=v(4.6f,3.4f,2.2f);CIMA=v(.44f,.42f,.40f);BAIXO=v(.09f,.075f,.045f);vv_pose(&MUL,TEMPO*.95f);ser(&MUL,.55f-.25f,2.35f+TEMPO*1.25f*.25f,12,.01f,0,0,0);ser(&HOM,1.05f,3.1f,18,.01f,0,0,0);ser(&SEN,-.55f,3.0f,26,.03f,0,0,0);}
- if(modo==LUA){SOL=norm(v(-.80f,.36f,.10f));LUZ=v(3.3f,3.25f,3.15f);CIMA=v(.012f,.012f,.014f);BAIXO=v(.10f,.098f,.094f);vv_pose(&ASA,TEMPO/2);ser(&ASA,.1f,3.6f+TEMPO*.35f,-160,.0f,0,0,.50f);}
- if(modo==ORBITA){SOL=norm(v(-.55f,.50f,-.50f));LUZ=v(3.3f,3.25f,3.15f);CIMA=v(.010f,.011f,.014f);BAIXO=v(.10f,.17f,.30f);vv_pose(&ASF,TEMPO/6);float a=TEMPO*.10f;S_[NS++]=(Ser){&ASF,ml_pos(v(.1f,-.9f,3.4f),198+TEMPO*6,norm(v(.32f+.05f*sinf(a),.9f,.22f)),1),0,0,0};}}
+ if(modo==LUA){SOL=norm(v(-.80f,.36f,.10f));LUZ=v(2.7f,2.66f,2.58f);CIMA=v(.012f,.012f,.014f);BAIXO=v(.10f,.098f,.094f);{float m=TEMPO*.38f,a=-158*.0174533f;vv_anda(&ASA,m);ser(&ASA,.25f+sinf(a)*m,4.2f+cosf(a)*m,-158,.02f,0,0,.12f);}}
+ if(modo==ORBITA){SOL=norm(v(-.55f,.50f,-.50f));LUZ=v(2.7f,2.66f,2.58f);CIMA=v(.010f,.011f,.014f);BAIXO=v(.10f,.17f,.30f);vv_pose(&ASF,TEMPO/6);float a=TEMPO*.10f;S_[NS++]=(Ser){&ASF,ml_pos(v(.1f,-.9f,3.4f),198+TEMPO*6,norm(v(.32f+.05f*sinf(a),.9f,.22f)),1),0,0,0};}}
 int main(int ac,char**av){int W=atoi(av[1]),H=atoi(av[2]),f0=atoi(av[3]),f1=atoi(av[4]),stp=atoi(av[5]);(void)ac;
  static Shot S[64];int ns=0;{FILE*g=fopen(av[6],"r");char ln[512];while(fgets(ln,512,g)){if(ln[0]=='#')continue;float*z=(float*)&S[ns];int k=0;char*tk=strtok(ln," \t\n");while(tk&&k<15){z[k++]=atof(tk);tk=strtok(0," \t\n");}if(k==15)ns++;}fclose(g);}
  CHAO=tx_abre("floresta",3.15f,.06f);FOLHAS=tx_abre("folhas",3.0f,.05f);SOLO=tx_abre("lua_solo",3.1f,.105f);

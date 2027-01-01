@@ -7,7 +7,7 @@ uso: python3 malha.py modelo.glb nome [--metros 3.0] [--eixo x|y|z|maior] [--tir
   --raleia 0.2: fica com 20% das folhas e aumenta as que ficam, para a copa continuar cheia (árvore com milhões de folhas)
   --alisa: refaz a normal do tronco pela forma
   --poses 0,64,16 [--acao nome]: grava 16 poses dos quadros 0 a 64 para a vivo.h animar (o último quadro é igual ao primeiro, não entra) · --pisa: em cada pose o pé mais baixo toca o chão
-  --vidro "glass,window": material com esse nome vira vidro escuro que reflete (carro, avião)
+  --cor .6,.1,.05: cor dos materiais sem textura · --vidro "glass,window": material com esse nome vira vidro escuro que reflete (carro, avião)
   --limpa "imagem:x0,y0,x1,y1;...": apaga marca ou bandeira da textura (de 0 a 1, do canto de cima) · --peca "imagem:x0,y0,x1,y1:r,g,b:metal:brilho": dá outro material a um pedaço da textura (visor)
   --metros + --eixo: tamanho real do modelo nesse eixo (y = altura). Precisa de: pip install bpy numpy pillow. Roda uma vez por modelo; o render só lê o resultado."""
 import sys, os, gzip, struct
@@ -16,7 +16,7 @@ from PIL import Image
 a = sys.argv; op = lambda n, p: a[a.index(n) + 1] if n in a else p
 arq, nome = a[1], a[2]; metros = float(op('--metros', 0)); eixo = op('--eixo', 'maior'); so = [t.lower() for t in op('--so', '').split(',') if t]; METAL, BRILHO, ALFA = op('--metal', None), op('--brilho', None), op('--folha', None); tira = [t.lower() for t in op('--tira', '').split(',') if t]
 GIRO = float(op('--giro', 0)); TEX = int(op('--tex', 1024)); REDUZ = float(op('--reduz', 1)); RALEIA = float(op('--raleia', 1)); POSES = [int(x) for x in op('--poses', '').split(',') if x]; ACAO = op('--acao', '')
-VIDRO = [x.lower() for x in op('--vidro', '').split(',') if x]; LIMPA = [(int(x.split(':')[0]), [float(y) for y in x.split(':')[1].split(',')]) for x in op('--limpa', '').split(';') if x]; PECA = [x.split(':') for x in op('--peca', '').split(';') if x]
+COR = [float(x) for x in op('--cor', '').split(',') if x]; VIDRO = [x.lower() for x in op('--vidro', '').split(',') if x]; LIMPA = [(int(x.split(':')[0]), [float(y) for y in x.split(':')[1].split(',')]) for x in op('--limpa', '').split(';') if x]; PECA = [x.split(':') for x in op('--peca', '').split(';') if x]
 sai = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'modelos', nome); os.makedirs(sai, exist_ok=True)
 if arq.endswith('.blend'): bpy.ops.wm.open_mainfile(filepath=arq)
 else: bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=arq)
@@ -29,7 +29,7 @@ if ACAO:
 if POSES: bpy.context.scene.frame_set(POSES[0])
 if REDUZ < 1:
     for o in bpy.data.objects:
-        if o.type == 'MESH' and len(o.data.polygons) > 400: m = o.modifiers.new('reduz', 'DECIMATE'); m.ratio = REDUZ; bpy.context.view_layer.objects.active = o; o.modifiers.move(len(o.modifiers) - 1, 0)
+        if o.type == 'MESH' and len(o.data.polygons) > 400: m = o.modifiers.new('reduz', 'DECIMATE'); m.ratio = REDUZ; bpy.context.view_layer.objects.active = o; o.modifiers.move(len(o.modifiers) - 1, 0); w = o.modifiers.new('solda', 'WELD'); w.merge_threshold = 1e-5 * max(o.dimensions) / max(max(abs(x) for x in o.scale), 1e-9); o.modifiers.move(len(o.modifiers) - 1, 0)   # solda antes, senão a malha abre buraco
 dep = bpy.context.evaluated_depsgraph_get(); normais = {}; mats, imgs, P, Nn, UV, M = [], [], [], [], [], []; chave = {}
 ruim = lambda x: x.colorspace_settings.name == 'Non-Color' or any(t in os.path.basename(x.filepath or x.name).lower() for t in ('_nor', 'normal', 'rough', '_ao', '_mask', 'alpha', '_disp', 'spec', 'bump'))  # nunca usar relevo ou máscara como cor
 def material(m):
@@ -67,6 +67,7 @@ def material_id(n, cor, met, rug, t):
     k = (n, t)
     if METAL is not None and rug != .05: met = float(METAL)
     if BRILHO is not None and rug != .05: rug = float(BRILHO)
+    if COR and t < 0 and rug != .05: cor = COR
     if k not in chave: chave[k] = len(mats); mats.append((*cor, met, rug, t)); print('material', chave[k], n, [round(float(c), 2) for c in cor], round(met, 2), round(rug, 2), 'textura', t)
     return chave[k]
 def le():
@@ -123,7 +124,7 @@ with gzip.GzipFile(os.path.join(sai, 'modelo.malha.gz'), 'wb', 9, mtime=0) as f:
     f.write(struct.pack('<4s4i', b'MLH1', len(v), len(ix), len(mats), len(imgs))); f.write(np.array([*mn, *mx, *um, *uM], np.float32).tobytes()); f.write(np.array(mats, np.float32).tobytes())
     f.write(v.astype('<u2').tobytes()); f.write(ix.astype('<i4').tobytes()); f.write(M.astype('<i4').tobytes())
 def pixels(im):
-    w, h = im.size; b = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(b); return b.reshape(h, w, 4)[::-1]
+    w, h = im.size; b = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(b); im.buffers_free(); return b.reshape(h, w, 4)[::-1]
 def guarda(b, arq, **k):
     g = Image.fromarray((np.clip(b, 0, 1) * 255 + .5).astype(np.uint8))
     if max(g.size) > TEX: g = g.resize((round(g.size[0] * TEX / max(g.size)), round(g.size[1] * TEX / max(g.size))), Image.LANCZOS)

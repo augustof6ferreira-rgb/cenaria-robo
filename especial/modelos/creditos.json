@@ -1,4 +1,16 @@
 {
+ "agua-viva": {
+  "autor": "aeonfitzgerald",
+  "obra": "Prins Jellyfish",
+  "url": "https://sketchfab.com/3d-models/prins-jellyfish-3cfe9d4021b14a5fad8372bcb490956b",
+  "licenca": "CC BY 4.0"
+ },
+ "aguia": {
+  "autor": "Filip",
+  "obra": "Free Eagle",
+  "url": "https://sketchfab.com/3d-models/free-eagle-9f25e7c83840435396225970ba47b75e",
+  "licenca": "CC BY 4.0"
+ },
  "alossauro": {
   "autor": "PAndras",
   "licenca": "CC BY 4.0",
@@ -17,23 +29,59 @@
   "obra": "NASA 3D Resources",
   "url": "https://github.com/nasa/NASA-3D-Resources"
  },
+ "asteroide-bennu": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "asteroide-toutatis": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
  "astronauta-andando": {
-  "autor": "LasquetiSpice",
-  "licenca": "CC BY 4.0",
-  "obra": "Animated Astronaut Character in Space Suit Loop",
-  "url": "https://sketchfab.com/3d-models/animated-astronaut-character-in-space-suit-loop-8fe5c8d3365e4d87bb7bc253d53a64e1"
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
  },
  "astronauta-flutuando": {
-  "autor": "LasquetiSpice",
-  "licenca": "CC BY 4.0",
-  "obra": "Animated Astronaut Character in Space Suit Loop",
-  "url": "https://sketchfab.com/3d-models/animated-astronaut-character-in-space-suit-loop-8fe5c8d3365e4d87bb7bc253d53a64e1"
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "astronauta-jato": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "atum": {
+  "autor": "GoldenZtuff",
+  "obra": "Tuna Fish",
+  "url": "https://sketchfab.com/3d-models/tuna-fish-c5fad940863f47f784d792ca95e16b42",
+  "licenca": "CC BY 4.0"
  },
  "aviao": {
   "autor": "mudkipz321",
   "licenca": "CC BY 4.0",
   "obra": "Boeing 787-9 Singapore Airlines",
   "url": "https://sketchfab.com/3d-models/boeing-787-9-singapore-airlines-d383b7e3b858407e8cff7365820cc4dd"
+ },
+ "baleia-azul": {
+  "autor": "Jack Kelly",
+  "obra": "3December 2021 - Blue Whale",
+  "url": "https://sketchfab.com/3d-models/3december-2021-blue-whale-842338c55e6345aa9dd3e8cf9a782100",
+  "licenca": "CC BY 4.0"
+ },
+ "baleia-jubarte": {
+  "autor": "pepetrincado",
+  "obra": "Ballena",
+  "url": "https://sketchfab.com/3d-models/ballena-8554d9c0cea14e30a5ac1dc220cabf66",
+  "licenca": "CC BY 4.0"
  },
  "barco-pesca": {
   "autor": "masterjack20",
@@ -113,6 +161,66 @@
   "obra": "NASA 3D Resources",
   "url": "https://github.com/nasa/NASA-3D-Resources"
  },
+ "cavalo": {
+  "autor": "BlueMesh",
+  "obra": "HORSE [DRAFT HORSE]",
+  "url": "https://sketchfab.com/3d-models/horse-draft-horse-725065392aad4b04b7a172f8cd965497",
+  "licenca": "CC BY 4.0"
+ },
+ "cervo": {
+  "autor": "TheCaitasaurus",
+  "obra": "Little Buck 2.0",
+  "url": "https://sketchfab.com/3d-models/little-buck-20-339b8902625e4f458882aeb764ecfb0c",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-cerebro": {
+  "autor": "RubaQewar",
+  "obra": "Brain Coral",
+  "url": "https://sketchfab.com/3d-models/brain-coral-c841a57b0b584a0d8fbf655c612dc836",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-couve": {
+  "autor": "thehydrous",
+  "obra": "Pocillopora meandrina",
+  "url": "https://sketchfab.com/3d-models/pocillopora-meandrina-3bacf518167b46d78fef48ef9e0b7019",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-dedos": {
+  "autor": "TheRLab",
+  "obra": "Acropora sp. skeleton",
+  "url": "https://sketchfab.com/3d-models/acropora-sp-skeleton-94d23931902c414bbf698d09d90e1efb",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-galhos": {
+  "autor": "TheRLab",
+  "obra": "Pocillopora verrucosa fresh sample",
+  "url": "https://sketchfab.com/3d-models/pocillopora-verrucosa-fresh-sample-2c193de29f7f4f88baf4d9075c07403f",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-leque": {
+  "autor": "FRELab",
+  "obra": "X Acropora solitaryensis Veron & Wallace 1984",
+  "url": "https://sketchfab.com/3d-models/x-acropora-solitaryensis-veron-wallace-1984-876afe775940438ea8d4d19eecef5a3f",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-mesa": {
+  "autor": "renataferrari",
+  "obra": "Tabulate Acropora spp. 8 2014",
+  "url": "https://sketchfab.com/3d-models/tabulate-acropora-spp-8-2014-1364b7bac06544f6972d7b81b5b87542",
+  "licenca": "CC BY 4.0"
+ },
+ "coral-vermelho": {
+  "autor": "Septentrion",
+  "obra": "Corallium Rubrum",
+  "url": "https://sketchfab.com/3d-models/corallium-rubrum-9bbf54afce7841b38c6585ee0f8d2a59",
+  "licenca": "CC BY 4.0"
+ },
+ "coruja": {
+  "autor": "Innovation Studio",
+  "obra": "Common Barn Owl",
+  "url": "https://sketchfab.com/3d-models/common-barn-owl-19c989a6681145bc999c332699eb852e",
+  "licenca": "CC BY 4.0"
+ },
  "curiosity": {
   "autor": "NASA",
   "licenca": "domínio público",
@@ -125,11 +233,35 @@
   "obra": "Spinosaurus",
   "url": "https://sketchfab.com/3d-models/spinosaurus-4f2332ee93874d59a55fb60ed2873ec2"
  },
+ "estacao": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "estacao-cupula": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "estacao-dentro": {
+  "autor": "NASA",
+  "licenca": "domínio público",
+  "obra": "NASA 3D Resources",
+  "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
  "estegossauro": {
   "autor": "PAndras",
   "licenca": "CC BY 4.0",
   "obra": "Stegosaurus",
   "url": "https://sketchfab.com/3d-models/stegosaurus-b2545ed6031e49939b823b1c8435989e"
+ },
+ "golfinho": {
+  "autor": "popcornbag",
+  "obra": "Bottlenose Dolphin",
+  "url": "https://sketchfab.com/3d-models/bottlenose-dolphin-4bb04fa58d6846938e07bb38507e3f3a",
+  "licenca": "CC BY 4.0"
  },
  "helicoptero": {
   "autor": "helijah",
@@ -160,6 +292,30 @@
   "licenca": "domínio público",
   "obra": "NASA 3D Resources",
   "url": "https://github.com/nasa/NASA-3D-Resources"
+ },
+ "lobo": {
+  "autor": "SDPM Esare",
+  "obra": "Italian White Wolf",
+  "url": "https://sketchfab.com/3d-models/italian-white-wolf-1de9441cb0744c0d8459ce957b8d0a57",
+  "licenca": "CC BY 4.0"
+ },
+ "mamute": {
+  "autor": "SDPM Esare",
+  "obra": "3D High-poly Baby Woolly Mammoth",
+  "url": "https://sketchfab.com/3d-models/3d-high-poly-baby-woolly-mammoth-fce1c86ccedf47a5b9627098be6719d5",
+  "licenca": "CC BY 4.0"
+ },
+ "meteorito": {
+  "autor": "Hodisfut",
+  "obra": "MET02 Meteor",
+  "url": "https://sketchfab.com/3d-models/met02-meteor-08ebcae74ce445348fda1acd37de682d",
+  "licenca": "CC BY 4.0"
+ },
+ "meteorito-2": {
+  "autor": "Hodisfut",
+  "obra": "MET03 Meteor",
+  "url": "https://sketchfab.com/3d-models/met03-meteor-162d00295e904d8ea412dc97f45884cb",
+  "licenca": "CC BY 4.0"
  },
  "modulo-lunar": {
   "autor": "NASA",
@@ -257,11 +413,17 @@
   "obra": "MODERN BUILDING 002",
   "url": "https://sketchfab.com/3d-models/modern-building-002-7cd50fe9c4544c8d8dba573f597f95a6"
  },
- "pteranodonte": {
-  "autor": "LasquetiSpice",
-  "licenca": "CC BY 4.0",
-  "obra": "Animated Flying Pteradactal Dinosaur Loop",
-  "url": "https://sketchfab.com/3d-models/animated-flying-pteradactal-dinosaur-loop-09f6b1ff7bfd4a2d8d9c0b9827f2a708"
+ "quetzalcoatlus": {
+  "autor": "seirogan",
+  "obra": "Pterosaur_Quetzalcoatlus",
+  "url": "https://sketchfab.com/3d-models/pterosaur-quetzalcoatlus-5ef112b3208d4444a51e480beca56277",
+  "licenca": "CC BY 4.0"
+ },
+ "sardinha": {
+  "autor": "Drake",
+  "obra": "Sardine Swim",
+  "url": "https://sketchfab.com/3d-models/sardine-swim-1c006b4427184eaba81d95d55ccf343b",
+  "licenca": "CC BY 4.0"
  },
  "satelite": {
   "autor": "NASA",
@@ -281,11 +443,17 @@
   "obra": "Paluxysaurus",
   "url": "https://sketchfab.com/3d-models/paluxysaurus-afb6b5c7221b4f43a40762cdd9cdf90c"
  },
+ "tartaruga": {
+  "autor": "VeeBee",
+  "obra": "Sea turtle",
+  "url": "https://sketchfab.com/3d-models/sea-turtle-437dd5e7e30e4100b5b225445da8b8d2",
+  "licenca": "CC BY 4.0"
+ },
  "tiranossauro": {
-  "autor": "Arion Digital",
-  "licenca": "CC BY 4.0",
-  "obra": "Tyrannosaurus Rex",
-  "url": "https://sketchfab.com/3d-models/tyrannosaurus-rex-a3384b114989470fb60f0500aeaae903"
+  "autor": "PAndras",
+  "obra": "TRex PD",
+  "url": "https://sketchfab.com/3d-models/trex-pd-1c7266374504408891d386aad9289079",
+  "licenca": "CC BY 4.0"
  },
  "traje-z2": {
   "autor": "NASA",
@@ -298,6 +466,12 @@
   "licenca": "CC BY 4.0",
   "obra": "Triceratops dinosaur",
   "url": "https://sketchfab.com/3d-models/triceratops-dinosaur-87527079bad44917ab1b98a456b46c7e"
+ },
+ "tubarao": {
+  "autor": "zak",
+  "obra": "Great White Shark",
+  "url": "https://sketchfab.com/3d-models/great-white-shark-2364bdcae7254f1db6ccf78ed8829e0a",
+  "licenca": "CC BY 4.0"
  },
  "voyager": {
   "autor": "NASA",

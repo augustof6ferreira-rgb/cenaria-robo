@@ -113,24 +113,29 @@ Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` →
 **Crédito obrigatório** no selo do plano ou na descrição: relevo de Marte "NASA/USGS/ESA/DLR/FU Berlin" (recorte de 3 m: "NASA/JPL/Univ. do Arizona"); Lua "NASA/LRO"; Via Láctea "NASA/GSFC, ESA/Gaia"; estrelas "ESA/Hipparcos"; `cabeca-de-cavalo`, `montanha-mistica`, `lagoa` e `orion` "NASA/ESA/Hubble"; `caranguejo` "NASA/ESA/ASU"; `carina` "NASA/ESA/CSA/STScI". Poly Haven é CC0 e não precisa. O aviso "Simulação 3D" continua o vídeo inteiro.
 
 ## Seres de verdade e mata cheia (`ferramentas/vivo.h`): obrigatório desde 01/01/2027
-Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo nível do cenário, e natureza repleta de plantas. **Não desenhe mais pessoa, astronauta ou bicho com formas matemáticas** (`fm_`, `as_`, barra, bola): use os modelos abaixo. Exemplo completo: `videos/modelo-vida/cena.c` (lago com dinossauros, tiranossauro na mata, pessoas na beira do lago, Lua e órbita). Copie dele `ser`, `monta`, `sombra`, `cena` e o trecho do `vg_planta`.
+Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo nível do cenário, e natureza repleta de plantas. **Não desenhe mais pessoa, astronauta ou bicho com formas matemáticas** (`fm_`, `as_`, barra, bola): use os modelos abaixo. Exemplos completos: `videos/modelo-vida/cena.c` (lago com dinossauros, tiranossauro andando na mata, pessoas na beira do lago, Lua e órbita) e `videos/modelo-mundo/cena.c` (recife, campo, lobo à noite, mamutes na neve, Estação Espacial por fora e por dentro, cúpula e asteroide). Copie dele `ser`, `monta`, `sombra`, `cena` e o trecho do `vg_planta`.
 
 | Modelo | O que é | Mexe com | Crédito |
 |---|---|---|---|
-| `astronauta-andando`, `astronauta-flutuando` | traje branco completo, visor dourado que reflete | `vv_pose` | LasquetiSpice |
-| `traje-z2` | traje da NASA sujo de uso, parado; bom para Marte | nada | NASA |
-| `homem-andando`, `mulher-andando` | passo completo | `vv_pose` | não precisa |
+| `astronauta-andando`, `astronauta-flutuando` | traje de caminhada espacial, visor dourado que reflete | `vv_anda`; `vv_pose` a cada 6 s | NASA |
+| `astronauta-jato` | o mesmo traje com a mochila a jato de 1984; só em órbita | nada | NASA |
+| `traje-z2` | traje de teste da NASA, sujo de uso, parado; bom para Marte | nada | NASA |
+| `homem-andando`, `mulher-andando` | passo completo | `vv_anda` | não precisa |
 | `homem-olhando`, `mulher-apontando`, `homem-sentado` | olhando ou apontando para o céu | nada | não precisa |
-| `sauropode` (18 m), `pteranodonte` (6 m de asa) | anda; voa | `vv_pose` | Julian Johnson-Mortimer; LasquetiSpice |
-| `tiranossauro` (12 m) | | `vv_respira` | Arion Digital |
-| `triceratope` (8,5 m) | | `vv_respira` | wojciechmiedziocha |
-| `estegossauro` (7 m), `alossauro` (9 m) | | `vv_respira` | PAndras |
-| `carcarodontossauro` (12,5 m), `espinossauro` (14 m) | | `vv_respira` | Julian Johnson-Mortimer |
+| `tiranossauro` (12 m), `sauropode` (18 m) | andam | `vv_anda` | `creditos.py` |
+| `quetzalcoatlus` (10,5 m de asa) | réptil voador do fim do Cretáceo, com crista colorida | `vv_pose`, 1 ciclo a cada 2,5 s | `creditos.py` |
+| `triceratope` (8,5 m), `estegossauro` (7 m), `alossauro` (9 m), `carcarodontossauro` (12,5 m), `espinossauro` (14 m) | respiram no lugar | `vv_respira` | `creditos.py` |
+| `lobo`, `cavalo`, `cervo`, `mamute` (3,3 m) | andam | `vv_anda` | `creditos.py` |
+| `aguia` (2,1 m de asa), `coruja` (parada, em cima de um toco) | voa; olha | `vv_nada` com `VV_ASA`; nada | `creditos.py` |
+| `baleia-jubarte` (14 m), `golfinho` (2,6 m), `sardinha`, `atum` (2 m) | nadam | `vv_pose` | `creditos.py` |
+| `baleia-azul` (25 m), `tubarao` (4,5 m), `tartaruga` (1,15 m), `agua-viva` (1,2 m) | nadam | `vv_nada` com `VV_BALEIA`, `VV_PEIXE`, `VV_ASA`, `VV_SINO` | `creditos.py` |
 
 - Uso: `vv_abre` uma vez · `vv_pose(&A, fase)` ou `vv_respira(&A, t, 1)` **uma vez por quadro, fora do laço paralelo** · `ml_pos` no chão · depois use `A.m` como qualquer `Malha` (`ml_raio`, `ml_sombra`, `ml_oclusao`, `ml_ilumina`). Outro igual em cena: `vv_copia`.
 - **Para não destoar do lugar:** mesma luz e mesma névoa do cenário, `vv_couro` no dinossauro (escama e barro nas patas), `vv_pele` em gente e bicho, oclusão no corpo e no chão em volta, pés afundados de 1 a 10 cm, planta na frente das patas, sombra das árvores caindo em cima dele. Poeira `.5` no traje na Lua e em Marte, 0 em órbita.
-- Passo combina com a velocidade: os números estão no comentário de `vv_pose`. Pé que escorrega denuncia.
-- Dinossauro certo na época certa: estegossauro e alossauro são do Jurássico (uns 150 milhões de anos); tiranossauro e triceratope, do fim do Cretáceo (68 a 66). Nunca juntos como se fosse o mesmo dia. O `modelo-vida` mistura só para mostrar. Pteranodonte não é dinossauro: é réptil voador.
+- **Quem anda usa `vv_anda(&A, metros)`**, com os metros já percorridos no plano: o pé fica firme no chão sozinho. Velocidade por segundo: gente 1,35 m, astronauta na Lua .4, tiranossauro .9 a 1,8, mamute .9, cavalo e cervo 1,2, lobo .7 a 1,1.
+- Bicho parado de outro acervo pode andar: `python3 ferramentas/anda.py modelo receita` (receitas `rex`, `lobo`, `cavalo`, `cervo`, `mamute`, `traje`). Medidas das juntas erradas entortam a perna: veja 6 fases antes de usar.
+- Traje de perto: `vv_traje` dá dobra, trama e poeira. Água-viva: `vv_gelatina`.
+- Dinossauro certo na época certa: estegossauro e alossauro são do Jurássico (uns 150 milhões de anos); tiranossauro, triceratope e quetzalcoatlus, do fim do Cretáceo (68 a 66). Mamute é da Era do Gelo, muito depois dos dinossauros. Nunca juntos como se fosse o mesmo dia. O `modelo-vida` mistura só para mostrar. Quetzalcoatlus não é dinossauro: é réptil voador.
 - Gente: rosto inventado (MakeHuman), serve de costas, de lado e de longe. De frente, no máximo 1/3 da altura do quadro. Outra pessoa: `ferramentas/gente.py`.
 - **Crédito obrigatório:** rode `python3 ferramentas/creditos.py videos/<slug>` e cole a linha que ele escrever no fim da `descricao`, na `agenda.json`. Se aparecer AVISO, não publique antes de resolver.
 - Precisa de um bicho ou pessoa que não está aqui? Siga "Elemento novo", na próxima seção.
@@ -140,8 +145,10 @@ Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo 
 - `vg_planta(&F, x, z)` **uma vez por plano**, com os seres já no lugar; `vg_raio` acha a planta; `vg_sol` faz a sombra.
 - Ao longe: `vg_longe` no chão, árvores até 170 m e foto de céu em 360 graus atrás. Primeiro plano: uma folha desfocada na beira do quadro dá profundidade.
 - Enfeites para quebrar a repetição: `tronco-caido`, `galhos`, `raizes`, `toco`, `pedra-musgo`, `arvore-baixa`.
-- Peso medido aqui em 1080x1920: mata com dinossauro 20 a 27 s por quadro, astronauta 2 a 8 s. A mata conta como plano pesado e já cabe no limite normal (some até 25 s de vídeo). O antigo limite de 4 s vale só para `ml_campo`.
+- Peso medido aqui em 1080x1920: mata com dinossauro 20 a 27 s por quadro, astronauta 2 a 8 s. A mata conta como plano pesado e já cabe no limite normal (some até 25 s de vídeo). O antigo limite de 4 s vale só para `ml_campo`. Recife 12 s, campo com árvores ao fundo e noite na mata 20 a 30 s com `BORDA` 3 (com 7 passa do limite), neve 12 s, estação por dentro ou por fora 3 a 6 s, asteroide 4 s.
 - No vácuo, em outro planeta e em lua não há planta.
+
+**Fundo do mar cheio.** Use `vg_recife(alt, 1, semente)` no lugar de `vg_mata`, e `vg_coral` para dar cor viva (último número 0 = coral branqueado). Copie do `modelo-mundo` (modo RECIFE) a cor que some com a distância, os raios de luz, a superfície vista de baixo e o cardume de 210 peixes. Oceano de Europa e Encélado: **sem** bicho nem coral, ninguém achou vida lá.
 
 ## Cidade, veículos, barcos e naves (`ferramentas/cidade.h`): obrigatório desde 01/01/2027
 **Regra geral, pedida pelo Augusto: nenhum elemento pode destoar do cenário.** Tudo o que a pessoa reconhece na hora (gente, bicho, planta, carro, avião, prédio, barco, ponte, nave, móvel) entra como modelo pronto. Forma matemática só para o que não tem forma conhecida: rocha, nuvem, gás, luz, água, terreno, planeta, esquema e gráfico. Exemplo completo: `videos/modelo-cidade/cena.c` (rua de dia, rua molhada à noite, avião sobre a cidade, porto com navio e ponte, naves em órbita).
@@ -154,6 +161,9 @@ Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo 
 | Prédios | `predio-alto`, `predio-alto-2`, `predio-vidro`, `predio-torre`, `predio-condominio`, `predio-moradia`, `predio-velho`, `predio-conjunto`, `casa-madeira` | 4,6 a 161 m de altura |
 | Rua | `poste`, `poste-energia`, `ponte` (400 m); texturas `asfalto` (3, .02), `calcada` (1.92, .012), `concreto` (3, .02) | |
 | Mar | `navio` (128 m), `barco-pesca` (13 m), `caravela` (24 m, só século 15 e 16) | |
+| Estação Espacial (NASA) | `estacao` (109 m, por fora), `estacao-dentro` (20 m de corredor e laboratório), `estacao-cupula` (janelas viradas para a Terra) | exemplo em `modelo-mundo` |
+| Asteroides (NASA) | `asteroide-bennu` (510 m), `asteroide-toutatis` (4,6 km), formato medido; superfície com `asteroide.h` (`ad_rocha`) | núcleo de cometa genérico: o mesmo, com cor .03 e jatos de `mt_vapor` |
+| Pedra do espaço | `meteorito`, `meteorito-2` | 1 m; mude a escala |
 | Espaço (NASA) | `hubble`, `onibus-espacial`, `saturno-v` (110 m), `juno`, `satelite` (Landsat 8), `osiris-rex`, `antena-70m` | |
 
 - **Cidade inteira:** `cd_abre` uma vez · `cd_constroi(&C, CD_CENTRO ou CD_BAIRRO, x, z, raio, semente, tem)` uma vez por plano (`tem` devolve 0 onde não há cidade: mar, campo) · `cd_transito(&C, tempo, cheio, raio)` uma vez por quadro · `cd_raio` e `cd_piso` acham o que o raio bate · `cd_sol` faz a sombra. Copie `cena` do exemplo: pintura do asfalto, reflexo do vidro e da lataria já estão resolvidos.
@@ -166,7 +176,7 @@ Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo 
 
 **Elemento novo (o que não está em nenhuma tabela):**
 1. Veja a NASA (`github.com/nasa/NASA-3D-Resources`) e o Poly Haven; senão `python3 ferramentas/busca_modelo.py "nome em inglês"` e olhe `/tmp/busca.jpg`. Escolha o mais real, não o mais curtido.
-2. `--baixa` confere a licença. Só CC BY ou CC0. Recuse jogo, filme, personagem e autor que escreve NoAI.
+2. `--baixa` confere a licença e recusa cópia suspeita. Só CC BY ou CC0. Recuse jogo, filme, personagem e autor que escreve NoAI. **Se o mesmo modelo aparece com dois autores, ou o nome do arquivo cita outro artista, não use**: em 01/01/2027 quatro modelos saíram do acervo por isso.
 3. Converta com `malha.py` (metros reais, `--vidro` para janela, `--reduz` acima de 200 mil triângulos). Textura com marca, bandeira, placa ou letreiro: apague com `--limpa`.
 4. Frente errada: `vira.py`. Ponha autor e endereço em `modelos/creditos.json`. Até 4 MB por modelo.
 5. Veja 1 quadro ao lado do cenário antes de usar. Se destoar, troque de modelo; não publique "quase".
