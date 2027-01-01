@@ -1,7 +1,7 @@
 # Especiais em 3D do Cenaria — receita
 
 Vídeo vertical de ~2 min (91 a 179 s), todo em 3D calculado por código C próprio (sem IA de vídeo, sem app). Aprovado pelo Augusto em 26/12/2026.
-Grade de 28/12 a 03/01: **10h, 14h e 18h, os três em 3D** (pedido do Augusto em 26/12). Sem item na `fila.json` para um horário das 10h, ele volta a ser normal (robô). Quem posta é o site; aqui só se faz o vídeo e se escreve a agenda.
+Grade de 28/12 a 13/01: **10h, 14h e 18h, os três em 3D** (pedido do Augusto em 26/12, prolongado por ele em 31/12 para tentar 1 milhão de views no Facebook até 13/01; o que rendeu mais lá foi astro conhecido + pergunta física simples: Júpiter, Sol). Sem item na `fila.json` para um horário das 10h, ele volta a ser normal (robô). Quem posta é o site; aqui só se faz o vídeo e se escreve a agenda.
 
 ## Regras que não mudam
 - Nunca postar, programar, apagar ou editar post em rede ou ferramenta nenhuma (Buffer, Zernio, Metricool, TikTok...). Só a agenda abaixo.
