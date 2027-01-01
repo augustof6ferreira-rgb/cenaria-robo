@@ -1,3 +1,4 @@
 # abertos na hora do render; não entram no repositório
 *.ppm
 *.malha
+poses.bin

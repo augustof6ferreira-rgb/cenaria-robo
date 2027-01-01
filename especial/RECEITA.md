@@ -105,12 +105,71 @@ Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` →
 **Plantas, pedras e rochas escaneadas (`malha.h`, exemplo `videos/modelo-natureza`):** `samambaia`, `samambaia-2`, `trevo`, `urtiga`, `grama`, `grama-2`, `dente-de-leao`, `calateia`, `arbusto`, `arvore` (do deserto africano), `toco`, `pedra-musgo`, `rochedo`, `rochedo-2`, `pedra`, `rocha-lunar-1` a `-3`.
 - `ml_campo` espalha milhares, cada uma com giro e tamanho próprios. Em folha, some `ml_passa` (o sol atravessa). Planta só na Terra.
 - Rochas servem em Marte e na Lua: ponha `poeira` de .4 a .7 na cor do lugar em `ml_material`.
-- Peso: a mata leva perto de 40 s por quadro. No canal, no máximo 4 s de vídeo assim, ou baixe `cheio`.
+- Mata inteira: use `vg_mata` (seção "Seres de verdade e mata cheia"), que é mais cheia e mais leve. `ml_campo` ficou para canteiro pequeno: a mata com ele leva perto de 40 s por quadro, no máximo 4 s de vídeo.
 
 **Texturas novas (`tx_abre`; entre parênteses, metros e relevo):** `neve` (2, .05), `neve_longe` (80, 1.5), `metal` (.5, .002), `ferrugem` (1, .004), `ferrugem_grossa` (2.2, .01), `floresta` (3.15, .06), `folhas` (3, .05), `casca` (1, .04), `musgo` (3, .05), `lama_seca` (1.5, .04), `grama` (2, .05), `areia` (1.5, .02), `areia_molhada` (2, .02), `seixos` (2.15, .05), `serra` (50, 3), `planalto` (90, 3.2), `penhasco` (1.83, .15).
 **Céus da Terra em 360 graus (`tx_volta`):** `mata_volta`, `ceu_nuvens_volta`, `ceu_tarde_volta`, `ceu_tempestade_volta`; servem de fundo, de reflexo e de luz do ambiente.
 
 **Crédito obrigatório** no selo do plano ou na descrição: relevo de Marte "NASA/USGS/ESA/DLR/FU Berlin" (recorte de 3 m: "NASA/JPL/Univ. do Arizona"); Lua "NASA/LRO"; Via Láctea "NASA/GSFC, ESA/Gaia"; estrelas "ESA/Hipparcos"; `cabeca-de-cavalo`, `montanha-mistica`, `lagoa` e `orion` "NASA/ESA/Hubble"; `caranguejo` "NASA/ESA/ASU"; `carina` "NASA/ESA/CSA/STScI". Poly Haven é CC0 e não precisa. O aviso "Simulação 3D" continua o vídeo inteiro.
+
+## Seres de verdade e mata cheia (`ferramentas/vivo.h`): obrigatório desde 01/01/2027
+Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo nível do cenário, e natureza repleta de plantas. **Não desenhe mais pessoa, astronauta ou bicho com formas matemáticas** (`fm_`, `as_`, barra, bola): use os modelos abaixo. Exemplo completo: `videos/modelo-vida/cena.c` (lago com dinossauros, tiranossauro na mata, pessoas na beira do lago, Lua e órbita). Copie dele `ser`, `monta`, `sombra`, `cena` e o trecho do `vg_planta`.
+
+| Modelo | O que é | Mexe com | Crédito |
+|---|---|---|---|
+| `astronauta-andando`, `astronauta-flutuando` | traje branco completo, visor dourado que reflete | `vv_pose` | LasquetiSpice |
+| `traje-z2` | traje da NASA sujo de uso, parado; bom para Marte | nada | NASA |
+| `homem-andando`, `mulher-andando` | passo completo | `vv_pose` | não precisa |
+| `homem-olhando`, `mulher-apontando`, `homem-sentado` | olhando ou apontando para o céu | nada | não precisa |
+| `sauropode` (18 m), `pteranodonte` (6 m de asa) | anda; voa | `vv_pose` | Julian Johnson-Mortimer; LasquetiSpice |
+| `tiranossauro` (12 m) | | `vv_respira` | Arion Digital |
+| `triceratope` (8,5 m) | | `vv_respira` | wojciechmiedziocha |
+| `estegossauro` (7 m), `alossauro` (9 m) | | `vv_respira` | PAndras |
+| `carcarodontossauro` (12,5 m), `espinossauro` (14 m) | | `vv_respira` | Julian Johnson-Mortimer |
+
+- Uso: `vv_abre` uma vez · `vv_pose(&A, fase)` ou `vv_respira(&A, t, 1)` **uma vez por quadro, fora do laço paralelo** · `ml_pos` no chão · depois use `A.m` como qualquer `Malha` (`ml_raio`, `ml_sombra`, `ml_oclusao`, `ml_ilumina`). Outro igual em cena: `vv_copia`.
+- **Para não destoar do lugar:** mesma luz e mesma névoa do cenário, `vv_couro` no dinossauro (escama e barro nas patas), `vv_pele` em gente e bicho, oclusão no corpo e no chão em volta, pés afundados de 1 a 10 cm, planta na frente das patas, sombra das árvores caindo em cima dele. Poeira `.5` no traje na Lua e em Marte, 0 em órbita.
+- Passo combina com a velocidade: os números estão no comentário de `vv_pose`. Pé que escorrega denuncia.
+- Dinossauro certo na época certa: estegossauro e alossauro são do Jurássico (uns 150 milhões de anos); tiranossauro e triceratope, do fim do Cretáceo (68 a 66). Nunca juntos como se fosse o mesmo dia. O `modelo-vida` mistura só para mostrar. Pteranodonte não é dinossauro: é réptil voador.
+- Gente: rosto inventado (MakeHuman), serve de costas, de lado e de longe. De frente, no máximo 1/3 da altura do quadro. Outra pessoa: `ferramentas/gente.py`.
+- **Crédito obrigatório:** rode `python3 ferramentas/creditos.py videos/<slug>` e cole a linha que ele escrever no fim da `descricao`, na `agenda.json`. Se aparecer AVISO, não publique antes de resolver.
+- Precisa de um bicho ou pessoa que não está aqui? Siga "Elemento novo", na próxima seção.
+
+**Mata cheia.** Toda cena de natureza na Terra usa `vg_mata`, que soma quatro camadas: forração, planta baixa, arbusto e árvore. Cena de natureza com chão pelado ou meia dúzia de plantas está reprovada.
+- `vg_mata(tipo, alt, arv, 1, semente)`: `VG_MATA` (hoje), `VG_ANTIGA` (tempo dos dinossauros: sem capim nem flor), `VG_BEIRA` (lago, rio). `alt` devolve -99 onde nada nasce: água, caminho da câmera e embaixo do bicho.
+- `vg_planta(&F, x, z)` **uma vez por plano**, com os seres já no lugar; `vg_raio` acha a planta; `vg_sol` faz a sombra.
+- Ao longe: `vg_longe` no chão, árvores até 170 m e foto de céu em 360 graus atrás. Primeiro plano: uma folha desfocada na beira do quadro dá profundidade.
+- Enfeites para quebrar a repetição: `tronco-caido`, `galhos`, `raizes`, `toco`, `pedra-musgo`, `arvore-baixa`.
+- Peso medido aqui em 1080x1920: mata com dinossauro 20 a 27 s por quadro, astronauta 2 a 8 s. A mata conta como plano pesado e já cabe no limite normal (some até 25 s de vídeo). O antigo limite de 4 s vale só para `ml_campo`.
+- No vácuo, em outro planeta e em lua não há planta.
+
+## Cidade, veículos, barcos e naves (`ferramentas/cidade.h`): obrigatório desde 01/01/2027
+**Regra geral, pedida pelo Augusto: nenhum elemento pode destoar do cenário.** Tudo o que a pessoa reconhece na hora (gente, bicho, planta, carro, avião, prédio, barco, ponte, nave, móvel) entra como modelo pronto. Forma matemática só para o que não tem forma conhecida: rocha, nuvem, gás, luz, água, terreno, planeta, esquema e gráfico. Exemplo completo: `videos/modelo-cidade/cena.c` (rua de dia, rua molhada à noite, avião sobre a cidade, porto com navio e ponte, naves em órbita).
+
+| Grupo | Modelos | Medida real |
+|---|---|---|
+| Aéreos | `aviao` (passageiros, sem companhia), `jato` (caça sem insígnia), `helicoptero` | 62, 19 e 17 m |
+| Carros | `carro-hatch`, `-sedan`, `-suv`, `-picape`, `-van`, `-perua`, `-compacto` | 3,7 a 5,2 m |
+| Serviço | `onibus`, `caminhao`, `ambulancia` | 11,5, 8,8 e 6,2 m |
+| Prédios | `predio-alto`, `predio-alto-2`, `predio-vidro`, `predio-torre`, `predio-condominio`, `predio-moradia`, `predio-velho`, `predio-conjunto`, `casa-madeira` | 4,6 a 161 m de altura |
+| Rua | `poste`, `poste-energia`, `ponte` (400 m); texturas `asfalto` (3, .02), `calcada` (1.92, .012), `concreto` (3, .02) | |
+| Mar | `navio` (128 m), `barco-pesca` (13 m), `caravela` (24 m, só século 15 e 16) | |
+| Espaço (NASA) | `hubble`, `onibus-espacial`, `saturno-v` (110 m), `juno`, `satelite` (Landsat 8), `osiris-rex`, `antena-70m` | |
+
+- **Cidade inteira:** `cd_abre` uma vez · `cd_constroi(&C, CD_CENTRO ou CD_BAIRRO, x, z, raio, semente, tem)` uma vez por plano (`tem` devolve 0 onde não há cidade: mar, campo) · `cd_transito(&C, tempo, cheio, raio)` uma vez por quadro · `cd_raio` e `cd_piso` acham o que o raio bate · `cd_sol` faz a sombra. Copie `cena` do exemplo: pintura do asfalto, reflexo do vidro e da lataria já estão resolvidos.
+- **Noite:** `cd_janela` (último número = quantas janelas acesas: .42 comum, **0 = apagão**, ideal para tempestade solar), `cd_postes`, `cd_farol` e `cd_fachos`; asfalto molhado com `lz_molha` dá os reflexos.
+- **Peso em 1080x1920:** rua 6 a 7 s por quadro, avião sobre 2 mil prédios 8 s, porto 3 s, órbita 2 s. Cabe folgado: não corte detalhe.
+- Os prédios são genéricos: não diga que é uma cidade real. Cidade de verdade (São Paulo, Phoenix) leva o nome só na fala, com o selo de simulação.
+- Frente do modelo em +z; `ml_pos(lugar, giro, ...)` com giro 0 olha para +z e 90 para +x. Confira em 2 quadros que ele anda **para a frente**.
+- Peça de lataria, avião e vidro: reflexo da cena (`refl` no exemplo). Sem reflexo, carro parece de brinquedo.
+- Catástrofe (explosão, queda, afogamento): sem vítima em cena.
+
+**Elemento novo (o que não está em nenhuma tabela):**
+1. Veja a NASA (`github.com/nasa/NASA-3D-Resources`) e o Poly Haven; senão `python3 ferramentas/busca_modelo.py "nome em inglês"` e olhe `/tmp/busca.jpg`. Escolha o mais real, não o mais curtido.
+2. `--baixa` confere a licença. Só CC BY ou CC0. Recuse jogo, filme, personagem e autor que escreve NoAI.
+3. Converta com `malha.py` (metros reais, `--vidro` para janela, `--reduz` acima de 200 mil triângulos). Textura com marca, bandeira, placa ou letreiro: apague com `--limpa`.
+4. Frente errada: `vira.py`. Ponha autor e endereço em `modelos/creditos.json`. Até 4 MB por modelo.
+5. Veja 1 quadro ao lado do cenário antes de usar. Se destoar, troque de modelo; não publique "quase".
 
 ## Acabamento de cinema (`ferramentas/materiais.h`)
 Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. Exemplo completo e aprovado em quadro: `videos/modelo-materiais/cena.c` (sonda à beira de um lago; modo 10 mostra a luz antiga, para comparar). Copie de lá o que servir.
@@ -208,7 +267,7 @@ Exemplo completo: `videos/modelo-cinema` (gota vira Terra, astronauta na Lua, im
 - 5 a 10 sons por vídeo, cada um colado no que a imagem mostra naquele instante. Volume `g`: fundo .2 a .4, presente .6, destaque 1. A voz continua na frente: conferir a transcrição do áudio final.
 - **No vácuo não há som no ar.** Só o que chega pelo traje ou pelo chão: `respiro`, `radio`, `coracao`, `tremor`, `pedrinhas`, ou outro som com `"capacete": true`.
 
-**Pessoa para dar escala** (`astronauta.h`, depois de `formas.h` e `tecido.h`): `as_pose`, `as_mapa`, `as_material`; visor espelhado, sem rosto, marca ou bandeira. Pequeno no quadro (7% a 25% da altura) ao lado de algo enorme. 1 ou 2 planos por vídeo. Não ponha pessoa onde ninguém sobreviveria nem de traje (dentro do Sol, em Júpiter fundo).
+**Pessoa para dar escala:** use `astronauta-andando`, `astronauta-flutuando` ou as pessoas de `vivo.h` (seção "Seres de verdade"). O `astronauta.h` antigo só serve para figura minúscula, com menos de 5% da altura. Pequeno no quadro (7% a 25% da altura) ao lado de algo enorme. 1 ou 2 planos por vídeo. Não ponha pessoa onde ninguém sobreviveria nem de traje (dentro do Sol, em Júpiter fundo).
 
 **Ritmo** (`ritmo.h`, depois de `camera.h`)
 - Câmera lenta: `rt_tempo(t, começo, duração, lentidão, rampa, &vel)` devolve o tempo da cena. Uma vez por vídeo, no momento mais forte, 2 a 4 s, lentidão .05 a .20. Use `vel` no rastro das faíscas e os sons `freio` e `solta` nas pontas.
