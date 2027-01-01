@@ -28,7 +28,7 @@
    "personagens": []
   },
   "fio": {
-   "assunto": "chuva de diamantes em Netuno",
+   "assunto": "a chuva de diamantes de Netuno: dá para trazer um diamante?",
    "pergunta": "Dá para trazer para casa um diamante da chuva de Netuno?"
   },
   "cenas": [
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "No alto das nuvens, faz uns duzentos graus abaixo de zero.",
+    "narracao": "No alto das nuvens, o frio chega a uns duzentos graus abaixo de zero.",
     "visual": "flight over a pale blue sea of clouds",
     "busca": "",
     "movimento": "aproximar",
@@ -154,7 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "Conforme você desce, o gás engrossa, e nunca aparece um chão para pisar.",
+    "narracao": "Conforme você desce, a luz apaga, e nunca aparece um chão para pisar.",
     "visual": "falling between walls of blue cloud",
     "busca": "",
     "movimento": "aproximar",
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "E o aperto é mais de cento e cinquenta vezes o do fundo do mar.",
+    "narracao": "E o aperto é de esmagar: mais de cento e cinquenta vezes o do fundo do mar.",
     "visual": "steel sphere being crushed",
     "busca": "",
     "movimento": "aproximar",
@@ -242,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Em Netuno, as pedras cresceriam muito mais e afundariam devagar, por milhares de anos.",
+    "narracao": "Lá, as pedras cresceriam muito mais e afundariam no escuro, por milhares de anos.",
     "visual": "diamonds growing and sinking seen from below",
     "busca": "",
     "movimento": "aproximar",
