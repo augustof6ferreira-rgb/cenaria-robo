@@ -78,5 +78,25 @@
   "tema": "Atravessar um buraco de minhoca",
   "mp4": "cofre",
   "apartirDe": "2027-01-01T18:00:00-03:00"
+ },
+ {
+  "id": "50cb3bc5-d1f0-41c5-b4ad-ef652b079e2a",
+  "dia": "2027-01-02",
+  "hora": "14:00",
+  "titulo": "O que vamos ver quando Betelgeuse explodir?",
+  "descricao": "Um ponto de luz aceso no céu azul, em pleno dia. O que a gente veria daqui da Terra? Uma simulação em 3D da morte da estrela vermelha de Órion.\n\nSimulação artística em 3D; tamanhos dos planetas fora de escala. Distância, brilho e data da explosão são estimativas. Fontes: revisão de Wheeler e Chatzopoulos (2023), Astronomy Magazine e Fermilab. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Terra, Marte e Júpiter: NASA. Lua: NASA/LRO. Nebulosa do Caranguejo: NASA/ESA/ASU.",
+  "hashtags": [
+   "betelgeuse",
+   "orion",
+   "espaco",
+   "astronomia",
+   "ciencia"
+  ],
+  "comentario": "Você queria estar vivo para ver essa explosão?",
+  "nota": 9,
+  "duracao": 131.5,
+  "tema": "Quando Betelgeuse explodir",
+  "mp4": "cofre",
+  "apartirDe": "2027-01-01T18:00:00-03:00"
  }
 ]
