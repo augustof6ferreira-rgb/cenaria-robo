@@ -18,7 +18,7 @@
   "ganchos": [
    {
     "tipo": "fato",
-    "texto": "Um buraco de minhoca não parece um buraco: parece uma bola cheia de estrelas de outro lugar.",
+    "texto": "Um buraco de minhoca pareceria uma bola, com o centro da Via Láctea brilhando lá dentro.",
     "final": ""
    }
   ],
@@ -33,7 +33,7 @@
   },
   "cenas": [
    {
-    "narracao": "Um buraco de minhoca não parece um buraco: parece uma bola cheia de estrelas de outro lugar.",
+    "narracao": "Um buraco de minhoca pareceria uma bola, com o centro da Via Láctea brilhando lá dentro.",
     "visual": "glass-like sphere in space showing another sky inside",
     "busca": "",
     "movimento": "aproximar",
@@ -44,13 +44,13 @@
     "continua": false
    },
    {
-    "narracao": "Você entraria por aqui e sairia do outro lado da galáxia.",
+    "narracao": "Você entraria perto da Terra e sairia a vinte e seis mil anos-luz daqui.",
     "visual": "probe flying toward the sphere",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "outro lado",
+    "palavraChave": "vinte e seis mil",
     "acao": "",
     "continua": false
    },
@@ -99,13 +99,13 @@
     "continua": false
    },
    {
-    "narracao": "Até o centro da galáxia, na outra ponta, a luz leva vinte e seis mil anos.",
+    "narracao": "O centro da galáxia fica na outra ponta, tão longe que nem a luz chega logo.",
     "visual": "light dot crawling across the sheet",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "vinte e seis mil anos",
+    "palavraChave": "outra ponta",
     "acao": "",
     "continua": false
    },
@@ -220,7 +220,18 @@
     "continua": false
    },
    {
-    "narracao": "Ela existe? Só um pouquinho, no espaço minúsculo entre duas placas de metal, em laboratório.",
+    "narracao": "E isso existe mesmo?",
+    "visual": "dark lab with two metal plates",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "existe",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só um pouquinho, no espaço minúsculo entre duas placas de metal, em laboratório.",
     "visual": "gap between metal plates, faint blue glow",
     "busca": "",
     "movimento": "aproximar",
@@ -231,7 +242,7 @@
     "continua": false
    },
    {
-    "narracao": "Já uma boca de um metro, pouco mais larga que uma porta, pediria muito mais.",
+    "narracao": "Já um buraco de minhoca de um metro, pouco mais largo que uma porta, pediria muito mais.",
     "visual": "astronaut in front of a one-metre mouth",
     "busca": "",
     "movimento": "aproximar",
@@ -253,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Ninguém sabe juntar tanta energia assim.",
+    "narracao": "E ninguém sabe juntar uma quantidade dessas.",
     "visual": "mouth trembling and shrinking",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "Então, a equação permite a travessia, mas falta a energia negativa que manteria a passagem aberta.",
+    "narracao": "Então, a equação permite o buraco de minhoca, mas falta a energia negativa que manteria a boca aberta.",
     "visual": "mouth closing to a point of light",
     "busca": "",
     "movimento": "aproximar",
