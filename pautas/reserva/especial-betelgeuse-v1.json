@@ -1,0 +1,312 @@
+{
+ "tema": "Quando Betelgeuse explodir: o que veríamos da Terra",
+ "temaDia": "ESTRELAS",
+ "estrutura": "curiosidade",
+ "fonte": "https://arxiv.org/abs/2306.09449",
+ "serie": null,
+ "roteiro": {
+  "titulo": "O que vamos ver quando Betelgeuse explodir?",
+  "descricao": "Um ponto de luz aceso no céu azul, em pleno dia. O que a gente veria daqui da Terra? Uma simulação em 3D da morte da estrela vermelha de Órion.",
+  "hashtags": [
+   "betelgeuse",
+   "orion",
+   "espaco",
+   "astronomia",
+   "ciencia"
+  ],
+  "comentario": "Você queria estar vivo para ver essa explosão?",
+  "ganchos": [
+   {
+    "tipo": "fato",
+    "texto": "Betelgeuse vai explodir, e a explosão vai aparecer no céu até de dia.",
+    "final": ""
+   }
+  ],
+  "guia": {
+   "estilo": "",
+   "ambiente": "",
+   "personagens": []
+  },
+  "fio": {
+   "assunto": "Betelgeuse",
+   "pergunta": "O que a gente veria da Terra quando Betelgeuse explodir?"
+  },
+  "cenas": [
+   {
+    "narracao": "Betelgeuse vai explodir, e a explosão vai aparecer no céu até de dia.",
+    "visual": "red supergiant star bursting into a supernova",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "até de dia",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Ela é a estrela vermelha no ombro de Órion, a constelação das Três Marias.",
+    "visual": "Orion constellation in the night sky, red star glowing at the shoulder",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "ombro de Órion",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Hoje você vai ver essa explosão daqui da Terra, do primeiro sinal até a estrela sumir.",
+    "visual": "calm lake at night under Orion",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeiro sinal",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Comece pelo tamanho: no lugar do Sol, Betelgeuse engoliria a Terra e Marte.",
+    "visual": "giant red star swelling past the orbits of Earth and Mars",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "engoliria a Terra",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Uma estrela assim gasta o combustível depressa e morre cedo.",
+    "visual": "boiling red surface, huge convection cells",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "morre cedo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Quando ele acabar, o centro da estrela vai desabar em menos de um segundo.",
+    "visual": "cutaway of the star, core collapsing",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "menos de um segundo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Essa queda bate e volta, como uma onda de choque.",
+    "visual": "bright shock ring bouncing outward inside the star",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "onda de choque",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas, por fora, nada muda: a onda leva cerca de um dia para chegar à superfície.",
+    "visual": "calm red star outside, shock ring climbing through the layers inside",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nada muda",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, qual seria o primeiro sinal aqui na Terra?",
+    "visual": "Earth from space at night",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "primeiro sinal",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Os neutrinos: partículas quase fantasmas, que escapam na frente e chegam horas antes da luz.",
+    "visual": "streams of ghostly particles leaving the star",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "horas antes da luz",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Trilhões deles passariam por dentro de você, sem você sentir nada.",
+    "visual": "particles passing straight through Earth",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "por dentro de você",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Só tanques gigantes de água, no fundo de minas, dariam o alarme.",
+    "visual": "underground water tank lined with golden light sensors flashing blue",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "alarme",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Horas depois, o ombro de Órion acende.",
+    "visual": "the red star flares up over the lake",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "acende",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Em poucas semanas, aquele pontinho brilha quase como meia Lua.",
+    "visual": "intense point of light reflected on the lake",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "meia Lua",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "De noite, ele faz sombra no chão.",
+    "visual": "tree shadow cast on the ground by the star",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "sombra",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "De dia, continua aceso no céu azul, por cerca de um ano.",
+    "visual": "bright point in blue daytime sky",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "um ano",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "E a gente correria perigo?",
+    "visual": "Earth facing the distant bright point",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "perigo",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Não: o risco começa a dezenas de anos-luz, e ela está a uns seiscentos.",
+    "visual": "huge distance between Earth and the star",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "seiscentos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Por isso, a luz que você vê hoje saiu de lá há uns seiscentos anos.",
+    "visual": "wave of light crossing space toward Earth",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "seiscentos anos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Betelgeuse pode até já ter explodido, e a notícia ainda estaria a caminho.",
+    "visual": "glowing shell of light travelling between stars",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "a caminho",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Mas o mais provável é esperar: os cálculos falam em cerca de cem mil anos.",
+    "visual": "red star still boiling",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "cem mil anos",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Depois do espetáculo, o ponto enfraquece até sumir, e Órion perde um ombro.",
+    "visual": "Orion with the shoulder star fading out",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "perde um ombro",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "No lugar fica uma nuvem de gás, como esta, de uma estrela vista explodindo há quase mil anos.",
+    "visual": "Crab Nebula real photo with depth",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "nuvem de gás",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Então, a gente veria um ponto forte quase como meia Lua, de dia e de noite, e depois um vazio em Órion.",
+    "visual": "lake, day turning into night, bright point over the water",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vazio em Órion",
+    "acao": "",
+    "continua": false
+   },
+   {
+    "narracao": "Você queria estar vivo para ver? Comenta e segue o Cenaria.",
+    "visual": "last look at the red star over the lake",
+    "busca": "",
+    "movimento": "aproximar",
+    "prioridade": 2,
+    "personagens": [],
+    "palavraChave": "vivo para ver",
+    "acao": "",
+    "continua": false
+   }
+  ]
+ }
+}
