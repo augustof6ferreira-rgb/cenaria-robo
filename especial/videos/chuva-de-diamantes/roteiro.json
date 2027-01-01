@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "E não é pó: uma pedra dessas talvez pese mais que uma moto.",
+    "narracao": "E uma pedra dessas talvez pese mais que uma moto.",
     "visual": "seesaw with a diamond on one side lifting a motorcycle on the other",
     "busca": "",
     "movimento": "aproximar",
@@ -61,12 +61,12 @@
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "um diamante para casa",
+    "palavraChave": "diamante para casa",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Netuno é o planeta mais distante do Sol: a luz demora quatro horas para chegar lá.",
+    "narracao": "Netuno é o planeta mais longe do Sol: a luz demora quatro horas para chegar lá.",
     "visual": "Neptune crescent with the Sun as a tiny bright point, pulse of light arriving",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "E o vento passa de dois mil quilômetros por hora, mais que o dobro de um avião de passageiros.",
+    "narracao": "E o vento passa de dois mil quilômetros por hora, o dobro de um avião de passageiros.",
     "visual": "airliner being overtaken by streaks of cloud",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "E cada pedacinho dele guarda carbono, a matéria-prima do diamante.",
+    "narracao": "E ele guarda carbono, a matéria-prima do diamante.",
     "visual": "methane molecule in 3D, one carbon and four hydrogens",
     "busca": "",
     "movimento": "aproximar",
@@ -154,13 +154,13 @@
     "continua": false
    },
    {
-    "narracao": "Conforme você desce, o gás engrossa, e não existe chão para pisar.",
+    "narracao": "Conforme você desce, o gás engrossa, e nunca aparece um chão para pisar.",
     "visual": "falling between walls of blue cloud",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "não existe chão",
+    "palavraChave": "chão para pisar",
     "acao": "",
     "continua": false
    },
@@ -176,7 +176,7 @@
     "continua": false
    },
    {
-    "narracao": "E o aperto é mais de cento e cinquenta vezes o do fundo do mar mais profundo.",
+    "narracao": "E o aperto é mais de cento e cinquenta vezes o do fundo do mar.",
     "visual": "steel sphere being crushed",
     "busca": "",
     "movimento": "aproximar",
@@ -209,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "Nunca: é uma previsão dos cientistas, com uma pista forte aqui da Terra.",
+    "narracao": "Nunca: é uma previsão, com uma pista forte aqui da Terra.",
     "visual": "Neptune cut open showing its layers",
     "busca": "",
     "movimento": "aproximar",
@@ -242,19 +242,8 @@
     "continua": false
    },
    {
-    "narracao": "Em Netuno, as pedras teriam tempo de sobra para crescer.",
-    "visual": "diamond growing facet by facet",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "tempo de sobra",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Mais pesadas que tudo em volta, elas afundariam devagar, por milhares de anos.",
-    "visual": "diamonds sinking seen from below",
+    "narracao": "Em Netuno, as pedras cresceriam muito mais e afundariam devagar, por milhares de anos.",
+    "visual": "diamonds growing and sinking seen from below",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -264,7 +253,7 @@
     "continua": false
    },
    {
-    "narracao": "No fim, podem formar uma camada grossa de diamante em volta do miolo de pedra do planeta.",
+    "narracao": "No fim, podem formar uma camada grossa de diamante em volta do miolo do planeta.",
     "visual": "ground covered with glittering diamonds around the core",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "Só uma nave passou por lá, a Voyager 2, em 1989, e ela nem entrou nas nuvens.",
+    "narracao": "Só uma nave passou por lá, a Voyager 2, em 1989, sem entrar nas nuvens.",
     "visual": "Voyager 2 flying past Neptune",
     "busca": "",
     "movimento": "aproximar",
@@ -297,7 +286,7 @@
     "continua": false
    },
    {
-    "narracao": "Se entrasse, seria esmagada e derretida muito antes de chegar à chuva.",
+    "narracao": "Se entrasse, ela seria esmagada e derretida muito antes da chuva.",
     "visual": "probe glowing hot and breaking up as it sinks",
     "busca": "",
     "movimento": "aproximar",
@@ -308,7 +297,7 @@
     "continua": false
    },
    {
-    "narracao": "Então, não dá: os diamantes de Netuno podem até existir, mas nenhuma nave consegue trazer um para casa.",
+    "narracao": "Então não dá: os diamantes de Netuno podem até existir, mas nenhuma nave consegue trazer um para casa.",
     "visual": "diamonds falling away into the deep",
     "busca": "",
     "movimento": "aproximar",
