@@ -1,0 +1,297 @@
+{
+ "id": "92fd3916-38d4-4113-9e3d-4a7c82cf6d8e",
+ "telas": [
+  "Um buraco de minhoca pareceria uma bola, com o centro da Via Láctea brilhando lá dentro. Você entraria perto da Terra e sairia a 26 mil anos-luz daqui.",
+  "Hoje você vai atravessar um deles e descobrir o que ainda impede essa viagem.",
+  "Mas atenção: é hipótese, e ninguém nunca encontrou um de verdade. A ideia vem de 1935, de um cálculo de Einstein e Nathan Rosen.",
+  "Imagine o espaço como uma folha de papel, com a Terra numa ponta. O centro da galáxia fica na outra ponta, tão longe que nem a luz chega logo.",
+  "Mas, se o papel dobra, um túnel curto liga as duas pontas.",
+  "De perto, a boca é uma esfera, e dentro dela brilha outro céu. As estrelas em volta se esticam num anel, porque ali o espaço é curvo.",
+  "Você avança, e o outro céu cresce até tomar tudo. Agora olhe para trás: o céu inteiro da Terra cabe dentro de uma bola.",
+  "Parece fácil, então por que ninguém fez essa viagem? Porque, em 1962, outro cálculo mostrou que a passagem se fecha sozinha.",
+  "Ela aperta tão rápido que nem a luz consegue passar.",
+  "Para segurar a boca aberta, seria preciso uma coisa estranha: energia negativa. A matéria comum puxa tudo para perto, e essa energia faria o contrário.",
+  "E isso existe? Só um pouquinho, no espaço minúsculo entre duas placas de metal, em laboratório.",
+  "Já um buraco de minhoca de 1 metro, pouco mais largo que uma porta, pediria muito mais. O físico Matt Visser estimou: uma massa igual à de Júpiter, só que negativa. E ninguém sabe juntar uma quantidade dessas.",
+  "Então, a equação permite o buraco de minhoca, mas falta a energia negativa que manteria a boca aberta.",
+  "E você, entraria sem saber se ela fecha? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "26 mil anos-luz",
+  "atravessar",
+  "hipótese",
+  "folha de papel",
+  "papel dobra",
+  "outro céu",
+  "céu inteiro",
+  "se fecha",
+  "nem a luz",
+  "energia negativa",
+  "um pouquinho",
+  "Júpiter",
+  "falta",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ],
+  [
+   5,
+   "Simulação 3D. Céu: NASA/GSFC, ESA/Gaia, ESA/Hipparcos"
+  ],
+  [
+   6,
+   "Desenho 3D da equação"
+  ],
+  [
+   7,
+   "Simulação 3D"
+  ],
+  [
+   15,
+   "Desenho 3D da equação"
+  ],
+  [
+   17,
+   "Simulação 3D"
+  ],
+  [
+   22,
+   "Simulação 3D. Mapa de Júpiter: NASA/JPL"
+  ],
+  [
+   23,
+   "Simulação 3D"
+  ],
+  [
+   24,
+   "Desenho 3D da equação"
+  ],
+  [
+   25,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {
+  "tom": -2,
+  "semente": 57,
+  "batidas": [
+   [
+    1,
+    0.7
+   ],
+   [
+    2,
+    0.7
+   ],
+   [
+    3,
+    1.0
+   ],
+   [
+    4,
+    0.8
+   ],
+   [
+    6,
+    0.8
+   ],
+   [
+    9,
+    0.8
+   ],
+   [
+    11,
+    0.7
+   ],
+   [
+    12,
+    0.9
+   ],
+   [
+    13,
+    1.1
+   ],
+   [
+    15,
+    0.9
+   ],
+   [
+    16,
+    1.1
+   ],
+   [
+    17,
+    1.0
+   ],
+   [
+    18,
+    0.7
+   ],
+   [
+    19,
+    0.8
+   ],
+   [
+    21,
+    0.8
+   ],
+   [
+    22,
+    1.1
+   ],
+   [
+    23,
+    0.8
+   ],
+   [
+    24,
+    0.7
+   ],
+   [
+    26,
+    1.0
+   ]
+  ],
+  "subidas": [
+   [
+    3,
+    1.8,
+    0.8
+   ],
+   [
+    5,
+    2.4,
+    0.8
+   ],
+   [
+    9,
+    1.4,
+    0.6
+   ],
+   [
+    13,
+    3.2,
+    1.1
+   ],
+   [
+    16,
+    1.8,
+    0.8
+   ],
+   [
+    17,
+    1.8,
+    0.9
+   ],
+   [
+    22,
+    1.6,
+    0.7
+   ],
+   [
+    26,
+    2.6,
+    1.0
+   ]
+  ],
+  "abafar": null,
+  "cena": [
+   {
+    "som": "respiro",
+    "plano": 2,
+    "desloc": 0.1,
+    "dur": 2.3,
+    "g": 0.34
+   },
+   {
+    "som": "respiro",
+    "plano": 3,
+    "desloc": 0,
+    "dur": 3.0,
+    "g": 0.34
+   },
+   {
+    "som": "radio",
+    "plano": 5,
+    "desloc": 0.3,
+    "dur": 4.2,
+    "g": 0.22
+   },
+   {
+    "som": "sopro",
+    "plano": 9,
+    "desloc": 1.2,
+    "dur": 2.2,
+    "g": 0.34
+   },
+   {
+    "som": "cresce",
+    "plano": 12,
+    "desloc": 0.6,
+    "dur": 3.6,
+    "g": 0.5,
+    "capacete": true
+   },
+   {
+    "som": "respiro",
+    "plano": 14,
+    "desloc": 0.1,
+    "dur": 3.7,
+    "g": 0.4
+   },
+   {
+    "som": "coracao",
+    "plano": 16,
+    "desloc": 0.3,
+    "dur": 3.8,
+    "g": 0.5
+   },
+   {
+    "som": "freio",
+    "plano": 16,
+    "desloc": 2.6,
+    "dur": 1.8,
+    "g": 0.4
+   },
+   {
+    "som": "tremor",
+    "plano": 17,
+    "desloc": 0.1,
+    "dur": 6.3,
+    "g": 0.28,
+    "capacete": true
+   },
+   {
+    "som": "tremor",
+    "plano": 23,
+    "desloc": 0,
+    "dur": 2.7,
+    "g": 0.42,
+    "capacete": true
+   },
+   {
+    "som": "freio",
+    "plano": 25,
+    "desloc": 2.2,
+    "dur": 1.8,
+    "g": 0.55
+   },
+   {
+    "som": "respiro_rapido",
+    "plano": 26,
+    "desloc": 0.1,
+    "dur": 4.8,
+    "g": 0.36
+   }
+  ]
+ }
+}
