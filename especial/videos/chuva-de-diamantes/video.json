@@ -1,0 +1,50 @@
+{
+ "id": "0e23d37f-1208-42c6-b13c-d0a8debeb9df",
+ "telas": [
+  "Em Netuno, pode estar chovendo diamante neste exato momento. E uma pedra dessas talvez pese mais que uma moto.",
+  "Hoje você vai descer até essa chuva e descobrir se dá para trazer um diamante para casa.",
+  "Netuno é o planeta mais longe do Sol: a luz demora 4 horas para chegar lá.",
+  "No alto das nuvens, o frio chega a uns 200 graus abaixo de zero. E o vento passa de 2.000 quilômetros por hora, o dobro de um avião de passageiros.",
+  "Ele empurra nuvens brancas de metano congelado. Metano é o gás que acende o fogão em muitas casas. E ele guarda carbono, a matéria-prima do diamante.",
+  "Então, o que falta para esse gás virar pedra preciosa? Falta aperto e calor, e Netuno tem os dois de sobra.",
+  "Conforme você desce, a luz apaga, e nunca aparece um chão para pisar.",
+  "Milhares de quilômetros abaixo, o calor passa de 2.000 graus. E o aperto é de esmagar: mais de 150 vezes o do fundo do mar.",
+  "Ali, o metano se quebra, e o carbono solto se junta em cristais.",
+  "Mas alguém já viu essa chuva? Nunca: é uma previsão, com uma pista forte aqui da Terra.",
+  "Num laboratório, um laser esmagou plástico de garrafa, e surgiram diamantes minúsculos. Eles eram milhares de vezes mais finos que um fio de cabelo.",
+  "Lá, as pedras cresceriam muito mais e afundariam no escuro, por milhares de anos. No fim, podem formar uma camada grossa de diamante em volta do miolo do planeta.",
+  "E dá para buscar uma dessas pedras? Só uma nave passou por lá, a Voyager 2, em 1989, sem entrar nas nuvens. Se entrasse, ela seria esmagada e derretida muito antes da chuva.",
+  "Então não dá: os diamantes de Netuno podem até existir, mas nenhuma nave consegue trazer um para casa.",
+  "Você teria coragem de descer? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "mais que uma moto",
+  "diamante para casa",
+  "4 horas",
+  "2.000 quilômetros",
+  "carbono",
+  "aperto e calor",
+  "a luz apaga",
+  "150 vezes",
+  "cristais",
+  "nunca",
+  "plástico de garrafa",
+  "milhares de anos",
+  "voyager 2",
+  "não dá",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {}
+}
