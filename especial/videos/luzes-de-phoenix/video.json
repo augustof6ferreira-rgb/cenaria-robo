@@ -1,0 +1,54 @@
+{
+ "id": "8234cead-df5c-4970-bfc2-1bfb4b64044f",
+ "telas": [
+  "As luzes de Phoenix assustaram centenas de pessoas, e eram dois mistérios na mesma noite.",
+  "Um deles era um V de luzes, passando em silêncio por cima das casas. Fique até o fim e descubra qual dos dois foi explicado, e qual só tem pistas.",
+  "Era 13 de março de 1997, no Arizona, Estados Unidos. Por volta das 8 da noite, 5 luzes em V apareceram no céu.",
+  "Uma família contou que o V passou mais baixo que um prédio de 15 andares, sem barulho. E ele cruzou uns 300 quilômetros em 30 minutos: velocidade de avião.",
+  "Então, por que ninguém ouviu um motor? Naquela noite, um rapaz de 21 anos apontou o telescópio para o V.",
+  "Ele contou que cada luz virou duas, embaixo de asas: eram aviões, voando alto. Avião alto parece lento, e o som quase se perde no caminho.",
+  "Pesquisadores acham que eram jatos militares, voltando de um treino.",
+  "Mais tarde, perto das 10, veio o segundo mistério. Uma fila de luzes se acendeu no horizonte, e muita gente filmou. Depois, elas sumiram uma por uma.",
+  "Na hora, a base aérea da região disse que não tinha voos sobre a cidade. E não tinha mesmo: os jatos estavam a mais de 80 quilômetros, quase duas maratonas.",
+  "Eles soltavam sinalizadores, tochas presas em paraquedas, que iluminam treinos no deserto. Cada um brilha como 20 mil lâmpadas de casa, por quase 5 minutos.",
+  "E por que as luzes sumiram em fila? Porque caíram atrás de uma serra, que ninguém enxergava no escuro.",
+  "Só que a explicação demorou 4 meses para sair, e a dúvida cresceu. Até o governador, que tinha feito piada, contou 10 anos depois que viu algo enorme.",
+  "Então, a fila de luzes foi explicada, e o V só tem pistas de avião, sem prova final.",
+  "E para você, o que era aquele V? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "dois mistérios",
+  "só tem pistas",
+  "1997",
+  "15 andares",
+  "telescópio",
+  "parece lento",
+  "jatos militares",
+  "uma por uma",
+  "80 quilômetros",
+  "20 mil lâmpadas",
+  "atrás de uma serra",
+  "governador",
+  "sem prova final",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {
+  "tom": -1,
+  "semente": 97,
+  "batidas": [],
+  "subidas": [],
+  "abafar": []
+ }
+}
