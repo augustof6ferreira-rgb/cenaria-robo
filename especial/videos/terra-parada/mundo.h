@@ -1,6 +1,6 @@
 // mundo.h — a Terra que para: nuvens que seguem, mar que muda de lugar (relevo real do fundo do mar) e casca de água. Inclua depois de planeta.h
 static Planeta TER,LUN;static TxImg ALT;
-static float CA_A=1,KMAR,CA_E,CA_P,NUV=1,BORN,BORC,PO_,EQ,ANEIS,ALVF,ALVR,ACESO,FLUI;static V ALV; // KMAR 0 hoje .. 1 sem giro; CA_ = raio da casca no Equador e no polo (0 = sem casca); BOR = rastro em graus (nuvem, chão); PO_ = poeira
+static float NOITE_=.035f,CA_A=1,KMAR,CA_E,CA_P,NUV=1,BORN,BORC,PO_,EQ,ANEIS,ALVF,ALVR,ACESO,FLUI;static V ALV; // KMAR 0 hoje .. 1 sem giro; CA_ = raio da casca no Equador e no polo (0 = sem casca); BOR = rastro em graus (nuvem, chão); PO_ = poeira
 static void eixo_(Planeta*P,V c,float r,float lon,V e){P->c=c;P->r=r;P->lon=lon;P->eixo=norm(e);P->ex=norm(sub(v(1,0,0),mul(P->eixo,P->eixo.x)));P->ez=cross(P->ex,P->eixo);}
 static inline V no_globo(const Planeta*P,float lat,float lon){float a=(lon-P->lon)*.0174533f,b=lat*.0174533f;return add(add(mul(P->ex,sinf(a)*cosf(b)),mul(P->eixo,sinf(b))),mul(P->ez,-cosf(a)*cosf(b)));}
 static inline float alt_m(float u,float w,float lod){return tx_le(&ALT,u,cl(w,.002f,.998f),lod,0).x*18000-10000;}
@@ -18,7 +18,7 @@ static V terra_cena(V p,V d,V sol,V luz,float pix1,V fundo,float*t){const Planet
   float nl0=dot(n0,sol),nl=cl(dot(n,sol),0,1)*ss(-.03f,.04f,nl0);V vv=mul(d,-1);float nu=nuvem(u,w,log2f(fmaxf(pix*P->nuv.w/6.2832f,1e-3f)));if(pix<.0012f&&BORN<.3f){V g=mul(n0,260);nu=cl(nu+(fbm(g,5)-.5f)*.55f*ss(.03f,.30f,nu)*ss(.0012f,.0003f,pix),0,1);}
   V s2=norm(mad(n0,sub(sol,mul(n0,nl0)),-.0035f/fmaxf(nl0,.12f)));float a,b,l2;pl_uv(P,s2,0,&a,&b,&l2);float so=nuvem(a,b,2);c=mul(had(had(m,v(.92f,.88f,.80f)),luz),nl*(1-.62f*so));c=add(c,mul(luz,mar*cl(nl0,0,1)*fminf(mt_ggx(n0,sol,vv,.34f),9)*.016f*(1-so)));
   if(PO_>0){float r=fbm(v(u*34-TER.lonn*.09f,w*150,1),6),k=PO_*ss(.34f,.80f,r)*mx(1.15f,.30f,mar);c=mixv(c,mul(had(v(.52f,.38f,.24f),luz),.55f*cl(nl0+.05f,0,1)),k*.85f);} // poeira em riscas, para o leste
-  V co=mul(luz,.74f*(cl(nl0,0,1)*.92f+.06f*ss(-.12f,.1f,nl0)));c=mixv(c,co,ss(.02f,.85f,nu)*.94f);float no=ss(.06f,-.10f,nl0);if(no>0){V k=tx_le(&P->noite,u,cl(w,.001f,.999f),lod,1);float l=.3f*k.x+.59f*k.y+.11f*k.z;c=add(c,mul(v(1.0f,.62f,.27f),no*ACESO*ss(.045f,.36f,l)*2.2f*(1-.85f*nu)));c=add(c,mul(m,no*.035f));}
+  V co=mul(luz,.74f*(cl(nl0,0,1)*.92f+.06f*ss(-.12f,.1f,nl0)));c=mixv(c,co,ss(.02f,.85f,nu)*.94f);float no=ss(.06f,-.10f,nl0);if(no>0){V k=tx_le(&P->noite,u,cl(w,.001f,.999f),lod,1);float l=.3f*k.x+.59f*k.y+.11f*k.z;c=add(c,mul(v(1.0f,.62f,.27f),no*ACESO*ss(.045f,.36f,l)*2.2f*(1-.85f*nu)));c=add(c,mul(had(mixv(m,v(.5f,.5f,.5f),.5f*nu),v(.55f,.75f,1.15f)),no*NOITE_));}
   float gr=la*57.2958f,lo=u*360;if(EQ>0){float x=gr/mx(.75f,1.1f,ss(.001f,.004f,pix)),tk=fabsf(lo/10-floorf(lo/10+.5f))*10;c=add(c,mul(v(1,.50f,.12f),EQ*(1.5f*expf(-x*x)+.16f*expf(-fabsf(x)*.5f)+1.6f*ss(.55f,.30f,tk)*ss(3.2f,2.7f,fabsf(gr)))));}
   if(ANEIS>0&&gr>-5)for(int k=0;k<6;k++){float L_=k*15,x=(gr-L_)/.55f;if(k==0)x=(gr-.1f)/.8f;float vel=cosf(L_*.0174533f),tk=fabsf(lo/30-floorf(lo/30+.5f))*30*vel;V z=mixv(v(.10f,.55f,1),v(1,.34f,.06f),vel);c=add(c,mul(z,ANEIS*(1.25f*expf(-x*x)+2.2f*ss(1.7f,1.1f,hypotf(tk,gr-L_)))));}
   if(ANEIS>0)c=add(c,mul(v(.55f,.9f,1),ANEIS*(1.6f*expf(-powf((90-gr)/3.2f,2))+.25f*expf(-(90-gr)/9))));

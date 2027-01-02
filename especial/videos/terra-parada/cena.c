@@ -108,7 +108,7 @@ static V cena(V p,V d,float*zz,int nivel){float g=h01((int)(d.x*91731),(int)(d.y
  if(tp==7){V re=norm(add(d,mul(n,-2*dot(d,n))));float br=powf(h01((int)floorf(q.x*160),(int)floorf(q.z*160),3),90)*ss(9,2,t);c=add(c,mul(add(aurora(norm(v(re.x,fabsf(re.y)+.1f,re.z))),v(.02f,.03f,.04f)),.16f+3*br));}
  c=add(c,em);return ar(nivel?c:parede(p,d,t,c,g),d,t,p);}
 // ---------- monta a cena de cada modo no tempo TEMPO
-static void limpa(void){NO=0;AGUA=0;CHAO_=0;NEB=0;NEBH=400;PESC=1;FDEN=0;FRENTE=-1e6f;CGIRO=.1f;CAR_=v(.60f,.66f,.74f);CA_A=1;KMAR=CA_E=CA_P=BORN=BORC=PO_=EQ=ANEIS=ALVF=FLUI=0;NUV=1;ACESO=1;TER.lonn=0;SOL=norm(v(-.45f,.35f,-.80f));LUZ=v(2.75f,2.68f,2.55f);}
+static void limpa(void){NO=0;AGUA=0;CHAO_=0;NEB=0;NEBH=400;PESC=1;FDEN=0;FRENTE=-1e6f;CGIRO=.1f;CAR_=v(.60f,.66f,.74f);CA_A=1;NOITE_=.035f;KMAR=CA_E=CA_P=BORN=BORC=PO_=EQ=ANEIS=ALVF=FLUI=0;NUV=1;ACESO=1;TER.lonn=0;SOL=norm(v(-.45f,.35f,-.80f));LUZ=v(2.75f,2.68f,2.55f);}
 static float TB=1.05f; // instante em que a Terra para, no 1º plano
 static V tomba(float a,float b){return norm(v(sinf(a)*cosf(b),cosf(a),sinf(a)*sinf(b)));}
 static void carro_(int k,V o,float giro,V cima,V vel,int id){poe(&C.c[k],o,giro,cima,1,3,id*16+k,vel);}
@@ -121,7 +121,7 @@ static void monta(int modo){MODO=modo;limpa();float t=TEMPO,e=cl(t/DUR,0,1);V y=
  case PROMESSA:eixo_(&TER,z0,100,-34-t*3,v(.25f,.96f,.05f));SOL=norm(v(.72f,.42f,-.55f));NUV=.6f;ACESO=1.3f;{static const float L[4][2]={{-10,-46},{30,-38},{12,2},{-20,-28}};float k=cl(t/DUR*3.4f,0,2.999f);int i=k;float f=ss(.25f,.85f,k-i);V a=no_globo(&TER,L[i][0],L[i][1]),b=no_globo(&TER,L[i+1][0],L[i+1][1]);ALV=norm(mixv(a,b,f));ALVR=9+3.5f*sinf(f*3.14f)+.7f*sinf(t*6);ALVF=ss(0,.4f,t);}break;
  case EQUADOR:eixo_(&TER,z0,100,-20-t*13,v(0,1,0));EQ=ss(.2f,1.1f,t);TER.lonn=0;SOL=norm(v(-.7f,.45f,-.6f));break;
  case ARCOS:eixo_(&TER,z0,100,-50,v(0,.35f,.94f));SOL=norm(v(-.5f,.7f,-.55f));NUV=.7f;break;
- case ANO:{eixo_(&TER,z0,100,-52,v(.12f,.99f,0));float a=(t-3.1f)*100*.0174533f;SOL=norm(v(sinf(a),.10f,-cosf(a)));NUV=.45f;ACESO=.8f;}break;
+ case ANO:{eixo_(&TER,z0,100,-52,v(.12f,.99f,0));float a=(t-3.1f)*100*.0174533f;SOL=norm(v(sinf(a),.10f,-cosf(a)));NUV=.45f;ACESO=7;NOITE_=.55f;}break;
  case MAPA:eixo_(&TER,z0,100,-38-t*2,v(.15f,.98f,-.1f));KMAR=.02f+.62f*ss(0,1,e);NUV=.15f;break;
  case BARRIGA:eixo_(&TER,z0,100,-34-t*8,v(.14f,.99f,-.06f));NUV=.12f;CA_E=1+.20f*ss(.1f,1.6f,t)+.006f*sinf(t*3)*ss(1.6f,2.2f,t);CA_P=1.002f;SOL=norm(v(-.55f,.35f,-.75f));break;
  case ESCORRE:eixo_(&TER,z0,100,-38-16*(1-expf(-t*1.2f)),v(.14f,.99f,-.06f));NUV=0;{float k=ss(.3f,DUR-.3f,t);KMAR=k;CA_E=mx(1.20f,.985f,k);CA_P=mx(1.002f,1.10f,k);CA_A=1-ss(.70f,1,k);FLUI=-t*2.6f;}SOL=norm(v(-.55f,.35f,-.75f));break;
