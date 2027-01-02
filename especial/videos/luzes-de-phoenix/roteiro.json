@@ -99,19 +99,8 @@
     "continua": false
    },
    {
-    "narracao": "E ele viajou: uns trezentos quilômetros em cerca de meia hora.",
+    "narracao": "E ele cruzou uns trezentos quilômetros em trinta minutos: velocidade de avião.",
     "visual": "3D map with a glowing route crossing Arizona",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "trezentos quilômetros",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "Essa conta dá uns seiscentos quilômetros por hora: velocidade de avião.",
-    "visual": "passenger jet flying beside the V for comparison",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
@@ -143,7 +132,7 @@
     "continua": false
    },
    {
-    "narracao": "Ele contou que cada luz virou duas, embaixo de asas quadradas: eram aviões, voando alto.",
+    "narracao": "Ele contou que cada luz virou duas, embaixo de asas: eram aviões, voando alto.",
     "visual": "telescope view: one light splits into two under straight wings",
     "busca": "",
     "movimento": "aproximar",
@@ -165,18 +154,18 @@
     "continua": false
    },
    {
-    "narracao": "Pesquisadores apontam jatos militares em treino, mas falta a confirmação oficial.",
+    "narracao": "Pesquisadores acham que eram jatos militares, voltando de um treino.",
     "visual": "formation of generic jets at night seen from the side",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "falta a confirmação",
+    "palavraChave": "jatos militares",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Duas horas depois, perto das dez, veio o segundo mistério.",
+    "narracao": "Mais tarde, perto das dez, veio o segundo mistério.",
     "visual": "city skyline at night, empty horizon above the mountains",
     "busca": "",
     "movimento": "aproximar",
@@ -220,7 +209,7 @@
     "continua": false
    },
    {
-    "narracao": "E não tinha mesmo: os jatos estavam a mais de oitenta quilômetros, uma hora de estrada.",
+    "narracao": "E não tinha mesmo: os jatos estavam a mais de oitenta quilômetros, quase duas maratonas.",
     "visual": "3D map showing city, mountain range and jets far away",
     "busca": "",
     "movimento": "aproximar",
@@ -242,7 +231,7 @@
     "continua": false
    },
    {
-    "narracao": "Cada um brilha como mais de vinte mil lâmpadas de casa, por uns cinco minutos.",
+    "narracao": "Cada um brilha como vinte mil lâmpadas de casa, por quase cinco minutos.",
     "visual": "flare lighting the desert floor and cacti",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "Até o governador, que tinha feito piada do caso, contou dez anos depois que viu algo enorme.",
+    "narracao": "Até o governador, que tinha feito piada, contou dez anos depois que viu algo enorme.",
     "visual": "empty podium with microphones under a V of lights",
     "busca": "",
     "movimento": "aproximar",
@@ -297,13 +286,13 @@
     "continua": false
    },
    {
-    "narracao": "Então, a fila das dez eram sinalizadores, e o V, provavelmente aviões, sem confirmação oficial.",
+    "narracao": "Então, a fila de luzes foi explicada, e o V só tem pistas de avião, sem prova final.",
     "visual": "both phenomena in the same sky",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "sinalizadores",
+    "palavraChave": "sem prova final",
     "acao": "",
     "continua": false
    },
