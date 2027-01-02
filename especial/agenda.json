@@ -1,65 +1,5 @@
 [
  {
-  "id": "f91f04f9-48e6-4898-a0f1-d971cd30d02d",
-  "dia": "2027-01-01",
-  "hora": "10:00",
-  "titulo": "E se o universo coubesse em um ano?",
-  "descricao": "Os dinossauros chegam no Natal. E a gente, a que horas aparece? Uma viagem em 3D pelo calendário do universo.\n\nSimulação artística em 3D, com cenas recriadas. Conta: 13,8 bilhões de anos divididos em 365 dias; as datas são aproximadas. Idades: NASA, Museu de História Natural de Londres, USGS e Instituto Max Planck. Nebulosa: NASA/ESA/Hubble. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Mapas da Terra: NASA.",
-  "hashtags": [
-   "calendariocosmico",
-   "universo",
-   "espaco",
-   "anonovo",
-   "ciencia"
-  ],
-  "comentario": "Em que dia você queria estar?",
-  "nota": 9,
-  "duracao": 123.4,
-  "tema": "O universo inteiro em um ano",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-31T18:00:00-03:00"
- },
- {
-  "id": "2ef73b1d-3ee3-493c-afbf-1e7c646e7bd6",
-  "dia": "2027-01-01",
-  "hora": "14:00",
-  "titulo": "O que existia antes das estrelas?",
-  "descricao": "A luz mais antiga do universo ainda chega até a sua pele. De onde ela saiu? Uma viagem em 3D até a névoa quente que existia antes das estrelas.\n\nSimulação artística em 3D. Mapa real da radiação cósmica de fundo: NASA/WMAP, em cores falsas. Mapa da Terra: NASA. Fontes: NASA e Prêmio Nobel de Física de 1978. A massa da primeira estrela é uma estimativa.",
-  "hashtags": [
-   "universo",
-   "bigbang",
-   "espaco",
-   "astronomia",
-   "ciencia"
-  ],
-  "comentario": "Você queria ver essa luz no céu?",
-  "nota": 9,
-  "duracao": 144.3,
-  "tema": "A primeira luz do universo",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-31T18:00:00-03:00"
- },
- {
-  "id": "61f74a71-799c-44e1-af07-935576eb6f77",
-  "dia": "2027-01-01",
-  "hora": "18:00",
-  "titulo": "O que rasgou Marte desse jeito?",
-  "descricao": "Um cânion quase tão comprido quanto o Brasil, e nenhum rio cavou esse buraco. Então o que foi? Um voo em 3D pelo Valles Marineris, em Marte.\n\nSimulação artística em 3D, com cenas recriadas. Relevo de Marte: NASA/USGS/ESA/DLR/FU Berlin e NASA/JPL/Univ. do Arizona. Mapa de Marte: NASA. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Monte Olimpo com altura aumentada 2,5 vezes. Fontes: NASA, ESA e University College London. O gelo no solo ainda falta confirmar.",
-  "hashtags": [
-   "marte",
-   "vallesmarineris",
-   "espaco",
-   "planetas",
-   "ciencia"
-  ],
-  "comentario": "Você chegaria na beirada?",
-  "nota": 8,
-  "duracao": 133.8,
-  "tema": "Voar pelo maior cânion do Sistema Solar, em Marte",
-  "mp4": "cofre",
-  "apartirDe": "2026-12-31T18:00:00-03:00"
- },
- {
   "id": "92fd3916-38d4-4113-9e3d-4a7c82cf6d8e",
   "dia": "2027-01-02",
   "hora": "10:00",
@@ -118,5 +58,25 @@
   "tema": "Netuno e a possível chuva de diamantes",
   "mp4": "cofre",
   "apartirDe": "2027-01-01T18:00:00-03:00"
+ },
+ {
+  "id": "8234cead-df5c-4970-bfc2-1bfb4b64044f",
+  "dia": "2027-01-03",
+  "hora": "10:00",
+  "titulo": "O que eram as luzes de Phoenix?",
+  "descricao": "Centenas de pessoas olharam para o céu na mesma noite. O que foi explicado, e o que ainda só tem pistas? Uma recriação em 3D do caso de 1997.\n\nSimulação artística em 3D; não há imagem real do caso. Os jatos são genéricos e as distâncias estão fora de escala em algumas cenas. Fontes: Phoenix New Times (1997), Skeptoid, Plane & Pilot e Wikipedia. O V nunca teve confirmação oficial. Relevo do Arizona: USGS. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Modelos 3D adaptados de: Phil.Devine, Comrade1280, Yury Misiyuk, manilov.ap, amaraklov, aitortilla01, Solarliu, AquaSixio, Andrej Grave, Metaroy, GhInko (Sketchfab, CC BY 4.0).",
+  "hashtags": [
+   "luzesdephoenix",
+   "ovni",
+   "misterio",
+   "ceu",
+   "ciencia"
+  ],
+  "comentario": "Para você, o que era aquele V?",
+  "nota": 9,
+  "duracao": 136.4,
+  "tema": "As luzes de Phoenix, 1997",
+  "mp4": "cofre",
+  "apartirDe": "2027-01-02T18:00:00-03:00"
  }
 ]

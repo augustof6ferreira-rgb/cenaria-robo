@@ -87,8 +87,11 @@ Ordem no fim do quadro: bordas → `nt_luz` → `mt_foco` → `nt_movimento` →
 | `olimpo` | Monte Olimpo inteiro, 21 km de altura | não |
 | `gale` | cratera Gale, a do Curiosity | não |
 | `tycho`, `copernico`, `hadley` | crateras da Lua e o monte Hadley (Apollo 15) | não |
+| `phoenix` | **Terra:** vale de Phoenix e Sierra Estrella, 140 x 130 km | não |
+| `arizona` | **Terra:** estado do Arizona inteiro, 560 x 600 km; para mapa, com altura 6 vezes maior | não |
 
 - `rl_abre("coprates","dunas",1,1)` → `rl_origem(RL_F.dx,RL_F.dz)` (ou `rl_lugar(lon,lat)`) → `rl_prepara(0)` (1 = Lua) → `rl_dia(sol, ar, lua)` → `rl_cena(...)` por pixel. Mapa da Lua não tem cor: terceiro número 0.
+- **Terra de verdade:** o relevo de qualquer lugar sai de `s3.amazonaws.com/elevation-tiles-prod/skadi/N33/N33W113.hgt.gz` (quadros de 1 grau) e vira mapa com `grava` do `relevo.py`. Crédito: "Relevo: USGS". Exemplo: `videos/luzes-de-phoenix/cena.c` (`terreno`, `tapete` de luzes de cidade, `crista`, `mapa_cena`, `ceu_da_hora` com o céu do dia e da hora). Lente fechada (`fov` menor que 20) rasante ao relevo custa 25 a 40 s por quadro: no máximo 10 s de vídeo.
 - Unidade é o metro: x leste, z norte, altura sempre acima do chão com `rl_alt`. Os pontos de vista testados estão em `videos/modelo-relevo/planos.txt`; comece por eles.
 - Sol de 14 a 35 graus mostra o relevo; de 3 a 6 graus, com a câmera virada para ele, dá o pôr do sol azul. `ar`: .3 limpo, .5 comum, 1.5 tempestade.
 - Exagero fica em 1. Se passar disso, o texto na tela avisa. Velocidade real: 100 a 500 m por segundo perto do chão, até 2 km/s bem alto. Mais que isso o borrão come a imagem.
@@ -173,6 +176,8 @@ Pedido do Augusto: astronauta, gente e dinossauro com anatomia polida, no mesmo 
 - Frente do modelo em +z; `ml_pos(lugar, giro, ...)` com giro 0 olha para +z e 90 para +x. Confira em 2 quadros que ele anda **para a frente**.
 - Peça de lataria, avião e vidro: reflexo da cena (`refl` no exemplo). Sem reflexo, carro parece de brinquedo.
 - Catástrofe (explosão, queda, afogamento): sem vítima em cena.
+
+- Novos em 02/01/2027: `cacto-saguaro` (9 m, só no deserto de Sonora), `telescopio` (refletor de quintal, 1,7 m) e `paraquedas` (redondo, 9 m com as cordas).
 
 **Elemento novo (o que não está em nenhuma tabela):**
 1. Veja a NASA (`github.com/nasa/NASA-3D-Resources`) e o Poly Haven; senão `python3 ferramentas/busca_modelo.py "nome em inglês"` e olhe `/tmp/busca.jpg`. Escolha o mais real, não o mais curtido.
