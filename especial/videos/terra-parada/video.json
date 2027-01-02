@@ -1,0 +1,402 @@
+{
+ "id": "8bd75db9-de38-4f8d-a6f1-18526d3e9562",
+ "telas": [
+  "Se a Terra parasse de girar agora, você continuaria a mais de 1.000 quilômetros por hora.",
+  "O chão trava, mas seu corpo, o ar e o mar seguem em frente. Fique até o fim e descubra onde, no mundo, daria para escapar desse tranco.",
+  "Agora mesmo, o chão do Equador corre a quase 1.700 quilômetros por hora. É quase o dobro de um avião de passageiros.",
+  "Ninguém sente, porque tudo gira junto, em silêncio: a casa, o ar e você. É como um ônibus em viagem lisa: o corpo só percebe quando ele freia.",
+  "E nessa freada, você seria jogado para o espaço? Não: para fugir da Terra, seria preciso ir 20 vezes mais rápido.",
+  "Você sairia deslizando para o leste, junto com carros, árvores e telhados.",
+  "O ar viraria uma ventania 4 vezes mais rápida que o recorde mundial. A poeira apagaria o céu, e quase nenhum prédio ficaria de pé.",
+  "No Brasil, o mar primeiro sumiria da praia, na direção da África. Do outro lado, o Pacífico engoliria a costa em ondas gigantes.",
+  "E quando a tempestade acalmasse, o Sol estaria quase parado no céu. Sem o giro, um dia duraria 1 ano: 6 meses de luz, 6 de escuridão. E o Sol nasceria do lado contrário, no oeste.",
+  "Aos poucos, até o mapa mudaria. Hoje, o giro incha o mar do Equador em 8 quilômetros: quase um Everest de água.",
+  "Sem essa força, a água escorreria para os polos. Sobrariam dois oceanos imensos e um cinturão de terra em volta do planeta.",
+  "A Terra pode mesmo parar um dia? De repente, não: a Lua freia o nosso giro, mas bem devagar. O dia ganha uma hora a cada 200 milhões de anos.",
+  "O lugar para escapar do tranco são os polos: lá, o chão quase não se move.",
+  "Você correria para o polo Norte ou para o polo Sul? Comenta e segue o Cenaria."
+ ],
+ "chaves": [
+  "1.000 quilômetros",
+  "escapar",
+  "1.700 quilômetros",
+  "gira junto",
+  "20 vezes",
+  "deslizando",
+  "4 vezes",
+  "sumiria",
+  "6 meses",
+  "quase um Everest",
+  "cinturão de terra",
+  "bem devagar",
+  "os polos",
+  ""
+ ],
+ "selos": [
+  [
+   0,
+   "Simulação 3D"
+  ],
+  [
+   9,
+   "Simulação 3D, fora de escala"
+  ],
+  [
+   10,
+   "Simulação 3D"
+  ],
+  [
+   18,
+   "Simulação 3D, mapa simplificado"
+  ],
+  [
+   19,
+   "Simulação 3D, fora de escala"
+  ],
+  [
+   21,
+   "Simulação 3D, mapa simplificado"
+  ],
+  [
+   22,
+   "Simulação 3D"
+  ],
+  [
+   23,
+   "Simulação 3D, fora de escala"
+  ],
+  [
+   25,
+   "Simulação 3D"
+  ]
+ ],
+ "selo_pos": [
+  72,
+  300
+ ],
+ "selo_al": 0.7,
+ "escurecer": [],
+ "som": {
+  "tom": -2,
+  "semente": 303,
+  "batidas": [
+   [
+    1,
+    1.0
+   ],
+   [
+    2,
+    1.0
+   ],
+   [
+    3,
+    0.7
+   ],
+   [
+    4,
+    0.9
+   ],
+   [
+    5,
+    0.8
+   ],
+   [
+    7,
+    0.6
+   ],
+   [
+    8,
+    0.8
+   ],
+   [
+    9,
+    0.9
+   ],
+   [
+    10,
+    1.0
+   ],
+   [
+    11,
+    1.0
+   ],
+   [
+    12,
+    1.0
+   ],
+   [
+    13,
+    0.9
+   ],
+   [
+    14,
+    1.0
+   ],
+   [
+    15,
+    0.7
+   ],
+   [
+    16,
+    0.9
+   ],
+   [
+    17,
+    0.8
+   ],
+   [
+    18,
+    0.8
+   ],
+   [
+    19,
+    0.9
+   ],
+   [
+    20,
+    0.8
+   ],
+   [
+    21,
+    1.0
+   ],
+   [
+    22,
+    0.8
+   ],
+   [
+    23,
+    0.9
+   ],
+   [
+    24,
+    0.8
+   ],
+   [
+    25,
+    1.0
+   ],
+   [
+    26,
+    0.9
+   ],
+   [
+    27,
+    0.9
+   ]
+  ],
+  "subidas": [
+   [
+    2,
+    1.4,
+    0.8
+   ],
+   [
+    4,
+    1.4,
+    0.7
+   ],
+   [
+    9,
+    1.6,
+    0.8
+   ],
+   [
+    11,
+    1.6,
+    0.8
+   ],
+   [
+    14,
+    2.0,
+    0.9
+   ],
+   [
+    21,
+    1.8,
+    0.8
+   ],
+   [
+    25,
+    2.0,
+    0.9
+   ],
+   [
+    27,
+    1.6,
+    0.8
+   ]
+  ],
+  "abafar": [
+   6,
+   7
+  ],
+  "cena": [
+   {
+    "som": "vento",
+    "plano": 1,
+    "desloc": 0,
+    "dur": 3.6,
+    "g": 0.5
+   },
+   {
+    "som": "freio",
+    "plano": 2,
+    "desloc": 1.3,
+    "dur": 1.0,
+    "g": 0.5
+   },
+   {
+    "som": "vento",
+    "plano": 2,
+    "desloc": 0,
+    "dur": 5.6,
+    "g": 0.45,
+    "semente": 2
+   },
+   {
+    "som": "solta",
+    "plano": 2,
+    "desloc": 4.3,
+    "dur": 0.9,
+    "g": 0.5
+   },
+   {
+    "som": "motor",
+    "plano": 5,
+    "desloc": 0,
+    "dur": 3.0,
+    "g": 0.35
+   },
+   {
+    "som": "insetos",
+    "plano": 6,
+    "desloc": 0,
+    "dur": 6.4,
+    "g": 0.28
+   },
+   {
+    "som": "folhas",
+    "plano": 6,
+    "desloc": 0,
+    "dur": 6.4,
+    "g": 0.25
+   },
+   {
+    "som": "motor",
+    "plano": 7,
+    "desloc": 0,
+    "dur": 4.2,
+    "g": 0.4,
+    "semente": 3
+   },
+   {
+    "som": "freio",
+    "plano": 7,
+    "desloc": 4.0,
+    "dur": 1.2,
+    "g": 0.7
+   },
+   {
+    "som": "vento",
+    "plano": 8,
+    "desloc": 0,
+    "dur": 3.4,
+    "g": 0.25,
+    "semente": 4
+   },
+   {
+    "som": "vento",
+    "plano": 10,
+    "desloc": 0,
+    "dur": 6.1,
+    "g": 0.7,
+    "semente": 5
+   },
+   {
+    "som": "pedras",
+    "plano": 10,
+    "desloc": 0.3,
+    "dur": 5.5,
+    "g": 0.55
+   },
+   {
+    "som": "cresce",
+    "plano": 11,
+    "desloc": 0,
+    "dur": 5.5,
+    "g": 0.5
+   },
+   {
+    "som": "vento",
+    "plano": 11,
+    "desloc": 0,
+    "dur": 6.0,
+    "g": 0.6,
+    "semente": 6
+   },
+   {
+    "som": "tremor",
+    "plano": 12,
+    "desloc": 0.6,
+    "dur": 3.6,
+    "g": 0.7
+   },
+   {
+    "som": "vento",
+    "plano": 12,
+    "desloc": 0,
+    "dur": 4.3,
+    "g": 0.6,
+    "semente": 7
+   },
+   {
+    "som": "agua",
+    "plano": 13,
+    "desloc": 0,
+    "dur": 5.0,
+    "g": 0.5
+   },
+   {
+    "som": "tremor",
+    "plano": 14,
+    "desloc": 0,
+    "dur": 5.1,
+    "g": 0.5,
+    "semente": 2
+   },
+   {
+    "som": "agua",
+    "plano": 14,
+    "desloc": 0,
+    "dur": 5.1,
+    "g": 0.75,
+    "semente": 3
+   },
+   {
+    "som": "agua",
+    "plano": 15,
+    "desloc": 0,
+    "dur": 5.0,
+    "g": 0.3,
+    "semente": 4
+   },
+   {
+    "som": "agua",
+    "plano": 17,
+    "desloc": 0,
+    "dur": 3.2,
+    "g": 0.35,
+    "semente": 5
+   },
+   {
+    "som": "vento",
+    "plano": 26,
+    "desloc": 0,
+    "dur": 2.6,
+    "g": 0.5,
+    "semente": 9
+   }
+  ]
+ }
+}
