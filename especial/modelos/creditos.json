@@ -89,6 +89,12 @@
   "obra": "Fishing Boat",
   "url": "https://sketchfab.com/3d-models/fishing-boat-649c006b72e748bf84e7cda011faaff2"
  },
+ "cacto-saguaro": {
+  "autor": "Phil.Devine",
+  "obra": "Saguaro",
+  "url": "https://sketchfab.com/3d-models/saguaro-cd04754f15b7469a89fdcfb701a2522c",
+  "licenca": "CC BY 4.0"
+ },
  "caminhao": {
   "autor": "Comrade1280",
   "licenca": "CC BY 4.0",
@@ -347,6 +353,12 @@
   "obra": "NASA 3D Resources",
   "url": "https://github.com/nasa/NASA-3D-Resources"
  },
+ "paraquedas": {
+  "autor": "amaraklov",
+  "obra": "Army Parachute",
+  "url": "https://sketchfab.com/3d-models/army-parachute-af52e08feebc4d94a244692212ac25bb",
+  "licenca": "CC BY 4.0"
+ },
  "parker": {
   "autor": "NASA",
   "licenca": "domínio público",
@@ -447,6 +459,12 @@
   "autor": "VeeBee",
   "obra": "Sea turtle",
   "url": "https://sketchfab.com/3d-models/sea-turtle-437dd5e7e30e4100b5b225445da8b8d2",
+  "licenca": "CC BY 4.0"
+ },
+ "telescopio": {
+  "autor": "GhInko",
+  "obra": "Reflector telescope",
+  "url": "https://sketchfab.com/3d-models/reflector-telescope-62549e8c60d24ee5adb2a01a2c226a03",
   "licenca": "CC BY 4.0"
  },
  "tiranossauro": {
