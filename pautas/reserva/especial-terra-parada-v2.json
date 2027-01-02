@@ -44,7 +44,7 @@
     "continua": false
    },
    {
-    "narracao": "O chão trava, mas o seu corpo, o ar e o mar seguem em frente.",
+    "narracao": "O chão trava, mas seu corpo, o ar e o mar seguem em frente.",
     "visual": "city street, cars lurching forward at once",
     "busca": "",
     "movimento": "aproximar",
@@ -55,7 +55,7 @@
     "continua": false
    },
    {
-    "narracao": "Fique até o fim e descubra em que lugar do mundo daria para escapar desse tranco.",
+    "narracao": "Fique até o fim e descubra onde, no mundo, daria para escapar desse tranco.",
     "visual": "Earth globe with a glowing question mark travelling over it",
     "busca": "",
     "movimento": "aproximar",
@@ -66,7 +66,7 @@
     "continua": false
    },
    {
-    "narracao": "Neste momento, na linha do Equador, o chão corre a quase mil e setecentos quilômetros por hora.",
+    "narracao": "Agora mesmo, o chão do Equador corre a quase mil e setecentos quilômetros por hora.",
     "visual": "glowing equator line on spinning Earth",
     "busca": "",
     "movimento": "aproximar",
@@ -77,7 +77,7 @@
     "continua": false
    },
    {
-    "narracao": "É quase o dobro da velocidade de um avião de passageiros.",
+    "narracao": "É quase o dobro de um avião de passageiros.",
     "visual": "airliner over the sea being overtaken",
     "busca": "",
     "movimento": "aproximar",
@@ -88,7 +88,7 @@
     "continua": false
    },
    {
-    "narracao": "Ninguém sente, porque tudo gira junto: a casa, o ar e você.",
+    "narracao": "Ninguém sente, porque tudo gira junto, em silêncio: a casa, o ar e você.",
     "visual": "calm street at golden hour",
     "busca": "",
     "movimento": "aproximar",
@@ -99,7 +99,7 @@
     "continua": false
    },
    {
-    "narracao": "É igual a um ônibus em viagem lisa: o corpo só percebe quando ele freia.",
+    "narracao": "É como um ônibus em viagem lisa: o corpo só percebe quando ele freia.",
     "visual": "bus travelling smoothly then braking",
     "busca": "",
     "movimento": "aproximar",
@@ -121,7 +121,7 @@
     "continua": false
    },
    {
-    "narracao": "Não: para fugir da Terra, seria preciso ir mais de vinte vezes mais rápido.",
+    "narracao": "Não: para fugir da Terra, seria preciso ir vinte vezes mais rápido.",
     "visual": "glowing arcs leaving Earth, slow one falls back, fast one escapes",
     "busca": "",
     "movimento": "aproximar",
@@ -143,7 +143,7 @@
     "continua": false
    },
    {
-    "narracao": "O ar também não para: viraria um vento quatro vezes mais rápido que o recorde mundial.",
+    "narracao": "O ar viraria uma ventania quatro vezes mais rápida que o recorde mundial.",
     "visual": "wall of dust racing over the city",
     "busca": "",
     "movimento": "aproximar",
@@ -154,7 +154,7 @@
     "continua": false
    },
    {
-    "narracao": "Quase nenhum prédio ficaria de pé.",
+    "narracao": "A poeira apagaria o céu, e quase nenhum prédio ficaria de pé.",
     "visual": "towers swallowed by dust",
     "busca": "",
     "movimento": "aproximar",
@@ -165,29 +165,18 @@
     "continua": false
    },
    {
-    "narracao": "E o mar?",
-    "visual": "ocean horizon",
-    "busca": "",
-    "movimento": "aproximar",
-    "prioridade": 2,
-    "personagens": [],
-    "palavraChave": "o mar",
-    "acao": "",
-    "continua": false
-   },
-   {
-    "narracao": "No Brasil, o Atlântico primeiro fugiria da praia, na direção da África.",
+    "narracao": "No Brasil, o mar primeiro sumiria da praia, na direção da África.",
     "visual": "beach where the sea drains away leaving ships on the sand",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "fugiria da praia",
+    "palavraChave": "sumiria da praia",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Do outro lado do continente, o Pacífico subiria pela terra em ondas gigantes.",
+    "narracao": "Do outro lado, o Pacífico engoliria a costa em ondas gigantes.",
     "visual": "giant wave rising toward a desert mountain coast",
     "busca": "",
     "movimento": "aproximar",
@@ -198,18 +187,18 @@
     "continua": false
    },
    {
-    "narracao": "Quando a água e o vento acalmassem, o céu também estaria diferente.",
+    "narracao": "E quando a tempestade acalmasse, o Sol estaria quase parado no céu.",
     "visual": "storm opening over a flooded plain",
     "busca": "",
     "movimento": "aproximar",
     "prioridade": 2,
     "personagens": [],
-    "palavraChave": "o céu",
+    "palavraChave": "quase parado",
     "acao": "",
     "continua": false
    },
    {
-    "narracao": "Sem o giro, um dia duraria um ano: seis meses de sol e seis meses de noite.",
+    "narracao": "Sem o giro, um dia duraria um ano: seis meses de luz, seis de escuridão.",
     "visual": "Earth half lit, orbiting the Sun without spinning",
     "busca": "",
     "movimento": "aproximar",
@@ -242,7 +231,7 @@
     "continua": false
    },
    {
-    "narracao": "Hoje, o giro segura uma barriga de água de oito quilômetros de altura no Equador.",
+    "narracao": "Hoje, o giro segura uma barriga de água de oito quilômetros no Equador.",
     "visual": "cutaway of the ocean bulge at the equator",
     "busca": "",
     "movimento": "aproximar",
@@ -264,7 +253,7 @@
     "continua": false
    },
    {
-    "narracao": "Sobrariam dois oceanos gigantes e um cinturão de terra dando a volta no planeta.",
+    "narracao": "Sobrariam dois oceanos imensos e um cinturão de terra em volta do planeta.",
     "visual": "new Earth with one belt continent and two polar oceans",
     "busca": "",
     "movimento": "aproximar",
@@ -275,7 +264,7 @@
     "continua": false
    },
    {
-    "narracao": "Mas a Terra pode mesmo parar um dia?",
+    "narracao": "A Terra pode mesmo parar um dia?",
     "visual": "Earth and Moon in space",
     "busca": "",
     "movimento": "aproximar",
@@ -286,7 +275,7 @@
     "continua": false
    },
    {
-    "narracao": "De repente, não: a Lua freia o nosso giro, só que bem devagar.",
+    "narracao": "De repente, não: a Lua freia o nosso giro, mas bem devagar.",
     "visual": "Moon pulling the tides of Earth",
     "busca": "",
     "movimento": "aproximar",
@@ -308,7 +297,7 @@
     "continua": false
    },
    {
-    "narracao": "E o lugar para escapar do tranco são os polos, onde o chão quase não se move.",
+    "narracao": "O lugar para escapar do tranco são os polos: lá, o chão quase não se move.",
     "visual": "calm ice at the pole with a small person, stars turning around",
     "busca": "",
     "movimento": "aproximar",
