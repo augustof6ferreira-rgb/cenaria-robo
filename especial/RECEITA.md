@@ -21,7 +21,7 @@ Modelos: `videos/jupiter` (planeta com mapa real, nuvens volumétricas, objeto 3
 3. **Crítico:** copiar o roteiro para `pautas/reserva/especial-<slug>-v1.json`, push, e abrir `https://cenaria.cenaria-z2.workers.dev/robo/criticos?reserva=especial-<slug>-v1&ler=1` (até 280 s). Precisa de `aprovado: true` e nota 8+ no começo e no fim. Corrigiu? Novo nome (v2, v3): o GitHub guarda cache de 5 min. No fim, apagar esses arquivos de `pautas/reserva`.
 4. **Voz:** `voz.json` com voz `Iapetus` e 12 a 15 falas de 1 a 3 frases (números por extenso, siglas soletradas). Rodar o workflow `especial.yml` pela API: `gh api -X POST repos/augustof6ferreira-rgb/cenaria-robo/actions/workflows/especial.yml/dispatches -f ref=main -f 'inputs[etapa]=voz' -f 'inputs[video]=<slug>'` (`gh workflow run` não funciona). Baixar o artifact `voz` para `videos/<slug>/voz/`.
 5. **Tempos:** `video.json` (`telas` = texto na tela, números em algarismo; `chaves` = 1 palavra de impacto por fala, vazia na última; `id` = uuid novo). `pip install faster-whisper cairocffi brotli`; `ouvir.py <pasta>` (cada fala deve bater 85%+), `guardar_voz.sh <pasta>`, `montar.py <pasta> --legendas`.
-6. **Cenas:** 15 a 19 planos de 3 a 10 s, cada um mostrando o que a fala diz naquele instante; câmera sempre em movimento; o plano mais bonito nos primeiros 2 s; variar cor e escala. Pelo menos metade das cenas nova em relação aos modelos.
+6. **Cenas:** primeiro o plano de câmera (seção "Direção de câmera e de lente"). 15 a 19 planos de 3 a 10 s, cada um mostrando o que a fala diz naquele instante; câmera sempre em movimento; o plano mais bonito nos primeiros 2 s; variar cor e escala. Pelo menos metade das cenas nova em relação aos modelos.
    `gcc -O3 -march=native -ffast-math -fopenmp cena.c -o /tmp/esp -lm` e `montar.py <pasta> --prova prova.png 1.2,8,15,...` para ver quadros com legenda. Olhar começo, meio e fim de cada plano e corrigir antes do render.
    Erros já vistos: branco estourado (baixar luz), bloco branco, roxo ou preto piscando (número inválido espalhado pelo brilho: manter o filtro de inválidos logo antes do brilho e nunca usar `powf(x,2)` com x negativo; use x*x), tela quase preta por mais de 3 s, areia em vez de líquido, objeto da mesma cor do fundo, palavra-chave cobrindo o assunto. Peso: ver "Acabamento de cinema".
    Mapas `.jpg` da pasta viram `.ppm` no render. `cena.c` recebe: largura altura quadro0 quadro1 passo planos.txt.
@@ -204,6 +204,51 @@ Inclua na `cena.c` depois de `fbm`: `#include "../../ferramentas/materiais.h"`. 
 - Peso (desde 30/12): média de até 16 s por quadro em 1080x1920 na máquina onde você trabalha; plano pesado, acima disso, até 30 s por quadro, somando no máximo 25 s de vídeo. É teto, não meta, mas cena muito abaixo dele tem folga para mais detalhe: use. As máquinas do render são mais rápidas (30/12: Vênus dava uns 6 s aqui e uns 2 s lá). **Realismo nunca custa o horário:** se faltar tempo para render de novo dentro das 2 h, alivie o vapor e as luzes e volte para perto de 8 s. Para aliviar: caixa de proteção em volta do objeto, 2ª amostra só nas bordas, vapor em meia resolução, menos passos na sombra e no reflexo.
 - Passou de 2 h ou travou? Tire primeiro a refração e o vapor; mantenha material, textura, desgaste, sombra de contato, painel e cor.
 
+## Direção de câmera e de lente (`ferramentas/lente.h` + `camera.h` + `ritmo.h`): obrigatório desde 02/01/2027
+Pedido do Augusto em 01/01/2027: jogo de câmera profissional, filtros, câmera lenta e efeitos de lente. Os seis vídeos de 01 e 02/01 não tiveram troca de foco, vertigem, chicote nem câmera lenta. Exemplo de tudo: `videos/modelo-lente/cena.c`.
+
+**1. Plano de câmera, antes de escrever as cenas.** Para cada plano decida: o que a fala quer que a pessoa sinta, o movimento, a lente e o filtro. Escreva no próprio plano, em uma linha: `/* CAMERA: troca de foco, do rosto dele para a casa que ficou longe */`.
+
+| A fala | Movimento | Lente (`fov`) |
+|---|---|---|
+| abre, chama para dentro | voo ou aproxima rápido | 55 a 70 |
+| dá um número, mostra tamanho | revela, grua, inclina | 50 a 65 |
+| pergunta, tensão | aproxima bem lento | 30 a 40 |
+| muda de assunto | chicote ou corte por forma | 45 |
+| "e aí tudo muda", medo | vertigem | 35 a 50 |
+| liga duas coisas | troca de foco | 30 a 44 |
+| explica, apresenta objeto | órbita curta, lateral | 40 a 50 |
+| solidão, fim | revela muito lento, assunto pequeno | 50 a 60 |
+
+**2. Um momento marcante por vídeo:** troca de foco, vertigem ou chicote, na hora mais forte. E câmera lenta (`rt_tempo`) quando algo se move de verdade: queda, impacto, respingo, objeto girando. Não use em planeta ou galáxia parada.
+**3. Câmera com peso:** `le_peso(e, .25, .40)` no lugar do `e`. Impacto: `le_treme` no instante exato da pancada.
+**4. Algo na frente da lente** em pelo menos 3 planos que tenham lugar para isso: pedra, folha, peça, ou `le_poeira` (poeira de Marte, neve, mata, fundo do mar). No vácuo limpo não há poeira: use um objeto.
+**5. Cortes que combinam:** se a câmera terminou indo para a direita, o plano seguinte começa indo para a direita ou para dentro; inverta só para dar susto. Alterne plano aberto e fechado. O assunto fica perto do mesmo ponto da tela dos dois lados do corte.
+
+**Filtros de cor** (último número do `mt_final`). Escolha 1 dominante e até 2 de apoio:
+
+| Filtro | Serve para |
+|---|---|
+| `LE_EPICO` | aventura, descoberta: sombra azulada, luz laranja |
+| `LE_DOURADO` | origem, esperança, fim de tarde |
+| `LE_NOITE` | luar, silêncio, solidão |
+| `LE_TENSAO` | perigo, catástrofe: cor lavada, contraste duro |
+| `LE_GELO` · `LE_CALOR` | mundos gelados · Vênus, lava, perto do Sol |
+| `LE_ARQUIVO` | recriação de caso ou missão antiga; **mantenha o selo de simulação**, para não parecer filme de época |
+| `LE_SONHO` | "e se", imaginação |
+
+`le_entre(a, b, k)` passa de um para outro sem corte. O filtro não pode mentir sobre a cor do lugar: Marte continua ferrugem, o pôr do sol de Marte continua azul, a Terra continua azul.
+
+**Efeitos de lente** (ordem: `nt_movimento` -> `le_poeira` -> `le_maquete` -> `le_clarao` -> `le_halo` -> `le_prisma` -> `mt_final`):
+- `le_clarao`: só com sol, estrela ou farol no quadro. Calcule `le_visivel` **antes** do foco e de limitar o `z`. 1 a 3 planos por vídeo.
+- `le_halo` .15 a .30 e `le_prisma` .0012: podem ficar em todos os planos, quase não se notam. Prisma forte (.004), só em impacto.
+- `le_maquete`: faz cidade ou cratera parecer miniatura. No máximo 1 plano.
+- `le_adapta`: o olho se acostuma ao sair do claro para o escuro, em 1 a 2 s. Nunca pisque: a conferência barra clarão.
+- Peso: tudo junto soma menos de 1 s por quadro.
+
+**6. Confira antes do render:** `python3 ferramentas/plano_camera.py videos/<slug>`. Corrija tudo o que sair como FALTA; DICA é decisão sua. Se o tema não aceitar mesmo um item, siga e diga o motivo na mensagem final. **Não passe do horário por causa disso:** falta de tempo vale mais que FALTA.
+**7. Legenda:** nada de chicote, vertigem, maquete ou tremor em cima de palavra-chave ou número importante.
+
 ## Mais recursos de cinema (29/12, somam ao acabamento acima)
 Quatro peças novas, ao lado de `materiais.h` (que não mudou). Inclua depois dela, só o que for usar:
 `#include "../../ferramentas/formas.h"` · `luz.h` · `camera.h` · `fogo.h`. Exemplo com tudo junto: `videos/modelo-fogo/cena.c` (lava à noite, folhagem, faíscas e cinco movimentos de câmera).
@@ -223,7 +268,7 @@ Quatro peças novas, ao lado de `materiais.h` (que não mudou). Inclua depois de
 | 09 Inclina (tilt up) | `cm_inclina` | grandeza, do chão ao céu |
 | 10 Voo (FPV) | `cm_voo` + `cm_borrao` | entrar no lugar; ótimo nos 2 primeiros segundos |
 
-`cm_mao` dá um respiro leve de câmera na mão (.003 a .006). Use pelo menos 4 movimentos diferentes por vídeo e não repita o mesmo em planos seguidos. A legenda precisa continuar legível: nada de chicote ou vertigem em fala longa.
+`cm_mao` dá um respiro leve de câmera na mão (.003 a .006). Use pelo menos 5 movimentos diferentes por vídeo e não repita o mesmo em planos seguidos. A legenda precisa continuar legível: nada de chicote ou vertigem em fala longa.
 
 **Forma e superfície (`formas.h`)**
 

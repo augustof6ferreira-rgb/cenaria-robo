@@ -25,6 +25,8 @@ static inline float fbm(V p,int o){float a=.5f,s=0;for(int i=0;i<o;i++){s+=a*noi
 #include "../../ferramentas/malha.h"
 #include "../../ferramentas/luz.h"
 #include "../../ferramentas/natural.h"
+#include "../../ferramentas/camera.h"
+#include "../../ferramentas/lente.h"
 #include "../../ferramentas/vivo.h"
 #include "../../ferramentas/asteroide.h"
 #include "../../ferramentas/planeta.h"
@@ -111,6 +113,7 @@ int main(int ac,char**av){int W=atoi(av[1]),H=atoi(av[2]),f0=atoi(av[3]),f1=atoi
    V m=v(im2[i*3],im2[i*3+1],im2[i*3+2]);m=TT(m);for(int a=0;a<q;a++){float t;V c=COR(RAIO(x+nt_sx(a),y+nt_sy(a)),t);m=add(m,TT(c));}m=mul(m,1.f/(q+1));m=mul(m,1/(1-fminf(fmaxf(m.x,fmaxf(m.y,m.z)),.98f)));im[i*3]=m.x;im[i*3+1]=m.y;im[i*3+2]=m.z;}
   if(esp&&modo!=DENTRO)ce_estrelas(im,z,W,H,FF,R,U,px,2e4f,modo==NOITE?.55f:.10f,modo==NOITE?6:5,modo==NOITE?TEMPO:0);for(size_t i=0;i<n_;i++)z[i]=fminf(z[i],modo==PEDRA?3000:420);
   if(modo<=NEVE||modo==DENTRO)nt_luz(im,z,W,H,px,modo==DENTRO?.5f:.9f,45,1,.45f);if(modo!=ESTACAO&&modo!=PEDRA)mt_foco(im,z,W,H,mx(Q->f0,Q->f1,e0),(modo==DENTRO?2:5)*W/1080.f,13*W/1080.f);nt_movimento(im,z,W,H,K3[0],K3[1],K3[2],.5f,0);
+  if(modo==RECIFE)le_poeira(im,z,W,H,&K3[0],TEMPO,2.6f,700,v(.50f,.90f,.95f),v(.03f,-.05f,.01f));if(modo==NEVE)le_poeira(im,z,W,H,&K3[0],TEMPO,3.2f,2200,v(1.7f,1.75f,1.85f),v(-.9f,-.55f,.2f)); // neve marinha e neve no vento
   Cor cg=modo==CAMPO?MT_COR_QUENTE:modo==NOITE||modo==NEVE?MT_COR_FRIA:MT_COR_NEUTRA;static const float EX[]={1.30f,.95f,2.0f,.66f,.92f,.95f,.62f,1.05f};cg.expo=EX[modo];cg.brilho*=.7f;mt_final(im,o,W,H,cg,fr);
   if(getenv("CONTA"))fprintf(stderr,"%d: raios %.1f s, bordas %.1f s\n",fr,t1_-t0_,omp_get_wtime()-t1_);fwrite(o,1,n_*3,stdout);fflush(stdout);}
  return 0;}
