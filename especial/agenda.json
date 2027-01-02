@@ -78,5 +78,25 @@
   "tema": "As luzes de Phoenix, 1997",
   "mp4": "cofre",
   "apartirDe": "2027-01-02T18:00:00-03:00"
+ },
+ {
+  "id": "8bd75db9-de38-4f8d-a6f1-18526d3e9562",
+  "dia": "2027-01-03",
+  "hora": "14:00",
+  "titulo": "E se a Terra parasse de girar agora?",
+  "descricao": "O chão trava, mas o ar, o mar e você seguem em frente. Em que lugar do mundo daria para escapar? Uma simulação em 3D do dia em que a Terra para.\n\nSimulação artística em 3D; é hipótese, e algumas cenas estão fora de escala. O mapa sem giro é uma conta simplificada nossa. Fontes: Esri (ArcUser), Astronomy, BBC Science Focus e IFLScience. Mapas da Terra: NASA. Relevo e fundo do mar: Terrain Tiles (NOAA, USGS). Lua: NASA/LRO. Estrelas: ESA/Hipparcos. Via Láctea: NASA/GSFC, ESA/Gaia. Modelos 3D adaptados de: mudkipz321, masterjack20, Comrade1280, Yury Misiyuk, hungry_drifter, aitortilla01, Solarliu, AquaSixio, Andrej Grave, Metaroy (Sketchfab, CC BY 4.0).",
+  "hashtags": [
+   "terra",
+   "planeta",
+   "espaco",
+   "fisica",
+   "ciencia"
+  ],
+  "comentario": "Polo Norte ou polo Sul: para onde você correria?",
+  "nota": 10,
+  "duracao": 134.0,
+  "tema": "E se a Terra parasse de girar",
+  "mp4": "cofre",
+  "apartirDe": "2027-01-02T18:00:00-03:00"
  }
 ]
